@@ -1093,3 +1093,76 @@ function build(){
 }
 build();
 })();
+
+/* ---------- page navigator: every long page gets a contents button (and a rail on wide screens) ----------
+   built from the page's h2; add data-nav="off" to <main> to switch it off */
+(function(){
+"use strict";
+var d = document, main = d.querySelector("main"); if(!main || main.getAttribute("data-nav") === "off") return;
+var RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+var hs = [].filter.call(main.querySelectorAll("h2"), function(h){
+  return !h.closest(".card, .tile, .gtip, .m3d, .lab, .list, nav, .mfoot, .ncplay, .calc") && h.textContent.trim();
+});
+if(hs.length < 4) return;
+function label(h){ var c = h.cloneNode(true); [].forEach.call(c.querySelectorAll(".hlink, .no, button"), function(x){ x.remove(); }); return c.textContent.replace(/\s+/g, " ").trim(); }
+var items = hs.map(function(h, i){ if(!h.id) h.id = "s" + (i + 1); h.classList.add("pn-h"); return { h: h, t: label(h) }; });
+/* button */
+var btn = d.createElement("button"); btn.type = "button"; btn.className = "pn-btn"; btn.setAttribute("aria-haspopup", "dialog"); btn.setAttribute("aria-expanded", "false");
+btn.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4h10M3 8h10M3 12h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="pn-l">目次</span><span class="pn-c"></span><i class="pn-p" aria-hidden="true"></i>';
+var cur = btn.querySelector(".pn-c"), prog = btn.querySelector(".pn-p");
+/* sheet */
+var sheet = d.createElement("div"); sheet.className = "pn-sheet"; sheet.setAttribute("role", "dialog"); sheet.setAttribute("aria-modal", "true"); sheet.setAttribute("aria-label", "このページの目次"); sheet.hidden = true;
+var h1 = d.querySelector("main h1");
+sheet.innerHTML = '<div class="pn-back"></div><div class="pn-panel"><div class="pn-head"><b>このページの目次</b><button type="button" class="pn-x" aria-label="閉じる">×</button></div><ol class="pn-list"></ol><button type="button" class="pn-top">ページの先頭へ</button></div>';
+var list = sheet.querySelector(".pn-list");
+items.forEach(function(it, i){ var li = d.createElement("li"), a = d.createElement("a"); a.href = "#" + it.h.id; a.innerHTML = '<span class="n">' + String(i + 1).padStart(2, "0") + "</span>"; a.appendChild(d.createTextNode(it.t)); li.appendChild(a); list.appendChild(li); it.a = a; });
+/* rail (wide screens) */
+var rail = d.createElement("nav"); rail.className = "pn-rail"; rail.setAttribute("aria-label", "このページの節");
+items.forEach(function(it){ var a = d.createElement("a"); a.href = "#" + it.h.id; a.innerHTML = "<i></i><span></span>"; a.querySelector("span").textContent = it.t; rail.appendChild(a); it.r = a; });
+d.body.appendChild(btn); d.body.appendChild(sheet); d.body.appendChild(rail);
+function go(el){ var top = el.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(d.documentElement).getPropertyValue("--gn")) || 56) - 16;
+  scrollTo({ top: Math.max(0, top), behavior: RM ? "auto" : "smooth" }); }
+function open(){ sheet.hidden = false; btn.setAttribute("aria-expanded", "true"); requestAnimationFrame(function(){ sheet.classList.add("on"); });
+  var on = list.querySelector(".on") || list.querySelector("a"); if(on){ on.scrollIntoView({ block: "center" }); on.focus({ preventScroll: true }); } }
+function close(){ sheet.classList.remove("on"); btn.setAttribute("aria-expanded", "false"); setTimeout(function(){ sheet.hidden = true; }, RM ? 0 : 280); btn.focus({ preventScroll: true }); }
+btn.addEventListener("click", function(){ sheet.hidden ? open() : close(); });
+sheet.querySelector(".pn-back").addEventListener("click", close);
+sheet.querySelector(".pn-x").addEventListener("click", close);
+sheet.querySelector(".pn-top").addEventListener("click", function(){ close(); scrollTo({ top: 0, behavior: RM ? "auto" : "smooth" }); });
+d.addEventListener("keydown", function(e){ if(e.key === "Escape" && !sheet.hidden) close(); });
+function jump(e){ var a = e.target.closest("a"); if(!a) return; var el = d.getElementById(a.getAttribute("href").slice(1)); if(!el) return; e.preventDefault(); history.replaceState(null, "", "#" + el.id); if(!sheet.hidden) close(); go(el); }
+list.addEventListener("click", jump); rail.addEventListener("click", jump);
+/* where are we */
+var tick = false, last = -2;
+function upd(){
+  tick = false;
+  var line = innerHeight * .3, k = -1;
+  for(var i = 0; i < items.length; i++){ if(items[i].h.getBoundingClientRect().top < line) k = i; }
+  var h = d.documentElement.scrollHeight - innerHeight;
+  prog.style.transform = "scaleX(" + (h > 0 ? Math.min(1, scrollY / h) : 0) + ")";
+  btn.classList.toggle("show", scrollY > innerHeight * .5);
+  rail.classList.toggle("show", scrollY > innerHeight * .3);
+  if(k === last) return; last = k;
+  cur.textContent = k >= 0 ? items[k].t : (h1 ? h1.textContent.trim() : "");
+  items.forEach(function(it, i){ it.a.classList.toggle("on", i === k); it.r.classList.toggle("on", i === k); });
+}
+addEventListener("scroll", function(){ if(!tick){ tick = true; requestAnimationFrame(upd); } }, { passive: true });
+addEventListener("resize", upd); upd();
+})();
+
+/* ---------- long tables fold on phones: the first rows, then "show the rest" ---------- */
+(function(){
+"use strict";
+var d = document, KEEP = 5;
+d.querySelectorAll("main .tw").forEach(function(tw){
+  if(tw.closest(".ncplay")) return;
+  var rows = tw.querySelectorAll("tbody > tr"); if(rows.length <= KEEP + 1) return;
+  tw.classList.add("fold");
+  var b = d.createElement("button"); b.type = "button"; b.className = "fold-b";
+  b.textContent = "残り" + (rows.length - KEEP) + "行を表示";
+  b.setAttribute("aria-expanded", "false");
+  b.addEventListener("click", function(){ var o = tw.classList.toggle("open"); b.setAttribute("aria-expanded", o ? "true" : "false"); b.textContent = o ? "たたむ" : "残り" + (rows.length - KEEP) + "行を表示";
+    if(!o){ var t = tw.getBoundingClientRect().top; if(t < 0) scrollBy({ top: t - 80 }); } });
+  tw.parentNode.insertBefore(b, tw.nextSibling);
+});
+})();
