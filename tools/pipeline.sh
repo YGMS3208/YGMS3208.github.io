@@ -10,7 +10,9 @@ python3 guides.py                  # guides (torque chart, interference, guidewa
 python3 handbook.py                # practical handbook: 11 guides with calculators, learning path, links (handbook*.py)
 python3 corrections.py             # fixes from the expert review that live only in generated pages
 python3 glossary.py > /dev/null    # glossary, term pages, in-text term links
+python3 searchx.py                 # search index: glossary aliases, readings and English names
 python3 m3d.py                     # 3D views (bundle from m3d/m3d.bundle.js; pages listed in m3d.py)
 python3 callouts.py                # pin each callout number to the parts it names (callout_parts.json)
+python3 ogmeta.py                  # share cards for glossary terms and guides (images: og/make_cards.js)
 python3 seo.py                    # shared CSS file, update dates only where the text changed
 git -C .. reset -q                 # build.py checks out the base commit into the index; leave the index matching HEAD

@@ -628,12 +628,48 @@ var CALC = {
       var sv = v.save * v.parts / 10000;
       return { dep: dep, pw: pw, cpp: tot * 10000 / v.parts, sv: sv, pb: v.inv / sv,
         msg: "単純回収年数＝投資額÷年間の削減額。付帯費（治具、初期の工具一式、ローダ、基礎・電源工事、教育）を本体と別の行で見積もると、相見積の比較がしやすい。" }; }
+  },
+  shrinkfit: {
+    inputs: [["D", "穴の径 D", "mm", 20, 1], ["fit", "締め代（直径）", "mm", 0.04, 0.005], ["gap", "差し込むためのすき間（直径）", "mm", 0.02, 0.005], ["a", "ホルダの線膨張係数", "×10⁻⁶/℃", 12, 0.5], ["room", "室温", "℃", 20, 1]],
+    out: [["dt", "必要な温度上昇", "℃", 0], ["temp", "加熱温度の目安", "℃", 0], ["grow", "その温度での穴の広がり", "μm", 1]],
+    calc: function(v){ var need = v.fit + v.gap, dt = need / (v.a * 1e-6 * v.D), t = v.room + dt;
+      return { dt: dt, temp: t, grow: need * 1000, msg: t > 400 ? "400℃を超える。ホルダの焼戻しや酸化（青〜紫の色）の恐れがあり、締め代か工具径を見直す。" : "ΔD＝α×D×ΔT から。実際の装置は数秒〜十数秒で穴の周りだけを温める。加熱しすぎは把持力の低下につながる。" }; }
+  },
+  deflection: {
+    inputs: [["F", "工具にかかる力 F", "N", 300, 10], ["L", "突出し L", "mm", 40, 1], ["d", "工具（シャンク）の径 d", "mm", 10, 0.5], ["E", "縦弾性係数 E（超硬 600、鋼 210）", "GPa", 600, 10]],
+    out: [["delta", "先端のたわみ", "μm", 1], ["ld", "突出しの比 L/D", "倍", 1], ["k", "先端の剛性", "N/μm", 2]],
+    calc: function(v){ var I = Math.PI * Math.pow(v.d, 4) / 64, dl = v.F * Math.pow(v.L, 3) / (3 * v.E * 1000 * I);
+      return { delta: dl * 1000, ld: v.L / v.d, k: v.F / (dl * 1000), msg: "δ＝F×L³÷(3×E×I)、I＝π×d⁴÷64（中実の丸棒として計算。刃の溝で実際はもっと柔らかい）。突出しを半分にすると、たわみは1/8になる。" }; }
+  },
+  balance: {
+    inputs: [["G", "バランス等級 G", "mm/s", 2.5, 0.5], ["m", "ホルダ＋工具の質量 m", "kg", 1.0, 0.1], ["n", "回転数 n", "min⁻¹", 20000, 500]],
+    out: [["U", "許容残留アンバランス U", "g·mm", 2], ["e", "重心の偏心", "μm", 2], ["F", "そのときの遠心力", "N", 1]],
+    calc: function(v){ var U = 9549 * v.G * v.m / v.n, w = 2 * Math.PI * v.n / 60;
+      return { U: U, e: U / v.m, F: U * 1e-6 * w * w, msg: "U＝9549×G×m÷n。等級だけでなく、U（g·mm）と回転数の組で指定する。主軸への付け外しのたびに数μmずれるので、それより小さいUを求めても意味が薄い。" }; }
+  },
+  cusp: {
+    inputs: [["R", "ボールの半径 R", "mm", 3, 0.5], ["ae", "経路の間隔（ピックフィード）ae", "mm", 0.3, 0.05], ["h", "目標のカスプ高さ", "μm", 2, 0.5]],
+    out: [["cusp", "カスプ高さ", "μm", 2], ["ae2", "目標の高さにする間隔", "mm", 3]],
+    calc: function(v){ var h = (v.R - Math.sqrt(Math.max(0, v.R * v.R - v.ae * v.ae / 4))) * 1000, ae2 = 2 * Math.sqrt(Math.max(0, v.R * v.R - Math.pow(v.R - v.h / 1000, 2)));
+      return { cusp: h, ae2: ae2, msg: "平らな面をボールで削った場合（傾いた面では変わる）。近似式は h≒ae²÷(8R)。間隔を半分にすると、高さはおよそ1/4、加工時間は2倍になる。" }; }
+  },
+  tur: {
+    inputs: [["lo", "公差の下限", "mm", -0.1, 0.01], ["hi", "公差の上限", "mm", 0.1, 0.01], ["U", "拡張不確かさ U（k=2）", "mm", 0.025, 0.005], ["x", "測った値（基準からのずれ）", "mm", 0.08, 0.005]],
+    out: [["ratio", "公差÷不確かさの比", "：1", 1], ["glo", "合格と言える範囲（下）", "mm", 3], ["ghi", "合格と言える範囲（上）", "mm", 3]],
+    calc: function(v){ var tol = v.hi - v.lo, r = tol / (2 * v.U), glo = v.lo + v.U, ghi = v.hi - v.U, j;
+      if(v.x >= glo && v.x <= ghi) j = "合格と言える"; else if(v.x < v.lo - v.U || v.x > v.hi + v.U) j = "不合格と言える"; else j = "判定できない（不確かさの帯の中）";
+      return { ratio: r, glo: glo, ghi: ghi, msg: "判定：" + j + "。ISO 14253-1 の考え方では、合格を言うには公差の両端から不確かさの分だけ内側に入っている必要がある。比は4：1以上、できれば10：1が目安。" }; }
+  },
+  clamp: {
+    inputs: [["Fc", "切削力（工作物を動かす向き）", "N", 1500, 50], ["sf", "安全率", "", 2.5, 0.5], ["mu", "摩擦係数", "", 0.15, 0.01], ["nc", "クランプの数", "個", 2, 1]],
+    out: [["Ft", "必要なクランプ力（合計）", "N", 0], ["Fe", "クランプ1個あたり", "N", 0], ["kN", "1個あたり", "kN", 2]],
+    calc: function(v){ var F = v.Fc * v.sf / v.mu; return { Ft: F, Fe: F / v.nc, kN: F / v.nc / 1000, msg: "摩擦だけで保持する場合の見積り。上下2面で挟むなら摩擦は2面に働く。切削力はストッパや位置決めの面で受ける向きにすると、必要な力は大きく下がる。" }; }
   }
 };
 boxes.forEach(function(box){
   var def = CALC[box.getAttribute("data-calc")]; if(!def) return;
   var form = d.createElement("form"), read = d.createElement("div"), msg = d.createElement("p"), ins = {}, outs = {};
-  form.setAttribute("onsubmit", "return false"); read.className = "read"; msg.className = "msg";
+  form.setAttribute("onsubmit", "return false"); read.className = "read"; msg.className = "msg"; read.setAttribute("aria-live", "polite");
   def.inputs.forEach(function(i){
     var lb = d.createElement("label"), sp = d.createElement("span"), inp = d.createElement("input");
     sp.textContent = i[1] + (i[2] ? "（" + i[2] + "）" : "");
@@ -959,7 +995,7 @@ d.addEventListener("keydown", function(e){ if(e.key === "Escape" && !sheet.hidde
 function jump(e){ var a = e.target.closest("a"); if(!a) return; var el = d.getElementById(a.getAttribute("href").slice(1)); if(!el) return; e.preventDefault(); history.replaceState(null, "", "#" + el.id); if(!sheet.hidden) close(); go(el); }
 list.addEventListener("click", jump); rail.addEventListener("click", jump);
 /* where are we */
-var tick = false, last = -2;
+var tick = false, last = -2, lastY = scrollY;
 function upd(){
   tick = false;
   var line = innerHeight * .3, k = -1;
@@ -967,6 +1003,7 @@ function upd(){
   var h = d.documentElement.scrollHeight - innerHeight;
   prog.style.transform = "scaleX(" + (h > 0 ? Math.min(1, scrollY / h) : 0) + ")";
   btn.classList.toggle("show", scrollY > innerHeight * .5);
+  btn.classList.toggle("mini", scrollY > lastY + 2 && innerWidth < 900); lastY = scrollY;
   rail.classList.toggle("show", scrollY > innerHeight * .3);
   if(k === last) return; last = k;
   cur.textContent = k >= 0 ? items[k].t : (h1 ? h1.textContent.trim() : "");
@@ -991,4 +1028,106 @@ d.querySelectorAll("main .tw").forEach(function(tw){
     if(!o){ var t = tw.getBoundingClientRect().top; if(t < 0) scrollBy({ top: t - 80 }); } });
   tw.parentNode.insertBefore(b, tw.nextSibling);
 });
+})();
+
+/* ---------- usability pass: table labels, print, glossary filter, search page ---------- */
+(function(){
+"use strict";
+var d = document;
+/* every table cell knows its column name (used when tables stack on phones) */
+d.querySelectorAll("main .tw table").forEach(function(t){
+  var hs = [].map.call(t.querySelectorAll("thead th"), function(th){ return th.textContent.trim(); });
+  if(!hs.length) return;
+  t.querySelectorAll("tbody tr").forEach(function(tr){ [].forEach.call(tr.children, function(td, i){ if(!td.hasAttribute("data-l") && hs[i]) td.setAttribute("data-l", hs[i]); }); });
+});
+/* print: open the answers */
+addEventListener("beforeprint", function(){ d.querySelectorAll("details").forEach(function(x){ if(!x.open){ x.open = true; x.setAttribute("data-po", ""); } }); });
+addEventListener("afterprint", function(){ d.querySelectorAll("details[data-po]").forEach(function(x){ x.open = false; x.removeAttribute("data-po"); }); });
+})();
+
+(function(){
+"use strict";
+/* glossary filter: names, readings and aliases first; matches only in the text come after, faded */
+var d = document, q = d.getElementById("gq"); if(!q) return;
+var arts = [].slice.call(d.querySelectorAll(".gt")), cats = d.querySelectorAll(".gcat"), none = d.getElementById("gnone");
+var cnt = d.createElement("p"); cnt.className = "gcount"; cnt.setAttribute("aria-live", "polite"); q.parentNode.insertBefore(cnt, q.nextSibling);
+function norm(s){ return (s || "").toLowerCase().replace(/[ァ-ン]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0x60); }); }
+var keyText = arts.map(function(a){ return norm(a.getAttribute("data-s")); }), allText = arts.map(function(a){ return norm(a.textContent); });
+q.addEventListener("input", function(e){
+  e.stopImmediatePropagation();
+  var v = norm(q.value.trim()), strong = 0, weak = 0;
+  arts.forEach(function(a, i){
+    var s = !v || keyText[i].indexOf(v) >= 0, w = !s && v && allText[i].indexOf(v) >= 0;
+    a.hidden = !(s || w); a.classList.toggle("weak", !!w);
+    if(s) strong++; else if(w) weak++;
+    if(w) a.parentNode.appendChild(a);   /* text-only matches go to the end of their group */
+  });
+  cats.forEach(function(c){ c.hidden = !c.querySelector(".gt:not([hidden])"); });
+  if(none) none.hidden = !!(strong + weak);
+  cnt.textContent = v ? ("名前で一致 " + strong + "語" + (weak ? "・説明に含む " + weak + "語（薄く表示）" : "")) : "";
+}, true);
+})();
+
+(function(){
+"use strict";
+/* search page: results while typing, empty groups hidden, biggest groups first */
+var d = document, sres = d.getElementById("sres"), sq = d.getElementById("sq"); if(!sres || !sq) return;
+var IDX = null, src = d.documentElement.getAttribute("data-si"), timer = 0, composing = false;
+function esc(s){ return String(s || "").replace(/[&<>"]/g, function(c){ return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function has(t, q){ return String(t || "").toLowerCase().indexOf(q) >= 0; }
+function hl(t, q){ var s = String(t || ""), i = s.toLowerCase().indexOf(q); return i < 0 ? esc(s) : esc(s.slice(0, i)) + "<mark>" + esc(s.slice(i, i + q.length)) + "</mark>" + esc(s.slice(i + q.length)); }
+function run(){
+  var raw = sq.value.trim(), q = raw.toLowerCase();
+  history.replaceState(null, "", raw ? "?q=" + encodeURIComponent(raw) : location.pathname);
+  var h1 = d.getElementById("sh1"); if(h1 && raw) h1.textContent = "「" + raw + "」";
+  if(!q){ sres.innerHTML = ""; return; }
+  var G = [
+    ["工作機械図鑑・ガイド・用語", (IDX.m || []).filter(function(m){ return has(m[0], q); }), function(m){ return '<a class="use" href="' + m[2] + '"><span class="w"><b>' + hl(m[0], q) + "</b><small>" + esc(m[1]) + "</small></span></a>"; }],
+    ["加工法", IDX.k.filter(function(k){ return has(k[0], q); }), function(k){ return '<a class="use" href="' + k[1] + '"><span class="w"><b>' + hl(k[0], q) + "</b></span></a>"; }],
+    ["設備", IDX.c.filter(function(c){ return has(c[0], q) || has(c[1], q); }), function(c){ return '<a class="use" href="' + c[2] + '"><span class="w"><b>' + hl(c[0], q) + "</b><small>" + esc(c[3]) + "</small></span></a>"; }],
+    ["部品", IDX.p.filter(function(p){ return has(p[0], q) || has(p[1], q) || has(p[2], q); }), function(p){ return '<a class="use" href="' + p[3] + '"><span class="w"><b>' + hl(p[0], q) + "</b><small>" + esc(p[4]) + "</small></span></a>"; }],
+    ["工程", IDX.o.filter(function(o){ return has(o[2], q) || has(o[3], q) || has(o[4], q); }), function(o){ return '<a class="use" href="' + o[5] + '"><span class="w"><b>' + esc(o[0]) + " " + esc(o[1]) + "　" + hl(o[2], q) + "</b></span></a>"; }],
+    ["設備の仕様・メーカー", IDX.r.filter(function(r){ return has(r[1], q) || has(r[2], q); }), function(r){ return '<a class="use" href="' + r[6] + '"><span class="w"><b>' + esc(r[0]) + "</b><small>" + esc(r[3]) + " " + esc(r[4]) + "</small></span></a>"; }]
+  ].filter(function(g){ return g[1].length; });
+  var total = G.reduce(function(a, g){ return a + g[1].length; }, 0);
+  if(!total){ sres.innerHTML = '<p class="sub" aria-live="polite">「' + esc(raw) + '」に当てはまる項目がありません。短い言葉や、ひらがな・カタカナ・英語の言い換えで試してください。用語は<a href="/machine-tools/glossary/">用語辞典</a>からも探せます。</p>'; return; }
+  var first = G.shift(); G.sort(function(a, b){ return b[1].length - a[1].length; }); G.unshift(first);
+  if(!first[1].length) G.shift();
+  var nav = '<p class="sstats" aria-live="polite">' + G.map(function(g, i){ return '<a href="#sg' + i + '">' + esc(g[0]) + " <b>" + g[1].length + "</b></a>"; }).join("") + "</p>";
+  sres.innerHTML = nav + G.map(function(g, i){ return '<div class="gblock" id="sg' + i + '"><h3>' + esc(g[0]) + "<small>" + g[1].length + "</small></h3>" + g[1].slice(0, 60).map(g[2]).join("") + (g[1].length > 60 ? '<p class="sub">ほか ' + (g[1].length - 60) + " 件。言葉を足して絞り込んでください。</p>" : "") + "</div>"; }).join("");
+}
+function go(){ clearTimeout(timer); timer = setTimeout(function(){ if(IDX) run(); else fetch(src).then(function(r){ return r.json(); }).then(function(j){ IDX = j; run(); }); }, 220); }
+sq.addEventListener("compositionstart", function(){ composing = true; });
+sq.addEventListener("compositionend", function(){ composing = false; go(); });
+sq.addEventListener("input", function(){ if(!composing) go(); });
+if(sq.value.trim()) go();
+var f = sq.closest("form"); if(f) f.addEventListener("submit", function(e){ e.preventDefault(); go(); });
+})();
+
+/* ---------- share: X, LINE, copy link, and the phone's own share sheet (every page except search) ---------- */
+(function(){
+"use strict";
+var d = document, main = d.querySelector("main"); if(!main || location.pathname.indexOf("/search/") === 0) return;
+var url = (d.querySelector('link[rel=canonical]') || {}).href || location.href.split("#")[0];
+var h1 = d.querySelector("main h1"), title = (h1 ? h1.textContent : d.title.split("｜")[0]).replace(/\s+/g, " ").trim();
+var text = title + "｜製造工程図鑑";
+var box = d.createElement("div"); box.className = "wrap share";
+var ic = { x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z" fill="currentColor"/></svg>',
+  line: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.4 5.8-3.4 7.9-5.9 1.4-1.6 2.1-3.2 2.1-4.9C22 6.6 17.5 3 12 3z" fill="currentColor"/></svg>',
+  link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  share: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>' };
+var x = "https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url);
+var line = "https://social-plugins.line.me/lineit/share?url=" + encodeURIComponent(url);
+box.innerHTML = '<p class="share-t">このページを共有</p><div class="share-b">' +
+  '<a class="sb" href="' + x + '" target="_blank" rel="noopener">' + ic.x + '<span>ポスト</span></a>' +
+  '<a class="sb" href="' + line + '" target="_blank" rel="noopener">' + ic.line + '<span>LINE</span></a>' +
+  '<button type="button" class="sb" data-copy>' + ic.link + '<span>リンクをコピー</span></button>' +
+  (navigator.share ? '<button type="button" class="sb" data-native>' + ic.share + '<span>その他</span></button>' : "") + "</div>";
+var foot = main.querySelector(".mfoot");
+if(foot) foot.parentNode.insertBefore(box, foot); else main.appendChild(box);
+var say = function(m){ var t = d.querySelector(".toast"); if(!t){ t = d.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); d.body.appendChild(t); } t.textContent = m; t.classList.add("on"); clearTimeout(say.t); say.t = setTimeout(function(){ t.classList.remove("on"); }, 1800); };
+box.querySelector("[data-copy]").addEventListener("click", function(){ (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function(){ say("リンクをコピーしました"); }, function(){ say(url); }); });
+var nb = box.querySelector("[data-native]"); if(nb) nb.addEventListener("click", function(){ navigator.share({ title: text, url: url }).catch(function(){}); });
+/* the contents sheet gets a share row too */
+var top = d.querySelector(".pn-top"); if(top && navigator.share){ var s = d.createElement("button"); s.type = "button"; s.className = "pn-top"; s.textContent = "このページを共有"; s.addEventListener("click", function(){ navigator.share({ title: text, url: url }).catch(function(){}); }); top.parentNode.insertBefore(s, top); }
 })();

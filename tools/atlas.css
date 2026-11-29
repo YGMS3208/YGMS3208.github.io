@@ -471,3 +471,82 @@ main .pn-h{scroll-margin-top:calc(var(--gn,56px) + 16px)}
   main .calc-lobes form,main .ncpeck form{grid-template-columns:1fr 1fr}
   main .calc-bb .bbctl{gap:8px}
 }
+/* ---------- usability pass (2026-11 review 3) ---------- */
+/* calculators never push the page sideways; 16px inputs so iOS does not zoom */
+main .lab form>*,main .lab label{min-width:0}
+main .lab label input,main .lab textarea{width:100%;min-width:0;box-sizing:border-box}
+@media (max-width:760px){
+  main .lab form,main .calc-lobes form,main .ncpeck form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  main .lab label{font-size:12px}
+  main .lab label input{font-size:16px}
+  main .lab .read{grid-template-columns:repeat(3,minmax(0,1fr))}
+  main .lab .read span{font-size:12px}
+  main .calc-pos textarea{white-space:pre;overflow-x:auto;font-size:13px}
+}
+/* tables: every table stacks into cards on phones (labels come from the header row) */
+@media (max-width:760px){
+  main .tw{overflow:visible}
+  main .tw table{min-width:0!important;width:100%}
+  main .tw thead{display:none}
+  main .tw tr{display:block;padding:12px 0;border-bottom:1px solid var(--hair)}
+  main .tw td,main .tw th[scope=row]{display:block;border:0;padding:3px 0;white-space:normal;text-align:left}
+  main .tw td:first-child{font-size:15.5px;font-weight:600;padding-bottom:4px}
+  main .tw td[data-l]+td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;letter-spacing:.08em;color:var(--muted);margin-top:4px;font-weight:400}
+}
+.ncplay table{min-width:0!important}.ncplay .tw{overflow:visible}.ncplay table.prog code{white-space:normal;word-break:break-all}
+/* focus that can be seen on the dark header */
+.gn :focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:8px}
+:focus-visible{outline-offset:2px}
+/* tap targets */
+.gn .ib{width:44px;height:44px}
+.crumbs a{display:inline-flex;align-items:center;min-height:32px}
+.lnk.sm{min-height:40px}
+.m3d-b,.tdbtn{min-height:40px}
+.gt .rl a{display:inline-flex;align-items:center;min-height:36px}
+/* the contents button never hides the last lines */
+@media (max-width:900px){ main{padding-bottom:72px} }
+.pn-btn.mini .pn-c{display:none}
+.pn-btn.mini{padding-right:14px}
+/* page summary (lead) reads left-aligned on phones */
+@media (max-width:760px){ .phero .sub.lead,.phero .lead{text-align:left} }
+/* search page */
+.sstats{display:flex;flex-wrap:wrap;gap:6px 8px;margin:4px 0 18px}
+.sstats a{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;box-shadow:0 0 0 1px var(--hair);font-size:13px;color:var(--ink2)}
+.sstats a b{font:500 13px var(--f-en);color:var(--accent)}
+.gcount{font-size:13px;color:var(--muted);margin:8px 0 0}
+.gt.weak{opacity:.6}
+/* print: everything visible, no chrome */
+@media print{
+  .gn,.pn-btn,.pn-rail,.pn-sheet,.tdbtn,.m3d,.m3dsec,.fold-b,.hlink,.toast,.glback,.skip,footer .foot nav{display:none!important}
+  .rv,[data-r],.js [data-r]{opacity:1!important;transform:none!important}
+  .ilu.co .leadl,.ilu.co .leadd,.ilu.co .bal,.ilu.co .balt{opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+  .ilu.mo .a,.ilu.mo .mfe{stroke-dashoffset:0!important}.ilu.mo .af,.ilu.mo .al{opacity:1!important;transform:none!important}
+  .tw.fold tbody>tr{display:table-row!important}
+  details>*{display:block}
+  main .gx a[href^="http"]::after{content:" (" attr(href) ")";font-size:10px;color:#666}
+  body{background:#fff}
+  .sec{padding-block:18px!important}
+}
+/* handbook, grouped: six short rows instead of one long list */
+.hbgroups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.hbg{padding:18px 18px 16px;border-radius:12px;background:var(--bg);box-shadow:0 0 0 1px var(--hair)}
+.hbg-t{font-size:11.5px;letter-spacing:.14em;color:var(--mark);margin:0 0 10px}
+.hbg-l{display:flex;flex-direction:column;gap:2px}
+.hbg-l a{display:flex;align-items:center;min-height:36px;font-size:14.5px;line-height:1.45;color:var(--ink);border-bottom:1px solid var(--hair);padding:4px 0}
+.hbg-l a:last-child{border-bottom:0}
+.hbg-l a:hover{color:var(--accent)}
+@media (max-width:900px){.hbgroups{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.hbgroups{grid-template-columns:1fr}}
+/* share row */
+.share{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 20px;margin-top:clamp(40px,5vw,72px);padding-top:22px;border-top:1px solid var(--hair)}
+.share-t{font-size:12.5px;letter-spacing:.14em;color:var(--muted)}
+.share-b{display:flex;flex-wrap:wrap;gap:8px}
+.sb{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;box-shadow:0 0 0 1px var(--hair);font-size:13.5px;color:var(--ink2);background:transparent;transition:color .2s,box-shadow .2s,transform .45s var(--spring)}
+.sb svg{width:17px;height:17px}
+.sb:hover{color:var(--ink);box-shadow:0 0 0 1px var(--ink2)}
+.sb:active{transform:scale(.96)}
+@media print{.share{display:none}}
+/* long katakana words in big headings may wrap rather than push the page sideways */
+main h1,main h2,main h3{overflow-wrap:anywhere}
+@media (max-width:760px){main .phero h1{word-break:normal;line-break:strict}}
+@media (max-width:560px){.hbfeat{gap:8px}.hbfeat a{padding:12px 14px;border-radius:10px;gap:4px}.hbfeat small{font-size:11px}.hbfeat b{font-size:14.5px}}

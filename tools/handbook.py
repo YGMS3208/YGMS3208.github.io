@@ -6,7 +6,7 @@ import glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, S)
 from gxstyle import CSS
 from handbook_lib import G
-import handbook_a, handbook_b, handbook_c, handbook_d
+import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f
 
 # helpers from products.py (same loader as guides.py)
 _src = open(os.path.join(S, "products.py"), encoding="utf-8").read()
@@ -19,11 +19,13 @@ exec(_helpers, _g)
 e, write, read, page, crumbs_html = _g["e"], _g["write"], _g["read"], _g["page"], _g["crumbs_html"]
 
 PAGES = {}
-for m in (handbook_a, handbook_b, handbook_c, handbook_d): PAGES.update(m.PAGES)
+for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f): PAGES.update(m.PAGES)
 # display order
 ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming", "accuracy-testing", "grinding-conditions",
          "rigidity-thermal", "line-planning", "maintenance-basics", "safety", "history-industry",
-         "conventional-machines", "hydraulics", "used-machines", "ultra-precision", "hybrid-am"]
+         "conventional-machines", "hydraulics", "used-machines", "ultra-precision", "hybrid-am",
+         "trouble-finder", "tool-holders", "spindle-interfaces", "tool-presetter", "tool-management", "cam-toolpaths",
+         "3d-scanner", "scan-to-cad", "gdt", "workholding", "setup-reduction", "coolant-mql"]
 assert set(ORDER) == set(PAGES), set(ORDER) ^ set(PAGES)
 
 # ---- the learning path: each step names pages to read; handbook pages show "previous / next" along it ----
@@ -32,14 +34,14 @@ STEPS = [
  ("削る仕組みと条件", "切削速度・送り・切込みの意味と、回転数の計算。", [("/methods/machining/", "切削加工とは"), (G + "cutting-conditions/", "切削条件の決め方と計算")]),
  ("旋盤", "工作物を回して削る機械。構造、段取り、周速一定制御。", [("/machine-tools/cnc-lathe/", "NC旋盤"), (G + "lathe-vs-machining-center/", "旋盤とマシニングセンタの違い")]),
  ("マシニングセンタ", "工具を回して削る機械。ATC、ワーク座標、3軸と5軸。", [("/machine-tools/vertical-machining-center/", "立形マシニングセンタ"), (G + "3-axis-vs-5-axis/", "3軸と5軸の違い")]),
- ("切削工具", "工具の種類と材種、傷み方の見分け方。", [(G + "cutting-tools/", "切削工具の種類・材種と傷み方")]),
+ ("切削工具", "工具の種類と材種、傷み方の見分け方。", [(G + "cutting-tools/", "切削工具の種類・材種と傷み方"), (G + "tool-holders/", "ツールホルダの選び方")]),
  ("NCプログラム", "Gコード、座標系、工具補正、プログラム例。", [(G + "nc-programming/", "NCプログラムの基本"), ("/machine-tools/training/", "操作トレーニング")]),
- ("精度と測定", "精度の種類、検査の方法、数字の読み方。", [(G + "machine-accuracy/", "工作機械の精度の見方"), (G + "accuracy-testing/", "精度検査の読み方")]),
+ ("精度と測定", "精度の種類、検査の方法、数字の読み方。", [(G + "machine-accuracy/", "工作機械の精度の見方"), (G + "accuracy-testing/", "精度検査の読み方"), (G + "gdt/", "幾何公差とデータム")]),
  ("研削", "砥石で仕上げる機械と、研削条件・ドレス。", [("/methods/grinding/", "研削加工とは"), ("/machine-tools/cylindrical-grinder/", "円筒研削盤"), (G + "grinding-conditions/", "研削条件と砥石の選び方")]),
  ("自動化と設備計画", "ローダ・ロボット、タクトと台数、投資回収。", [("/machine-tools/automation/", "自動化・周辺機器"), (G + "line-planning/", "設備計画の基本"), (G + "spindle-torque-chart/", "主軸のトルク線図の見方")]),
  ("保全と安全", "止めないための点検と、事故を起こさないための決まり。", [(G + "maintenance-basics/", "工作機械の保全"), (G + "safety/", "工作機械の安全"), ("/machine-tools/troubles/", "トラブル事例集")]),
 ]
-ADV = [(G + "rigidity-thermal/", "剛性・びびり・熱変位を数字で見る"), (G + "maintenance-standards/", "設備規格と完成立会いの指摘事項"), ("/machine-tools/physical-ai/", "フィジカルAIと工作機械"), ("/machine-tools/glossary/", "用語辞典")]
+ADV = [(G + "trouble-finder/", "困りごとから探す"), (G + "rigidity-thermal/", "剛性・びびり・熱変位を数字で見る"), (G + "maintenance-standards/", "設備規格と完成立会いの指摘事項"), ("/machine-tools/physical-ai/", "フィジカルAIと工作機械"), ("/machine-tools/glossary/", "用語辞典")]
 
 def learning_body():
     li = []
@@ -73,7 +75,21 @@ LP_CSS = (".lp>li h3{margin:0 0 4px}.lp-links{display:flex;flex-wrap:wrap;gap:8p
           "@media (max-width:640px){.lpnav{grid-template-columns:1fr}.lpnav .nx{grid-column:1}}")
 
 ALL_GUIDES = None
+GROUPS = [["learning-path", "history-industry", "conventional-machines"],
+          ["cutting-conditions", "cutting-tools", "tool-holders", "spindle-interfaces", "tool-presetter", "tool-management", "cam-toolpaths", "nc-programming"],
+          ["accuracy-testing", "rigidity-thermal", "gdt", "3d-scanner", "scan-to-cad", "ultra-precision"],
+          ["grinding-conditions", "grinding-coolant", "coolant-mql"],
+          ["workholding", "setup-reduction", "line-planning", "hybrid-am", "used-machines"],
+          ["maintenance-basics", "hydraulics", "safety", "maintenance-standards", "trouble-finder"]]
 def more_list(slug):
+    """6 guides: the same group first, then the start page; the full list is one link away"""
+    grp = next((g for g in GROUPS if slug in g), [])
+    pick = [s for s in grp if s != slug and s in PAGES][:5]
+    if slug != "learning-path": pick.append("learning-path")
+    out = [(f"{G}{s}/", PAGES[s]["h1"], PAGES[s]["eyebrow"]) for s in pick[:6]]
+    out.append((G, "ガイドとハンドブックをすべて見る", "ALL GUIDES"))
+    return out
+def more_list_all(slug):
     gi = read("machine-tools/guide/index.html")
     items = re.findall(r'<a class="li" href="(/machine-tools/[^"]+)"><span class="t">([^<]+)</span><span class="n" lang="en">([^<]*)</span></a>', gi)
     own = [(f"{G}{s}/", PAGES[s]["h1"], PAGES[s]["eyebrow"]) for s in ORDER]
@@ -109,6 +125,14 @@ for s in ORDER: build(s)
 # ---------------------------------------------------------------------
 # links
 # ---------------------------------------------------------------------
+GROUP_NAMES = ["入門・全体", "切削と工具", "精度と測定", "研削とクーラント", "生産技術・段取り", "保全・安全"]
+def grouped():
+    rows = []
+    for name, grp in zip(GROUP_NAMES, GROUPS):
+        ss = [s for s in grp if s in PAGES]
+        if not ss: continue
+        rows.append(f'<div class="hbg"><p class="hbg-t">{name}</p><div class="hbg-l">' + "".join(f'<a href="{G}{s}/">{e(PAGES[s]["h1"].split("：")[0])}</a>' for s in ss) + "</div></div>")
+    return '<div class="hbgroups">' + "".join(rows) + "</div>"
 def cards(slugs):
     return "".join(f'<a class="li" href="{G}{s}/"><span class="t">{e(PAGES[s]["h1"])}</span><span class="n" lang="en">{PAGES[s]["eyebrow"]}</span></a>' for s in slugs)
 HB = [s for s in ORDER if s != "learning-path"]
@@ -116,7 +140,7 @@ HB = [s for s in ORDER if s != "learning-path"]
 gi = read("machine-tools/guide/index.html")
 blk = ('<section class="sec tight paper"><div class="wrap"><div class="hd row"><div><p class="eyebrow" lang="en">HANDBOOK</p><h2 class="d3">実務ハンドブック</h2>'
        '<p class="sub">選んだあとに要る知識。条件の計算、工具、プログラム、精度、研削、設備計画、保全、安全を、計算ツール付きでまとめた。</p></div>'
-       f'<a class="lnk" href="{G}learning-path/">はじめての人は学びの順路から</a></div><div class="list">' + cards(HB) + "</div></div></section>")
+       f'<a class="lnk" href="{G}learning-path/">はじめての人は学びの順路から</a></div>' + grouped() + "</div></section>")
 m = re.search(r'</section>', gi[gi.index('<section class="phero'):])
 pos = gi.index('<section class="phero') + m.end()
 gi = gi[:pos] + blk + gi[pos:]
@@ -128,7 +152,7 @@ start = ('<section class="sec tight"><div class="wrap"><div class="hd row"><div>
          f'<a class="lnk" href="{G}learning-path/">学びの順路を見る</a></div>'
          '<ol class="hubsteps">' + "".join(f'<li><a href="{links[0][0]}"><span class="n" lang="en">{i:02d}</span><span class="t">{e(t)}</span></a></li>' for i, (t, d, links) in enumerate(STEPS, 1)) + '</ol>'
          '<div class="hd" style="margin-top:clamp(48px,6vw,80px)"><p class="eyebrow" lang="en">HANDBOOK</p><h2 class="d3">実務ハンドブック</h2><p class="sub">切削条件・研削条件・設備計画・熱変位などは、計算ツールで数字を確かめながら読める。</p></div>'
-         '<div class="list">' + cards(HB) + "</div></div></section>")
+         '' + grouped() + "</div></section>")
 HUB_CSS = (".hubsteps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:none}"
            ".hubsteps a{display:flex;flex-direction:column;gap:8px;height:100%;padding:16px 16px 18px;border-radius:8px;box-shadow:0 0 0 1px var(--hair);transition:box-shadow .25s,transform .45s var(--spring)}"
            ".hubsteps a:hover{box-shadow:0 0 0 1px var(--accent);transform:translateY(-2px)}.hubsteps .n{font:300 22px var(--f-en);color:var(--mark)}.hubsteps .t{font-size:14.5px;line-height:1.5}"
@@ -148,12 +172,28 @@ for p in glob.glob("machine-tools/*/index.html"):
     s = read(p)
     if '<div class="pspec" role="table"' not in s: continue
     links = []
-    if slug in CUT: links += [("cutting-conditions", "切削条件の計算"), ("cutting-tools", "切削工具"), ("nc-programming", "NCプログラム")]
+    if slug in CUT: links += [("cutting-conditions", "切削条件の計算"), ("cutting-tools", "切削工具"), ("tool-holders", "ツールホルダ"), ("workholding", "ワーク保持"), ("nc-programming", "NCプログラム")]
     if slug in GRIND: links += [("grinding-conditions", "研削条件と砥石")]
     links += [("accuracy-testing", "精度検査"), ("maintenance-basics", "保全"), ("hydraulics", "油圧・空圧"), ("safety", "安全")]
     tip = ('<p class="tal hbline" style="margin-top:10px;font-size:14px">実務ハンドブック：'
            + "／".join(f'<a href="{G}{a}/">{b}</a>' for a, b in links) + "</p>")
     s = s.replace('<div class="pspec" role="table"', tip + '<div class="pspec" role="table"', 1)
+    write(p, s)
+
+# component / automation pages point to the deeper handbook pages
+XLINK = {"machine-tools/components/tool-holder/index.html": [("tool-holders", "ツールホルダの選び方（保持方式・振れ・バランス）"), ("spindle-interfaces", "主軸インタフェースの比較（BT・二面拘束・HSK・PSC）"), ("tool-presetter", "ツールプリセッタと工具データの管理")],
+         "machine-tools/components/chuck/index.html": [("workholding", "ワーク保持と治具の基本"), ("hydraulics", "油圧・空圧ユニット")],
+         "machine-tools/components/coolant/index.html": [("coolant-mql", "クーラント・MQL・ドライ加工の選び方と管理")],
+         "machine-tools/components/atc/index.html": [("spindle-interfaces", "主軸インタフェースの比較"), ("tool-management", "工具管理")],
+         "machine-tools/automation/in-process-gauging/index.html": [("tool-presetter", "ツールプリセッタ"), ("3d-scanner", "3Dスキャナの方式と選び方"), ("accuracy-testing", "精度検査の読み方")],
+         "machine-tools/automation/pallet-changer/index.html": [("workholding", "ワーク保持とゼロポイントクランプ"), ("setup-reduction", "段取り替えの短縮")],
+         "machine-tools/troubles/index.html": [("trouble-finder", "困りごとから探す（症状→まず見ること→読むページ）")]}
+for p, ls in XLINK.items():
+    if not os.path.exists(p): continue
+    s = read(p)
+    blk = '<p class="tal hbline" style="font-size:14px;margin-top:18px">詳しく：' + "／".join(f'<a href="{G}{a}/">{b}</a>' for a, b in ls) + "</p>"
+    if "</article>" in s: s = s.replace("</article>", blk + "</article>", 1)
+    else: s = s.replace('<div class="wrap mfoot">', '<div class="wrap">' + blk + '</div><div class="wrap mfoot">', 1)
     write(p, s)
 
 # sitemap
@@ -192,11 +232,11 @@ print("handbook:", len(ORDER), "pages")
 # home page: a way in to the handbook, the calculators and the 3D views
 home = read("index.html")
 feat = [(G + "learning-path/", "はじめての人へ", "学びの順路（10ステップ）"),
+        (G + "trouble-finder/", "逆引き", "困りごとから探す"),
         (G + "cutting-conditions/#c-basic", "計算ツール", "回転数・送り・切削動力"),
         (G + "accuracy-testing/#a-bb", "シミュレータ", "ボールバーの円の読み方"),
-        (G + "line-planning/#l-takt", "計算ツール", "タクトと必要台数・OEE"),
         ("/machine-elements/gear-guide/", "3Dで見る", "歯車のかみ合い"),
-        ("/machine-tools/5-axis-machining-center/", "3Dで見る", "5軸のA軸・C軸")]
+        (G + "tool-holders/#h-types", "比較", "ツールホルダの選び方")]
 HOME_CSS = (".hbfeat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:clamp(28px,4vw,44px)}"
             ".hbfeat a{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border-radius:12px;background:var(--bg);box-shadow:0 0 0 1px var(--hair);transition:box-shadow .25s,transform .45s var(--spring)}"
             ".hbfeat a:hover{box-shadow:0 0 0 1px var(--accent);transform:translateY(-2px)}.hbfeat small{font-size:11.5px;letter-spacing:.14em;color:var(--mark)}.hbfeat b{font-size:16px;font-weight:500;line-height:1.5}"
@@ -205,8 +245,8 @@ hsec = ('<section class="sec paper"><div class="wrap"><div class="hd row" data-r
         '<h2 class="d3">数字で、確かめる。</h2><p class="sub" style="font-size:16px">切削条件、工具、NCプログラム、精度検査、研削、設備計画、保全、安全。現場で使う判断基準を、計算ツールと3Dで確かめながら読める実務ハンドブック。</p></div>'
         f'<a class="lnk" href="{G}">ガイドをすべて見る</a></div>'
         '<div class="hbfeat" data-r>' + "".join(f'<a href="{u}"><small>{e(k)}</small><b>{e(t)}</b></a>' for u, k, t in feat) + "</div>"
-        '<div class="list" data-r>' + cards(HB) + "</div></div></section>")
-i0 = home.index("mtpromo")
+        '<div data-r>' + grouped() + "</div></div></section>")
+i0 = home.index('class="tile full dk mtpromo"')
 i1 = home.index("</section>", i0) + len("</section>")
 home = home[:i1] + hsec + home[i1:]
 pills = "".join(f'<a class="pill" href="{G}{s}/">{e(PAGES[s]["h1"])}</a>' for s in ORDER)

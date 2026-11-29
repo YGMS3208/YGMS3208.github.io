@@ -27,6 +27,9 @@ bash tools/pipeline.sh
 | `guides.py` | ガイド（トルク線図、干渉図、案内面、クーラント、保全基準）とフィジカルAIのページ |
 | `glossary.py` + `glossary_data.py` | 用語辞典、用語ページ、本文中の用語リンク |
 | `m3d.py` + `m3d/` | 3D ビュー。`m3d/src.js`（シーン）を `m3d/build.sh` で `m3d/m3d.bundle.js` にビルドしてコミットする（Node と `npm install` が必要なのはこのときだけ）。`m3d.py` がバンドルを `/assets` へ置き、`PAGES` のページに図を入れる |
+| `handbook.py` + `handbook_a〜f.py` + `handbook_lib.py` | 実務ハンドブック28ページ、学びの順路、困りごとから探す、トップ・ハブ・機種ページからのリンク |
+| `searchx.py` | 検索の索引に用語の別名・読み・英語名を入れる |
+| `og/export.py` + `og/make_cards.js` + `ogmeta.py` | 用語・ハンドブックの共有画像。画像は `og/make_cards.js`（Playwright が必要）で `tools/og/img/` につくって保存し、`ogmeta.py` が `/og` に写してページに設定する |
 | `callouts.py` + `callout_parts.json` | 構造図の番号ごとに、指す部品（分解の部品番号）を固定する。部品番号は図を `class="el"` で区切った順（0 始まり）。最初の部品に引出線の点が付いて動く |
 | `seo.py` | 共通 CSS の外部ファイル化、本文が変わったページだけ更新日を今日（日本時間）にする |
 | `extra_chars.txt` | 明朝体サブセットに含める追加の文字（スクリプトが更新する） |
