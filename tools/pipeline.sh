@@ -6,8 +6,10 @@ cd "$(dirname "$0")"
 python3 build.py | tail -2        # reset the generated site to the base commit, design + motion layer, fonts, home page
 python3 practice.py                # machine pages: spec meeting items, how to use, cautions, Q&A
 python3 products.py                # machine elements and dies industry, parts / operations / equipment, menus, search, sitemaps
+python3 industries.py              # more industries: aerospace, construction machinery, railway, medical, robots & semiconductor (industries_data.py)
 python3 guides.py                  # guides (torque chart, interference, guideways, coolant, maintenance) and the physical-AI page
 python3 handbook.py                # practical handbook: 11 guides with calculators, learning path, links (handbook*.py)
+python3 mt_hub.py                 # machine-tool hub: short answer, all 18 types in one table, FAQ (search "工作機械")
 python3 corrections.py             # fixes from the expert review that live only in generated pages
 python3 glossary.py > /dev/null    # glossary, term pages, in-text term links
 python3 searchx.py                 # search index: glossary aliases, readings and English names

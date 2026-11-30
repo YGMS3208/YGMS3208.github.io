@@ -22,6 +22,8 @@ bash tools/pipeline.sh
 | `atlas.css` / `atlas.js` | 全ページ共通のデザインと動き。動きのルールは `CLAUDE.md` の表を参照 |
 | `practice.py` + `practice_data.py` + `qa_data.py` | 工作機械ページの「仕様打ち合わせ」「使用方法」「気を付けること」「想定問答」 |
 | `products.py` + `products_data.py` | 機械要素・金型の業界、部品・工程・設備ページ、メニュー、検索、sitemap、llms.txt |
+| `industries.py` + `industries_data.py` + `drawings_ind.py` | 航空機・建設機械・鉄道・医療機器・ロボット・半導体製造装置の業界・系統・部品・工程ページと、件数・メニュー・逆リンク・検索などの更新 |
+| `mt_hub.py` | 工作機械のハブ：短い答え・18機種の一覧表・よくある質問 |
 | `drawings.py` + `iso.py` | 新しい部品・設備の等角図（SVG）を描くライブラリと図 |
 | `gear_guide.py` | 歯車の解説ページ |
 | `guides.py` | ガイド（トルク線図、干渉図、案内面、クーラント、保全基準）とフィジカルAIのページ |
