@@ -6,7 +6,7 @@ import glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, S)
 from gxstyle import CSS
 from handbook_lib import G
-import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f
+import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g
 
 # helpers from products.py (same loader as guides.py)
 _src = open(os.path.join(S, "products.py"), encoding="utf-8").read()
@@ -19,13 +19,15 @@ exec(_helpers, _g)
 e, write, read, page, crumbs_html = _g["e"], _g["write"], _g["read"], _g["page"], _g["crumbs_html"]
 
 PAGES = {}
-for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f): PAGES.update(m.PAGES)
+for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g): PAGES.update(m.PAGES)
+def pub(s): return PAGES[s].get("pub", (PUB, PUB_J))
 # display order
 ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming", "accuracy-testing", "grinding-conditions",
          "rigidity-thermal", "line-planning", "maintenance-basics", "safety", "history-industry",
          "conventional-machines", "hydraulics", "used-machines", "ultra-precision", "hybrid-am",
          "trouble-finder", "tool-holders", "spindle-interfaces", "tool-presetter", "tool-management", "cam-toolpaths",
-         "3d-scanner", "scan-to-cad", "gdt", "workholding", "setup-reduction", "coolant-mql"]
+         "3d-scanner", "scan-to-cad", "gdt", "workholding", "setup-reduction", "coolant-mql",
+         "sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation"]
 assert set(ORDER) == set(PAGES), set(ORDER) ^ set(PAGES)
 
 # ---- the learning path: each step names pages to read; handbook pages show "previous / next" along it ----
@@ -80,7 +82,8 @@ GROUPS = [["learning-path", "history-industry", "conventional-machines"],
           ["accuracy-testing", "rigidity-thermal", "gdt", "3d-scanner", "scan-to-cad", "ultra-precision"],
           ["grinding-conditions", "grinding-coolant", "coolant-mql"],
           ["workholding", "setup-reduction", "line-planning", "hybrid-am", "used-machines"],
-          ["maintenance-basics", "hydraulics", "safety", "maintenance-standards", "trouble-finder"]]
+          ["maintenance-basics", "hydraulics", "safety", "maintenance-standards", "trouble-finder"],
+          ["sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation"]]
 def more_list(slug):
     """6 guides: the same group first, then the start page; the full list is one link away"""
     grp = next((g for g in GROUPS if slug in g), [])
@@ -112,12 +115,13 @@ def build(slug):
         nav += "</nav>"
     more = ('<section class="sec tight paper"><div class="wrap"><div class="hd"><p class="eyebrow" lang="en">MORE GUIDES</p><h2 class="d3">ほかのガイド</h2></div><div class="list">'
             + "".join(f'<a class="li" href="{u}"><span class="t">{e(t)}</span><span class="n" lang="en">{e(ey)}</span></a>' for u, t, ey in more_list(slug)) + "</div></div></section>")
-    foot = f'<div class="wrap mfoot"><p>文・図：<a href="/about/">Machine Tool Scout</a>　公開 <time datetime="{PUB}">{PUB_J}</time>　更新 <time datetime="{PUB}">{PUB_J}</time></p></div>'
+    pd, pj = pub(slug)
+    foot = f'<div class="wrap mfoot"><p>文・図：<a href="/about/">Machine Tool Scout</a>　公開 <time datetime="{pd}">{pj}</time>　更新 <time datetime="{pd}">{pj}</time></p></div>'
     main = ('<main id="main"><div class="page">' + crumbs_html(cr) +
             f'<section class="phero wrap"><p class="eyebrow" lang="en">{p["eyebrow"]}</p><h1 class="d2">{e(p["h1"])}</h1><p class="sub lead" style="margin:20px auto 0">{e(p["lead"])}</p></section>'
             f'<section class="sec tight"><div class="wrap"><article class="prose gx">{p["body"]}{nav}</article></div></section>' + more + "</div>" + foot + "</main>")
     pg = page("machine-tools/guide/machine-accuracy/index.html", p["title"], p["desc"], path, cr, main).replace("</style>", CSS + LP_CSS + "</style>", 1)
-    pg = re.sub(r'"datePublished":"[0-9-]+"', f'"datePublished":"{PUB}"', pg)
+    pg = re.sub(r'"datePublished":"[0-9-]+"', f'"datePublished":"{pd}"', pg)
     write(path.lstrip("/") + "index.html", pg)
 
 for s in ORDER: build(s)
@@ -125,7 +129,7 @@ for s in ORDER: build(s)
 # ---------------------------------------------------------------------
 # links
 # ---------------------------------------------------------------------
-GROUP_NAMES = ["入門・全体", "切削と工具", "精度と測定", "研削とクーラント", "生産技術・段取り", "保全・安全"]
+GROUP_NAMES = ["入門・全体", "切削と工具", "精度と測定", "研削とクーラント", "生産技術・段取り", "保全・安全", "仕様書と商談"]
 def grouped():
     rows = []
     for name, grp in zip(GROUP_NAMES, GROUPS):
@@ -173,8 +177,10 @@ for p in glob.glob("machine-tools/*/index.html"):
     if '<div class="pspec" role="table"' not in s: continue
     links = []
     if slug in CUT: links += [("cutting-conditions", "切削条件の計算"), ("cutting-tools", "切削工具"), ("tool-holders", "ツールホルダ"), ("workholding", "ワーク保持"), ("nc-programming", "NCプログラム")]
-    if slug in GRIND: links += [("grinding-conditions", "研削条件と砥石")]
-    links += [("accuracy-testing", "精度検査"), ("maintenance-basics", "保全"), ("hydraulics", "油圧・空圧"), ("safety", "安全")]
+    if slug in GRIND: links += [("grinding-conditions", "研削条件と砥石"), ("taper-angles", "テーパと旋回角")]
+    if slug in GRIND or slug in ("cnc-lathe", "turn-mill", "vertical-turning-lathe", "swiss-type-lathe"): links += [("spec-lathe-grinder", "仕様書の読み方")]
+    elif slug in CUT: links += [("spec-machining-center", "仕様書の読み方")]
+    links += [("accuracy-testing", "精度検査"), ("maintenance-basics", "保全"), ("hydraulics", "油圧・空圧"), ("safety", "安全"), ("installation", "据付け"), ("sales-qa", "商談の細かい質問")]
     tip = ('<p class="tal hbline" style="margin-top:10px;font-size:14px">実務ハンドブック：'
            + "／".join(f'<a href="{G}{a}/">{b}</a>' for a, b in links) + "</p>")
     s = s.replace('<div class="pspec" role="table"', tip + '<div class="pspec" role="table"', 1)
@@ -198,7 +204,7 @@ for p, ls in XLINK.items():
 
 # sitemap
 sm = read("sitemap-machine-tools.xml")
-add = "".join(f"<url><loc>https://ygms3208.github.io{G}{s}/</loc><lastmod>{PUB}</lastmod></url>\n" for s in ORDER if f"{G}{s}/<" not in sm)
+add = "".join(f"<url><loc>https://ygms3208.github.io{G}{s}/</loc><lastmod>{pub(s)[0]}</lastmod></url>\n" for s in ORDER if f"{G}{s}/<" not in sm)
 write("sitemap-machine-tools.xml", sm.replace("</urlset>", add + "</urlset>"))
 # search index
 si_old = glob.glob("assets/search.*.json")[0]
@@ -215,8 +221,8 @@ if si_new != si_old:
 # feed: newest first
 fd = read("feed.xml")
 ent = "".join(f'<entry><title>{e(PAGES[s]["title"])}</title><link href="https://ygms3208.github.io{G}{s}/"/><id>https://ygms3208.github.io{G}{s}/</id>'
-              f'<updated>{PUB}T00:00:00+09:00</updated><summary>{e(PAGES[s]["desc"])}</summary></entry>\n' for s in ORDER)
-fd = re.sub(r"<updated>[^<]+</updated>", f"<updated>{PUB}T00:00:00+09:00</updated>", fd, count=1)
+              f'<updated>{pub(s)[0]}T00:00:00+09:00</updated><summary>{e(PAGES[s]["desc"])}</summary></entry>\n' for s in sorted(ORDER, key=lambda s: pub(s)[0], reverse=True))
+fd = re.sub(r"<updated>[^<]+</updated>", f"<updated>{max(pub(s)[0] for s in ORDER)}T00:00:00+09:00</updated>", fd, count=1)
 fd = fd.replace("<entry>", ent + "<entry>", 1)
 write("feed.xml", fd)
 # llms.txt

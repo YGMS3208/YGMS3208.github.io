@@ -610,3 +610,5 @@ h1.split .ch{animation:chin .6s var(--out) both}
   .sb.done .ck{stroke-dashoffset:0}
 }
 @media print{.gn.away{transform:none}a.seen:not(.li)::after,a.li.seen .t::after,.lp-prog{display:none}}
+/* 3D labels on phones: only the axis that is moving, plus the main parts */
+@media (max-width:600px){.m3d-l.dim{display:none}.m3d.ready .m3d-l.k:not(.on){opacity:0}}

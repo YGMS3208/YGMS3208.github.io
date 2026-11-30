@@ -729,6 +729,7 @@ figs.forEach(function(f){ io.observe(f); });
 "use strict";
 var d = document, boxes = d.querySelectorAll(".calc[data-calc]"); if(!boxes.length) return;
 var PI = Math.PI;
+function dms(a){ var dg = Math.floor(a), m = (a - dg) * 60, mi = Math.floor(m), sc = Math.round((m - mi) * 60); if(sc === 60){ mi++; sc = 0; } if(mi === 60){ dg++; mi = 0; } return dg + "°" + String(mi).padStart(2, "0") + "′" + String(sc).padStart(2, "0") + "″"; }
 function f(x, n){ if(!isFinite(x)) return "—"; return x.toLocaleString("ja-JP", { minimumFractionDigits: n, maximumFractionDigits: n }); }
 /* inputs: [key, label, unit, default, step]; outputs: [key, label, unit, digits] */
 var CALC = {
@@ -802,6 +803,24 @@ var CALC = {
       var sv = v.save * v.parts / 10000;
       return { dep: dep, pw: pw, cpp: tot * 10000 / v.parts, sv: sv, pb: v.inv / sv,
         msg: "単純回収年数＝投資額÷年間の削減額。付帯費（治具、初期の工具一式、ローダ、基礎・電源工事、教育）を本体と別の行で見積もると、相見積の比較がしやすい。" }; }
+  },
+  taper: {
+    inputs: [["D", "大端の径 D", "mm", 30, 0.1], ["d", "小端の径 d", "mm", 25, 0.1], ["L", "テーパの長さ L", "mm", 100, 1]],
+    out: [["x", "テーパ比 1：x の x", "", 2], ["inc", "テーパ角（全角）", "°", 4], ["half", "旋回角（半角）", "°", 4], ["mpm", "直径の変化（1mあたり）", "mm", 2]],
+    calc: function(v){ var c = (v.D - v.d) / v.L, h = Math.atan(c / 2) * 180 / Math.PI;
+      return { x: 1 / c, inc: 2 * h, half: h, mpm: c * 1000, msg: "旋回角（半角）は " + dms(h) + "、全角は " + dms(2 * h) + "。テーブル・主軸台・砥石台を振るのは半角の分。" }; }
+  },
+  taperset: {
+    inputs: [["x", "テーパ比 1：x の x", "", 20, 1], ["La", "ダイヤルゲージを当てて動かす長さ", "mm", 100, 10]],
+    out: [["half", "旋回角（半角）", "°", 4], ["inc", "テーパ角（全角）", "°", 4], ["dr", "その長さでの半径の変化（ダイヤルの読み）", "mm", 3], ["dd", "その長さでの直径の差", "mm", 3]],
+    calc: function(v){ var c = 1 / v.x, h = Math.atan(c / 2) * 180 / Math.PI;
+      return { half: h, inc: 2 * h, dr: v.La * c / 2, dd: v.La * c, msg: "1：" + v.x + " は「長さ " + v.x + " で直径が 1 変わる」。旋回角は " + dms(h) + "（全角 " + dms(2 * h) + "）。" }; }
+  },
+  taperdeg: {
+    inputs: [["A", "図面のテーパ角", "°", 5, 0.5], ["full", "その角度は全角か（全角＝1、半角＝0）", "", 1, 1], ["La", "確かめる長さ", "mm", 100, 10]],
+    out: [["half", "旋回角（半角）", "°", 4], ["x", "テーパ比 1：x の x", "", 3], ["dd", "その長さでの直径の差", "mm", 3]],
+    calc: function(v){ var h = v.full >= 0.5 ? v.A / 2 : v.A, c = 2 * Math.tan(h * Math.PI / 180);
+      return { half: h, x: 1 / c, dd: v.La * c, msg: (v.full >= 0.5 ? "全角 " + v.A + "° なら、振るのは半分の " + dms(h) + "。" : "半角（片側）" + v.A + "° なら、振るのはそのまま " + dms(h) + "。") + "図面の角度が全角か半角かは、角度の寸法線が両側の母線の間か、中心線と母線の間かで見分ける。" }; }
   },
   shrinkfit: {
     inputs: [["D", "穴の径 D", "mm", 20, 1], ["fit", "締め代（直径）", "mm", 0.04, 0.005], ["gap", "差し込むためのすき間（直径）", "mm", 0.02, 0.005], ["a", "ホルダの線膨張係数", "×10⁻⁶/℃", 12, 0.5], ["room", "室温", "℃", 20, 1]],

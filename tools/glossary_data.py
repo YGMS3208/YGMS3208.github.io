@@ -645,3 +645,4 @@ from glossary_more import TERMS_MORE, CATS_MORE
 TERMS += TERMS_MORE
 CATS += CATS_MORE
 BLOCKERS += ["コンタクト", "タクト数"]
+BLOCKERS += ["主軸端面"]

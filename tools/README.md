@@ -26,8 +26,8 @@ bash tools/pipeline.sh
 | `gear_guide.py` | 歯車の解説ページ |
 | `guides.py` | ガイド（トルク線図、干渉図、案内面、クーラント、保全基準）とフィジカルAIのページ |
 | `glossary.py` + `glossary_data.py` | 用語辞典、用語ページ、本文中の用語リンク |
-| `m3d.py` + `m3d/` | 3D ビュー。`m3d/src.js`（シーン）を `m3d/build.sh` で `m3d/m3d.bundle.js` にビルドしてコミットする（Node と `npm install` が必要なのはこのときだけ）。`m3d.py` がバンドルを `/assets` へ置き、`PAGES` のページに図を入れる |
-| `handbook.py` + `handbook_a〜f.py` + `handbook_lib.py` | 実務ハンドブック28ページ、学びの順路、困りごとから探す、トップ・ハブ・機種ページからのリンク |
+| `m3d.py` + `m3d/` | 3D ビュー。`m3d/src.js`（シーン）を `m3d/build.sh` で `m3d/m3d.bundle.js` にビルドしてコミットする（Node と `npm install` が必要なのはこのときだけ）。`m3d.py` がバンドルを `/assets` へ置き、`PAGES` のページに図を入れる。工作機械は `src.js` の `MACHINES`（機種ごとの組み立て）と `m3d.py` の `MACHINE_TEXT` |
+| `handbook.py` + `handbook_a〜g.py` + `handbook_lib.py` | 実務ハンドブック33ページ（7分野）、学びの順路、困りごとから探す、トップ・ハブ・機種ページからのリンク |
 | `searchx.py` | 検索の索引に用語の別名・読み・英語名を入れる |
 | `og/export.py` + `og/make_cards.js` + `ogmeta.py` | 用語・ハンドブックの共有画像。画像は `og/make_cards.js`（Playwright が必要）で `tools/og/img/` につくって保存し、`ogmeta.py` が `/og` に写してページに設定する |
 | `social.py` | 公式X（@kotei_zukan）：フッター、`twitter:site`、`sameAs`、「この図鑑について」、`llms.txt` |
