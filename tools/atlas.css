@@ -419,7 +419,6 @@ main .pn-h{scroll-margin-top:calc(var(--gn,56px) + 16px)}
 .pn-btn .pn-l{flex:none;font-weight:600;letter-spacing:.06em}
 .pn-btn .pn-c{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink2);padding-left:8px;border-left:1px solid var(--hair)}
 .pn-btn .pn-c:empty{display:none}
-.pn-btn .pn-p{position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--mark);transform-origin:left;transform:scaleX(0)}
 .pn-sheet{position:fixed;inset:0;z-index:70}
 .pn-back{position:absolute;inset:0;background:rgba(0,0,0,.28);opacity:0;transition:opacity .28s}
 .pn-sheet.on .pn-back{opacity:1}
@@ -550,3 +549,64 @@ main .lab label input,main .lab textarea{width:100%;min-width:0;box-sizing:borde
 main h1,main h2,main h3{overflow-wrap:anywhere}
 @media (max-width:760px){main .phero h1{word-break:normal;line-break:strict}}
 @media (max-width:560px){.hbfeat{gap:8px}.hbfeat a{padding:12px 14px;border-radius:10px;gap:4px}.hbfeat small{font-size:11px}.hbfeat b{font-size:14.5px}}
+/* ---------- small interactions (atlas.js "small interactions") ---------- */
+/* header steps aside on phones while reading down; a hairline once the page has moved */
+.gn{transition:transform .38s var(--out),box-shadow .3s}
+.gn.away{transform:translateY(-100%)}
+.gn.lift{box-shadow:0 1px 0 rgba(255,255,255,.06),0 8px 24px -16px rgba(0,0,0,.6)}
+/* contents button: a ring fills as you read */
+.pn-i{position:relative;display:grid;place-items:center;width:28px;height:28px;margin-left:-6px;flex:none}
+.pn-btn .pn-i svg:not(.pn-ring){width:14px;height:14px}
+.pn-btn .pn-ring{position:absolute;inset:0;width:28px;height:28px;transform:rotate(-90deg)}
+.pn-ring circle{fill:none;stroke:var(--hair);stroke-width:2}
+.pn-ring .pn-rv{stroke:var(--mark);stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset .2s linear}
+.pn-btn.mini{padding:0 8px}
+/* the sheet has a handle; it follows your finger and springs back */
+.pn-grab{display:block;width:40px;height:5px;margin:2px auto 4px;border-radius:3px;background:var(--hair);touch-action:none}
+.pn-panel .pn-head{touch-action:none}
+.pn-panel.drag{transition:none!important}
+@media (min-width:900px){.pn-grab{display:none}}
+/* 3D switches (透かす, はすば歯車 …) read as switches */
+.m3d-ui .m3d-b[aria-pressed]:not(:first-child):not(.ghost){display:inline-flex;align-items:center;gap:8px;padding-left:8px}
+.m3d-ui .m3d-b[aria-pressed]:not(:first-child):not(.ghost)::before{content:"";flex:none;width:26px;height:16px;border-radius:8px;background:var(--hair);box-shadow:inset 0 0 0 1px var(--hair);transition:background .25s var(--out)}
+.m3d-ui .m3d-b[aria-pressed]:not(:first-child):not(.ghost)::after{content:"";position:absolute;left:11px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--bg);box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .35s var(--spring)}
+.m3d-ui .m3d-b[aria-pressed]{position:relative}
+.m3d-ui .m3d-b[aria-pressed="true"]:not(:first-child):not(.ghost){color:var(--ink);background:transparent;box-shadow:0 0 0 1px var(--ink2)}
+.m3d-ui .m3d-b[aria-pressed="true"]:not(:first-child):not(.ghost)::before{background:var(--accent)}
+.m3d-ui .m3d-b[aria-pressed="true"]:not(:first-child):not(.ghost)::after{transform:translateX(10px)}
+/* 3D: a quiet skeleton while the viewer loads */
+.m3d:not(.ready) .m3d-stage::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,color-mix(in srgb,var(--ink) 5%,transparent) 50%,transparent 70%) 0 0/250% 100%;animation:skel 1.4s linear infinite}
+@keyframes skel{from{background-position:120% 0}to{background-position:-120% 0}}
+/* search: skeleton rows while the index loads */
+.skel{display:grid;gap:10px;margin-top:8px}
+.skel i{display:block;height:54px;border-radius:12px;background:linear-gradient(100deg,var(--paper) 30%,color-mix(in srgb,var(--ink) 6%,var(--paper)) 50%,var(--paper) 70%) 0 0/250% 100%;animation:skel 1.2s linear infinite}
+.skel i:nth-child(2){width:86%}.skel i:nth-child(3){width:92%}.skel i:nth-child(4){width:70%}
+/* copy link: the button answers with a check */
+.sb.done{color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.sb.done .ck{stroke-dasharray:24;stroke-dashoffset:24;animation:ckdraw .45s var(--out) .05s forwards}
+@keyframes ckdraw{to{stroke-dashoffset:0}}
+.hlink.done{color:var(--accent);opacity:1}
+/* calculators: a field that can't be used is marked and shakes once */
+main .calc input.bad{box-shadow:0 0 0 1.5px var(--mark)!important}
+/* read pages: a small check pops in, one after another */
+a.seen{position:relative}
+a.seen:not(.li)::after,a.li.seen .t::after{content:"";display:inline-block;vertical-align:-2px;width:14px;height:14px;margin-left:8px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.2 8.3l2.4 2.4 5-5' fill='none' stroke='%23fff' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;transform:scale(0);transition:transform .45s var(--spring);transition-delay:calc(var(--ck,0) * 70ms)}
+a.seen.pop:not(.li)::after,a.li.seen.pop .t::after{transform:none}
+ol.lp > li.done > h3::before{content:"✓";display:inline-grid;place-items:center;width:22px;height:22px;margin-right:8px;border-radius:50%;background:var(--accent);color:#fff;font:600 12px/1 system-ui,sans-serif;vertical-align:2px;animation:ckpop .5s var(--spring) both;animation-delay:calc(var(--k,0) * 90ms + .2s)}
+@keyframes ckpop{from{transform:scale(0)}to{transform:none}}
+.lp-prog{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13.5px;color:var(--ink2);margin:0 0 18px}
+.lp-prog b{font-size:20px;color:var(--ink);font-feature-settings:"tnum"}
+.lp-prog > i{flex:1 1 140px;height:4px;border-radius:2px;background:var(--hair);overflow:hidden}
+.lp-prog > i > i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:left;transform:scaleX(var(--w,0));transition:transform .9s var(--out)}
+/* the page title rises in */
+h1.split{animation:h1rise .8s var(--out) both}
+h1.split .ch{animation:chin .6s var(--out) both}
+@keyframes chin{from{opacity:0}to{opacity:1}}
+@keyframes h1rise{from{transform:translateY(10px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .gn,.pn-ring .pn-rv,a.seen:not(.li)::after,a.li.seen .t::after,.lp-prog > i > i{transition:none}
+  .gn.away{transform:none}
+  .m3d:not(.ready) .m3d-stage::before,.skel i,h1.split,h1.split .ch,ol.lp > li.done > h3::before,.sb.done .ck{animation:none}
+  .sb.done .ck{stroke-dashoffset:0}
+}
+@media print{.gn.away{transform:none}a.seen:not(.li)::after,a.li.seen .t::after,.lp-prog{display:none}}

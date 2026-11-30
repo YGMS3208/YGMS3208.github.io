@@ -199,7 +199,7 @@ d.querySelectorAll(".gguide h2[id], .pblk[id] > header h3, .prac[id] .hd h2").fo
   b.addEventListener("click", function(e){
     e.preventDefault(); e.stopPropagation();
     var url = location.href.split("#")[0] + "#" + id;
-    (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function(){ say("リンクをコピーしました"); }, function(){ history.replaceState(null, "", "#" + id); say("アドレス欄のリンクを使えます"); });
+    (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function(){ say("リンクをコピーしました"); b.textContent = "✓"; b.classList.add("done"); setTimeout(function(){ b.textContent = "#"; b.classList.remove("done"); }, 1600); }, function(){ history.replaceState(null, "", "#" + id); say("アドレス欄のリンクを使えます"); });
   });
   h.appendChild(b);
 });
@@ -666,6 +666,7 @@ var CALC = {
     calc: function(v){ var F = v.Fc * v.sf / v.mu; return { Ft: F, Fe: F / v.nc, kN: F / v.nc / 1000, msg: "摩擦だけで保持する場合の見積り。上下2面で挟むなら摩擦は2面に働く。切削力はストッパや位置決めの面で受ける向きにすると、必要な力は大きく下がる。" }; }
   }
 };
+function shake(el){ if(!el || !el.animate || matchMedia("(prefers-reduced-motion: reduce)").matches) return; el.animate({ transform: ["translateX(0)", "translateX(-6px)", "translateX(5px)", "translateX(-3px)", "translateX(2px)", "translateX(0)"] }, { duration: 360, easing: "ease-out" }); }
 boxes.forEach(function(box){
   var def = CALC[box.getAttribute("data-calc")]; if(!def) return;
   var form = d.createElement("form"), read = d.createElement("div"), msg = d.createElement("p"), ins = {}, outs = {};
@@ -685,9 +686,14 @@ boxes.forEach(function(box){
   box.setAttribute("role", "group");
   function run(){
     var v = {}, ok = true;
-    Object.keys(ins).forEach(function(k){ v[k] = parseFloat(ins[k].value); if(!isFinite(v[k])) ok = false; });
-    if(!ok) return;
+    Object.keys(ins).forEach(function(k){ v[k] = parseFloat(ins[k].value); var bad = !isFinite(v[k]); ins[k].classList.toggle("bad", bad); if(bad) ok = false; });
+    if(!ok){ msg.textContent = "数字を入れてください。"; shake(d.activeElement && d.activeElement.classList.contains("bad") ? d.activeElement : form.querySelector(".bad")); return; }
     var r = def.calc(v);
+    if(Object.keys(outs).some(function(k){ return typeof r[k] === "number" && !isFinite(r[k]); })){
+      var a = d.activeElement && form.contains(d.activeElement) ? d.activeElement : null;
+      if(a){ a.classList.add("bad"); shake(a); }
+      msg.textContent = "この値では計算できません。0 や負の値になっていないか確かめてください。"; return;
+    }
     Object.keys(outs).forEach(function(k){ var o = outs[k], prev = o[0].textContent, now = f(r[k], o[1]); o[0].textContent = now; if(prev && prev !== now){ o[0].classList.remove("tick"); void o[0].offsetWidth; o[0].classList.add("tick"); } });
     msg.textContent = r.msg || "";
   }
@@ -970,12 +976,12 @@ function label(h){ var c = h.cloneNode(true); [].forEach.call(c.querySelectorAll
 var items = hs.map(function(h, i){ if(!h.id) h.id = "s" + (i + 1); h.classList.add("pn-h"); return { h: h, t: label(h) }; });
 /* button */
 var btn = d.createElement("button"); btn.type = "button"; btn.className = "pn-btn"; btn.setAttribute("aria-haspopup", "dialog"); btn.setAttribute("aria-expanded", "false");
-btn.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4h10M3 8h10M3 12h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="pn-l">目次</span><span class="pn-c"></span><i class="pn-p" aria-hidden="true"></i>';
-var cur = btn.querySelector(".pn-c"), prog = btn.querySelector(".pn-p");
+btn.innerHTML = '<span class="pn-i" aria-hidden="true"><svg class="pn-ring" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><circle class="pn-rv" cx="16" cy="16" r="14" pathLength="100"/></svg><svg viewBox="0 0 16 16"><path d="M3 4h10M3 8h10M3 12h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span class="pn-l">目次</span><span class="pn-c"></span>';
+var cur = btn.querySelector(".pn-c"), prog = btn.querySelector(".pn-rv");
 /* sheet */
 var sheet = d.createElement("div"); sheet.className = "pn-sheet"; sheet.setAttribute("role", "dialog"); sheet.setAttribute("aria-modal", "true"); sheet.setAttribute("aria-label", "このページの目次"); sheet.hidden = true;
 var h1 = d.querySelector("main h1");
-sheet.innerHTML = '<div class="pn-back"></div><div class="pn-panel"><div class="pn-head"><b>このページの目次</b><button type="button" class="pn-x" aria-label="閉じる">×</button></div><ol class="pn-list"></ol><button type="button" class="pn-top">ページの先頭へ</button></div>';
+sheet.innerHTML = '<div class="pn-back"></div><div class="pn-panel"><i class="pn-grab" aria-hidden="true"></i><div class="pn-head"><b>このページの目次</b><button type="button" class="pn-x" aria-label="閉じる">×</button></div><ol class="pn-list"></ol><button type="button" class="pn-top">ページの先頭へ</button></div>';
 var list = sheet.querySelector(".pn-list");
 items.forEach(function(it, i){ var li = d.createElement("li"), a = d.createElement("a"); a.href = "#" + it.h.id; a.innerHTML = '<span class="n">' + String(i + 1).padStart(2, "0") + "</span>"; a.appendChild(d.createTextNode(it.t)); li.appendChild(a); list.appendChild(li); it.a = a; });
 /* rail (wide screens) */
@@ -994,6 +1000,15 @@ sheet.querySelector(".pn-top").addEventListener("click", function(){ close(); sc
 d.addEventListener("keydown", function(e){ if(e.key === "Escape" && !sheet.hidden) close(); });
 function jump(e){ var a = e.target.closest("a"); if(!a) return; var el = d.getElementById(a.getAttribute("href").slice(1)); if(!el) return; e.preventDefault(); history.replaceState(null, "", "#" + el.id); if(!sheet.hidden) close(); go(el); }
 list.addEventListener("click", jump); rail.addEventListener("click", jump);
+/* drag the sheet down by its top edge to close it */
+var panel = sheet.querySelector(".pn-panel"), dg = null;
+panel.addEventListener("pointerdown", function(e){
+  if(innerWidth >= 900 || e.button > 0 || e.target.closest("a, button") || e.clientY - panel.getBoundingClientRect().top > 64) return;
+  dg = { y: e.clientY, dy: 0, t: Date.now() }; panel.setPointerCapture(e.pointerId); panel.classList.add("drag");
+});
+panel.addEventListener("pointermove", function(e){ if(!dg) return; dg.dy = Math.max(0, e.clientY - dg.y); panel.style.transform = "translateY(" + dg.dy + "px)"; sheet.querySelector(".pn-back").style.opacity = String(Math.max(0, 1 - dg.dy / 300)); });
+function drop(){ if(!dg) return; var fast = dg.dy / Math.max(1, Date.now() - dg.t) > .5, far = dg.dy > 90; panel.classList.remove("drag"); panel.style.transform = ""; sheet.querySelector(".pn-back").style.opacity = ""; dg = null; if(far || fast) close(); }
+panel.addEventListener("pointerup", drop); panel.addEventListener("pointercancel", drop);
 /* where are we */
 var tick = false, last = -2, lastY = scrollY;
 function upd(){
@@ -1001,7 +1016,7 @@ function upd(){
   var line = innerHeight * .3, k = -1;
   for(var i = 0; i < items.length; i++){ if(items[i].h.getBoundingClientRect().top < line) k = i; }
   var h = d.documentElement.scrollHeight - innerHeight;
-  prog.style.transform = "scaleX(" + (h > 0 ? Math.min(1, scrollY / h) : 0) + ")";
+  prog.style.strokeDashoffset = 100 - 100 * (h > 0 ? Math.min(1, scrollY / h) : 0);
   btn.classList.toggle("show", scrollY > innerHeight * .5);
   btn.classList.toggle("mini", scrollY > lastY + 2 && innerWidth < 900); lastY = scrollY;
   rail.classList.toggle("show", scrollY > innerHeight * .3);
@@ -1096,7 +1111,7 @@ function run(){
   var nav = '<p class="sstats" aria-live="polite">' + G.map(function(g, i){ return '<a href="#sg' + i + '">' + esc(g[0]) + " <b>" + g[1].length + "</b></a>"; }).join("") + "</p>";
   sres.innerHTML = nav + G.map(function(g, i){ return '<div class="gblock" id="sg' + i + '"><h3>' + esc(g[0]) + "<small>" + g[1].length + "</small></h3>" + g[1].slice(0, 60).map(g[2]).join("") + (g[1].length > 60 ? '<p class="sub">ほか ' + (g[1].length - 60) + " 件。言葉を足して絞り込んでください。</p>" : "") + "</div>"; }).join("");
 }
-function go(){ clearTimeout(timer); timer = setTimeout(function(){ if(IDX) run(); else fetch(src).then(function(r){ return r.json(); }).then(function(j){ IDX = j; run(); }); }, 220); }
+function go(){ clearTimeout(timer); if(!IDX && sq.value.trim() && !sres.querySelector("a, .skel")) sres.innerHTML = '<div class="skel" aria-hidden="true"><i></i><i></i><i></i><i></i></div>'; timer = setTimeout(function(){ if(IDX) run(); else fetch(src).then(function(r){ return r.json(); }).then(function(j){ IDX = j; run(); }); }, 220); }
 sq.addEventListener("compositionstart", function(){ composing = true; });
 sq.addEventListener("compositionend", function(){ composing = false; go(); });
 sq.addEventListener("input", function(){ if(!composing) go(); });
@@ -1127,8 +1142,93 @@ box.innerHTML = '<p class="share-t">このページを共有</p><div class="shar
 var foot = main.querySelector(".mfoot");
 if(foot) foot.parentNode.insertBefore(box, foot); else main.appendChild(box);
 var say = function(m){ var t = d.querySelector(".toast"); if(!t){ t = d.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); d.body.appendChild(t); } t.textContent = m; t.classList.add("on"); clearTimeout(say.t); say.t = setTimeout(function(){ t.classList.remove("on"); }, 1800); };
-box.querySelector("[data-copy]").addEventListener("click", function(){ (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function(){ say("リンクをコピーしました"); }, function(){ say(url); }); });
+var cb = box.querySelector("[data-copy]"), cbHtml = cb.innerHTML, cbT = 0;
+cb.addEventListener("click", function(){ (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function(){
+  cb.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="ck" d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>コピーしました</span>';
+  cb.classList.add("done"); clearTimeout(cbT); cbT = setTimeout(function(){ cb.innerHTML = cbHtml; cb.classList.remove("done"); }, 1800);
+}, function(){ say(url); }); });
 var nb = box.querySelector("[data-native]"); if(nb) nb.addEventListener("click", function(){ navigator.share({ title: text, url: url }).catch(function(){}); });
 /* the contents sheet gets a share row too */
 var top = d.querySelector(".pn-top"); if(top && navigator.share){ var s = d.createElement("button"); s.type = "button"; s.className = "pn-top"; s.textContent = "このページを共有"; s.addEventListener("click", function(){ navigator.share({ title: text, url: url }).catch(function(){}); }); top.parentNode.insertBefore(s, top); }
+})();
+
+/* ---------- small interactions: the header steps aside, read pages get a check, the search box shows examples,
+   the page title rises in. Each answers something the reader does; none plays on its own. ---------- */
+(function(){
+"use strict";
+var d = document, RM = matchMedia("(prefers-reduced-motion: reduce)").matches, path = location.pathname;
+function store(k, v){ try { if(v === undefined) return JSON.parse(localStorage.getItem(k) || "null"); localStorage.setItem(k, JSON.stringify(v)); } catch(e){ return null; } }
+
+/* header: on phones it slides away while you read down and comes back as soon as you scroll up */
+var gn = d.querySelector(".gn");
+if(gn){
+  var y0 = scrollY, tk = false;
+  addEventListener("scroll", function(){ if(tk) return; tk = true; requestAnimationFrame(function(){
+    tk = false; var y = scrollY, open = d.querySelector(".ov.on, .pn-sheet.on");
+    if(innerWidth < 900 && !open && y > 120 && y > y0 + 6) gn.classList.add("away");
+    else if(y < y0 - 6 || y <= 120 || open) gn.classList.remove("away");
+    gn.classList.toggle("lift", y > 8);
+    y0 = y;
+  }); }, { passive: true });
+  gn.addEventListener("focusin", function(){ gn.classList.remove("away"); });
+}
+
+/* reading record: a guide counts as read once you are past the middle; links to read pages get a check */
+var KEY = "atlas-read", read = store(KEY) || [];
+if(!Array.isArray(read)) read = [];
+if(/^\/machine-tools\/guide\/[^/]+\/$/.test(path) && read.indexOf(path) < 0){
+  var mark = function(){ var h = d.documentElement.scrollHeight - innerHeight; if(h <= 0 || scrollY / h > .5){ removeEventListener("scroll", mark); if(read.indexOf(path) < 0){ read.push(path); store(KEY, read); } } };
+  addEventListener("scroll", mark, { passive: true });
+}
+var links = [].filter.call(d.querySelectorAll(".list a.li, .hbgroups a, .hbfeat a, .lp-links a, .lpnav a"), function(a){ return read.indexOf(a.pathname) >= 0 && a.pathname !== path; });
+if(links.length){
+  links.forEach(function(a){ a.classList.add("seen"); a.setAttribute("aria-label", a.textContent.replace(/\s+/g, " ").trim() + "（読んだページ）"); });
+  /* the learning path: a step whose pages are all read gets its number checked, one after another */
+  var steps = d.querySelectorAll("ol.lp > li"), done = 0;
+  steps.forEach(function(li){ var as = li.querySelectorAll(".lp-links a[href^='/machine-tools/guide/']"); if(as.length && [].every.call(as, function(a){ return a.classList.contains("seen"); })){ li.classList.add("done"); li.style.setProperty("--k", done++); } });
+  var lp = d.querySelector("ol.lp");
+  if(lp && steps.length){
+    var p = d.createElement("p"); p.className = "lp-prog"; p.innerHTML = "<b>" + done + "</b> / " + steps.length + " ステップを読み終えました<i><i style=\"--w:" + (done / steps.length) + "\"></i></i>";
+    lp.parentNode.insertBefore(p, lp);
+  }
+  if("IntersectionObserver" in window && !RM){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("pop"); io.unobserve(e.target); } }); }, { threshold: .4 });
+    var k = 0; links.forEach(function(a){ a.style.setProperty("--ck", (k++ % 8)); io.observe(a); });
+  } else links.forEach(function(a){ a.classList.add("pop"); });
+}
+
+/* search boxes show what you can type, one example at a time, until you click in */
+var EX = { sq: ["チャタリング", "HSK", "クランクシャフト", "焼ばめ", "ボールねじ", "タクトタイム", "研削焼け"], gq: ["びびり", "ATC", "コレット", "ISO 230-2", "可動率", "クーラント"], q: ["歯車", "ホブ盤", "HSK", "シリンダブロック", "5軸"] };
+Object.keys(EX).forEach(function(id){
+  var inp = d.getElementById(id); if(!inp) return;
+  var base = inp.getAttribute("placeholder") || "", words = EX[id];
+  if(RM){ inp.setAttribute("placeholder", "例：" + words[0]); return; }
+  var w = 0, c = 0, dir = 1, t = 0, seen = true;
+  if("IntersectionObserver" in window) new IntersectionObserver(function(es){ seen = es[0].isIntersecting; }).observe(inp);
+  function tick(){
+    if(d.activeElement === inp || inp.value || !seen || d.hidden){ inp.setAttribute("placeholder", base); t = setTimeout(tick, 1200); return; }
+    var word = words[w]; c += dir;
+    inp.setAttribute("placeholder", "例：" + word.slice(0, c) + (dir > 0 && c < word.length ? "｜" : ""));
+    if(dir > 0 && c >= word.length){ dir = -1; t = setTimeout(tick, 1800); return; }
+    if(dir < 0 && c <= 0){ dir = 1; w = (w + 1) % words.length; t = setTimeout(tick, 400); return; }
+    t = setTimeout(tick, dir > 0 ? 110 : 45);
+  }
+  t = setTimeout(tick, 1500);
+  inp.addEventListener("focus", function(){ inp.setAttribute("placeholder", base); });
+});
+
+/* the page title rises in, a character at a time (inner pages, once) */
+var h1 = d.querySelector("main h1");
+if(h1 && !RM && !d.querySelector(".home") && h1.getBoundingClientRect().top < innerHeight && !h1.closest("[data-motion=off]")){
+  var text = h1.textContent.replace(/\s+/g, " ").trim(), n = 0, step = Math.min(28, 520 / Math.max(1, text.length));
+  var walker = d.createTreeWalker(h1, NodeFilter.SHOW_TEXT), nodes = [];
+  while(walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(function(tn){
+    var f = d.createDocumentFragment();
+    Array.from(tn.nodeValue).forEach(function(ch){ if(/\s/.test(ch)){ f.appendChild(d.createTextNode(ch)); return; } var sp = d.createElement("span"); sp.className = "ch"; sp.textContent = ch; sp.style.animationDelay = Math.round(n++ * step) + "ms"; f.appendChild(sp); });
+    tn.parentNode.replaceChild(f, tn);
+  });
+  h1.setAttribute("aria-label", text); h1.classList.add("split");
+  h1.querySelectorAll(".ch").forEach(function(c){ c.setAttribute("aria-hidden", "true"); });
+}
 })();
