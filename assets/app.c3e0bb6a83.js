@@ -1290,7 +1290,8 @@ var ic = { x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l
   line: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.4 5.8-3.4 7.9-5.9 1.4-1.6 2.1-3.2 2.1-4.9C22 6.6 17.5 3 12 3z" fill="currentColor"/></svg>',
   link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
   share: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>' };
-var x = "https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url);
+var SOCIAL_X = "kotei_zukan"; /* the site's X account (also tools/social.py) */
+var x = "https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url) + "&via=" + SOCIAL_X;
 var line = "https://social-plugins.line.me/lineit/share?url=" + encodeURIComponent(url);
 box.innerHTML = '<p class="share-t">このページを共有</p><div class="share-b">' +
   '<a class="sb" href="' + x + '" target="_blank" rel="noopener">' + ic.x + '<span>ポスト</span></a>' +
