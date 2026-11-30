@@ -249,7 +249,7 @@ var GL = "/machine-tools/glossary/", onGL = location.pathname.indexOf(GL) === 0,
 function ss(k, v){ try { if(v === undefined) return JSON.parse(sessionStorage.getItem(k) || "null"); if(v === null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, JSON.stringify(v)); } catch(e){ return null; } }
 /* returning from the glossary: put the reader back where they were */
 var rs = ss(RKEY);
-if(rs && rs.u === location.href.split("#")[0]){ ss(RKEY, null); window.addEventListener("load", function(){ window.scrollTo(0, rs.y); }); }
+if(rs && rs.u === location.href.split("#")[0]){ ss(RKEY, null); (document.readyState === "complete" ? function(f){ setTimeout(f, 0); } : function(f){ window.addEventListener("load", f); })(function(){ window.scrollTo(0, rs.y); }); }
 /* leaving for the glossary */
 if(!onGL) d.addEventListener("click", function(e){
   var a = e.target.closest && e.target.closest('a[href^="' + GL + '"]');

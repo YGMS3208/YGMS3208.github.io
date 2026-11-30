@@ -15,5 +15,7 @@ python3 m3d.py                     # 3D views (bundle from m3d/m3d.bundle.js; pa
 python3 callouts.py                # pin each callout number to the parts it names (callout_parts.json)
 python3 social.py                  # official X account: footer, twitter:site, sameAs, about page
 python3 ogmeta.py                  # share cards for glossary terms and guides (images: og/make_cards.js)
+python3 seo_boost.py                # search: one page per topic, usage sentences on glossary pages, FAQPage, non-blocking fonts
 python3 seo.py                    # shared CSS file, update dates only where the text changed
+python3 seo_audit.py               # SEO check of every page -> tools/seo-report.md (errors are listed there)
 git -C .. reset -q                 # build.py checks out the base commit into the index; leave the index matching HEAD

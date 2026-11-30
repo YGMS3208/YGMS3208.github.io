@@ -78,14 +78,12 @@ h1.kicker{font-family:var(--f-head);font-weight:700}
 @keyframes cue{0%{background-position:0 -40%}100%{background-position:0 160%}}
 @media (max-width:900px){.home .hx{grid-template-columns:1fr}.home .hero{min-height:0}.home .cue{display:none}.home .hero .d1 .ln:nth-child(2){padding-left:.5em}}
 @media (max-width:640px){.home .hstats div,.home .hstats div+div{padding:18px 0 20px 16px}.home .hstats div:nth-child(odd){padding-left:0}.home .hero .meta{gap:10px;letter-spacing:.22em}.home .hero .meta span+span::before{margin-right:10px}.home .hero .meta span:last-child{display:none}}
-/* intro load */
+/* intro load: the headline is shown from the first paint (it is the page's largest paint); the smaller parts around it fade in */
 @media (prefers-reduced-motion:no-preference){
-.js .home .hero .d1 .ln>span{transform:translateY(110%);transition:transform 1.3s var(--ease-o)}
-.js .home .hero .d1 .ln:nth-child(2)>span{transition-delay:.12s}.js .home .hero .d1 .ln:nth-child(3)>span{transition-delay:.24s}
-.js .home .hero :is(.meta,.kicker,.sub,.ctas,figcaption,.hstats,.hnote){opacity:0;transform:translateY(14px);transition:opacity 1.1s var(--ease-o) .5s,transform 1.1s var(--ease-o) .5s}
-.js .home .hero .v .ilu{opacity:0;transform:translateY(24px) scale(.97);transition:opacity 1.6s var(--ease-o) .3s,transform 1.8s var(--ease-o) .3s}
-.js .home .hero.in .d1 .ln>span,.js .home .hero.in :is(.meta,.kicker,.sub,.ctas,figcaption,.hstats,.hnote),.js .home .hero.in .v .ilu{opacity:1;transform:none}
-.js .home .hero.in .sub{transition-delay:.65s}.js .home .hero.in .ctas{transition-delay:.8s}.js .home .hero.in :is(.hstats,.hnote){transition-delay:.95s}}
+.js .home .hero :is(.meta,.kicker,.ctas,figcaption,.hstats,.hnote){opacity:0;transform:translateY(14px);transition:opacity 1.1s var(--ease-o) .2s,transform 1.1s var(--ease-o) .2s}
+.js .home .hero .v .ilu{opacity:0;transform:translateY(24px) scale(.97);transition:opacity 1.6s var(--ease-o) .1s,transform 1.8s var(--ease-o) .1s}
+.js .home .hero.in :is(.meta,.kicker,.ctas,figcaption,.hstats,.hnote),.js .home .hero.in .v .ilu{opacity:1;transform:none}
+.js .home .hero.in .ctas{transition-delay:.5s}.js .home .hero.in :is(.hstats,.hnote){transition-delay:.65s}}
 /* process ticker */
 .tick{background:var(--bg);border-block:1px solid var(--hair);overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;padding-block:clamp(18px,2.4vw,30px);cursor:grab;touch-action:pan-x pan-y}
 .tick::-webkit-scrollbar{display:none}
@@ -612,3 +610,9 @@ h1.split .ch{animation:chin .6s var(--out) both}
 @media print{.gn.away{transform:none}a.seen:not(.li)::after,a.li.seen .t::after,.lp-prog{display:none}}
 /* 3D labels on phones: only the axis that is moving, plus the main parts */
 @media (max-width:600px){.m3d-l.dim{display:none}.m3d.ready .m3d-l.k:not(.on){opacity:0}}
+/* glossary: how the term is used on each page */
+.tocc li .tsnip{display:block;margin-top:4px;font-size:13.5px;line-height:1.7;color:var(--muted)}
+/* body and small headings use the system gothic (no web font to wait for); the Latin eyebrows use Jost */
+:root{--f-jp:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo","Noto Sans JP",system-ui,sans-serif;
+--f-head:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif;
+--f-en:"Jost","Futura","Avenir Next","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo","Noto Sans JP",sans-serif}
