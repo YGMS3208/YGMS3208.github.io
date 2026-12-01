@@ -41,7 +41,20 @@ for kind, group, need in (("part", PARTS, 60), ("equipment", EQUIP, 40)):
         if unknown: why.append("定義のないクラス " + "・".join(sorted(unknown)))
         if why: bad.append(f"{k}: " + "、".join(why))
 
-head = ref[:ref.index("</defs></svg>") + len("</defs></svg>")].replace('<svg xmlns="http://www.w3.org/2000/svg" class="ilu " viewBox="0 0 320 200">', "")
+# process drawings (工程図) of the generated parts: each must show the part itself, never the equipment drawing
+import opscenes
+n_ops = 0
+for p, psvg in opscenes.all_parts():
+    for op in p["ops"]:
+        svg = opscenes.scene(psvg, op, p["slug"]); n_ops += 1
+        shapes, el, text, span, unknown = metrics(svg)
+        why = []
+        if '<g data-part="1"' not in svg: why.append("部品が入っていない")
+        if shapes < 60: why.append(f"図形が{shapes}個（60個以上）")
+        if unknown: why.append("定義のないクラス " + "・".join(sorted(unknown)))
+        if why: bad.append(f"{p['slug']} OP{op[0]}（工程図）: " + "、".join(why))
+
+head = re.sub(r"^<svg[^>]*>", "", ref[:ref.index("</defs></svg>") + len("</defs></svg>")])
 XS = '<svg xmlns="http://www.w3.org/2000/svg" class='
 cells = "".join(f'<figure style="width:300px;display:inline-block;margin:3px;background:#f2f2f0"><img src="/parts/img/{b}.svg" style="width:100%"><figcaption>{b}（元の図）</figcaption></figure>' for b in ("piston", "crankshaft"))
 for k, fn in list(PARTS.items()) + list(EQUIP.items()):
@@ -50,4 +63,4 @@ open(os.path.join(SITE, "_preview_ilu.html"), "w", encoding="utf-8").write(f'<!d
 
 if bad:
     print("illustration check FAILED (直すまで公開しない):\n  " + "\n  ".join(bad)); sys.exit(1)
-print(f"illustration check: {len(PARTS)} part drawings, {len(EQUIP)} equipment drawings OK (preview: /_preview_ilu.html)")
+print(f"illustration check: {len(PARTS)} part drawings, {len(EQUIP)} equipment drawings, {n_ops} process drawings OK (preview: /_preview_ilu.html)")

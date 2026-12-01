@@ -120,8 +120,8 @@ def build_part(p, IND, PARTS, pi):
                  f'<div class="wrap"><ol class="steps" aria-label="工程の順序">{steps}</ol><section class="ohead"><span class="big">{op[0]}</span><div class="meta">'
                  f'<p class="eyebrow">OPERATION {k + 1} / {len(p["ops"])}</p><h1 class="d3">{e(op[1])}</h1><div class="row"><span class="kchip {op[3]}"><i></i>{e(op[2])}</span>'
                  f'<a href="{base}">{e(p["name"])}</a></div></div></section></div>'
-                 f'<div class="wrap ovis"><figure class="stage">{eq_info(first)["svg"]}<figcaption>{e(p["name"])}のOP{op[0]}「{e(op[1])}」の原理図（模式図）</figcaption></figure></div>'
-                 f'<div class="wrap oside"><div><p class="desc">{e(op[4])}</p></div><div class="mini"><div class="stage thumb">{part_svg(p)}</div><p>対象の部品 — {e(p["name"])}</p></div></div>'
+                 f'<div class="wrap ovis"><figure class="stage">{thumb_for_op(op, p)}<figcaption>{e(p["name"])}のOP{op[0]}「{e(op[1])}」の工程図（模式図）</figcaption></figure></div>'
+                 f'<div class="wrap oside"><div><p class="desc">{e(op[4])}</p></div><div class="mini"><div class="stage thumb">{eq_info(first)["svg"]}</div><p>主な設備 — <a href="/equipment/{first}/">{e(eq_info(first)["name"])}</a>の原理図</p></div></div>'
                  + eqt(op[5], "m") + eqt(op[6], "i") +
                  f'<section class="sec tight" style="padding-top:0"><div class="wrap"><div class="hd"><p class="eyebrow" lang="en">CHECK POINTS</p><h2 class="d3">管理ポイント</h2></div><ul class="checks">{checks}</ul></div></section>'
                  + onav + '<div style="height:40px"></div></div>' + MFOOT + "</main>")
