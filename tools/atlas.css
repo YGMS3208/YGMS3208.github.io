@@ -616,3 +616,11 @@ h1.split .ch{animation:chin .6s var(--out) both}
 :root{--f-jp:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo","Noto Sans JP",system-ui,sans-serif;
 --f-head:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif;
 --f-en:"Jost","Futura","Avenir Next","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo","Noto Sans JP",sans-serif}
+
+/* lists whose right-hand label is long English text (handbook lists): the title keeps at least 55% of the row
+   and the label wraps instead of squeezing the title to one character per line */
+.li{grid-template-columns:minmax(55%,1fr) auto}
+.li .n{min-width:0;text-align:right;overflow-wrap:break-word}
+@media (max-width:760px){.li .n{font-size:11.5px;letter-spacing:.04em;line-height:1.4}}
+/* industry chips in the part specs: long names wrap inside the chip instead of running off the screen */
+.specs .fit i{max-width:100%;white-space:normal}
