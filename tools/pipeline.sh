@@ -3,6 +3,7 @@
 # Needs Python 3.9+ with fonttools and brotli (pip install fonttools brotli).
 set -e
 cd "$(dirname "$0")"
+python3 ilu_check.py               # illustrations must reach the level of the original drawings (stops here if not)
 python3 build.py | tail -2        # reset the generated site to the base commit, design + motion layer, fonts, home page
 python3 practice.py                # machine pages: spec meeting items, how to use, cautions, Q&A
 python3 products.py                # machine elements and dies industry, parts / operations / equipment, menus, search, sitemaps
