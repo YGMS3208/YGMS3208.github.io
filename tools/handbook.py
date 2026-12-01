@@ -6,7 +6,7 @@ import glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, S)
 from gxstyle import CSS
 from handbook_lib import G
-import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g
+import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h
 
 # helpers from products.py (same loader as guides.py)
 _src = open(os.path.join(S, "products.py"), encoding="utf-8").read()
@@ -19,7 +19,7 @@ exec(_helpers, _g)
 e, write, read, page, crumbs_html = _g["e"], _g["write"], _g["read"], _g["page"], _g["crumbs_html"]
 
 PAGES = {}
-for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g): PAGES.update(m.PAGES)
+for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h): PAGES.update(m.PAGES)
 def pub(s): return PAGES[s].get("pub", (PUB, PUB_J))
 # display order
 ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming", "accuracy-testing", "grinding-conditions",
@@ -27,7 +27,8 @@ ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming
          "conventional-machines", "hydraulics", "used-machines", "ultra-precision", "hybrid-am",
          "trouble-finder", "tool-holders", "spindle-interfaces", "tool-presetter", "tool-management", "cam-toolpaths",
          "3d-scanner", "scan-to-cad", "gdt", "workholding", "setup-reduction", "coolant-mql",
-         "sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation"]
+         "sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation",
+         "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines"]
 assert set(ORDER) == set(PAGES), set(ORDER) ^ set(PAGES)
 
 # ---- the learning path: each step names pages to read; handbook pages show "previous / next" along it ----
@@ -83,7 +84,7 @@ GROUPS = [["learning-path", "history-industry", "conventional-machines"],
           ["grinding-conditions", "grinding-coolant", "coolant-mql"],
           ["workholding", "setup-reduction", "line-planning", "hybrid-am", "used-machines"],
           ["maintenance-basics", "hydraulics", "safety", "maintenance-standards", "trouble-finder"],
-          ["sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation"]]
+          ["sales-qa", "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation"]]
 def more_list(slug):
     """6 guides: the same group first, then the start page; the full list is one link away"""
     grp = next((g for g in GROUPS if slug in g), [])
@@ -180,6 +181,12 @@ for p in glob.glob("machine-tools/*/index.html"):
     if slug in GRIND: links += [("grinding-conditions", "研削条件と砥石"), ("taper-angles", "テーパと旋回角")]
     if slug in GRIND or slug in ("cnc-lathe", "turn-mill", "vertical-turning-lathe", "swiss-type-lathe"): links += [("spec-lathe-grinder", "仕様書の読み方")]
     elif slug in CUT: links += [("spec-machining-center", "仕様書の読み方")]
+    MEET = {"internal-grinder": "meeting-internal-grinder", "cylindrical-grinder": "meeting-cylindrical-grinder", "cnc-lathe": "meeting-lathe", "turn-mill": "meeting-lathe",
+            "vertical-turning-lathe": "meeting-lathe", "swiss-type-lathe": "meeting-lathe", "gear-hobbing-machine": "meeting-gear-machines", "gear-grinding-machine": "meeting-gear-machines",
+            "gear-skiving-machine": "meeting-gear-machines"}
+    mt_meet = MEET.get(slug) or ("meeting-machining-center" if "machining-center" in slug else None)
+    if mt_meet: links += [(mt_meet, "打ち合わせの読み方")]
+    links += [("workpiece-feasibility", "取付・加工可否の確認")]
     links += [("accuracy-testing", "精度検査"), ("maintenance-basics", "保全"), ("hydraulics", "油圧・空圧"), ("safety", "安全"), ("installation", "据付け"), ("sales-qa", "商談の細かい質問")]
     tip = ('<p class="tal hbline" style="margin-top:10px;font-size:14px">実務ハンドブック：'
            + "／".join(f'<a href="{G}{a}/">{b}</a>' for a, b in links) + "</p>")

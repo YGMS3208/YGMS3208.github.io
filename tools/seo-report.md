@@ -1,14 +1,21 @@
 # SEO 点検レポート
 
-対象 2195 ページ（うち検索に出すページ 675、意図して検索に出さないページ 1519）。`python3 tools/seo_audit.py` で作り直す。
+対象 2311 ページ（うち検索に出すページ 701、意図して検索に出さないページ 1609）。`python3 tools/seo_audit.py` で作り直す。
 - エラー：0 件
-- 注意：1353 件
+- 注意：1453 件
 
 ## エラー（直す）
 
 なし
 
 ## 注意（できれば直す）
+
+### title が長い（全角60字超）（4）
+
+- /aerospace/（65字）
+- /construction-machinery/（61字）
+- /medical-devices/（67字）
+- /robotics-semiconductor/（70字）
 
 ### description が短い（50字未満）（4）
 
@@ -33,7 +40,7 @@
 - /machine-tools/guide/taper-angles/（185字）
 - /machine-tools/guide/tool-presetter/（162字）
 
-### 本文からのリンクが1本だけ（1281）
+### 本文からのリンクが1本だけ（1377）
 
 - /machine-tools/glossary/balance-grade/
 - /machine-tools/glossary/canned-cycle/
@@ -75,7 +82,7 @@
 - /parts/airbag/op20/
 - /parts/airbag/op40/
 - /parts/airbag/op50/
-- …ほか 1241 件
+- …ほか 1337 件
 
 ### 本文が少ない（400字未満）（55）
 
@@ -99,24 +106,24 @@
 - /machine-tools/glossary/tpm/（292字）
 - /machine-tools/glossary/enabling-switch/（301字）
 - /machine-tools/glossary/point-cloud/（301字）
-- /systems/aero-engine-parts/（301字）
 - /systems/ball-screws/（301字）
 - /machine-tools/glossary/grinding-ratio/（303字）
+- /systems/surgical-instruments/（308字）
 - /machine-tools/glossary/mttr/（309字）
 - /machine-tools/glossary/bell-mouth/（314字）
 - /machine-tools/glossary/aerostatic-bearing/（320字）
 - /machine-tools/glossary/specific-removal-rate/（320字）
-- /systems/semiconductor-equipment-parts/（325字）
 - /machine-tools/glossary/flank-wear/（334字）
 - /machine-tools/glossary/second-cut/（335字）
 - /machine-tools/glossary/ded/（336字）
 - /machine-tools/glossary/macro-program/（336字）
-- /machine-tools/glossary/soft-jaw/（338字）
 - /machine-tools/glossary/cmk/（339字）
 - /machine-tools/glossary/tool-to-tool/（342字）
 - /machine-tools/glossary/carrier/（350字）
 - /machine-tools/glossary/workholding/（351字）
 - /machine-tools/glossary/predictive-maintenance/（352字）
+- /machine-tools/glossary/jig-setup/（353字）
 - /machine-tools/glossary/assist-gas/（360字）
 - /machine-tools/glossary/taylor-equation/（363字）
+- /machine-tools/glossary/stability-lobe/（365字）
 - …ほか 15 件

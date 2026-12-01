@@ -163,7 +163,7 @@ class Scene:
                 hr = [tuple(c[j] + a[j] * t + hu * u[j] + hv * v[j] + hr_ * (math.cos(2 * math.pi * i / 32) * u[j] + math.sin(2 * math.pi * i / 32) * v[j]) for j in range(3)) for i in range(32)]
                 svg += s.path([s.p(*q) for q in hr], holemat); segs.append(hr + [hr[0]])
                 if hr_ == hole and hole and (wall or (wall is None and hole > 18)):
-                    sgn = -1 if vis_end else 1; depth_ = L * .9
+                    sgn = -1 if vis_end else 1; depth_ = wall if isinstance(wall, (int, float)) and not isinstance(wall, bool) else L * .9
                     for i in range(32):
                         j = (i + 1) % 32; ang = 2 * math.pi * (i + .5) / 32
                         nin = tuple(-(math.cos(ang) * u[q] + math.sin(ang) * v[q]) for q in range(3))

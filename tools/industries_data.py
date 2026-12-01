@@ -538,3 +538,13 @@ dict(slug="vacuum-chamber", system="semiconductor-equipment-parts", name="真空
    [], [("helium-leak-detector", "ヘリウムリーク試験（全数）")], ["漏れ量（1×10⁻⁹ Pa·m³/s 前後が目安）"]),
  ]),
  ]))
+
+# ---------- more parts (industries_more.py, 2026-12-01) ----------
+import industries_more as _more
+for _ind in INDUSTRIES:
+    _sl = _ind["INDUSTRY"]["slug"]
+    _ind["SYSTEMS"] += _more.SYSTEMS.get(_sl, [])
+    for _s in _ind["SYSTEMS"]:
+        _s["sub"] = _more.SUB.get(_s["slug"], _s["sub"])
+    _ind["PARTS"] += _more.PARTS.get(_sl, [])
+assert set(_more.PARTS) <= {i["INDUSTRY"]["slug"] for i in INDUSTRIES}, "unknown industry in industries_more.PARTS"

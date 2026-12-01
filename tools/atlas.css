@@ -12,7 +12,7 @@
 ::selection{background:var(--mark);color:#FFF}
 body{letter-spacing:.03em}
 /* display type: Mincho */
-h1,h2,h3,.d1,.d2,.d3,.sub,.kicker,.stmt .q{word-break:auto-phrase}
+h1,h2,h3,.d1,.d2,.d3,.sub,.kicker,.stmt .q{word-break:auto-phrase;overflow-wrap:anywhere}
 h1,h2,.d1,.d2,.d3,.tile h3{font-family:var(--f-disp);font-weight:600;letter-spacing:.04em;font-feature-settings:"palt" 0}
 .d1{line-height:1.18;letter-spacing:.02em}.d2{line-height:1.3}.d3{line-height:1.4}
 h1.kicker{font-family:var(--f-head);font-weight:700}
@@ -487,7 +487,7 @@ main .lab label input,main .lab textarea{width:100%;min-width:0;box-sizing:borde
   main .tw thead{display:none}
   main .tw tr{display:block;padding:12px 0;border-bottom:1px solid var(--hair)}
   main .tw td,main .tw th[scope=row]{display:block;border:0;padding:3px 0;white-space:normal;text-align:left}
-  main .tw td:first-child{font-size:15.5px;font-weight:600;padding-bottom:4px}
+  main .tw td:first-child{font-size:15.5px;font-weight:600;padding-bottom:4px;white-space:normal}
   main .tw td[data-l]+td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;letter-spacing:.08em;color:var(--muted);margin-top:4px;font-weight:400}
 }
 .ncplay table{min-width:0!important}.ncplay .tw{overflow:visible}.ncplay table.prog code{white-space:normal;word-break:break-all}

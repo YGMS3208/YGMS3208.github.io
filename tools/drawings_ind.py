@@ -257,12 +257,205 @@ def vacuum_chamber():
         s.quad([P(-.46, 28, 3.1), P(.46, 28, 3.1), P(.46, 38, 3.1), P(-.46, 38, 3.1)], "bg", d=-k - .1)
     return s.svg("半導体製造装置の真空チャンバの模式図")
 
+# ---------------------------------------------------------------- added 2026-12-01
+def engine_case():
+    s = Scene(160, 116, k=0.9)
+    s.shadow(0, 0, 112, 30)
+    s.cyl((0, 0, 0), "z", 102, 8, "w", holes=ring_holes(36, 96, 1.8), d=20)          # rear flange
+    s.cyl((0, 0, 8), "z", 92, 54, "w", r2=86, hole=80, d=15)                          # conical case wall
+    for k in range(8):                                                                 # bosses for vane actuators / sensors
+        a = 2 * math.pi * k / 8 + .2
+        s.cyl((89 * math.cos(a), 89 * math.sin(a), 34), (math.cos(a), math.sin(a), 0), 9, 8, "w", hole=3.4, d=12 - math.sin(a) * 5)
+    s.cyl((0, 0, 62), "z", 96, 8, "w", hole=80, wall=62, holes=ring_holes(36, 90, 1.8, .05), d=8)   # front flange (inner wall seen through the bore)
+    return s.svg("航空エンジンのケースの模式図")
+
+def engine_shaft():
+    s = Scene(16, 120, k=0.78)
+    s.shadow(170, 30, 175, 8)
+    seg = [(0, 30, 16, 16, "m"), (30, 6, 16, 20, "w"), (36, 10, 24, 24, "w"), (46, 200, 20, 18, "w"), (246, 8, 18, 22, "w"), (254, 30, 22, 22, "m"), (284, 10, 30, 30, "w")]
+    for i, (x, L, r1, r2, m) in enumerate(seg):
+        last = i == len(seg) - 1
+        s.cyl((x, 30, 30), "x", r1, L, m, r2=r2, d=-i, hole=12 if last else 0, holes=ring_holes(8, 24, 1.8) if last else ())
+    for k in range(18):                                                                 # spline teeth on the front end
+        a = 2 * math.pi * k / 18
+        s.box(2, 30 + 16 * math.cos(a) - 1, 30 + 16 * math.sin(a) - 1, 26, 2, 2, "m", d=1 - math.sin(a), el=False)
+    return s.svg("航空エンジンのシャフトの模式図")
+
+def ti_fastener():
+    s = Scene(40, 120, k=1.05)
+    s.shadow(120, 24, 120, 7)
+    s.cyl((0, 24, 30), "x", 6.4, 6, "w", r2=6.4, d=10)                                 # chamfered end
+    x = 6; i = 0
+    while x < 94:                                                                        # rolled thread
+        s.cyl((x, 24, 30), "x", 6.4, 2.6, "w", r2=8.4, d=9 - i * .1)
+        s.cyl((x + 2.6, 24, 30), "x", 8.4, 1.6, "w", r2=6.4, d=8.9 - i * .1)
+        x += 4.2; i += 1
+    s.cyl((94, 24, 30), "x", 8.4, 112, "m", d=-2)                                       # ground shank
+    s.cyl((206, 24, 30), "x", 8.4, 4, "w", r2=12, d=-3)                                 # rolled fillet under the head
+    hexs = [(16 * math.cos(math.pi / 3 * k + math.pi / 6), 16 * math.sin(math.pi / 3 * k + math.pi / 6)) for k in range(6)]
+    s.prism(hexs, (210, 24, 30), "x", 14, "w", d=-4)
+    s.cyl((224, 24, 30), "x", 13, 2, "w", r2=11, d=-5)
+    return s.svg("航空機用チタンボルトの模式図")
+
+def hydraulic_pump():
+    s = Scene(150, 120, k=0.98)
+    s.shadow(0, 0, 100, 26)
+    s.cyl((0, 0, 0), "z", 66, 50, "w", hole=12, holes=[(52 * math.cos(2 * math.pi * k / 9), 52 * math.sin(2 * math.pi * k / 9), 9.5) for k in range(9)], d=20)   # cylinder block (barrel)
+    for k in range(9):                                                                  # pistons with shoes, standing out
+        a = 2 * math.pi * k / 9; px, py = 52 * math.cos(a), 52 * math.sin(a)
+        h = 16 + 12 * math.cos(a - 2.4)
+        s.cyl((px, py, 50), "z", 8.6, h, "m", d=10 - math.sin(a) * 4 - h / 50)
+        s.cyl((px, py, 50 + h), "z", 12, 5, "t", d=9.8 - math.sin(a) * 4 - h / 50)
+    s.cyl((0, 0, -30), "z", 11, 30, "m", d=30)                                          # drive shaft (below)
+    return s.svg("油圧ポンプのシリンダブロックとピストンの模式図")
+
+def track_link():
+    s = Scene(30, 150, k=0.9)
+    s.shadow(130, 40, 132, 12)
+    for k in range(3):                                                                  # three links of a track
+        x0 = k * 86
+        for yy, dd in ((0, -10), (60, 20)):
+            s.prism([(0, 0), (90, 6), (96, 34), (6, 40)], (x0, yy, 10), "y", 16, "w", holes=[(14, 20, 9), (82, 22, 9)], d=dd - k)
+        s.cyl((x0 + 14, -4, 30), "y", 9, 84, "m", d=5 - k)                              # pin
+        s.cyl((x0 + 82, -2, 32), "y", 12, 80, "w", d=4 - k)                             # bushing
+        s.box(x0 - 4, -12, 0, 92, 96, 10, "w", d=30 - k)                                # shoe plate
+        s.box(x0 + 30, -12, 10, 6, 96, 6, "w", d=29 - k)                                # grouser
+    return s.svg("履帯リンク（トラックリンク）の模式図")
+
+def boom():
+    s = Scene(20, 176, k=0.86)
+    s.shadow(150, 30, 150, 12)
+    prof = [(0, 0), (40, 0), (150, 110), (300, 120), (300, 150), (150, 146), (20, 40), (0, 30)]
+    s.prism(prof, (0, 18, 0), "y", 34, "w", d=10)
+    s.cyl((12, 6, 16), "y", 15, 58, "w", hole=8, d=4)                                   # foot pin boss
+    s.cyl((296, 6, 135), "y", 15, 58, "w", hole=8, d=-6)                                # arm pin boss
+    s.cyl((100, 10, 60), "y", 12, 50, "w", hole=6, d=0)                                 # boom-cylinder bracket
+    s.cyl((210, 10, 146), "y", 11, 50, "w", hole=5, d=-4)                               # arm-cylinder bracket
+    return s.svg("ショベルのブーム（溶接構造）の模式図")
+
+def drive_gear_unit():
+    s = Scene(150, 122, k=0.92)
+    s.shadow(10, 20, 116, 24)
+    s.prism(gear_profile(76, 88, 96, tip=.32, root=.34), (0, 0, 0), "z", 26, "w", holes=[(0, 0, 34)] + ring_holes(10, 60, 5), d=10, light=True)   # large gear
+    s.cyl((0, 0, -8), "z", 34, 42, "m", hole=24, d=11)                                   # hub on the axle
+    s.prism(gear_profile(17, 21, 29, tip=.30, root=.34), (118, 0, 0), "z", 26, "w", d=-6, light=True)                 # pinion
+    s.cyl((118, 0, 26), "z", 12, 30, "m", d=-7)                                          # pinion shaft (to the motor coupling)
+    return s.svg("鉄道の駆動歯車装置（大歯車・小歯車）の模式図")
+
+def axle_box():
+    s = Scene(150, 120, k=1.0)
+    s.shadow(0, 20, 96, 20)
+    s.cyl((-40, 20, 40), "x", 46, 70, "w", d=10)                                         # bearing housing
+    for yy in (-34, 74):                                                                  # spring seats / arms
+        s.box(-30, yy, 60, 50, 20, 14, "w", d=5 - yy / 100)
+        s.cyl((-5, yy + 10, 74), "z", 14, 6, "m", hole=5, d=4 - yy / 100)
+    s.cyl((30, 20, 40), "x", 40, 10, "w", holes=ring_holes(8, 32, 2.4) + [(0, 0, 10)], d=0)   # front cover
+    s.cyl((40, 20, 40), "x", 10, 8, "m", d=-2)                                            # sensor / earth-brush cap
+    return s.svg("鉄道の軸箱の模式図")
+
+def brake_disc():
+    s = Scene(150, 112, k=0.96)
+    s.shadow(0, 0, 104, 26)
+    s.cyl((0, 0, 0), "z", 96, 8, "w", hole=56, d=20)                                     # lower friction ring
+    for k in range(36):                                                                   # ventilation fins seen at the rim
+        a = 2 * math.pi * k / 36
+        s.box(94 * math.cos(a) - 1.5, 94 * math.sin(a) - 1.5, 8, 3, 3, 10, "dk", d=15 - math.sin(a) * 6, el=False)
+    s.cyl((0, 0, 18), "z", 96, 8, "w", hole=56, holes=ring_holes(24, 76, 2.2, .1), d=8)   # upper friction ring with bolt holes
+    s.cyl((0, 0, 4), "z", 50, 26, "m", hole=30, holes=ring_holes(10, 41, 3), d=6)          # hub
+    return s.svg("鉄道車両のブレーキディスクの模式図")
+
+def knee_femoral():
+    s = Scene(96, 176, k=1.25)
+    s.shadow(52, 36, 70, 10)
+    outer = [(4, 98)] + [(52 + 50 * math.cos(math.radians(a)), 50 + 50 * math.sin(math.radians(a))) for a in range(175, 376, 8)] + [(98, 72)]
+    inner = [(90, 68), (90, 26), (78, 12), (28, 12), (14, 26), (12, 98)]
+    prof = outer + inner
+    for yy, dd in ((42, 10), (0, -10)):                                                   # lateral and medial condyles
+        s.prism(prof, (0, yy, 0), "y", 30, "m", d=dd)
+    s.prism([(4, 34), (12, 30), (12, 98), (4, 98)], (0, 30, 0), "y", 12, "m", d=0)         # trochlear groove (front bridge)
+    s.cyl((60, 15, 12), "z", 4, 14, "m", r2=3, d=-20); s.cyl((60, 57, 12), "z", 4, 14, "m", r2=3, d=-21)   # fixation pegs
+    return s.svg("人工膝関節（大腿骨コンポーネント）の模式図")
+
+def pedicle_screw():
+    s = Scene(150, 186, k=1.7)
+    s.shadow(10, 10, 32, 5)
+    s.cyl((10, 10, 0), "z", 1.5, 8, "t", r2=4.4, d=10)
+    z = 8; i = 0
+    while z < 54:
+        s.cyl((10, 10, z), "z", 4.4, 2.6, "t", r2=7, d=9 - i * .1)
+        s.cyl((10, 10, z + 2.6), "z", 7, 1.4, "t", r2=4.4, d=8.9 - i * .1)
+        z += 4; i += 1
+    s.cyl((10, 10, 54), "z", 4.4, 6, "t", r2=6, d=2)
+    s.cyl((10, 10, 60), "z", 9, 6, "w", hole=6, d=1)                                     # tulip base
+    def half(a0, a1):
+        o = [(9 * math.cos(math.radians(a)), 9 * math.sin(math.radians(a))) for a in range(a0, a1 + 1, 10)]
+        n = [(6 * math.cos(math.radians(a)), 6 * math.sin(math.radians(a))) for a in range(a1, a0 - 1, -10)]
+        return o + n
+    s.prism(half(200, 340), (10, 10, 66), "z", 16, "w", d=-1)                            # tulip walls with the rod slot between
+    s.prism(half(20, 160), (10, 10, 66), "z", 16, "w", d=-3)
+    return s.svg("椎弓根スクリューの模式図")
+
+def bone_drill():
+    s = Scene(28, 112, k=1.0)
+    s.shadow(130, 24, 130, 6)
+    s.cyl((160, 24, 30), "x", 8, 100, "m", d=-8)                                          # shank
+    s.prism(circle(8, 6), (250, 24, 30), "x", 14, "m", d=-9)                               # quick-connect flats
+    prof0 = [(8 * math.cos(t), 8 * math.sin(t)) for t in [2 * math.pi * i / 40 for i in range(40)]]
+    flute = [(u, v) for (u, v) in prof0 if not (abs(math.atan2(v, u) - 1.2) < .7 or abs(math.atan2(v, u) + 1.95) < .7)]
+    for k in range(30):                                                                    # fluted body: short slices, each a little turned
+        ang = k * .32; c_, s_ = math.cos(ang), math.sin(ang)
+        pr = [(u * c_ - v * s_, u * s_ + v * c_) for u, v in flute]
+        s.prism(pr, (14 + k * 4.9, 24, 30), "x", 5, "m", d=5 - k * .1, light=True)
+    s.cyl((0, 24, 30), "x", 0.6, 14, "m", r2=8, d=8)                                       # point
+    return s.svg("骨用ドリルの模式図")
+
+def flexspline():
+    s = Scene(150, 128, k=1.02)
+    s.shadow(0, 0, 90, 24)
+    s.cyl((0, 0, 0), "z", 34, 10, "w", hole=10, holes=ring_holes(8, 24, 2.2), d=20)        # boss at the closed end
+    s.cyl((0, 0, 4), "z", 70, 6, "w", hole=34, d=18)                                       # diaphragm
+    s.prism(gear_profile(100, 68, 72, tip=.34, root=.36), (0, 0, 56), "z", 14, "m", holes=[(0, 0, 64)], d=12, light=True)  # external teeth at the open end
+    s.cyl((0, 0, 10), "z", 67, 60, "m", hole=63, wall=56, d=6)                                # thin cup wall, open end on top
+    return s.svg("波動歯車減速機のフレクスプラインの模式図")
+
+def electrostatic_chuck():
+    s = Scene(160, 118, k=0.98)
+    s.shadow(0, 0, 108, 28)
+    s.cyl((0, 0, 0), "z", 104, 20, "alu", holes=ring_holes(12, 98, 2), d=20)              # cooling base plate
+    s.cyl((0, 0, 20), "z", 92, 10, "gw", d=10)                                              # ceramic puck
+    dots = [(r * math.cos(t), r * math.sin(t), 1.1) for r in (20, 40, 60, 78) for t in [2 * math.pi * i / int(r / 3) for i in range(int(r / 3))]]
+    for (x, y, rr) in dots:
+        s.disc_on_top(x, y, 30.05, rr, "dk", n=10, d=9)
+    for k in range(3):                                                                      # lift-pin holes
+        a = 2 * math.pi * k / 3 + .3
+        s.disc_on_top(50 * math.cos(a), 50 * math.sin(a), 30.1, 3.2, "bg", d=8.9)
+    s.cyl((70, -40, -10), "z", 6, 12, "m", d=25); s.cyl((-60, 50, -10), "z", 6, 12, "m", d=26)   # coolant / gas fittings
+    return s.svg("半導体製造装置の静電チャックの模式図")
+
+def showerhead():
+    s = Scene(160, 112, k=0.98)
+    s.shadow(0, 0, 108, 28)
+    s.cyl((0, 0, 0), "z", 106, 10, "alu", holes=ring_holes(24, 100, 1.8), d=20)           # mounting flange
+    s.cyl((0, 0, 10), "z", 90, 12, "alu", d=10)                                             # face plate
+    for r in range(10, 86, 8):
+        n = max(6, int(2 * math.pi * r / 8))
+        for i in range(n):
+            t = 2 * math.pi * i / n + r * .05
+            s.disc_on_top(r * math.cos(t), r * math.sin(t), 22.05, 1.3, "bg", n=8, d=9)
+    s.cyl((0, 0, 22), "z", 14, 8, "alu", hole=6, d=5)                                       # gas inlet
+    return s.svg("半導体製造装置のシャワーヘッドの模式図")
+
 ALL = {
  "wing-rib": wing_rib, "landing-gear": landing_gear, "blisk": blisk,
  "hydraulic-cylinder": hydraulic_cylinder, "slewing-bearing": slewing_bearing, "final-drive": final_drive,
  "railway-wheel": railway_wheel, "railway-axle": railway_axle, "bogie-frame": bogie_frame,
  "hip-stem": hip_stem, "bone-screw": bone_screw, "dental-implant": dental_implant,
  "rv-reducer": rv_reducer, "robot-arm": robot_arm, "vacuum-chamber": vacuum_chamber,
+ "engine-case": engine_case, "engine-shaft": engine_shaft, "titanium-fastener": ti_fastener,
+ "hydraulic-pump-block": hydraulic_pump, "track-link": track_link, "excavator-boom": boom,
+ "railway-drive-gear": drive_gear_unit, "axle-box": axle_box, "railway-brake-disc": brake_disc,
+ "knee-femoral": knee_femoral, "pedicle-screw": pedicle_screw, "bone-drill": bone_drill,
+ "flexspline": flexspline, "electrostatic-chuck": electrostatic_chuck, "showerhead": showerhead,
 }
 
 if __name__ == "__main__":
