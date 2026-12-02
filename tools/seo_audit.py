@@ -62,6 +62,12 @@ for url, s in pages.items():
         try: json.loads(blk)
         except Exception as ex: err["構造化データが読めない"].append(f"{url}: {ex}")
     if url not in sm_urls: err["サイトマップにない"].append(url)
+    # AI search / LLM (geo.py): a clean Markdown copy, and who wrote the page and when, in the structured data
+    mdp = url.lstrip("/") + "index.md"
+    if 'type="text/markdown"' not in head or not os.path.exists(mdp): err["Markdown 版がない（AI検索向け）"].append(url)
+    if url not in ("/", "/search/") and not re.search(r'"author":\{"@id":"[^"]+/about/#author"\}', s) and '"DefinedTerm"' not in s and '"ProfilePage"' not in s:
+        err["作成者・日付の構造化データがない（AI検索向け）"].append(url)
+    if "max-snippet:-1" not in head: warn["max-snippet の指定がない"].append(url)
     main = s[s.find("<main"):s.find("</main>")] if "<main" in s else s
     n = len(text_of(main))
     if n < 400: thin.append((n, url))
@@ -78,7 +84,7 @@ known = set(pages) | {"/assets/", "/og/"}
 missing = collections.Counter()
 for url, s in pages.items():
     for h in set(re.findall(r'href="(/[^"#?]*)"', s)):
-        if h.startswith(("/assets/", "/og/", "/feed.xml", "/sitemap", "/llms.txt", "/favicon", "/apple-touch", "/site.webmanifest")): continue
+        if h.startswith(("/assets/", "/og/", "/feed.xml", "/sitemap", "/llms.txt", "/llms-full.txt", "/data/", "/favicon", "/apple-touch", "/site.webmanifest")): continue
         if h not in known and not os.path.exists(h.lstrip("/")): missing[h] += 1
 for h, n in missing.most_common(): err["リンク先がない"].append(f"{h}（{n}ページから）")
 for url in pages:

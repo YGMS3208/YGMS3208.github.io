@@ -1,21 +1,55 @@
-# 検索エンジンとAI検索は歓迎します。AIの学習用クローラーはお断りしています。
+# 製造工程図鑑 — クローラーの方針
+# 検索エンジン、AI検索、主要なAIの開発元（OpenAI・Anthropic・Google・Apple・Perplexity・Microsoft）のクローラーは、
+# 検索・回答・学習のいずれの目的でも歓迎します。文章と図解の利用条件は CC BY-NC 4.0（出典を明記、非営利）です。
+# 目的のはっきりしない収集用クローラーはお断りしています。
+# AI向けの案内: https://ygms3208.github.io/llms.txt （全文は /llms-full.txt、各ページの Markdown は /<ページ>/index.md）
 
-User-agent: GPTBot
-Disallow: /
+User-agent: Googlebot
+Allow: /
 
 User-agent: Google-Extended
-Disallow: /
+Allow: /
 
-User-agent: CCBot
-Disallow: /
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
 
 User-agent: ClaudeBot
-Disallow: /
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
 
 User-agent: anthropic-ai
-Disallow: /
+Allow: /
+
+User-agent: Applebot
+Allow: /
 
 User-agent: Applebot-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: CCBot
 Disallow: /
 
 User-agent: Bytespider
@@ -30,6 +64,9 @@ Disallow: /
 User-agent: cohere-training-data-crawler
 Disallow: /
 
+User-agent: cohere-ai
+Disallow: /
+
 User-agent: Diffbot
 Disallow: /
 
@@ -37,9 +74,6 @@ User-agent: Omgilibot
 Disallow: /
 
 User-agent: Amazonbot
-Disallow: /
-
-User-agent: cohere-ai
 Disallow: /
 
 User-agent: AI2Bot
