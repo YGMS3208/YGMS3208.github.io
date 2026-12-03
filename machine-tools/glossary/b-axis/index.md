@@ -33,6 +33,7 @@ Y軸のまわりの回転軸。主軸頭やテーブルを傾けるのに使う�
 - [5軸マシニングセンタとは](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)回転軸は、X軸まわりをA軸、Y軸まわりをB軸、Z軸まわりをC軸と呼ぶ。
 - [3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)回転軸は、X軸まわりをA軸、Y軸まわりをB軸、Z軸まわりをC軸と呼ぶ。
 - [旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
+- [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)B軸で回して4面を1回の段取りで。主軸の位置が低く、重切削にも強い…
 - [マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)回転テーブル（B軸・A軸・C軸）では、質量だけでなく慣性（重さ×半径²）と重心の高さも制限になる（テーブルの仕様）。
 - [テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)±30° 前後、万能形は割出し（B軸）で大きく（目安）
 - [横形マシニングセンタとは](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)回転テーブル（B軸）割り出して4面を順に加工する

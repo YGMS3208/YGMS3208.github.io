@@ -40,9 +40,9 @@ language: ja
 - [歯車研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-grinding-machine/training/)
 - [ホブ盤とは](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)工作物（歯車）ホブとかみ合いながら歯が創成される
 - [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
+- [歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)
+- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 - [歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)
-- [歯車研削盤で加工する部品と工程](https://ygms3208.github.io/equipment/gear-grinding-machine/)
-- [ホブ盤で加工する部品と工程](https://ygms3208.github.io/equipment/gear-hobbing-machine/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-generating)
 

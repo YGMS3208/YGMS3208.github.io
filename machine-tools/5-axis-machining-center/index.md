@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/5-axis-machining-center/
 description: "5軸マシニングセンタとは、X・Y・Zの直線3軸に2つの回転軸を加え、工具と工作物の向きを変えながら回転工具で削る工作機械である。曲面や多くの面の加工を少ない取付け回数で行える。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-03
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -97,7 +97,7 @@ language: ja
 
 カタログの線図の読み方：[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)／[干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
 
-実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)／[設備更新の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**構造**テーブルが傾く形、主軸ヘッドが傾く形、両者の組合せのどれにするかワークの大きさと質量（重いワークはテーブルを傾けにくい）**回転軸の範囲と干渉**回転軸の角度範囲と、傾けたときに当たらない最大のワーク寸法治具を含めた外形。回すとワークの角が描く円で考える**5軸の使い方**5軸を同時に動かして削るか、向きを決めて止めてから3軸で削るか（割出し5軸）曲面加工の有無、斜め穴・斜め面の数**NCの機能**工具先端点制御（工具の先端位置を保ったまま向きを変える機能）、傾斜面加工の指令使うCAMと、その出力の形**CAMとシミュレーション**ポストプロセッサ（CAMの出力をこの機械用に変換する部分）と、機械モデル込みのシミュレーションを誰が用意するか社内のCAM担当の有無**精度維持**回転軸の中心位置を測って補正するキャリブレーション機能要求される位置精度
 
@@ -227,4 +227,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [門形マシニングセンタ 門形マシニングセンタとは、ベッドの両側に立てた2本のコラムに横けた（クロスレール）を渡した門形の構造を持ち、大きく重い工作物を上から回転工具…](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「5軸マシニングセンタ」https://ygms3208.github.io/machine-tools/5-axis-machining-center/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「5軸マシニングセンタ」https://ygms3208.github.io/machine-tools/5-axis-machining-center/（更新 2026-12-03、CC BY-NC 4.0）

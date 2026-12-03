@@ -44,7 +44,7 @@ language: ja
 - [旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)
 - [工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 - [工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
-- [マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-atc)
 

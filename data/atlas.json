@@ -2173,7 +2173,7 @@
    "url": "https://ygms3208.github.io/parts/bogie-frame/",
    "system": "台車・輪軸",
    "system_url": "https://ygms3208.github.io/systems/railway-running-gear/",
-   "material": "溶接構造用圧延鋼材（SM490 など）",
+   "material": "",
    "summary": "輪軸・ばね・ブレーキ・モータを取り付け、車体を支える台車の骨組み。鋼板を切って曲げ、溶接して井桁の形にし、応力除去の焼鈍のあと、取付け座や穴を大型のマシニングセンタで加工する。溶接部の品質が疲労の寿命を決める。",
    "title": "台車枠の製造工程",
    "operations": [
@@ -13861,7 +13861,7 @@
    "url": "https://ygms3208.github.io/parts/generator-stator-frame/",
    "system": "同期発電機",
    "system_url": "https://ygms3208.github.io/systems/synchronous-generator/",
-   "material": "一般構造用圧延鋼板（SS400相当）の溶接構造（小容量では鋳鉄製もある）",
+   "material": "",
    "summary": "固定子鉄心を抱え、軸受ブラケット・機関側のアダプタ・端子箱を支える円筒形または箱形の枠。数百kVA〜数MVA級で外径1〜2m前後、重さ1〜数t。鉄心を受ける内径とブラケット嵌合部（インロー）の同軸度が、回転子とのすき間（エアギャップ）の均一さを左右する。",
    "title": "同期発電機 固定子フレームの製造工程",
    "operations": [
@@ -14725,7 +14725,7 @@
    "url": "https://ygms3208.github.io/parts/genset-base-frame/",
    "system": "データセンター向け発電機セット",
    "system_url": "https://ygms3208.github.io/systems/data-center-generator-set/",
-   "material": "一般構造用・溶接構造用圧延鋼材（SS400・SM490級）の厚板・形鋼",
+   "material": "",
    "summary": "機関と発電機を1つの土台に載せ、両者の芯を保つ長さ5〜8m前後の溶接構造物。内部に燃料タンクを抱く形（サブベースタンク）もある。取付座面の高さと平面度が、セットの芯出しのしやすさと振動を左右する。",
    "title": "発電機セット共通台床（ベースフレーム）の製造工程",
    "operations": [
@@ -19155,7 +19155,7 @@
    "url": "https://ygms3208.github.io/parts/low-speed-engine-cylinder-frame/",
    "system": "舶用2ストローク低速主機",
    "system_url": "https://ygms3208.github.io/systems/marine-two-stroke-engine/",
-   "material": "ねずみ鋳鉄（片状黒鉛鋳鉄）／鋼板溶接構造",
+   "material": "",
    "summary": "架構の上に載ってシリンダライナを収め、過給機から送られた掃気（燃焼用の空気）をライナ下部の掃気ポートへ導く掃気室を持つ部品。気筒ごとや数気筒ごとの大型鋳物をボルトでつなぐ方式と、溶接構造の方式がある。",
    "title": "シリンダフレーム（掃気室一体）の製造工程",
    "operations": [
@@ -19878,7 +19878,7 @@
    "url": "https://ygms3208.github.io/parts/low-speed-engine-frame-box/",
    "system": "舶用2ストローク低速主機",
    "system_url": "https://ygms3208.github.io/systems/marine-two-stroke-engine/",
-   "material": "圧延鋼板（溶接構造）",
+   "material": "",
    "summary": "台板の上に載り、クロスヘッドの上下運動を案内するガイド面を持つ箱形の骨組み。クランク室の側壁と点検口も兼ねる。A形のフレーム（コラム）を気筒ごとに並べる方式と一体の箱形にする方式があり、いずれも厚板の溶接構造が主流。重さ数十〜百t超。",
    "title": "架構（フレームボックス）の製造工程",
    "operations": [

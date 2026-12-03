@@ -34,6 +34,7 @@ language: ja
 - [低速機関シリンダライナの製造工程](https://ygms3208.github.io/parts/low-speed-engine-cylinder-liner/)中段にシリンダ油を送る注油穴（注油弁＝クイルの取付け穴）と、内面に油を広げる溝を加工する。
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)テーブルのねじれ、心押台の位置、内面研削ではクイルのたわみ
 - [内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)研削できる穴径・深さ：砥石とクイル（砥石を付ける細い軸）が入る範囲。
+- [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)主軸が前へ伸びるクイル付きの大形の横形マシニングセンタなら、深い穴の中ぐりと仕上げを1台でできる。
 - [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)クイル（砥石を付ける細い軸）の長さは、径の 3〜4 倍までが目安で、長いほどたわんでテーパや「たいこ」の形になる。
 - [内面研削盤で加工する部品と工程](https://ygms3208.github.io/equipment/internal-grinder/)チャックでつかんだ工作物を回転させ、クイル（細長い砥石軸）の先に付けた小径の砥石を穴に入れて内面を削る。
 - [低速機関シリンダライナ OP70 注油穴・注油溝の加工](https://ygms3208.github.io/parts/low-speed-engine-cylinder-liner/op70/)

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/sales-qa/
 description: "工作機械の商談・仕様打ち合わせでよく聞かれる細かい質問と答えの目安。テーパの旋回角（1/20、7/24、モールステーパ、5度は全角か半角か）、旋盤の振り・バー能力・X軸の直径指定・主軸端、研削盤の砥石の周速・旋回範囲・内研軸、マシニングセンタの積載質量・隣接工具・Tool to Tool・プルスタッド・定格出力・位置決め精度、電源容量・エア・基礎・輸送金具・輸出の規格。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-03
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -98,6 +98,22 @@ language: ja
 
 最初は大きさだけの判定が多い。△は条件付き（治具・爪・軸など）、×はその仕様のままではできない。×の理由と数字を聞く。→ [取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 
+**Q. ウォーム研削で「ZK ですか、ZI ですか」と聞かれた**
+
+ウォームの歯形の種類のこと。ZK は円すい形の砥石で創成した形、ZI は軸直角断面でインボリュートの形。相手のホイールと同じ歯形でないとかみ合わないので、機械がその歯形の砥石の成形と計算に対応するかを最初に確かめる。→ [ウォームの歯形](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/#g-worm)
+
+**Q. 「角ガイドだから長く使える」とは**
+
+鋼の案内を取り付けてきさげした角ガイドは、摩耗しても再きさげとすき間の調整で精度を戻せるため。鋳物の表面を焼入れした案内は、摩耗すると直すのが難しい。→ [角ガイドときさげ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/#r-guide)
+
+**Q. トラニオン（ゆりかご）形の5軸は剛性が弱くないか**
+
+パレットの上面を回転中心より下に置く形なら、切削力を支えの近くで受けられ、ストロークも短くできる。ベッドの重さとテストカットで確かめる。→ [トラニオン形の剛性](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/#r-trunnion)
+
+**Q. 機械は何年使えるか**
+
+目安として、油性の研削液を使う研削盤は20年前後（オーバーホールでさらに使う例も）、水溶性クーラントのマシニングセンタは15年前後。使い方と保守、NC 装置の部品の供給期限で変わる。→ [寿命の目安](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/#r-life)
+
 ## マシニングセンタ
 
 **Q. テーブル積載質量は治具込みか**
@@ -169,4 +185,4 @@ CE マーキングが要る。機械指令は EU の機械規則（2023/1230）�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「商談でよく聞かれる細かい質問：答えの目安と確かめ方」https://ygms3208.github.io/machine-tools/guide/sales-qa/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「商談でよく聞かれる細かい質問：答えの目安と確かめ方」https://ygms3208.github.io/machine-tools/guide/sales-qa/（更新 2026-12-03、CC BY-NC 4.0）

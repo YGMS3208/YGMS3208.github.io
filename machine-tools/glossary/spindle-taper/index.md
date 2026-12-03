@@ -40,12 +40,12 @@ BT（7/24テーパ）は広く使われる規格で、BT40やBT50のように大
 - [門形マシニングセンタとは](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 - [門形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/double-column-machining-center/training/)重切削が中心なら、低速のトルク、主軸テーパの規格、ATCで扱える大径・重い工具の範囲が大事になる。
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)主軸テーパとホルダの選び方はツールホルダと主軸テーパで説明している。
+- [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)航空機のアルミや高速の仕上げでは HSK-A63 などのビルトイン主軸が増えている。
 - [工作機械の剛性・びびり・熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)マシニングセンタの主軸端の静剛性は、BT40クラスで数十N/μmが目安になる。
 - [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)
 - [主軸インタフェースの比較](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)
 - [主軸のトルク線図・出力線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)
 - [テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)
-- [ツールホルダの選び方](https://ygms3208.github.io/machine-tools/guide/tool-holders/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-spindle-taper)
 

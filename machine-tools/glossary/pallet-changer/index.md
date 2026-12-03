@@ -42,7 +42,7 @@ language: ja
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)
 - [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
 - [工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)
-- [マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pallet-changer)
 

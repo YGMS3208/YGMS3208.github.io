@@ -36,6 +36,7 @@ language: ja
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)工具への負荷と発熱が一定になり、溝や難削材を速く削れる。
 - [穴あけ・タップの不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)難削材は転造タップ（下穴径が違うので注意）
 - [Ti-6Al-4Vとは](https://ygms3208.github.io/machine-tools/guide/material-ti64/)
+- [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)チタンやインコネルのように高い回転で回せない難削材では、工具費が大きいので効果が大きい（チタン合金・インコネル718）。
 - [被削材とは](https://ygms3208.github.io/machine-tools/guide/work-materials/)
 - [大型過給機・燃料噴射・排ガス処理の部品と製造工程](https://ygms3208.github.io/systems/large-engine-turbo-injection-aftertreatment/)難削材のNi基超合金とチタン合金の加工ノウハウも問われる。
 

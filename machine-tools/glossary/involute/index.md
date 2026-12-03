@@ -34,6 +34,8 @@ language: ja
 
 - [歯車の教科書](https://ygms3208.github.io/machine-elements/gear-guide/)ほとんどの歯車の歯の側面は、インボリュートという曲線でできている。
 - [ホブ盤とは](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)ホブを1回転させるごとに工作物を「ホブの条数（ねじ山の本数）÷工作物の歯数」回転させると、切れ刃の通り道が重なってインボリュート歯形（歯車のかみ合いに使う曲線）ができる。
+- [歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)軸に直角な断面でインボリュート（インボリュートヘリコイド）
+- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)ZK は円すい形の砥石で創成した形、ZI は軸直角断面でインボリュートの形。
 - [歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)自動車の歯車の多くは、歯の輪郭がインボリュート曲線（円に巻いた糸をほどくとき、糸の先端が描く曲線）でできている。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-involute)

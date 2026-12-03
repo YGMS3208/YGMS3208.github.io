@@ -1,8 +1,8 @@
 # SEO 点検レポート
 
-対象 2447 ページ（うち検索に出すページ 834、意図して検索に出さないページ 1612）。`python3 tools/seo_audit.py` で作り直す。
+対象 2458 ページ（うち検索に出すページ 845、意図して検索に出さないページ 1612）。`python3 tools/seo_audit.py` で作り直す。
 - エラー：0 件
-- 注意：1438 件
+- 注意：1439 件
 
 ## エラー（直す）
 
@@ -40,7 +40,7 @@
 - /machine-tools/guide/taper-angles/（185字）
 - /machine-tools/guide/tool-presetter/（162字）
 
-### 本文からのリンクが1本だけ（1357）
+### 本文からのリンクが1本だけ（1358）
 
 - /machine-tools/glossary/balance-grade/
 - /machine-tools/glossary/cable-carrier/
@@ -58,6 +58,7 @@
 - /machine-tools/glossary/profile-tolerance/
 - /machine-tools/glossary/robot-loading/
 - /machine-tools/glossary/rotary-actuator/
+- /machine-tools/glossary/shaping-mc/
 - /machine-tools/glossary/shedding/
 - /machine-tools/glossary/signal-tower/
 - /machine-tools/glossary/sine-bar/
@@ -81,8 +82,7 @@
 - /parts/adas-camera/op50/
 - /parts/air-circuit-breaker/op10/
 - /parts/air-circuit-breaker/op20/
-- /parts/air-circuit-breaker/op30/
-- …ほか 1317 件
+- …ほか 1318 件
 
 ### 本文が少ない（400字未満）（60）
 
@@ -93,6 +93,7 @@
 - /machine-tools/glossary/signal-tower/（200字）
 - /machine-tools/glossary/universal-joint/（205字）
 - /machine-tools/glossary/linear-bushing/（207字）
+- /machine-tools/glossary/shaping-mc/（207字）
 - /machine-tools/glossary/needle-bearing/（212字）
 - /machine-tools/glossary/rotary-actuator/（212字）
 - /machine-tools/glossary/v-belt/（213字）
@@ -107,6 +108,7 @@
 - /machine-tools/glossary/slug/（225字）
 - /machine-tools/glossary/die-height/（230字）
 - /machine-tools/glossary/hmi/（232字）
+- /machine-tools/glossary/five-face/（237字）
 - /machine-tools/glossary/magnetic-contactor/（240字）
 - /machine-tools/glossary/shedding/（240字）
 - /machine-tools/glossary/profile-tolerance/（244字）
@@ -121,9 +123,7 @@
 - /machine-tools/glossary/stepping-motor/（261字）
 - /machine-tools/glossary/cross-roller-bearing/（262字）
 - /machine-tools/glossary/balance-grade/（263字）
+- /machine-tools/glossary/gear-spindle/（263字）
 - /machine-tools/glossary/crater-wear/（266字）
 - /machine-tools/glossary/cusp-height/（267字）
-- /machine-tools/glossary/relief-valve/（267字）
-- /machine-tools/glossary/flower-pattern/（271字）
-- /machine-tools/glossary/minor-stoppage/（281字）
 - …ほか 20 件
