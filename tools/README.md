@@ -28,7 +28,7 @@ bash tools/pipeline.sh
 | `drawings.py` + `iso.py` | 新しい部品・設備の等角図（SVG）を描くライブラリと図 |
 | `gear_guide.py` | 歯車の解説ページ |
 | `guides.py` | ガイド（トルク線図、干渉図、案内面、クーラント、保全基準）とフィジカルAIのページ |
-| `glossary.py` + `glossary_data.py` | 用語辞典、用語ページ、本文中の用語リンク |
+| `glossary.py` + `glossary_data.py`（＋`glossary_more.py`・`glossary_fa.py`） | 用語辞典（FA部品・塑性加工を含む12の分類）、用語ページ、本文中の用語リンク |
 | `m3d.py` + `m3d/` | 3D ビュー。`m3d/src.js`（シーン）を `m3d/build.sh` で `m3d/m3d.bundle.js` にビルドしてコミットする（Node と `npm install` が必要なのはこのときだけ）。`m3d.py` がバンドルを `/assets` へ置き、`PAGES` のページに図を入れる。工作機械は `src.js` の `MACHINES`（機種ごとの組み立て）と `m3d.py` の `MACHINE_TEXT` |
 | `handbook.py` + `handbook_a〜l.py` + `handbook_lib.py` | 実務ハンドブック79ページ（7分野）、学びの順路、困りごとから探す、トップ・ハブ・機種ページからのリンク |
 | `searchx.py` | 検索の索引に用語の別名・読み・英語名を入れる |
