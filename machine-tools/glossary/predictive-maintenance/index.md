@@ -31,6 +31,7 @@ language: ja
 
 ## 予知保全が出てくるページ
 
+- [FA部品とは](https://ygms3208.github.io/machine-tools/guide/fa-components/)振動・電流・温度のセンサで予知保全につなげる。
 - [異音・振動診断装置とは](https://ygms3208.github.io/equipment/noise-vibration-analyzer/)設備保全では振動の傾向を継続して記録し、値が上がり始めた段階で軸受交換などを計画する予知保全に使われる。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-predictive-maintenance)

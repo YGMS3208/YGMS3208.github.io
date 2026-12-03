@@ -38,6 +38,7 @@ language: ja
 - [中速機関組立・試運転の製造工程](https://ygms3208.github.io/parts/medium-speed-engine-assembly-test/)軸受すき間（オイルクリアランス）、スタッドの伸び（締付け力）、クランク軸の回転の軽さ、軸方向すき間
 - [トランスミッション組立・試験の製造工程](https://ygms3208.github.io/parts/transmission-assembly/)
 - [放電加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/edm/training/)ダイの穴は上と下で大きさが変わり、パンチとのすき間（クリアランス）がそろわない。
+- [打抜き・せん断加工とは](https://ygms3208.github.io/machine-tools/guide/shearing/)
 - [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)部品1つひとつの精度がよくても、組み合わせたときのすき間（クリアランス）、軸受の予圧（あらかじめ与える押付け力）、歯車のバックラッシ（かみ合いの遊び）は組立で決まる。
 - [プレス加工とは](https://ygms3208.github.io/methods/stamping/)刃先の摩耗と、上下の刃のすき間（クリアランス）を管理する。
 - [エンジン組立・試験 OP10 ブロックサブ組立](https://ygms3208.github.io/parts/engine-assembly/op10/)

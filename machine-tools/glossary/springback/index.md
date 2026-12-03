@@ -37,12 +37,12 @@ language: ja
 - [プレス工場の製造工程](https://ygms3208.github.io/parts/press-shop/)最終工程。縁を曲げてフランジを立て、形状を修正（リストライク）して寸法を出す。スプリングバックを金型で見込む。…
 - [フォーミングロールの製造工程](https://ygms3208.github.io/parts/roll-forming-rolls/)段数、端部の伸び（波打ち）、スプリングバックの見込み
 - [ロアアーム（鋼板プレス）の製造工程](https://ygms3208.github.io/parts/stamped-lower-control-arm/)
+- [曲げ加工とは](https://ygms3208.github.io/machine-tools/guide/bending/)
 - [点群とCADの比較・リバースエンジニアリング](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)トライ品のスプリングバックの量を測り、型の見込み補正量と、肉盛り・削り量を出す
-- [プレス加工とは](https://ygms3208.github.io/methods/stamping/)板は型から外すと、弾性によって少し元に戻る（スプリングバック）。
+- [プレス加工とは](https://ygms3208.github.io/methods/stamping/)
 - [ホットスタンプラインとは](https://ygms3208.github.io/equipment/hot-stamping-line/)
 - [非接触3D測定機とは](https://ygms3208.github.io/equipment/optical-3d-scanner/)
 - [ベンディングロール（板曲げロール）とは](https://ygms3208.github.io/equipment/plate-bending-roll/)
-- [プレスブレーキ（曲げ加工機）とは](https://ygms3208.github.io/equipment/press-brake/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-springback)
 

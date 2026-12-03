@@ -35,15 +35,15 @@ language: ja
 - [NC旋盤とは](https://ygms3208.github.io/machine-tools/cnc-lathe/)サーボモータNCの指令どおりに送り軸を動かす
 - [ボールねじとは](https://ygms3208.github.io/machine-tools/components/ball-screw/)サーボモータカップリングでねじ軸を回す
 - [工作機械の構成部品](https://ygms3208.github.io/machine-tools/components/)
+- [FA部品とは](https://ygms3208.github.io/machine-tools/guide/fa-components/)
 - [汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)
+- [プレス機械の種類と選び方](https://ygms3208.github.io/machine-tools/guide/press-machines/)
 - [超精密加工機とは](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
 - [工作機械とは](https://ygms3208.github.io/machine-tools/)いまはほとんどが NC：数値のプログラムでサーボモータが軸を動かし、工具の交換や工作物の着脱まで自動で行う。
-- [平面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/surface-grinder/training/)テーブルの駆動方式（油圧・サーボモータなど）で、往復の速さ、折返しのなめらかさ、発熱が変わる。
-- [NC旋盤で加工する部品と工程](https://ygms3208.github.io/equipment/cnc-lathe/)チャックでつかんだ工作物を主軸で回転させ、刃物台のバイトを径方向（X軸）と軸方向（Z軸）にサーボモータで送って削る。
+- [平面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/surface-grinder/training/)
+- [NC旋盤で加工する部品と工程](https://ygms3208.github.io/equipment/cnc-lathe/)
 - [円筒研削盤で加工する部品と工程](https://ygms3208.github.io/equipment/cylindrical-grinder/)
 - [プレスブレーキ（曲げ加工機）とは](https://ygms3208.github.io/equipment/press-brake/)
-- [圧入機とは](https://ygms3208.github.io/equipment/press-fit-machine/)
-- [サーボプレス](https://ygms3208.github.io/equipment/servo-press/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-servo-motor)
 

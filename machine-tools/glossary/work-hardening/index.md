@@ -31,15 +31,15 @@ language: ja
 - [エンジンケースの製造工程](https://ygms3208.github.io/parts/engine-case/)削りにくい耐熱合金: Inconel 718 は加工硬化しやすく熱がこもる。
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)加工硬化しやすい。切込みと送りを小さくしすぎない。構成刃先に注意…
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)
+- [深絞り加工とは](https://ygms3208.github.io/machine-tools/guide/deep-drawing/)
+- [塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/)
 - [A5052とは](https://ygms3208.github.io/machine-tools/guide/material-a5052/)
 - [インコネル718とは](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)加工硬化が強い。刃先でこすらず、切込みは前の加工で硬くなった層より深くとる。…
 - [SUS303とは](https://ygms3208.github.io/machine-tools/guide/material-sus303/)加工硬化と熱の問題は SUS304 と同じ。
-- [SUS316・SUS316Lとは](https://ygms3208.github.io/machine-tools/guide/material-sus316/)SUS304 と同じく、加工硬化・熱・溶着に気を付ける。
-- [Ti-6Al-4Vとは](https://ygms3208.github.io/machine-tools/guide/material-ti64/)刃先は鋭く、送りを止めない（こすると加工硬化と熱で一気に摩耗する）。
+- [SUS316・SUS316Lとは](https://ygms3208.github.io/machine-tools/guide/material-sus316/)
+- [Ti-6Al-4Vとは](https://ygms3208.github.io/machine-tools/guide/material-ti64/)
+- [圧延・押出し・引抜き・転造とは](https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/)
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
-- [被削材とは](https://ygms3208.github.io/machine-tools/guide/work-materials/)
-- [鍛造とは](https://ygms3208.github.io/methods/forging/)
-- [冷間鍛造プレスとは](https://ygms3208.github.io/equipment/cold-forging-press/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-work-hardening)
 

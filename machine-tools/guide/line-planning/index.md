@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/line-planning/
 description: "工作機械の設備計画を生産技術の視点で解説。タクトタイムとサイクルタイムの違い、必要台数の計算、稼働率と可動率、設備総合効率（OEE）の計算、投資回収と1個あたりの設備費、購入仕様書の項目、検収条件（Cmk・Cpk・連続運転）、相見積の比較表、据付・ユーティリティ、量産立上げの日程。計算ツール付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-03
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -113,6 +113,8 @@ OEEの値は、「段取りを停止に数えるか」「基準サイクルタ�
 
 - [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
 
+- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
+
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
 
 - [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
@@ -122,4 +124,4 @@ OEEの値は、「段取りを停止に数えるか」「基準サイクルタ�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「設備計画の基本：タクト・必要台数・OEE・投資回収」https://ygms3208.github.io/machine-tools/guide/line-planning/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「設備計画の基本：タクト・必要台数・OEE・投資回収」https://ygms3208.github.io/machine-tools/guide/line-planning/（更新 2026-12-03、CC BY-NC 4.0）

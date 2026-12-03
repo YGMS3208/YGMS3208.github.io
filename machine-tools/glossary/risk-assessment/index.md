@@ -31,6 +31,7 @@ language: ja
 ## リスクアセスメントが出てくるページ
 
 - [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)国内では、モータの定格出力が80Wを超える産業用ロボットには柵などの措置が求められるが、リスクアセスメントで危険のおそれがなくなったと評価できれば、柵を設けずに人と協働させることができる。
+- [FA部品とは](https://ygms3208.github.io/machine-tools/guide/fa-components/)必要な安全の水準は、リスクアセスメントで決め、機能安全の規格（ISO 13849 の PL など、最新版を確かめる）に沿って設計する。
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)リスクアセスメント：機械の危険源の洗い出しと対策の記録（ISO 12100の考え方）。
 - [中古工作機械の選び方とレトロフィット](https://ygms3208.github.io/machine-tools/guide/used-machines/)リスクアセスメントをして、使う前に対策する（工作機械の安全）。
 

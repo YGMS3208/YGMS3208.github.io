@@ -646,3 +646,8 @@ TERMS += TERMS_MORE
 CATS += CATS_MORE
 BLOCKERS += ["コンタクト", "タクト数"]
 BLOCKERS += ["主軸端面"]
+# FA components and metal forming (2026-12-03)
+from glossary_fa import TERMS_FA, CATS_FA
+TERMS += TERMS_FA
+CATS += CATS_FA
+BLOCKERS += ["サプライチェーン", "ケーブルチェーン", "せん断面", "せん断抵抗", "せん断力"]

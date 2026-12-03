@@ -1,8 +1,8 @@
 # SEO 点検レポート
 
-対象 2350 ページ（うち検索に出すページ 739、意図して検索に出さないページ 1610）。`python3 tools/seo_audit.py` で作り直す。
+対象 2447 ページ（うち検索に出すページ 834、意図して検索に出さないページ 1612）。`python3 tools/seo_audit.py` で作り直す。
 - エラー：0 件
-- 注意：1451 件
+- 注意：1438 件
 
 ## エラー（直す）
 
@@ -40,19 +40,31 @@
 - /machine-tools/guide/taper-angles/（185字）
 - /machine-tools/guide/tool-presetter/（162字）
 
-### 本文からのリンクが1本だけ（1378）
+### 本文からのリンクが1本だけ（1357）
 
 - /machine-tools/glossary/balance-grade/
+- /machine-tools/glossary/cable-carrier/
 - /machine-tools/glossary/canned-cycle/
 - /machine-tools/glossary/cmk/
+- /machine-tools/glossary/cross-roller-bearing/
+- /machine-tools/glossary/current-sensor/
 - /machine-tools/glossary/cusp-height/
 - /machine-tools/glossary/diamond-turning/
+- /machine-tools/glossary/door-switch/
+- /machine-tools/glossary/flow-sensor/
+- /machine-tools/glossary/linear-bushing/
 - /machine-tools/glossary/macro-program/
+- /machine-tools/glossary/minor-stoppage/
 - /machine-tools/glossary/profile-tolerance/
 - /machine-tools/glossary/robot-loading/
+- /machine-tools/glossary/rotary-actuator/
 - /machine-tools/glossary/shedding/
+- /machine-tools/glossary/signal-tower/
 - /machine-tools/glossary/sine-bar/
 - /machine-tools/glossary/slug/
+- /machine-tools/glossary/snap-ring/
+- /machine-tools/glossary/spherical-roller-bearing/
+- /machine-tools/glossary/stepping-motor/
 - /machine-tools/glossary/wheel-concentration/
 - /methods/chemical-processing/
 - /methods/logistics/
@@ -61,7 +73,6 @@
 - /parts/abs-esc-hydraulic-unit/op20/
 - /parts/abs-esc-hydraulic-unit/op30/
 - /parts/abs-esc-hydraulic-unit/op40/
-- /parts/abs-esc-hydraulic-unit/op50/
 - /parts/abs-esc-hydraulic-unit/op60/
 - /parts/adas-camera/op10/
 - /parts/adas-camera/op20/
@@ -71,59 +82,48 @@
 - /parts/air-circuit-breaker/op10/
 - /parts/air-circuit-breaker/op20/
 - /parts/air-circuit-breaker/op30/
-- /parts/air-circuit-breaker/op40/
-- /parts/air-circuit-breaker/op50/
-- /parts/air-circuit-breaker/op60/
-- /parts/air-circuit-breaker/op70/
-- /parts/air-circuit-breaker/op80/
-- /parts/air-circuit-breaker/op90/
-- /parts/airbag/op10/
-- /parts/airbag/op20/
-- /parts/airbag/op40/
-- /parts/airbag/op50/
-- /parts/airbag/op60/
-- …ほか 1338 件
+- …ほか 1317 件
 
-### 本文が少ない（400字未満）（52）
+### 本文が少ない（400字未満）（60）
 
+- /machine-tools/glossary/snap-ring/（157字）
+- /machine-tools/glossary/fail-safe/（181字）
+- /machine-tools/glossary/current-sensor/（194字）
+- /machine-tools/glossary/cable-carrier/（198字）
+- /machine-tools/glossary/signal-tower/（200字）
+- /machine-tools/glossary/universal-joint/（205字）
+- /machine-tools/glossary/linear-bushing/（207字）
+- /machine-tools/glossary/needle-bearing/（212字）
+- /machine-tools/glossary/rotary-actuator/（212字）
+- /machine-tools/glossary/v-belt/（213字）
+- /machine-tools/glossary/flow-sensor/（214字）
+- /machine-tools/glossary/microswitch/（214字）
+- /machine-tools/glossary/spherical-roller-bearing/（216字）
 - /machine-tools/glossary/sine-bar/（217字）
+- /machine-tools/glossary/drawing-ratio/（218字）
+- /machine-tools/glossary/speed-controller/（220字）
+- /machine-tools/glossary/vacuum-ejector/（223字）
+- /machine-tools/glossary/corrective-maintenance/（224字）
 - /machine-tools/glossary/slug/（225字）
+- /machine-tools/glossary/die-height/（230字）
+- /machine-tools/glossary/hmi/（232字）
+- /machine-tools/glossary/magnetic-contactor/（240字）
 - /machine-tools/glossary/shedding/（240字）
 - /machine-tools/glossary/profile-tolerance/（244字）
 - /machine-tools/glossary/wheel-concentration/（247字）
+- /machine-tools/glossary/transfer-die/（249字）
+- /machine-tools/glossary/door-switch/（251字）
+- /machine-tools/glossary/spm/（251字）
+- /machine-tools/glossary/disc-coupling/（255字）
+- /machine-tools/glossary/fiber-sensor/（256字）
+- /machine-tools/glossary/vacuum-pad/（258字）
+- /machine-tools/glossary/draft-angle/（259字）
+- /machine-tools/glossary/stepping-motor/（261字）
+- /machine-tools/glossary/cross-roller-bearing/（262字）
 - /machine-tools/glossary/balance-grade/（263字）
 - /machine-tools/glossary/crater-wear/（266字）
 - /machine-tools/glossary/cusp-height/（267字）
 - /machine-tools/glossary/relief-valve/（267字）
 - /machine-tools/glossary/flower-pattern/（271字）
-- /machine-tools/glossary/contact-ratio/（283字）
-- /machine-tools/glossary/diamond-turning/（284字）
-- /machine-tools/glossary/crossing-angle/（286字）
-- /machine-tools/glossary/robot-loading/（286字）
-- /machine-tools/glossary/focus-position/（287字）
-- /machine-tools/glossary/mtbf/（290字）
-- /machine-tools/glossary/tpm/（292字）
-- /machine-tools/glossary/enabling-switch/（301字）
-- /machine-tools/glossary/point-cloud/（301字）
-- /systems/ball-screws/（301字）
-- /machine-tools/glossary/grinding-ratio/（303字）
-- /machine-tools/glossary/cermet/（307字）
-- /systems/surgical-instruments/（308字）
-- /machine-tools/glossary/mttr/（309字）
-- /machine-tools/glossary/skill-test/（312字）
-- /machine-tools/glossary/bell-mouth/（314字）
-- /machine-tools/glossary/aerostatic-bearing/（320字）
-- /machine-tools/glossary/specific-removal-rate/（320字）
-- /machine-tools/glossary/second-cut/（335字）
-- /machine-tools/glossary/ded/（336字）
-- /machine-tools/glossary/macro-program/（336字）
-- /machine-tools/glossary/cmk/（339字）
-- /machine-tools/glossary/tool-to-tool/（342字）
-- /machine-tools/glossary/carrier/（350字）
-- /machine-tools/glossary/workholding/（351字）
-- /machine-tools/glossary/predictive-maintenance/（352字）
-- /machine-tools/glossary/jig-setup/（353字）
-- /machine-tools/glossary/free-cutting/（356字）
-- /machine-tools/glossary/assist-gas/（360字）
-- /machine-tools/glossary/chip-thinning/（366字）
-- …ほか 12 件
+- /machine-tools/glossary/minor-stoppage/（281字）
+- …ほか 20 件

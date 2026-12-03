@@ -42,7 +42,7 @@ language: ja
 - [タレットとは](https://ygms3208.github.io/machine-tools/components/turret/)
 - [門形マシニングセンタとは](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 - [3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)
-- [工作機械の油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)
+- [FA部品とは](https://ygms3208.github.io/machine-tools/guide/fa-components/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-indexing)
 

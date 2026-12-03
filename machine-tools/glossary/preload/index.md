@@ -39,11 +39,11 @@ language: ja
 - [ボールねじとは](https://ygms3208.github.io/machine-tools/components/ball-screw/)工作機械用では予圧をかけてすき間をなくし、軸方向の剛性も高める。
 - [リニアガイドとは](https://ygms3208.github.io/machine-tools/components/linear-guide/)転動体をわずかに大きくして予圧をかけ、すき間をなくして剛性を上げる。
 - [主軸（スピンドル）とは](https://ygms3208.github.io/machine-tools/components/spindle/)主軸軸受（前側）アンギュラ玉軸受を組み合わせ、予圧をかけて剛性を出す
-- [すべり案内とリニアガイドの違い](https://ygms3208.github.io/machine-tools/guide/guideways/)リニアガイドは予圧が抜けると精度が落ちるため、異音や振動の変化に注意する。
+- [FA部品とは](https://ygms3208.github.io/machine-tools/guide/fa-components/)
+- [すべり案内とリニアガイドの違い](https://ygms3208.github.io/machine-tools/guide/guideways/)
 - [工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
 - [内面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/internal-grinder/training/)
 - [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)
-- [専用組立機とは](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-preload)
 

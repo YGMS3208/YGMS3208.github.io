@@ -63,7 +63,7 @@ language: ja
 
 生産技術・段取り
 
-[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 保全・安全
 
@@ -72,6 +72,10 @@ language: ja
 材料と削り方
 
 [被削材の選び方と削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/)[S45C](https://ygms3208.github.io/machine-tools/guide/material-s45c/)[SS400](https://ygms3208.github.io/machine-tools/guide/material-ss400/)[SCM435](https://ygms3208.github.io/machine-tools/guide/material-scm435/)[SCM415・SCM420（浸炭鋼）](https://ygms3208.github.io/machine-tools/guide/material-scm415/)[SUJ2](https://ygms3208.github.io/machine-tools/guide/material-suj2/)[SKD11](https://ygms3208.github.io/machine-tools/guide/material-skd11/)[SKD61](https://ygms3208.github.io/machine-tools/guide/material-skd61/)[SUS304](https://ygms3208.github.io/machine-tools/guide/material-sus304/)[SUS303](https://ygms3208.github.io/machine-tools/guide/material-sus303/)[SUS316・SUS316L](https://ygms3208.github.io/machine-tools/guide/material-sus316/)[SUS440C](https://ygms3208.github.io/machine-tools/guide/material-sus440c/)[鋳鉄（FC・FCD）](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)[A5052](https://ygms3208.github.io/machine-tools/guide/material-a5052/)[A6061](https://ygms3208.github.io/machine-tools/guide/material-a6061/)[A7075](https://ygms3208.github.io/machine-tools/guide/material-a7075/)[ADC12（アルミダイカスト）](https://ygms3208.github.io/machine-tools/guide/material-adc12/)[C3604（快削黄銅）](https://ygms3208.github.io/machine-tools/guide/material-c3604/)[Ti-6Al-4V（64チタン）](https://ygms3208.github.io/machine-tools/guide/material-ti64/)[インコネル718（Ni基耐熱合金）](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)[エンジニアリングプラスチック（POM・PEEK・MCナイロン）](https://ygms3208.github.io/machine-tools/guide/material-plastics/)
+
+塑性加工（プレス・鍛造・板金）
+
+[塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/)[せん断・打抜き](https://ygms3208.github.io/machine-tools/guide/shearing/)[曲げ加工](https://ygms3208.github.io/machine-tools/guide/bending/)[深絞り](https://ygms3208.github.io/machine-tools/guide/deep-drawing/)[プレス機械と金型](https://ygms3208.github.io/machine-tools/guide/press-machines/)[板金加工の流れ](https://ygms3208.github.io/machine-tools/guide/sheet-metal/)[鍛造の種類と選び方](https://ygms3208.github.io/machine-tools/guide/forging-types/)[圧延・押出し・引抜き・転造](https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/)[そのほかの塑性加工](https://ygms3208.github.io/machine-tools/guide/other-forming/)
 
 加工不良の原因と対策
 
@@ -236,6 +240,8 @@ language: ja
 |---|---|
 | 材料ごとの削り方（S45C・SUS304・アルミ・チタンなど20材料） | [被削材の削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/) |
 | 加工不良の原因と対策（旋削・エンドミル・穴あけ・研削・測定・クーラント） | [加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/) |
+| 塑性加工（打抜き・曲げ・深絞り・プレス・鍛造・板金・転造） | [塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/) |
+| FA部品（センサ・シリンダ・減速機・軸受・PLC・安全機器） | [FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/) |
 | 機種別のメーカー | [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/) |
 | 仕事と資格（技能検定） | [工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/) |
 | 商談・打ち合わせの言葉 | [商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/) |
