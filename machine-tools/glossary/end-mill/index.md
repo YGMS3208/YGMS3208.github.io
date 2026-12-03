@@ -40,10 +40,10 @@ language: ja
 - [3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)ボールエンドミル（先端が半球の工具）は先端の中心付近では刃の速度がほぼゼロで削りにくいが、工具を傾ければよく切れる部分を使える。
 - [CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)溝、難削材、長い刃のエンドミルを有効に使う
 - [汎用工作機械とは](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)立形と横形：立形は主軸が縦で、エンドミルや正面フライスで平面・溝・段を削る。
+- [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)
 - [旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)
-- [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)
-- [主軸のトルク線図・出力線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)
-- [工具管理の基本](https://ygms3208.github.io/machine-tools/guide/tool-management/)
+- [A5052とは](https://ygms3208.github.io/machine-tools/guide/material-a5052/)
+- [A6061とは](https://ygms3208.github.io/machine-tools/guide/material-a6061/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-end-mill)
 

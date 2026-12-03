@@ -33,6 +33,7 @@ language: ja
 ## 比抵抗が出てくるページ
 
 - [舶用排ガススクラバ（SOx洗浄塔）の製造工程](https://ygms3208.github.io/parts/marine-exhaust-gas-scrubber/)ポンプと配管、洗浄水の水質（pH・濁り・油分など）を測る計器、排ガスのSO2/CO2比を連続で測る計器を組み付ける。
+- [クーラントのトラブルと対策](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)
 - [舶用排ガススクラバ（SOx洗浄塔） OP70 付帯機器・計測器の組付け](https://ygms3208.github.io/parts/marine-exhaust-gas-scrubber/op70/)
 - [舶用排ガススクラバ（SOx洗浄塔） OP80 作動試験・性能確認](https://ygms3208.github.io/parts/marine-exhaust-gas-scrubber/op80/)
 

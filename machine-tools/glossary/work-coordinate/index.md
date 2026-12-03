@@ -34,14 +34,14 @@ NC・プログラム・段取り
 - [5軸マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/5-axis-machining-center/training/)
 - [NC旋盤とは](https://ygms3208.github.io/machine-tools/cnc-lathe/)ワーク座標の設定端面を基準にZ方向の原点を決める。
 - [NC旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cnc-lathe/training/)補正ハンドル送りで刃物をワークに近づける、工具の補正値（X方向）を入力する、ワーク座標の原点（Z0）を決める、主軸の最高回転数を制限する
+- [穴あけ・タップの不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)まず疑う：センタドリルを使わない・入り口でドリルが滑る、または工具長・ワーク座標のずれ。
 - [工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)工具を回して削る機械。ATC、ワーク座標、3軸と5軸。…
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)
 - [段取り替えの短縮（SMED）](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)ワーク座標は治具ごとに固定値として登録し、品種を替えても入れ直さない。
-- [横形マシニングセンタとは](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)ワーク座標の確認テーブルの回転中心を基準にした座標と補正値を確認する。
+- [横形マシニングセンタとは](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 - [複合加工機とは](https://ygms3208.github.io/machine-tools/turn-mill/)
 - [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
-- [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-work-coordinate)
 

@@ -35,6 +35,7 @@ language: ja
 ## ダウンカットが出てくるページ
 
 - [汎用工作機械とは](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)アップカットとダウンカット：汎用のフライス盤は送りのねじにバックラッシがあるため、ダウンカットでは刃がテーブルを引き込んで食い込むことがある。
+- [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)主軸を正転（M03）させて外側の輪郭をG41で削ると、ダウンカットになる。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-down-cut)

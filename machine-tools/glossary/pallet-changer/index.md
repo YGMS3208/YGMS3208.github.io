@@ -40,9 +40,9 @@ language: ja
 - [放電加工機とは](https://ygms3208.github.io/machine-tools/edm/)ワイヤの自動結線や形彫りの電極ATCに加え、工作物をパレットごと交換するロボットを組み合わせ、複数の機械を順番に回す。
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)自動化と工程集約：人手不足を背景に、ロボットによるワークの着脱、パレットの自動交換、夜間の無人運転が標準に近づいている。
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)
+- [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
+- [工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)
 - [マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
-- [段取り替えの短縮（SMED）](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
-- [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pallet-changer)
 

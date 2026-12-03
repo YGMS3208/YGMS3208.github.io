@@ -35,13 +35,14 @@ language: ja
 - [5軸マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/5-axis-machining-center/training/)
 - [門形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/double-column-machining-center/training/)
 - [工作機械の精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)測り方：基準球（キャリブレーション球）をテーブルに置き、タッチプローブで回転軸を回しながら球の中心を測る。
+- [寸法・測定のトラブルの原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)
+- [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)ツールプリセッタ・機内計測で補正値を確かめる
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)摩耗補正を一定個数ごとに入れる（機内計測やインプロセスゲージで自動補正）
 - [AM複合加工機（ハイブリッド加工機）とは](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)機上のタッチプローブで盛った形を測り、削る経路を合わせる方法もある。
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 - [平面研削盤とは](https://ygms3208.github.io/machine-tools/surface-grinder/)
 - [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
-- [立形旋盤とは](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)
-- [立形旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-touch-probe)
 

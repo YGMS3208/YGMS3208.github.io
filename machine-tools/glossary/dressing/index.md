@@ -46,8 +46,8 @@ language: ja
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)
 - [歯車研削盤とは](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
 - [歯車研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-grinding-machine/training/)
+- [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)
-- [工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-dressing)
 

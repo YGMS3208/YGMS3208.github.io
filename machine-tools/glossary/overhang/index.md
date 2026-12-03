@@ -42,8 +42,8 @@ language: ja
 - [CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)
-- [干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
-- [工作機械の剛性・びびり・熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
+- [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-overhang)
 

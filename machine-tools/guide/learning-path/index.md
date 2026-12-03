@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/learning-path/
 description: "工作機械をはじめて学ぶ人のための10ステップの学習順路。工作機械とは、切削の基本と切削条件、NC旋盤とマシニングセンタ、切削工具、NCプログラム（Gコード）、精度と測定、研削、自動化と設備計画、保全と安全まで、読む順番と各ステップで身に付けることをまとめた。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-03
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -19,7 +19,7 @@ language: ja
 [工作機械図鑑](https://ygms3208.github.io/machine-tools/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)
 2. ### 削る仕組みと条件
 切削速度・送り・切込みの意味と、回転数の計算。
-[切削加工とは](https://ygms3208.github.io/methods/machining/)[切削条件の決め方と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)
+[切削加工とは](https://ygms3208.github.io/methods/machining/)[切削条件の決め方と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)[被削材の削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/)
 3. ### 旋盤
 工作物を回して削る機械。構造、段取り、周速一定制御。
 [NC旋盤](https://ygms3208.github.io/machine-tools/cnc-lathe/)[旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)
@@ -49,7 +49,7 @@ Gコード、座標系、工具補正、プログラム例。
 
 現場の判断に踏み込む人には、次のページもある。
 
-[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)[フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)
+[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)[加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)[フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)
 
 わからない言葉は、本文の点線の下線をクリックすると[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)で引ける。
 
@@ -59,7 +59,13 @@ Gコード、座標系、工具補正、プログラム例。
 
 - [汎用工作機械：汎用旋盤・フライス盤・ボール盤 CONVENTIONAL](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
 
+- [工作機械メーカー一覧：機種別の代表的なメーカーと選び方 MACHINE TOOL MAKERS](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
+
+- [工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI MARKET & TRENDS](https://ygms3208.github.io/machine-tools/guide/market-trends/)
+
+- [工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定 CAREERS & SKILLS](https://ygms3208.github.io/machine-tools/guide/careers/)
+
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の学び方：はじめての10ステップ」https://ygms3208.github.io/machine-tools/guide/learning-path/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の学び方：はじめての10ステップ」https://ygms3208.github.io/machine-tools/guide/learning-path/（更新 2026-12-03、CC BY-NC 4.0）

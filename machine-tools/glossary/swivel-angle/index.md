@@ -35,6 +35,7 @@ language: ja
 ## 旋回角が出てくるページ
 
 - [5軸マシニングセンタとは](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)2つの回転軸をどこに持たせるかで、テーブル側で傾けて回すテーブル旋回形、主軸頭を傾けるヘッド旋回形、両方に1軸ずつ持つ形に分かれる。
+- [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)
 - [内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)カバーφ450・主軸台旋回あり（今回の見積り）
 - [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)テーブル旋回では足りない機種が多く、砥石台か主軸台を振る。
 - [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)

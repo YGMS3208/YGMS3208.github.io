@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/
 description: "工作機械を選ぶときは、まずワークの形（丸いか角いか）で機種の系統を決め、次に求める精度、生産量と自動化、ワークの大きさや材質で絞り込む。カタログの数値だけで決めず、実際のワークで試し削りをして確かめることが大切である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-03
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -20,7 +20,7 @@ language: ja
 
 入門・全体
 
-[工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
+[工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
 
 切削と工具
 
@@ -40,7 +40,15 @@ language: ja
 
 保全・安全
 
-[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
+[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
+
+材料と削り方
+
+[被削材の選び方と削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/)[S45C](https://ygms3208.github.io/machine-tools/guide/material-s45c/)[SS400](https://ygms3208.github.io/machine-tools/guide/material-ss400/)[SCM435](https://ygms3208.github.io/machine-tools/guide/material-scm435/)[SCM415・SCM420（浸炭鋼）](https://ygms3208.github.io/machine-tools/guide/material-scm415/)[SUJ2](https://ygms3208.github.io/machine-tools/guide/material-suj2/)[SKD11](https://ygms3208.github.io/machine-tools/guide/material-skd11/)[SKD61](https://ygms3208.github.io/machine-tools/guide/material-skd61/)[SUS304](https://ygms3208.github.io/machine-tools/guide/material-sus304/)[SUS303](https://ygms3208.github.io/machine-tools/guide/material-sus303/)[SUS316・SUS316L](https://ygms3208.github.io/machine-tools/guide/material-sus316/)[SUS440C](https://ygms3208.github.io/machine-tools/guide/material-sus440c/)[鋳鉄（FC・FCD）](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)[A5052](https://ygms3208.github.io/machine-tools/guide/material-a5052/)[A6061](https://ygms3208.github.io/machine-tools/guide/material-a6061/)[A7075](https://ygms3208.github.io/machine-tools/guide/material-a7075/)[ADC12（アルミダイカスト）](https://ygms3208.github.io/machine-tools/guide/material-adc12/)[C3604（快削黄銅）](https://ygms3208.github.io/machine-tools/guide/material-c3604/)[Ti-6Al-4V（64チタン）](https://ygms3208.github.io/machine-tools/guide/material-ti64/)[インコネル718（Ni基耐熱合金）](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)[エンジニアリングプラスチック（POM・PEEK・MCナイロン）](https://ygms3208.github.io/machine-tools/guide/material-plastics/)
+
+加工不良の原因と対策
+
+[旋削の加工不良と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)[フライス・エンドミル加工の不良と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)[穴あけ・タップの不良と対策](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)[研削の不良と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)[寸法と測定のトラブル](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)[クーラントと切りくずのトラブル](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 
 仕様書と商談
 
@@ -130,4 +138,4 @@ language: ja
 - [フィジカルAIと工作機械 ESSAY](https://ygms3208.github.io/machine-tools/physical-ai/)
 
 ---
-出典：製造工程図鑑「工作機械の選び方」https://ygms3208.github.io/machine-tools/guide/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の選び方」https://ygms3208.github.io/machine-tools/guide/（更新 2026-12-03、CC BY-NC 4.0）

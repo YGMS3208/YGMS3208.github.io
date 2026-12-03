@@ -31,6 +31,8 @@ language: ja
 ## 逃げ面摩耗が出てくるページ
 
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)摩耗は砂状の硬い粒による逃げ面摩耗が中心
+- [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)刃先の摩耗（逃げ面摩耗 VB 0.2〜0.3mm が交換の目安）・欠け・溶着をルーペで見る
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)刃先の摩耗（逃げ面摩耗 VB 0.2〜0.3mm が交換の目安）・欠け・溶着をルーペで見る
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-flank-wear)
 

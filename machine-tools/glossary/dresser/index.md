@@ -37,12 +37,12 @@ language: ja
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)
 - [歯車研削盤とは](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)ドレッサダイヤモンドロールで砥石の形を整える
 - [歯車研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-grinding-machine/training/)
+- [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)ドレスし直す（ドレッサの摩耗も確かめる）
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)単石ダイヤモンドドレッサでトラバースドレスする場合は、次の2つで考える。
-- [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)定寸装置、バランサ、ロータリドレッサ、端面の位置決め
+- [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)
 - [内面研削盤とは](https://ygms3208.github.io/machine-tools/internal-grinder/)
 - [平面研削盤とは](https://ygms3208.github.io/machine-tools/surface-grinder/)
 - [円筒研削盤で加工する部品と工程](https://ygms3208.github.io/equipment/cylindrical-grinder/)
-- [歯車研削盤で加工する部品と工程](https://ygms3208.github.io/equipment/gear-grinding-machine/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-dresser)
 

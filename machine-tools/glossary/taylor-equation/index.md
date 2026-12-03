@@ -30,6 +30,10 @@ n＝0.25なら、切削速度を20%上げると寿命はおよそ半分になる
 - [**切削速度**刃先が材料をこする速さ。回転数ではなく、刃先が1分間に進む距離（m/min）で表す。](https://ygms3208.github.io/machine-tools/glossary/cutting-speed/)
 - [**逃げ面摩耗**刃先の下側（逃げ面）が、削った面とこすれて平らにすり減ること。](https://ygms3208.github.io/machine-tools/glossary/flank-wear/)
 
+## テイラーの寿命式が出てくるページ
+
+- [SCM435とは](https://ygms3208.github.io/machine-tools/guide/material-scm435/)工具寿命は切削速度に強く効くので、速度を少し下げるだけで寿命が大きく延びる（テイラーの寿命式）。
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-taylor-equation)
 
 ---

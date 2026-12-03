@@ -37,11 +37,12 @@ CBN砥石を油性の研削液で使うと火花が見えないため、定寸�
 - [機上計測・インプロセス計測](https://ygms3208.github.io/machine-tools/automation/in-process-gauging/)寸法が目標に近づくと、粗研削から精研削へ、さらに切込みを止めて仕上げるスパークアウトへと切り替える信号を出し、目標寸法で研削を終える。
 - [円筒研削盤とは](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)仕上げでは、粗研削から精研削へ送りを落とし、最後に切込みを止めて砥石を当て続ける「スパークアウト」で寸法と形を整える。
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)
+- [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)切込み（送り）と、スパークアウトの有無
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)
 - [内面研削盤とは](https://ygms3208.github.io/machine-tools/internal-grinder/)そこで切込みを止めて削り切るスパークアウトの時間を設け、クイルはできるだけ太く短いものを選ぶ。
 - [内面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/internal-grinder/training/)
 - [平面研削盤とは](https://ygms3208.github.io/machine-tools/surface-grinder/)
-- [平面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/surface-grinder/training/)仕上げでは切込みをさらに下げ、最後にスパークアウトして面を整える。
+- [平面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/surface-grinder/training/)
 - [内面研削盤で加工する部品と工程](https://ygms3208.github.io/equipment/internal-grinder/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-spark-out)

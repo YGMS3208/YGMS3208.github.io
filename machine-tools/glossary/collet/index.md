@@ -35,11 +35,13 @@ language: ja
 
 - [バーフィーダとは](https://ygms3208.github.io/machine-tools/automation/bar-feeder/)バーフィーダは、プッシャ（押し棒）で棒材の後端を押し、チャック（多くはコレットチャック）の先へ部品1個分を送り出す。
 - [ツールホルダと主軸テーパとは](https://ygms3208.github.io/machine-tools/components/tool-holder/)工具を保持する側には、コレットチャック、焼ばめホルダ、内部の油圧で薄い壁を内側へ膨らませて締める油圧チャック、把持力の大きいミーリングチャックなどがある。
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)生爪をワークの形に成形し、当たり面を広くする（全周で押さえる爪・コレット）
+- [C3604とは](https://ygms3208.github.io/machine-tools/guide/material-c3604/)
 - [旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 - [ツールホルダの選び方](https://ygms3208.github.io/machine-tools/guide/tool-holders/)
 - [内面研削盤とは](https://ygms3208.github.io/machine-tools/internal-grinder/)
 - [主軸移動形自動旋盤とは](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)棒材を主軸のコレットチャック（すり割りの入った筒で棒材を締め付けるチャック）でつかみ、主軸台ごとZ軸方向に前後させて材料を送り出す。
-- [主軸移動形自動旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/swiss-type-lathe/training/)先端の面取りは、バーフィーダ・コレット・ガイドブッシュに引っかからずに入るため。
+- [主軸移動形自動旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/swiss-type-lathe/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-collet)
 

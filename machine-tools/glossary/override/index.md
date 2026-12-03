@@ -32,6 +32,8 @@ NC・プログラム・段取り
 ## オーバライドが出てくるページ
 
 - [NC装置とは](https://ygms3208.github.io/machine-tools/components/cnc/)オーバライド送り速度や主軸回転を運転中に調整する
+- [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)回転数・送り・切込みがプログラムどおりか（オーバライドのまま忘れていないか）
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)回転数・送り・切込みがプログラムどおりか（オーバライドのまま忘れていないか）
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)シングルブロック＋オーバライド：1行ずつ、早送りを絞って動かし、残りの移動量を見ながら最初の1個を削る。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-override)

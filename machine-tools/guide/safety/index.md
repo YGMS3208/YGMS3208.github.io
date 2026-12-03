@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/safety/
 description: "工作機械の安全を体系的に解説。労働安全衛生法と機械の包括的な安全基準に関する指針、ISO 12100のリスク低減の3ステップ、ISO 16090-1・ISO 23125の運転モード（自動・段取り・特別）、インターロックと施錠式、機能安全（PL・停止カテゴリ）、ロボットセルの安全、研削盤とレーザの決まり、外為法の輸出管理、EU機械規則などの海外規格。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-03
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -85,11 +85,9 @@ ISO 16090-1（マシニングセンタなど）と ISO 23125（旋盤）では�
 
 - [油圧・空圧ユニット：工作機械を支える力の源 HYDRAULICS](https://ygms3208.github.io/machine-tools/guide/hydraulics/)
 
-- [困りごとから探す TROUBLE FINDER](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
-
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の安全：運転モード・インターロック・法令と規格」https://ygms3208.github.io/machine-tools/guide/safety/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の安全：運転モード・インターロック・法令と規格」https://ygms3208.github.io/machine-tools/guide/safety/（更新 2026-12-03、CC BY-NC 4.0）

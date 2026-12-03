@@ -6,7 +6,7 @@ import glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, S)
 from gxstyle import CSS
 from handbook_lib import G
-import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h
+import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k
 
 # helpers from products.py (same loader as guides.py)
 _src = open(os.path.join(S, "products.py"), encoding="utf-8").read()
@@ -19,7 +19,7 @@ exec(_helpers, _g)
 e, write, read, page, crumbs_html = _g["e"], _g["write"], _g["read"], _g["page"], _g["crumbs_html"]
 
 PAGES = {}
-for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h): PAGES.update(m.PAGES)
+for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k): PAGES.update(m.PAGES)
 def pub(s): return PAGES[s].get("pub", (PUB, PUB_J))
 # display order
 ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming", "accuracy-testing", "grinding-conditions",
@@ -29,12 +29,13 @@ ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming
          "3d-scanner", "scan-to-cad", "gdt", "workholding", "setup-reduction", "coolant-mql",
          "sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation",
          "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines"]
+ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J
 assert set(ORDER) == set(PAGES), set(ORDER) ^ set(PAGES)
 
 # ---- the learning path: each step names pages to read; handbook pages show "previous / next" along it ----
 STEPS = [
  ("工作機械とは何か", "機械をつくる機械（マザーマシン）としての役割、機種の分け方、歴史。", [("/machine-tools/", "工作機械図鑑"), (G + "history-industry/", "工作機械の歴史と業界")]),
- ("削る仕組みと条件", "切削速度・送り・切込みの意味と、回転数の計算。", [("/methods/machining/", "切削加工とは"), (G + "cutting-conditions/", "切削条件の決め方と計算")]),
+ ("削る仕組みと条件", "切削速度・送り・切込みの意味と、回転数の計算。", [("/methods/machining/", "切削加工とは"), (G + "cutting-conditions/", "切削条件の決め方と計算"), (G + "work-materials/", "被削材の削りやすさ比較")]),
  ("旋盤", "工作物を回して削る機械。構造、段取り、周速一定制御。", [("/machine-tools/cnc-lathe/", "NC旋盤"), (G + "lathe-vs-machining-center/", "旋盤とマシニングセンタの違い")]),
  ("マシニングセンタ", "工具を回して削る機械。ATC、ワーク座標、3軸と5軸。", [("/machine-tools/vertical-machining-center/", "立形マシニングセンタ"), (G + "3-axis-vs-5-axis/", "3軸と5軸の違い")]),
  ("切削工具", "工具の種類と材種、傷み方の見分け方。", [(G + "cutting-tools/", "切削工具の種類・材種と傷み方"), (G + "tool-holders/", "ツールホルダの選び方")]),
@@ -44,7 +45,7 @@ STEPS = [
  ("自動化と設備計画", "ローダ・ロボット、タクトと台数、投資回収。", [("/machine-tools/automation/", "自動化・周辺機器"), (G + "line-planning/", "設備計画の基本"), (G + "spindle-torque-chart/", "主軸のトルク線図の見方")]),
  ("保全と安全", "止めないための点検と、事故を起こさないための決まり。", [(G + "maintenance-basics/", "工作機械の保全"), (G + "safety/", "工作機械の安全"), ("/machine-tools/troubles/", "トラブル事例集")]),
 ]
-ADV = [(G + "trouble-finder/", "困りごとから探す"), (G + "rigidity-thermal/", "剛性・びびり・熱変位を数字で見る"), (G + "maintenance-standards/", "設備規格と完成立会いの指摘事項"), ("/machine-tools/physical-ai/", "フィジカルAIと工作機械"), ("/machine-tools/glossary/", "用語辞典")]
+ADV = [(G + "trouble-finder/", "困りごとから探す"), (G + "defects-turning/", "加工不良の原因と対策"), (G + "machine-tool-makers/", "工作機械メーカー一覧"), (G + "rigidity-thermal/", "剛性・びびり・熱変位を数字で見る"), (G + "maintenance-standards/", "設備規格と完成立会いの指摘事項"), ("/machine-tools/physical-ai/", "フィジカルAIと工作機械"), ("/machine-tools/glossary/", "用語辞典")]
 
 def learning_body():
     li = []
@@ -78,12 +79,14 @@ LP_CSS = (".lp>li h3{margin:0 0 4px}.lp-links{display:flex;flex-wrap:wrap;gap:8p
           "@media (max-width:640px){.lpnav{grid-template-columns:1fr}.lpnav .nx{grid-column:1}}")
 
 ALL_GUIDES = None
-GROUPS = [["learning-path", "history-industry", "conventional-machines"],
+GROUPS = [["learning-path", "history-industry", "conventional-machines", "machine-tool-makers", "market-trends", "careers"],
           ["cutting-conditions", "cutting-tools", "tool-holders", "spindle-interfaces", "tool-presetter", "tool-management", "cam-toolpaths", "nc-programming"],
           ["accuracy-testing", "rigidity-thermal", "gdt", "3d-scanner", "scan-to-cad", "ultra-precision"],
           ["grinding-conditions", "grinding-coolant", "coolant-mql"],
           ["workholding", "setup-reduction", "line-planning", "hybrid-am", "used-machines"],
-          ["maintenance-basics", "hydraulics", "safety", "maintenance-standards", "trouble-finder"],
+          ["maintenance-basics", "hydraulics", "safety", "maintenance-standards"],
+          handbook_i.ORDER_I,
+          handbook_j.ORDER_J + ["trouble-finder"],
           ["sales-qa", "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation"]]
 def more_list(slug):
     """6 guides: the same group first, then the start page; the full list is one link away"""
@@ -130,7 +133,7 @@ for s in ORDER: build(s)
 # ---------------------------------------------------------------------
 # links
 # ---------------------------------------------------------------------
-GROUP_NAMES = ["入門・全体", "切削と工具", "精度と測定", "研削とクーラント", "生産技術・段取り", "保全・安全", "仕様書と商談"]
+GROUP_NAMES = ["入門・全体", "切削と工具", "精度と測定", "研削とクーラント", "生産技術・段取り", "保全・安全", "材料と削り方", "加工不良の原因と対策", "仕様書と商談"]
 def grouped():
     rows = []
     for name, grp in zip(GROUP_NAMES, GROUPS):

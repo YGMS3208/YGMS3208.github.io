@@ -32,6 +32,7 @@ language: ja
 - [センタレス研削盤とは](https://ygms3208.github.io/machine-tools/centerless-grinder/)中心を同じ高さにすると、どの方向から測っても直径は同じなのに真円ではない「等径ひずみ円（おにぎり形）」が残りやすいためである。
 - [センタレス研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/centerless-grinder/training/)中心を同じ高さ（0mm）にすると、どの向きで測っても直径は同じなのに丸くない「等径ひずみ円（おにぎり形）」が残る。
 - [ギヤスカイビング盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-skiving-machine/training/)薄いリングを3か所でつかむと、締めた所がへこんで、おむすび形にゆがむ。
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)プログラムでテーパを補正するのは最後の手段 真円度が出ない（三角形・おむすび形になる）まず疑う：チャックの把握力による変形。
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)奇数の山（3・5山など）のおむすび形
 - [内面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/internal-grinder/training/)薄肉品を3つ爪で強く締めると、爪の所がへこんだまま穴を削ることになり、外すと戻って穴がおむすび形（3つの山）になる。
 

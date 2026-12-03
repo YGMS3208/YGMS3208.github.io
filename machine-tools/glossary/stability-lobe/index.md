@@ -32,6 +32,7 @@ language: ja
 ## 安定限界線図が出てくるページ
 
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)回転数を「安定ポケット」に合わせると、同じ切込みでも出にくくなる。
+- [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)回転数を安定ポケットに合わせる（10%ずつ変えて試す）
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-stability-lobe)
 

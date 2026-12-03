@@ -34,6 +34,10 @@ G41は進行方向の左に、G42は右にずらす。
 - [**Gコード**NCプログラムの中で、機械の動き方（早送り・直線・円弧・座標系など）を指定する、Gで始まる指令。準備機能ともいう。](https://ygms3208.github.io/machine-tools/glossary/g-code/)
 - [**ノーズR**旋削工具の刃先の角に付いている小さな丸み。](https://ygms3208.github.io/machine-tools/glossary/nose-radius/)
 
+## 工具径補正が出てくるページ
+
+- [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)工具径補正の値を上下で分けて段階的に削る
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-tool-radius-comp)
 
 ---

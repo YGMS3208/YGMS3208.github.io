@@ -38,7 +38,7 @@ language: ja
 - [中速機関燃料噴射ポンプ（プランジャ・バレル）の製造工程](https://ygms3208.github.io/parts/medium-speed-fuel-injection-pump/)
 - [円筒研削盤とは](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)
-- [幾何公差とデータムの基本](https://ygms3208.github.io/machine-tools/guide/gdt/)
+- [寸法・測定のトラブルの原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cylindricity)
 

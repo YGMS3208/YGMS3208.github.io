@@ -27,6 +27,11 @@ language: ja
 - [**超硬合金**炭化タングステンの粉をコバルトで焼き固めた、とても硬い工具材料。](https://ygms3208.github.io/machine-tools/glossary/cemented-carbide/)
 - [**構成刃先**削った材料が刃先に溶着して、刃の一部のように付いたもの。](https://ygms3208.github.io/machine-tools/glossary/built-up-edge/)
 
+## サーメットが出てくるページ
+
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)切削速度を上げる、すくい角の大きいチップ、サーメット
+- [S45Cとは](https://ygms3208.github.io/machine-tools/guide/material-s45c/)
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cermet)
 
 ---

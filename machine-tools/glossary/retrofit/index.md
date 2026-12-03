@@ -33,6 +33,7 @@ NCを替えると、ラダーとパラメータをつくり直すことになる
 ## レトロフィットが出てくるページ
 
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)打ち切りなら、NCの載せ替え（レトロフィット）の費用も見込む
+- [工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)
 - [大型過給機・燃料噴射・排ガス処理の部品と製造工程](https://ygms3208.github.io/systems/large-engine-turbo-injection-aftertreatment/)排ガス処理は排出規制の強化に合わせて需要が動き、新しい船だけでなく既存の船への後付け（レトロフィット）もある。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-retrofit)

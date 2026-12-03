@@ -44,8 +44,8 @@ language: ja
 - [CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)工具と条件：工具ライブラリから工具とホルダを選び、条件を入れる。
 - [クーラント・MQL・ドライ加工の選び方と管理](https://ygms3208.github.io/machine-tools/guide/coolant-mql/)
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)
-- [設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)
-- [工作機械の剛性・びびり・熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
+- [穴あけ・タップの不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)
+- [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-tool-holder)
 

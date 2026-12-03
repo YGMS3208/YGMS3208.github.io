@@ -36,14 +36,14 @@ NC・プログラム・段取り
 - [NC旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cnc-lathe/training/)
 - [NC装置とは](https://ygms3208.github.io/machine-tools/components/cnc/)主な機能に、工具の長さや径の違いを補う工具補正、加速と減速をなめらかにする加減速制御、多数のブロック（プログラムの行）を先読みして角の手前で減速する先読み制御がある。
 - [門形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/double-column-machining-center/training/)垂直の主軸で使っていた工具長補正のまま、すぐに運転する → アタッチメントの補正を切り替えずに衝突した
+- [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)まず疑う：工具の摩耗・たわみの違い、または工具長補正・径補正のずれ。
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)摩耗補正を一定個数ごとに入れる（機内計測やインプロセスゲージで自動補正）
 - [工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)Gコード、座標系、工具補正、プログラム例。
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)
-- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)一般に直径で指令する。X を 0.01 動かすと半径で 0.005mm。工具補正も直径の値。…
-- [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)旋盤の X は直径で指令するのが一般的。X を 0.01 動かすと、刃物台は半径で 0.005mm 動く。工具の摩耗補正も直径の値で入れる。半径指定に切り替えられる機種もあるので、プログラムを流用するときに確かめる。…
+- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+- [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)
 - [ツールプリセッタとは](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)
-- [主軸移動形自動旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/swiss-type-lathe/training/)
-- [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
-- [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
+- [工作機械とは](https://ygms3208.github.io/machine-tools/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-tool-offset)
 

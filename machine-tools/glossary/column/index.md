@@ -43,7 +43,7 @@ language: ja
 - [ホブ盤とは](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)
 - [ギヤスカイビング盤とは](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)
 - [工作機械の据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
-- [マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [鋳鉄とは](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-column)
 

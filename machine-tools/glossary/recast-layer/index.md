@@ -32,12 +32,12 @@ language: ja
 - [精密プレス金型（順送金型）の製造工程](https://ygms3208.github.io/parts/precision-press-die/)ダイ穴とパンチのクリアランス、変質層
 - [放電加工機とは](https://ygms3208.github.io/machine-tools/edm/)放電の熱で加工面には薄い変質層ができるため、仕上げの放電条件で薄くし、必要に応じて磨きで取り除く。
 - [放電加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/edm/training/)荒加工の面には、放電の熱でできた変質層（もろい層）と、くずの影響による寸法の誤差が残る。
+- [インコネル718とは](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)仕上げ面に残る応力・変質層が部品の寿命に関わる。
 - [ガスタービン・ガスエンジン発電の部品と製造工程](https://ygms3208.github.io/systems/gas-turbine-gas-engine-power/)高剛性の機械、セラミック・超硬工具、表面に加工変質層を残さない条件管理が要る。
 - [ガスタービン タービンディスク OP100 最終検査](https://ygms3208.github.io/parts/gas-turbine-disk/op100/)
 - [ガスタービン タービンディスク OP60 仕上げ旋削](https://ygms3208.github.io/parts/gas-turbine-disk/op60/)
 - [ガスタービン タービンディスク OP80 ファーツリー溝のブローチ加工](https://ygms3208.github.io/parts/gas-turbine-disk/op80/)
 - [中速機関燃料弁（ノズル・電子制御噴射弁） OP50 噴孔の放電加工](https://ygms3208.github.io/parts/medium-speed-fuel-injection-valve/op50/)
-- [高精度治具（加工・検査治具） OP70 ワイヤ放電加工](https://ygms3208.github.io/parts/precision-jig/op70/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-recast-layer)
 

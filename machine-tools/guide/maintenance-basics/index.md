@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/maintenance-basics/
 description: "工作機械の保全を実務の視点で解説。事後保全・予防保全・予知保全とTPM、日常・月次・年次の点検表、振動・温度・モータ電流による状態監視と判定基準、P-F曲線、主軸のならし運転と衝突後の確認、ボールねじ・リニアガイドの潤滑、油圧・空圧ユニット、電気・NCの保全、症状から原因をたどる故障診断フロー、MTBF・MTTR。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-03
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -111,11 +111,9 @@ language: ja
 
 - [工作機械の安全：運転モード・インターロック・法令と規格 SAFETY](https://ygms3208.github.io/machine-tools/guide/safety/)
 
-- [困りごとから探す TROUBLE FINDER](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
-
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の保全：点検表・状態監視・故障の診断」https://ygms3208.github.io/machine-tools/guide/maintenance-basics/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の保全：点検表・状態監視・故障の診断」https://ygms3208.github.io/machine-tools/guide/maintenance-basics/（更新 2026-12-03、CC BY-NC 4.0）

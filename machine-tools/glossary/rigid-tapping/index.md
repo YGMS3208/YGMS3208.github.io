@@ -30,6 +30,10 @@ language: ja
 ## 同期タップが出てくるページ
 
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)同期タップでは、送り速度＝ピッチ×回転数で主軸と送り軸を同期させる。
+- [穴あけ・タップの不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)同期タップか（主軸の回転と送りが合っているか）
+- [SCM435とは](https://ygms3208.github.io/machine-tools/guide/material-scm435/)タップは下穴をきちんとあけ、同期タップで送りを合わせる。
+- [SUS304とは](https://ygms3208.github.io/machine-tools/guide/material-sus304/)
+- [Ti-6Al-4Vとは](https://ygms3208.github.io/machine-tools/guide/material-ti64/)
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)
 - [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)主軸の回転と送りを同期させる同期タップが一般的である。
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)

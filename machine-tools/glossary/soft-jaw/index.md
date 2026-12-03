@@ -33,6 +33,8 @@ language: ja
 
 - [NC旋盤とは](https://ygms3208.github.io/machine-tools/cnc-lathe/)生爪をワークの径に合わせて機上で削り、つかむ形をつくる。
 - [NC旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cnc-lathe/training/)
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)生爪をワークの形に成形し、当たり面を広くする（全周で押さえる爪・コレット）
+- [C3604とは](https://ygms3208.github.io/machine-tools/guide/material-c3604/)
 - [内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)生爪を全周の形に成形する・爪を増やす
 - [旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 

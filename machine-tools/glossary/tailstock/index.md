@@ -38,12 +38,12 @@ language: ja
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)センタ穴はそのまま使い、心押台のばね圧を最大にして強く押し付ける → 心押しを強くしすぎ、細い軸がたわんだ
 - [歯車研削盤とは](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)軸付き歯車なら全長と心押し台の範囲も見る
 - [汎用工作機械とは](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)まず疑う：工作物のたわみ（先端側が逃げて太くなる）か、心押し台の芯ずれ。
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)テーブルのねじれ、心押台の位置、内面研削ではクイルのたわみ
 - [工作機械の油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)
 - [干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
 - [円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)
 - [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
-- [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-tailstock)
 

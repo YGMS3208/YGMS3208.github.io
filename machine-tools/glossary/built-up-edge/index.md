@@ -34,6 +34,12 @@ language: ja
 - [クーラント（切削油剤）とは](https://ygms3208.github.io/machine-tools/components/coolant/)潤滑は、構成刃先（切りくずが刃先に溶着してできる堆積物）を防ぎ、面粗さを良くする。
 - [ギヤスカイビング盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-skiving-machine/training/)切削速度が低すぎると、刃先に材料が溶着（構成刃先）しやすい。
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)加工硬化しやすい。切込みと送りを小さくしすぎない。構成刃先に注意…
+- [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)
+- [S45Cとは](https://ygms3208.github.io/machine-tools/guide/material-s45c/)低速では構成刃先ができて面が荒れる。
+- [SS400とは](https://ygms3208.github.io/machine-tools/guide/material-ss400/)やわらかく粘るので、構成刃先とバリが出やすい。
+- [SUS303とは](https://ygms3208.github.io/machine-tools/guide/material-sus303/)
+- [SUS304とは](https://ygms3208.github.io/machine-tools/guide/material-sus304/)粘る：構成刃先と切りくずの溶着が起きやすい。
+- [被削材とは](https://ygms3208.github.io/machine-tools/guide/work-materials/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-built-up-edge)
 

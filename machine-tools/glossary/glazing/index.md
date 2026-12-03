@@ -32,6 +32,8 @@ language: ja
 
 - [円筒研削盤とは](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)砥石は使ううちに、砥粒の先がつぶれる（目つぶれ）、すき間に削りかすが詰まる（目詰まり）、形がくずれる、の3つが起きる。
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)
+- [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)
+- [SCM415・SCM420とは](https://ygms3208.github.io/machine-tools/guide/material-scm415/)
 - [内面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/internal-grinder/training/)小さな砥石は外周が短く、1つ1つの砥粒が削りに加わる回数が多いので、目つぶれと摩耗が速い。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-glazing)

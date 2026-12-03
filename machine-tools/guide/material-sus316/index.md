@@ -1,0 +1,120 @@
+---
+title: "SUS316・SUS316Lとは｜特徴・成分・硬さと削り方、切削条件の目安｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/material-sus316/
+description: "SUS316・SUS316L（オーステナイト系ステンレス鋼（Mo入り））の特徴と削り方。SUS316L は炭素を 0.03%以下に抑え、溶接しても耐食性が落ちにくい。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-03
+updated: 2026-12-03
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）
+
+SUS316 は SUS304 にモリブデン（2〜3%）とニッケルを増やしたステンレスで、塩分・塩素・薬品による孔食に強い。SUS316L は炭素を 0.03%以下に抑え、溶接しても耐食性が落ちにくい。医療器具・食品・半導体の配管や真空部品、船の部品に使う。削りにくさは SUS304 と同じか、少し悪い。
+
+**答え：**SUS316 は SUS304 にモリブデン（2〜3%）とニッケルを増やしたステンレスで、塩分・塩素・薬品による孔食に強い。SUS316L は炭素を 0.03%以下に抑え、溶接しても耐食性が落ちにくい。医療器具・食品・半導体の配管や真空部品、船の部品に使う。削りにくさは SUS304 と同じか、少し悪い。
+
+## SUS316・SUS316Lとは
+
+| 項目 | 内容 |
+|---|---|
+| 分類 | オーステナイト系ステンレス鋼（Mo入り） |
+| 規格 | JIS G 4303・G 4304 |
+| 呼び方・別名 | モリブデン入りステンレス |
+| 削りやすさ（目安） | ●◐○○○ （S45C の焼ならし材を ●●●○○ としたときの目安） |
+
+## 成分と性質（目安）
+
+| 元素・規定 | 範囲（質量%） |
+|---|---|
+| C | 0.08以下（316L は 0.030以下） |
+| Ni | 10.00〜14.00（316L は 12.00〜15.00） |
+| Cr | 16.00〜18.00 |
+| Mo | 2.00〜3.00 |
+
+| 性質 | 値（目安） |
+|---|---|
+| 引張強さ | 520 MPa 以上（316L は 480 MPa 以上） |
+| 硬さ | HB 187 以下 |
+| 密度 | 約7.98 g/cm³ |
+| 熱伝導率 | 約16 W/(m·K) |
+
+**規格の値**成分と機械的性質は代表的な規格の値・代表値で、形状・寸法・質別で変わる。図面の指示、ミルシート（材料証明書）、最新の JIS を優先する。
+
+## SUS316・SUS316Lの削り方のポイント
+
+- SUS304 と同じく、加工硬化・熱・溶着に気を付ける。ニッケルが多いぶん粘りが強く、速度は SUS304 の 9割前後から。
+- 真空・半導体の部品は、加工後の面粗さと清浄度が要る。研磨・電解研磨の前に、きずと異物を残さない。
+- 医療・食品の部品は、表面の傷・すき間に汚れがたまらない形と仕上げにする。
+
+## 切削条件の目安
+
+コーテッド超硬などの一般的な工具で、剛性のある機械とクーラントを使う場合の出発点。工具メーカーの推奨値を優先し、試し加工で詰める。回転数は「回転数＝1000×切削速度÷（π×直径）」で求める（[切削条件の決め方と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)）。
+
+| 加工 | 工具 | 切削速度 Vc（m/min） | 送りなど |
+|---|---|---|---|
+| 旋削 | コーテッド超硬 M15〜M25 | 100〜180 | 送り 0.1〜0.3 mm/rev |
+| エンドミル（φ10） | 超硬（ステンレス用） | 50〜100 | 1刃 0.03〜0.05 mm |
+| ドリル（φ10） | 超硬ドリル（内部給油） | 30〜60 | 送り 0.08〜0.12 mm/rev |
+
+## よくあるトラブルと対策
+
+| 症状 | 主な原因 | 対策 |
+|---|---|---|
+| 刃先の溶着・欠け | 粘り・加工硬化 | 送りを確保、鋭い刃先、クーラント |
+| 溶接後にさびる | 鋭敏化（炭化物の析出） | 316L を使う、溶接後の処理 |
+
+## 熱処理と仕上げ
+
+焼入れでは硬くならない。固溶化熱処理で使う。
+
+## SUS316・SUS316L（またはその仲間）でつくる部品
+
+この図鑑の部品のうち、材料にSUS316・SUS316Lかその仲間（ステンレス）を含むもの（13件、最大14件を表示）。部品ごとに、どの工程でどんな設備を使うかを図解している。
+
+- [骨用ドリル（手術用）](https://ygms3208.github.io/parts/bone-drill/)マルテンサイト系ステンレス鋼（SUS420J2・SUS440C など）
+- [骨接合スクリュー](https://ygms3208.github.io/parts/bone-screw/)チタン合金（Ti-6Al-4V ELI）・ステンレス鋼（SUS316L）
+- [排気系・触媒コンバータ](https://ygms3208.github.io/parts/catalytic-converter/)セラミック担体（コージェライト・SiC）・貴金属・ステンレス鋼管
+- [可変ピッチプロペラ（ハブ・翼・油圧機構）](https://ygms3208.github.io/parts/controllable-pitch-propeller/)ハブ：鋳鋼・ステンレス鋳鋼・銅合金／翼：ニッケルアルミ青銅・ステンレス鋳鋼／内部機構：鍛鋼
+- [燃料噴射インジェクタ（直噴）](https://ygms3208.github.io/parts/fuel-injector/)高合金鋼・マルテンサイト系ステンレス
+- [ガスエンジン 副室・ガス供給弁](https://ygms3208.github.io/parts/gas-engine-prechamber-gas-valve/)耐熱鋼・Ni基耐熱合金（副室）、ステンレス鋼・焼入れ鋼（ガス供給弁）、電磁コイル
+- [ガスタービン 圧縮機翼（動翼・静翼）](https://ygms3208.github.io/parts/gas-turbine-compressor-blades/)12Cr系ステンレス鋼・析出硬化系ステンレス鋼（17-4PH相当）／チタン合金（Ti-6Al-4V）
+- [発電機セット排気系（サイレンサ・伸縮継手）](https://ygms3208.github.io/parts/genset-exhaust-silencer/)炭素鋼板（SS400）・ステンレス鋼（SUS304・SUS321）・ロックウール
+- [発電機セット燃料デイタンク（小出槽）](https://ygms3208.github.io/parts/genset-fuel-day-tank/)鋼板（SS400）・ステンレス鋼
+- [舶用排ガススクラバ（SOx洗浄塔）](https://ygms3208.github.io/parts/marine-exhaust-gas-scrubber/)高耐食ステンレス鋼（二相鋼・高モリブデン鋼）・ニッケル合金・FRP
+- [舶用SCR脱硝装置（反応器・触媒）](https://ygms3208.github.io/parts/marine-scr-denox-system/)反応器：鋼板（耐熱鋼・ステンレス鋼）／触媒：酸化チタン・バナジウム系のハニカムなど
+- [真空チャンバ（半導体製造装置）](https://ygms3208.github.io/parts/vacuum-chamber/)アルミ合金（A5052・A6061 など）・ステンレス鋼（SUS316L）
+- [データセンター用真空遮断器（VCB）](https://ygms3208.github.io/parts/vacuum-circuit-breaker/)真空バルブ：アルミナ磁器・無酸素銅・銅クロム（CuCr）接点・ステンレスベローズ／操作機構：鋼
+
+## 似た材料との違い
+
+| 材料 | 違い |
+|---|---|
+| [SUS304](https://ygms3208.github.io/machine-tools/guide/material-sus304/) | より安く一般的。塩分・薬品が強い所では 316 |
+
+## SUS316・SUS316Lのよくある質問
+
+**Q. SUS316 と SUS316L、どちらを選ぶ？**
+
+溶接する部品、溶接後に耐食性が要る部品は 316L。削り出しで溶接しないなら 316 でもよいが、市場では 316L の流通も多い。
+
+ほかの材料との比べ方は[被削材の選び方と削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/)、工具の材種とコーティングは[切削工具の種類・材種と傷み方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)へ。
+
+## ほかのガイド
+
+- [被削材の選び方と削りやすさ比較：鋼・ステンレス・アルミ・チタン・樹脂 WORK MATERIALS](https://ygms3208.github.io/machine-tools/guide/work-materials/)
+
+- [S45C：特徴と削り方（切削条件の目安・トラブル対策） WORK MATERIAL: S45C](https://ygms3208.github.io/machine-tools/guide/material-s45c/)
+
+- [SS400：特徴と削り方（切削条件の目安・トラブル対策） WORK MATERIAL: SS400](https://ygms3208.github.io/machine-tools/guide/material-ss400/)
+
+- [SCM435：特徴と削り方（切削条件の目安・トラブル対策） WORK MATERIAL: SCM435](https://ygms3208.github.io/machine-tools/guide/material-scm435/)
+
+- [SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策） WORK MATERIAL: SCM415](https://ygms3208.github.io/machine-tools/guide/material-scm415/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus316/（更新 2026-12-03、CC BY-NC 4.0）

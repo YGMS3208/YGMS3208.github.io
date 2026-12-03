@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/hydraulics/
 description: "工作機械の油圧ユニットと空圧の仕組みと保全を解説。チャック・クランプ・心押し・タレット・ATCでの役割、タンク・ポンプ・リリーフ弁・減圧弁・方向制御弁・アキュムレータ・フィルタ・オイルクーラの働き、チャック圧と把握力、油温・清浄度（ISO 4406）・フィルタ差圧・封入圧の管理、エアの質（FRL・ドレン）、インバータ化による省エネ、よくあるトラブルと原因。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-03
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -84,11 +84,9 @@ language: ja
 
 - [工作機械の安全：運転モード・インターロック・法令と規格 SAFETY](https://ygms3208.github.io/machine-tools/guide/safety/)
 
-- [困りごとから探す TROUBLE FINDER](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
-
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「油圧・空圧ユニット：工作機械を支える力の源」https://ygms3208.github.io/machine-tools/guide/hydraulics/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「油圧・空圧ユニット：工作機械を支える力の源」https://ygms3208.github.io/machine-tools/guide/hydraulics/（更新 2026-12-03、CC BY-NC 4.0）

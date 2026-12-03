@@ -36,12 +36,12 @@ language: ja
 - [センタレス研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/centerless-grinder/training/)
 - [円筒研削盤とは](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)砥石は使ううちに、砥粒の先がつぶれる（目つぶれ）、すき間に削りかすが詰まる（目詰まり）、形がくずれる、の3つが起きる。
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)
+- [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)まず疑う：クーラントの汚れ（研削粉・砥粒）と、砥石の脱落した粒。
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)一般砥石は WA 60 K 7 V のように、砥粒・粒度・結合度・組織・結合剤の順で表す。
-- [研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)研削盤から戻った汚れた液は、いったん汚液槽にたまり、ろ過で削りかすと砥粒を取り除かれて清浄槽に入る。
+- [研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)
 - [内面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/internal-grinder/training/)
 - [平面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/surface-grinder/training/)
-- [研削加工とは](https://ygms3208.github.io/methods/grinding/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-abrasive-grain)
 

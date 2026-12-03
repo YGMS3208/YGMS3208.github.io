@@ -4,7 +4,7 @@
  "source": "https://ygms3208.github.io/",
  "license": "CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/",
  "author": "Machine Tool Scout（製造工程図鑑）",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "language": "ja",
  "note": "部品ごとの製造工程（工程番号・工程名・工法・説明・使う設備と検査・管理ポイント）。数値は目安で、メーカーの推奨値や規格を優先すること。",
  "parts": [
@@ -3748,7 +3748,7 @@
    "url": "https://ygms3208.github.io/parts/connecting-rod/",
    "system": "エンジン",
    "system_url": "https://ygms3208.github.io/systems/engine/",
-   "material": "炭素鋼・非調質鋼（C70S6等）／焼結鍛造",
+   "material": "",
    "summary": "ピストンとクランクをつなぐ。大端部をあえて割って分割する「破断分割（クラッキング）」工法が主流で、合わせ面の加工と位置決めピンが不要になる。",
    "title": "コネクティングロッドの製造工程",
    "operations": [
@@ -4241,7 +4241,7 @@
    "url": "https://ygms3208.github.io/parts/crankshaft/",
    "system": "エンジン",
    "system_url": "https://ygms3208.github.io/systems/engine/",
-   "material": "炭素鋼（S45C・S50C）・非調質鋼／ダクタイル鋳鉄（FCD700）",
+   "material": "",
    "summary": "ピストンの往復運動を回転に変える、エンジンで最も重要な回転部品。鍛造→機械加工→高周波焼入れ→研削の流れで、ピン・ジャーナルの真円度は1〜3μmが求められる。",
    "title": "クランクシャフトの製造工程",
    "operations": [
@@ -12011,7 +12011,7 @@
    "url": "https://ygms3208.github.io/parts/gear-large-one-off/",
    "system": "歯車",
    "system_url": "https://ygms3208.github.io/systems/gears/",
-   "material": "肌焼鋼・調質鋼（Ni-Cr-Mo系の鍛鋼）",
+   "material": "",
    "summary": "製鉄の圧延機、セメントのミル、船舶の減速機、風力発電の増速機、大型の産業用減速機に使う、直径1〜4m級・モジュール10〜40級の大型歯車。注文ごとに1個〜数個を、数か月かけてつくる。素材・熱処理・研削のどこで失敗しても作り直しの損失が非常に大きいため、各工程で測り、確かめながら進める。",
    "title": "大型歯車（一品生産）の製造工程",
    "operations": [
@@ -17218,7 +17218,7 @@
    "url": "https://ygms3208.github.io/parts/hydraulic-pump-block/",
    "system": "油圧・旋回・走行",
    "system_url": "https://ygms3208.github.io/systems/construction-hydraulics-drive/",
-   "material": "鋳鉄・鍛鋼（シリンダブロック）、浸炭鋼（ピストン）、銅合金（摺動面）",
+   "material": "",
    "summary": "エンジンの回転で油を高圧（35MPa 前後）で送り出す、油圧ショベルの心臓部。円周に並んだ9本前後のピストンが、傾いた斜板に沿って往復して油を吸い・吐く。シリンダの穴とピストンのすき間は10μm前後で、摺動面の平面度と清浄度が性能と寿命を決める。",
    "title": "油圧ポンプの製造工程",
    "operations": [
@@ -21013,7 +21013,7 @@
    "url": "https://ygms3208.github.io/parts/marine-reduction-gear/",
    "system": "舶用推進系",
    "system_url": "https://ygms3208.github.io/systems/marine-propulsion/",
-   "material": "肌焼鋼（Ni-Cr-Mo系の浸炭用鍛鋼）",
+   "material": "",
    "summary": "中速機関の毎分数百〜1,000回転前後を、プロペラに合った毎分100〜300回転前後へ落とす大型のはすば歯車（やまば歯車もある）とピニオン。大歯車は直径1〜3m級・重さ数t〜数十tで、浸炭焼入れの後に歯面を研削して仕上げる。",
    "title": "舶用減速機歯車の製造工程",
    "operations": [
@@ -22650,7 +22650,7 @@
    "url": "https://ygms3208.github.io/parts/medium-speed-engine-camshaft/",
    "system": "舶用4ストローク中速機関",
    "system_url": "https://ygms3208.github.io/systems/marine-medium-speed-engine/",
-   "material": "浸炭鋼・窒化鋼など（鍛造）",
+   "material": "",
    "summary": "吸排気弁と燃料噴射ポンプを動かすカムを持つ、機関側面の軸受に通す長い軸。1〜2気筒ごとの区分（セグメント）をフランジとボルトでつなぐ構造が多く、燃料ポンプを押すカムは特に高い面圧を受ける。",
    "title": "中速機関カム軸の製造工程",
    "operations": [
@@ -22850,7 +22850,7 @@
    "url": "https://ygms3208.github.io/parts/medium-speed-engine-connecting-rod/",
    "system": "舶用4ストローク中速機関",
    "system_url": "https://ygms3208.github.io/systems/marine-medium-speed-engine/",
-   "material": "Cr-Mo鋼・Ni-Cr-Mo鋼（鍛造・調質）",
+   "material": "",
    "summary": "ピストンとクランク軸をつなぐ長さ1〜2m級の棒。大端をピストンごとライナの中を通して抜けるよう斜めに割り、合わせ面のセレーション（細かいのこ歯）でかみ合わせる「斜め割り」と、軸部と大端部を別体にしてボルトで結合する「マリン形」がある。",
    "title": "中速機関コンロッド（斜め割り・マリン形）の製造工程",
    "operations": [
@@ -23072,7 +23072,7 @@
    "url": "https://ygms3208.github.io/parts/medium-speed-engine-crankshaft/",
    "system": "舶用4ストローク中速機関",
    "system_url": "https://ygms3208.github.io/systems/marine-medium-speed-engine/",
-   "material": "Cr-Mo鋼・Ni-Cr-Mo鋼（調質）",
+   "material": "",
    "summary": "ピストンの力を回転に変える主軸で、長さ3〜10m級、重さ数t〜数十t。1本の鋼塊から鍛えた一体形が多く、ピン・ジャーナルの直径は数百mm級、真円度は0.01〜0.02mm前後が求められる。",
    "title": "中速機関クランク軸（一体鍛造）の製造工程",
    "operations": [
@@ -24543,7 +24543,7 @@
    "url": "https://ygms3208.github.io/parts/medium-speed-fuel-injection-valve/",
    "system": "大型過給機・燃料噴射・排ガス処理",
    "system_url": "https://ygms3208.github.io/systems/large-engine-turbo-injection-aftertreatment/",
-   "material": "浸炭鋼・工具鋼など（焼入れ）",
+   "material": "",
    "summary": "燃焼室の中央に付き、高圧の燃料を直径1mm前後以下の噴孔数個〜十数個から霧にして噴く部品。ばねで座に押し付けられたニードル（針弁）が燃料の圧力で持ち上がって開き、電子制御の機関では電磁弁で噴射の開始と量を決める噴射弁を使う。",
    "title": "中速機関燃料弁（ノズル・電子制御噴射弁）の製造工程",
    "operations": [
@@ -27920,7 +27920,7 @@
    "url": "https://ygms3208.github.io/parts/railway-drive-gear/",
    "system": "台車・輪軸",
    "system_url": "https://ygms3208.github.io/systems/railway-running-gear/",
-   "material": "浸炭鋼（SNCM など）の鍛造品",
+   "material": "",
    "summary": "電車のモータの回転を、減速して車軸に伝える歯車の組。モータ側の小歯車と、車軸に圧入した大歯車がはすば歯車でかみ合い、歯数比はおよそ1：6前後。浸炭焼入れした歯を研削で仕上げ、静かに長く回るように歯当たりを整える。",
    "title": "駆動歯車装置の製造工程",
    "operations": [

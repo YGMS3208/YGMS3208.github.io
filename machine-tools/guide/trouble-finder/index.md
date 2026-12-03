@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/trouble-finder/
 description: "工作機械の現場の困りごとから、原因の候補と読むべきページを引ける逆引き一覧。びびり、面粗さ、寸法のばらつき、熱、穴の位置、研削焼け、工具の欠けと抜け、切りくず、送り軸のアラーム、主軸の異音、チャックの把握力、段取りの長さ、稼働の低さ、衝突、安全。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-01
+updated: 2026-12-03
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -27,6 +27,10 @@ language: ja
 | 研削焼けが出る | ドレス、比研削量、研削液 | [研削焼けの検査](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/#g-burn) |
 | クランプで工作物が変形する | クランプ力、受け方、締める順番 | [クランプ力の計算](https://ygms3208.github.io/machine-tools/guide/workholding/#w-force) |
 | テーパの当たりが片寄る | 旋回角（半角か全角か）、モールステーパの比、中心高さ | [テーパの当たり](https://ygms3208.github.io/machine-tools/guide/taper-angles/#t-check) |
+| 旋削でテーパになる・寸法が少しずつ動く | 工作物のたわみと心押し、刃先の摩耗、熱 | [旋削の加工不良](https://ygms3208.github.io/machine-tools/guide/defects-turning/#t-size) |
+| エンドミルで壁が倒れる・段差が出る | 工具のたわみ（突出し）、補正値、熱 | [エンドミル加工の不良](https://ygms3208.github.io/machine-tools/guide/defects-milling/#m-size) |
+| 穴が大きい・曲がる・タップが折れる | ドリルの振れ、食い付き、下穴、同期 | [穴あけ・タップの不良](https://ygms3208.github.io/machine-tools/guide/defects-drilling/) |
+| 測るたびに寸法が違う | 温度（20℃）、測り方、測定器の校正 | [寸法と測定のトラブル](https://ygms3208.github.io/machine-tools/guide/defects-measurement/) |
 
 ## 工具の困りごと
 
@@ -36,6 +40,8 @@ language: ja
 | 工具がホルダから抜ける・滑る | 伝達トルク、脱脂、差込み長さ | [伝達トルク](https://ygms3208.github.io/machine-tools/guide/tool-holders/#h-torque) |
 | 振れが大きい | 清掃、ホルダの種類、締付けトルク | [振れと寿命](https://ygms3208.github.io/machine-tools/guide/tool-holders/#h-runout) |
 | 切りくずが絡む・詰まる | ブレーカの範囲、送り、クーラント | [切りくずの形](https://ygms3208.github.io/machine-tools/guide/cutting-tools/#t-chip) |
+| ステンレス・チタンで工具がすぐ傷む | 加工硬化と熱。送りを小さくしすぎない、速度を下げる、クーラント | [被削材の削りやすさ](https://ygms3208.github.io/machine-tools/guide/work-materials/#w-why) |
+| クーラントがにおう・泡が出る・さびる | 濃度・pH・混入油の管理 | [クーラントのトラブル](https://ygms3208.github.io/machine-tools/guide/defects-coolant/) |
 | 工具の長さが合わない | 工具長の方式、機内との差、温度 | [プリセッタの注意](https://ygms3208.github.io/machine-tools/guide/tool-presetter/#p-care) |
 
 ## 機械の困りごと
@@ -63,15 +69,19 @@ language: ja
 
 ## ほかのガイド
 
-- [工作機械の保全：点検表・状態監視・故障の診断 MAINTENANCE](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
+- [旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず DEFECTS: TURNING](https://ygms3208.github.io/machine-tools/guide/defects-turning/)
 
-- [油圧・空圧ユニット：工作機械を支える力の源 HYDRAULICS](https://ygms3208.github.io/machine-tools/guide/hydraulics/)
+- [フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損 DEFECTS: MILLING](https://ygms3208.github.io/machine-tools/guide/defects-milling/)
 
-- [工作機械の安全：運転モード・インターロック・法令と規格 SAFETY](https://ygms3208.github.io/machine-tools/guide/safety/)
+- [穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ DEFECTS: DRILLING & TAPPING](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)
+
+- [研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ DEFECTS: GRINDING](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)
+
+- [寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差 DEFECTS: MEASUREMENT](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-03、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/
 description: "工作機械とは、金属などを刃物・砥石・放電・光で削って、部品を決まった形と寸法に仕上げる機械。旋盤・マシニングセンタ・研削盤・歯車加工機など18機種の種類と違い、仕組み、価格の目安、選び方を図と3Dで解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-03
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -47,7 +47,7 @@ language: ja
 
 入門・全体
 
-[工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
+[工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
 
 切削と工具
 
@@ -67,7 +67,15 @@ language: ja
 
 保全・安全
 
-[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
+[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
+
+材料と削り方
+
+[被削材の選び方と削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/)[S45C](https://ygms3208.github.io/machine-tools/guide/material-s45c/)[SS400](https://ygms3208.github.io/machine-tools/guide/material-ss400/)[SCM435](https://ygms3208.github.io/machine-tools/guide/material-scm435/)[SCM415・SCM420（浸炭鋼）](https://ygms3208.github.io/machine-tools/guide/material-scm415/)[SUJ2](https://ygms3208.github.io/machine-tools/guide/material-suj2/)[SKD11](https://ygms3208.github.io/machine-tools/guide/material-skd11/)[SKD61](https://ygms3208.github.io/machine-tools/guide/material-skd61/)[SUS304](https://ygms3208.github.io/machine-tools/guide/material-sus304/)[SUS303](https://ygms3208.github.io/machine-tools/guide/material-sus303/)[SUS316・SUS316L](https://ygms3208.github.io/machine-tools/guide/material-sus316/)[SUS440C](https://ygms3208.github.io/machine-tools/guide/material-sus440c/)[鋳鉄（FC・FCD）](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)[A5052](https://ygms3208.github.io/machine-tools/guide/material-a5052/)[A6061](https://ygms3208.github.io/machine-tools/guide/material-a6061/)[A7075](https://ygms3208.github.io/machine-tools/guide/material-a7075/)[ADC12（アルミダイカスト）](https://ygms3208.github.io/machine-tools/guide/material-adc12/)[C3604（快削黄銅）](https://ygms3208.github.io/machine-tools/guide/material-c3604/)[Ti-6Al-4V（64チタン）](https://ygms3208.github.io/machine-tools/guide/material-ti64/)[インコネル718（Ni基耐熱合金）](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)[エンジニアリングプラスチック（POM・PEEK・MCナイロン）](https://ygms3208.github.io/machine-tools/guide/material-plastics/)
+
+加工不良の原因と対策
+
+[旋削の加工不良と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)[フライス・エンドミル加工の不良と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)[穴あけ・タップの不良と対策](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)[研削の不良と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)[寸法と測定のトラブル](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)[クーラントと切りくずのトラブル](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 
 仕様書と商談
 
@@ -206,6 +214,32 @@ language: ja
 
 どれを選ぶかは、工作物の形・大きさ・精度・生産量で決まる。[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)で条件から機種を絞り込める。よく比べられる組み合わせは[旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)、[立形と横形の違い](https://ygms3208.github.io/machine-tools/guide/vertical-vs-horizontal-mc/)、[3軸と5軸の違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)にまとめた。
 
+## NC工作機械と CNC工作機械の違い
+
+**いまの「NC工作機械」は、ほぼすべてが CNC（コンピュータ数値制御）である。**NC（数値制御）は、工具の位置や速度を数値の指令で動かす仕組みの総称で、初期の NC は電子回路やさん孔テープで指令を読んでいた。1970年代以降、制御装置にコンピュータが入り（CNC）、プログラムの記憶・編集、工具補正、図形の補間、画面での操作ができるようになった。日本の現場では、CNC のことも慣習的に「NC」と呼ぶ。
+
+| 言葉 | 意味 | いまの使われ方 |
+|---|---|---|
+| NC（数値制御） | 数値の指令で軸を動かす仕組みの総称 | 「NC旋盤」「NC装置」など、CNC も含めて広く使う |
+| CNC（コンピュータ数値制御） | コンピュータを内蔵した NC | 海外の資料・カタログでは CNC が一般的 |
+| 汎用機 | 人がハンドルで動かす機械 | 試作・修理・教育で使う |
+
+汎用機との違いと使い分けは[NC工作機械と汎用機の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)、プログラムの書き方は[NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)へ。
+
+## 工作機械の市場（いまの数字）
+
+日本の工作機械の受注額は、**2025年に1兆6,043億円**（前年比8.0%増、日本工作機械工業会の確報）で、そのうち**72.5%が海外向け**だった。工場の設備投資は工作機械から始まることが多く、受注は製造業の景気の先行指標として毎月注目される。需要の中身（自動車・半導体・航空機）と、自動化・EV・AI の流れは[工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)にまとめた。
+
+## もっと深く知る
+
+| 知りたいこと | ページ |
+|---|---|
+| 材料ごとの削り方（S45C・SUS304・アルミ・チタンなど20材料） | [被削材の削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/) |
+| 加工不良の原因と対策（旋削・エンドミル・穴あけ・研削・測定・クーラント） | [加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/) |
+| 機種別のメーカー | [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/) |
+| 仕事と資格（技能検定） | [工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/) |
+| 商談・打ち合わせの言葉 | [商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/) |
+
 ## 選び方と、違い。
 
 ワークの形・精度・生産量から機種を絞り込む方法と、よく比べられる機種の違いをまとめています。
@@ -297,7 +331,7 @@ NC化と合わせて、加工以外の作業の自動化も進んだ。マシニ
 
 **Q. 日本の工作機械メーカーにはどこがありますか**
 
-例として、DMG森精機、ヤマザキマザック、オークマ、牧野フライス製作所、ジェイテクト、安田工業、岡本工作機械製作所、三井精機工業などがあり、NC装置ではファナックが知られています（並びは順位ではありません）。機種ごとの代表的なメーカーの例は、各設備のページに載せています。
+例として、DMG森精機、ヤマザキマザック、オークマ、牧野フライス製作所、ジェイテクト、安田工業、岡本工作機械製作所、三井精機工業などがあり、NC装置ではファナックが知られています（並びは順位ではありません）。機種ごとの代表的なメーカーの例は、各設備のページに載せています。機種別の一覧は[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)へ。
 
 **Q. 工作機械の受注額はなぜ注目されるのですか**
 
@@ -307,9 +341,17 @@ NC化と合わせて、加工以外の作業の自動化も進んだ。マシニ
 
 精度・主軸・送り軸の状態、NC 装置の保守の期限、安全装置、取扱説明書とプログラムの有無を確かめます。詳しくは[中古工作機械の見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)にあります。
 
+**Q. NC工作機械と CNC工作機械は違うものですか**
+
+いまの NC 工作機械は、ほぼすべてがコンピュータを内蔵した CNC です。日本では CNC も含めて「NC」と呼ぶのが一般的です。違いはNC工作機械と CNC工作機械の違いにまとめました。
+
+**Q. 材料によって削り方は変わりますか**
+
+大きく変わります。切削速度の目安は、アルミが数百〜1,000 m/min、鋼が150〜250 m/min、ステンレスが100〜200 m/min、チタンが40〜80 m/min（超硬工具、目安）。材料ごとの削り方は[被削材の削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/)へ。
+
 **Q. 工作機械はどこから学べばよいですか**
 
 [工作機械の学び方（10のステップ）](https://ygms3208.github.io/machine-tools/guide/learning-path/)から読むのがおすすめです。用語は[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)、数字は[実務ハンドブック](https://ygms3208.github.io/machine-tools/guide/)の計算ツールで確かめられます。
 
 ---
-出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-03、CC BY-NC 4.0）

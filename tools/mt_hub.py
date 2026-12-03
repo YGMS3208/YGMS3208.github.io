@@ -58,6 +58,28 @@ TYPES = (
  f'<a href="{G}lathe-vs-machining-center/">旋盤とマシニングセンタの違い</a>、<a href="{G}vertical-vs-horizontal-mc/">立形と横形の違い</a>、<a href="{G}3-axis-vs-5-axis/">3軸と5軸の違い</a>にまとめた。</p>'
  '</article></div></section>')
 
+# ---- NC and CNC, the market today, and where to read next (materials, defects, makers, careers) ----
+MORE = (
+ '<section class="sec tight" id="nc-cnc"><div class="wrap"><article class="prose"><h2>NC工作機械と CNC工作機械の違い</h2>'
+ '<p><b>いまの「NC工作機械」は、ほぼすべてが CNC（コンピュータ数値制御）である。</b>NC（数値制御）は、工具の位置や速度を数値の指令で動かす仕組みの総称で、初期の NC は電子回路やさん孔テープで指令を読んでいた。'
+ '1970年代以降、制御装置にコンピュータが入り（CNC）、プログラムの記憶・編集、工具補正、図形の補間、画面での操作ができるようになった。日本の現場では、CNC のことも慣習的に「NC」と呼ぶ。</p>'
+ '<div class="tw"><table><thead><tr><th>言葉</th><th>意味</th><th>いまの使われ方</th></tr></thead><tbody>'
+ '<tr><td>NC（数値制御）</td><td>数値の指令で軸を動かす仕組みの総称</td><td>「NC旋盤」「NC装置」など、CNC も含めて広く使う</td></tr>'
+ '<tr><td>CNC（コンピュータ数値制御）</td><td>コンピュータを内蔵した NC</td><td>海外の資料・カタログでは CNC が一般的</td></tr>'
+ '<tr><td>汎用機</td><td>人がハンドルで動かす機械</td><td>試作・修理・教育で使う</td></tr></tbody></table></div>'
+ f'<p>汎用機との違いと使い分けは<a href="{G}nc-vs-conventional/">NC工作機械と汎用機の違い</a>、プログラムの書き方は<a href="{G}nc-programming/">NCプログラムの基本</a>へ。</p>'
+ '<h2 id="market">工作機械の市場（いまの数字）</h2>'
+ '<p>日本の工作機械の受注額は、<b>2025年に1兆6,043億円</b>（前年比8.0%増、日本工作機械工業会の確報）で、そのうち<b>72.5%が海外向け</b>だった。工場の設備投資は工作機械から始まることが多く、受注は製造業の景気の先行指標として毎月注目される。'
+ f'需要の中身（自動車・半導体・航空機）と、自動化・EV・AI の流れは<a href="{G}market-trends/">工作機械の市場とトレンド</a>にまとめた。</p>'
+ '<h2 id="more">もっと深く知る</h2>'
+ '<div class="tw"><table><thead><tr><th>知りたいこと</th><th>ページ</th></tr></thead><tbody>'
+ f'<tr><td>材料ごとの削り方（S45C・SUS304・アルミ・チタンなど20材料）</td><td><a href="{G}work-materials/">被削材の削りやすさ比較</a></td></tr>'
+ f'<tr><td>加工不良の原因と対策（旋削・エンドミル・穴あけ・研削・測定・クーラント）</td><td><a href="{G}defects-turning/">加工不良の原因と対策</a></td></tr>'
+ f'<tr><td>機種別のメーカー</td><td><a href="{G}machine-tool-makers/">工作機械メーカー一覧</a></td></tr>'
+ f'<tr><td>仕事と資格（技能検定）</td><td><a href="{G}careers/">工作機械の仕事と資格</a></td></tr>'
+ f'<tr><td>商談・打ち合わせの言葉</td><td><a href="{G}sales-qa/">商談でよく聞かれる細かい質問</a></td></tr>'
+ '</tbody></table></div></article></div></section>')
+
 def qa(q, a): return f'<details class="qa"><summary>{q}</summary><div class="qb"><p>{a}</p></div></details>'
 FAQ = ('<section class="sec tight" id="faq"><div class="wrap"><article class="prose"><h2>工作機械のよくある質問</h2>'
  + qa("工作機械とは何ですか", "金属などの材料から不要な部分を削り取り、部品を決まった形と寸法に仕上げる機械です。刃物・砥石・放電・レーザ光などで加工します。機械の部品をつくる機械なので「マザーマシン」と呼ばれます。")
@@ -66,9 +88,11 @@ FAQ = ('<section class="sec tight" id="faq"><div class="wrap"><article class="pr
  + qa("工作機械はどんな部品でできていますか", f"主軸（工具や工作物を回す）、送り軸（<a href=\"{MT}components/ball-screw/\">ボールねじ</a>とサーボモータ）、案内面（<a href=\"{MT}components/linear-guide/\">リニアガイド</a>やすべり案内面）、ベッド・コラムなどの構造物、そして全体を動かす <a href=\"{MT}components/cnc/\">NC装置</a> が中心です。構成部品の各ページ（<a href=\"{MT}components/spindle/\">主軸</a>など）で仕組みを図解しています。")
  + qa("工作機械の価格はどのくらいですか", f"新品の本体で、小型の立形マシニングセンタや NC 旋盤が1,000万〜2,500万円前後、横形マシニングセンタや複合加工機が3,000万〜1億円前後、5軸機や門形・大型機は数千万〜数億円が目安です。工具・治具・自動化・据付けで本体の2〜5割ほどが加わることが多く、仕様と時期で大きく変わるため、見積りで確かめてください。投資の考え方は<a href=\"{G}line-planning/\">設備計画の基本</a>にあります。")
  + qa("工作機械はどれくらい使えますか", f"手入れをすれば20年以上使われる機械も多くあります。精度を保つには、潤滑・レベル・主軸の点検と、定期的な精度検査が欠かせません（<a href=\"{G}maintenance-basics/\">工作機械の保全</a>）。税法上の耐用年数は業種の区分で決まるため、国税庁の表や税理士に確かめてください。")
- + qa("日本の工作機械メーカーにはどこがありますか", "例として、DMG森精機、ヤマザキマザック、オークマ、牧野フライス製作所、ジェイテクト、安田工業、岡本工作機械製作所、三井精機工業などがあり、NC装置ではファナックが知られています（並びは順位ではありません）。機種ごとの代表的なメーカーの例は、各設備のページに載せています。")
+ + qa("日本の工作機械メーカーにはどこがありますか", f"例として、DMG森精機、ヤマザキマザック、オークマ、牧野フライス製作所、ジェイテクト、安田工業、岡本工作機械製作所、三井精機工業などがあり、NC装置ではファナックが知られています（並びは順位ではありません）。機種ごとの代表的なメーカーの例は、各設備のページに載せています。機種別の一覧は<a href=\"{G}machine-tool-makers/\">工作機械メーカー一覧</a>へ。")
  + qa("工作機械の受注額はなぜ注目されるのですか", "工作機械は工場の設備投資で最初に買われることが多く、受注の増減が製造業の景気の先行きを映すためです。日本工作機械工業会が毎月の受注額を公表しています。")
  + qa("中古の工作機械を買うときの注意は", f"精度・主軸・送り軸の状態、NC 装置の保守の期限、安全装置、取扱説明書とプログラムの有無を確かめます。詳しくは<a href=\"{G}used-machines/\">中古工作機械の見方</a>にあります。")
+ + qa("NC工作機械と CNC工作機械は違うものですか", f"いまの NC 工作機械は、ほぼすべてがコンピュータを内蔵した CNC です。日本では CNC も含めて「NC」と呼ぶのが一般的です。違いは<a href=\"#nc-cnc\">NC工作機械と CNC工作機械の違い</a>にまとめました。")
+ + qa("材料によって削り方は変わりますか", f"大きく変わります。切削速度の目安は、アルミが数百〜1,000 m/min、鋼が150〜250 m/min、ステンレスが100〜200 m/min、チタンが40〜80 m/min（超硬工具、目安）。材料ごとの削り方は<a href=\"{G}work-materials/\">被削材の削りやすさ比較</a>へ。")
  + qa("工作機械はどこから学べばよいですか", f"<a href=\"{G}learning-path/\">工作機械の学び方（10のステップ）</a>から読むのがおすすめです。用語は<a href=\"{MT}glossary/\">用語辞典</a>、数字は<a href=\"{G}\">実務ハンドブック</a>の計算ツールで確かめられます。")
  + "</article></div></section>")
 
@@ -80,11 +104,13 @@ if 'id="types"' not in s:
     # table and questions before the guide list ("選び方と、違い。")
     j = s.rindex('<section', 0, s.index("選び方と、違い。"))
     s = s[:j] + TYPES + s[j:]
+    j2 = s.index("</section>", s.index('id="types"')) + len("</section>")
+    s = s[:j2] + MORE + s[j2:]
     k = s.index('</div><div class="wrap mfoot">')   # inside the page, after the last article
     s = s[:k] + FAQ + s[k:]
     s = s.replace("</style>", ".mtshort{max-width:860px}.mtshort ul{margin-top:.6em}#types table td:last-child{white-space:nowrap}</style>", 1)
 open(P, "w", encoding="utf-8").write(s)
 S = os.path.join(SITE, "tools", "extra_chars.txt")
 cur = set(open(S, encoding="utf-8").read()) if os.path.exists(S) else set()
-open(S, "w", encoding="utf-8").write("".join(sorted(cur | set("工作機械とは、ひとことで工作機械の種類一覧（18機種）工作機械のよくある質問"))))
+open(S, "w", encoding="utf-8").write("".join(sorted(cur | set("工作機械とは、ひとことで工作機械の種類一覧（18機種）工作機械のよくある質問NC工作機械と CNC工作機械の違い工作機械の市場（いまの数字）もっと深く知る"))))
 print("machine-tool hub: short answer, 18-type table, FAQ")

@@ -41,9 +41,9 @@ language: ja
 - [歯車研削盤とは](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
 - [ホブ盤とは](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)
 - [ギヤスカイビング盤とは](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)
+- [工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
 - [横形マシニングセンタとは](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 - [内面研削盤とは](https://ygms3208.github.io/machine-tools/internal-grinder/)
-- [レーザ加工機とは](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-preventive-maintenance)
 

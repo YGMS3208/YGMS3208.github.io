@@ -34,6 +34,7 @@ language: ja
 ## タクトタイムが出てくるページ
 
 - [FMS・自動化セルとライン構成](https://ygms3208.github.io/machine-tools/automation/fms-cell/)トランスファーラインは、特定のワーク専用に作った専用機・トランスファーマシンを工程順に並べ、決まったタクト（1個を送り出す時間間隔）でワークを送るラインである。
+- [工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
 - [工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)ローダ・ロボット、タクトと台数、投資回収。
 - [専用機・トランスファーマシンとは](https://ygms3208.github.io/machine-tools/transfer-machine/)必要な生産量（タクトタイム）を満たすか
 - [自動車部品の製造工程](https://ygms3208.github.io/automotive/)タクトタイム: 1個（1台）をつくるのに許される時間。

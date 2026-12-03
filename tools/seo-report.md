@@ -1,8 +1,8 @@
 # SEO 点検レポート
 
-対象 2311 ページ（うち検索に出すページ 701、意図して検索に出さないページ 1609）。`python3 tools/seo_audit.py` で作り直す。
+対象 2350 ページ（うち検索に出すページ 739、意図して検索に出さないページ 1610）。`python3 tools/seo_audit.py` で作り直す。
 - エラー：0 件
-- 注意：1453 件
+- 注意：1451 件
 
 ## エラー（直す）
 
@@ -40,7 +40,7 @@
 - /machine-tools/guide/taper-angles/（185字）
 - /machine-tools/guide/tool-presetter/（162字）
 
-### 本文からのリンクが1本だけ（1377）
+### 本文からのリンクが1本だけ（1378）
 
 - /machine-tools/glossary/balance-grade/
 - /machine-tools/glossary/canned-cycle/
@@ -53,7 +53,6 @@
 - /machine-tools/glossary/shedding/
 - /machine-tools/glossary/sine-bar/
 - /machine-tools/glossary/slug/
-- /machine-tools/glossary/tool-radius-comp/
 - /machine-tools/glossary/wheel-concentration/
 - /methods/chemical-processing/
 - /methods/logistics/
@@ -82,16 +81,16 @@
 - /parts/airbag/op20/
 - /parts/airbag/op40/
 - /parts/airbag/op50/
-- …ほか 1337 件
+- /parts/airbag/op60/
+- …ほか 1338 件
 
-### 本文が少ない（400字未満）（55）
+### 本文が少ない（400字未満）（52）
 
 - /machine-tools/glossary/sine-bar/（217字）
 - /machine-tools/glossary/slug/（225字）
 - /machine-tools/glossary/shedding/（240字）
 - /machine-tools/glossary/profile-tolerance/（244字）
 - /machine-tools/glossary/wheel-concentration/（247字）
-- /machine-tools/glossary/cermet/（249字）
 - /machine-tools/glossary/balance-grade/（263字）
 - /machine-tools/glossary/crater-wear/（266字）
 - /machine-tools/glossary/cusp-height/（267字）
@@ -108,12 +107,13 @@
 - /machine-tools/glossary/point-cloud/（301字）
 - /systems/ball-screws/（301字）
 - /machine-tools/glossary/grinding-ratio/（303字）
+- /machine-tools/glossary/cermet/（307字）
 - /systems/surgical-instruments/（308字）
 - /machine-tools/glossary/mttr/（309字）
+- /machine-tools/glossary/skill-test/（312字）
 - /machine-tools/glossary/bell-mouth/（314字）
 - /machine-tools/glossary/aerostatic-bearing/（320字）
 - /machine-tools/glossary/specific-removal-rate/（320字）
-- /machine-tools/glossary/flank-wear/（334字）
 - /machine-tools/glossary/second-cut/（335字）
 - /machine-tools/glossary/ded/（336字）
 - /machine-tools/glossary/macro-program/（336字）
@@ -123,7 +123,7 @@
 - /machine-tools/glossary/workholding/（351字）
 - /machine-tools/glossary/predictive-maintenance/（352字）
 - /machine-tools/glossary/jig-setup/（353字）
+- /machine-tools/glossary/free-cutting/（356字）
 - /machine-tools/glossary/assist-gas/（360字）
-- /machine-tools/glossary/taylor-equation/（363字）
-- /machine-tools/glossary/stability-lobe/（365字）
-- …ほか 15 件
+- /machine-tools/glossary/chip-thinning/（366字）
+- …ほか 12 件
