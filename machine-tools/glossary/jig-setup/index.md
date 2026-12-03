@@ -30,6 +30,7 @@ language: ja
 
 ## 治具立てが出てくるページ
 
+- [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)試作とリピート品が月に数百点ある工場では、部品ごとにバイスや専用治具を載せ替える段取りが、機械の時間の大半を食う。
 - [設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 - [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)→ 大は小を兼ねない 薄いリングに「治具立てが要る」と言われた外周を爪で締めると、はずした後に三角形にゆがむため。
 

@@ -42,8 +42,8 @@ language: ja
 - [ホブ盤とは](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)
 - [ギヤスカイビング盤とは](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)
 - [工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
+- [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
 - [横形マシニングセンタとは](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
-- [内面研削盤とは](https://ygms3208.github.io/machine-tools/internal-grinder/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-preventive-maintenance)
 

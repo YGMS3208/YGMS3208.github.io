@@ -36,6 +36,7 @@ language: ja
 - [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)水溶性か油性か、タンクの容量、センタースルー（工具の中から出す）
 - [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)→ 精度検査の読み方 スルースピンドルクーラントは何MPa にするか標準的には 1.5MPa、深穴や切りくずの排出を重く見るなら 3.5〜7MPa（目安）。
 - [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)
+- [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)主軸を上げ、工具の中から出すクーラント（センタースルー）と主軸まわりのノズルを出す
 - [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)プログラム確認下穴の深さを決める、主軸スルークーラントの準備をする、タップの送り速度を計算する
 

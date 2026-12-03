@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/trouble-finder/
 description: "工作機械の現場の困りごとから、原因の候補と読むべきページを引ける逆引き一覧。びびり、面粗さ、寸法のばらつき、熱、穴の位置、研削焼け、工具の欠けと抜け、切りくず、送り軸のアラーム、主軸の異音、チャックの把握力、段取りの長さ、稼働の低さ、衝突、安全。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -31,6 +31,7 @@ language: ja
 | エンドミルで壁が倒れる・段差が出る | 工具のたわみ（突出し）、補正値、熱 | [エンドミル加工の不良](https://ygms3208.github.io/machine-tools/guide/defects-milling/#m-size) |
 | 穴が大きい・曲がる・タップが折れる | ドリルの振れ、食い付き、下穴、同期 | [穴あけ・タップの不良](https://ygms3208.github.io/machine-tools/guide/defects-drilling/) |
 | 測るたびに寸法が違う | 温度（20℃）、測り方、測定器の校正 | [寸法と測定のトラブル](https://ygms3208.github.io/machine-tools/guide/defects-measurement/) |
+| 夜の無人運転で寸法が外れる | 室温と空調、工具の摩耗、パレットの座面、機内計測 | [無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/#a-five) |
 
 ## 工具の困りごと
 
@@ -42,6 +43,7 @@ language: ja
 | 切りくずが絡む・詰まる | ブレーカの範囲、送り、クーラント | [切りくずの形](https://ygms3208.github.io/machine-tools/guide/cutting-tools/#t-chip) |
 | ステンレス・チタンで工具がすぐ傷む | 加工硬化と熱。送りを小さくしすぎない、速度を下げる、クーラント | [被削材の削りやすさ](https://ygms3208.github.io/machine-tools/guide/work-materials/#w-why) |
 | クーラントがにおう・泡が出る・さびる | 濃度・pH・混入油の管理 | [クーラントのトラブル](https://ygms3208.github.io/machine-tools/guide/defects-coolant/) |
+| クーラントが泡立つ・タンクからあふれる | 蒸発による濃度の上昇（屈折計で測る）、高圧クーラント | [クーラントの濃度の管理](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/#u-coolant) |
 | 工具の長さが合わない | 工具長の方式、機内との差、温度 | [プリセッタの注意](https://ygms3208.github.io/machine-tools/guide/tool-presetter/#p-care) |
 
 ## 機械の困りごと
@@ -53,12 +55,16 @@ language: ja
 | チャックの把握力が不安定 | 油圧、アキュムレータ、チャックの潤滑 | [チャックの圧力](https://ygms3208.github.io/machine-tools/guide/hydraulics/#y-pressure) |
 | ボールバーの円がゆがむ | 反転の段差・45°の楕円・突起 | [円の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/#a-bb) |
 | 検収で精度の値が合わない | 規格・測り方・不確かさ | [合否判定](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/#a-unc) |
+| パレット交換の後に位置がずれる | 座面の切粉・乾いたクーラント、洗浄とエアブロー | [パレットの座面を守る](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/#u-seat) |
+| リニアスケールの異常・主軸の錆が続く | 圧縮空気の水・油・錆（ドライヤ・フィルタ・配管） | [圧縮空気の管理](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/#u-air) |
 
 ## 段取り・運用の困りごと
 
 | 困りごと | まず見ること | 読むページ |
 |---|---|---|
 | 段取りに時間がかかる | 内段取りと外段取り、調整 | [段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/) |
+| 品種が多く、治具の載せ替えばかりしている | つかむ部分の素材と治具の共通化、5軸 | [素材と治具の共通化](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/#f-common) |
+| 素材費が高い（チタン・インコネル） | つかみ代を減らす方式 | [つかみ代の素材費の計算](https://ygms3208.github.io/machine-tools/guide/stock-grip/#g-calc) |
 | 機械が止まりがち・稼働が低い | 停止の理由、可動率、OEE | [OEE](https://ygms3208.github.io/machine-tools/guide/line-planning/#l-oee) |
 | プログラムで衝突しそう | シミュレーション、エアカット | [動かす前の確かめ方](https://ygms3208.github.io/machine-tools/guide/nc-programming/#n-check) |
 | 段取り中が危ない | 運転モード、インタロック | [運転モードと扉](https://ygms3208.github.io/machine-tools/guide/safety/#s-mode) |
@@ -84,4 +90,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-04、CC BY-NC 4.0）

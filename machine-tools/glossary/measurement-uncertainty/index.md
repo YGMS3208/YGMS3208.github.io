@@ -37,6 +37,7 @@ language: ja
 - [設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)規格と測定の不確かさを決めておく（合否判定）
 - [工作機械の剛性・びびり・熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)部品の公差に対して、機械の位置決め、熱変位、たわみ、工具の振れと摩耗、測定の不確かさを足し合わせ、合計が公差の1/3〜1/5に収まるかを見る。
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
+- [無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)機内計測の不確かさに対して公差が狭い
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-measurement-uncertainty)
 

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/ultra-precision/
 description: "超精密加工機の仕組みと使い方を解説。光学レンズの金型や反射鏡をつくる単結晶ダイヤモンド工具による鏡面切削、延性モード加工、空気静圧軸受・油静圧案内、リニアモータとナノメートルの分解能、恒温室と除振、削れる材料（無電解ニッケル・銅・アルミ）と鉄が削れない理由、非接触の形状測定。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -66,15 +66,15 @@ language: ja
 
 - [剛性・びびり・熱変位を数字で見る DESIGN](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
 
+- [無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方 ACCURACY IN UNATTENDED MACHINING](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
+
 - [幾何公差とデータム：図面の「形」と「位置」の決まり GD&T](https://ygms3208.github.io/machine-tools/guide/gdt/)
 
 - [3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け 3D SCANNING](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)
-
-- [点群からCAD比較・リバースエンジニアリングまで SCAN TO CAD](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「超精密加工機：ナノメートルの面をつくる」https://ygms3208.github.io/machine-tools/guide/ultra-precision/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「超精密加工機：ナノメートルの面をつくる」https://ygms3208.github.io/machine-tools/guide/ultra-precision/（更新 2026-12-04、CC BY-NC 4.0）

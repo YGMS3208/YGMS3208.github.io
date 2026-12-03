@@ -34,6 +34,8 @@ FA部品・機械要素
 - [ボールねじとは](https://ygms3208.github.io/machine-tools/components/ball-screw/)対策には、ねじ軸を引っ張って取り付けるプリテンション、中空冷却、テーブル位置を直接測るリニアスケールによるフルクローズド制御がある。
 - [サーボモータとリニアモータとは](https://ygms3208.github.io/machine-tools/components/servo-motor/)モータの回転角から位置を管理する方式をセミクローズドループ、テーブル側に付けたリニアスケール（直線位置を測る目盛り付きの検出器）で実際の位置を測る方式をフルクローズドループという。
 - [熱変位とは](https://ygms3208.github.io/machine-tools/components/thermal-displacement/)送り軸にリニアスケールを使うフルクローズドループ制御にすれば、ボールねじの伸びの影響を受けにくい。
+- [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)リニアスケールの異常・主軸の錆が続く
+- [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)水・油・錆が入り、リニアスケールや主軸の軸受が壊れる
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-linear-scale)
 

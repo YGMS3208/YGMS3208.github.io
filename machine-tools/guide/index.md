@@ -28,7 +28,7 @@ language: ja
 
 精度と測定
 
-[精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[幾何公差とデータム](https://ygms3208.github.io/machine-tools/guide/gdt/)[3Dスキャナの方式と選び方](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[超精密加工機](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
+[精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)[幾何公差とデータム](https://ygms3208.github.io/machine-tools/guide/gdt/)[3Dスキャナの方式と選び方](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[超精密加工機](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
 
 研削とクーラント
 
@@ -36,7 +36,7 @@ language: ja
 
 生産技術・段取り
 
-[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)[つかみ代と素材費](https://ygms3208.github.io/machine-tools/guide/stock-grip/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 ロボット・自動化・フィジカルAI
 
@@ -44,7 +44,7 @@ language: ja
 
 保全・安全
 
-[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
+[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[長時間の無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
 
 材料と削り方
 

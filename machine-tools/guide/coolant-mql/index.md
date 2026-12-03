@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/coolant-mql/
 description: "切削油剤（クーラント）の選び方と管理を解説。水溶性・不水溶性・MQL（極微量潤滑）・ドライ加工の比較、水溶性クーラントの濃度・pH・液温・腐敗の管理、高圧クーラント（スルースピンドル）、MQLの内部給油と外部給油と機械側の対策、オイルミスト・火災・皮膚炎への注意、廃液処理とコスト。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -31,7 +31,7 @@ language: ja
 | 浮上油（しゅう動面の油の混入） | 毎日すくい取る | 腐敗と臭い、皮膚炎 |
 | 切りくず・スラッジ | フィルタとタンクの清掃 | ノズルの詰まり、面の傷 |
 
-濃度は屈折計で測り、補給の液で調整する。水だけを足し続けると濃度が下がる。研削盤のクーラントは[研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)で詳しく扱っている。
+濃度は屈折計で測り、補給の液で調整する。水だけを足し続けると濃度が下がる。逆に、長時間の運転と高圧クーラントでは水だけが蒸発して濃くなり、泡立ちと漏れの原因になる（[無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/#u-coolant)）。研削盤のクーラントは[研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)で詳しく扱っている。
 
 ## 高圧クーラント
 
@@ -62,4 +62,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「クーラント・MQL・ドライ加工の選び方と管理」https://ygms3208.github.io/machine-tools/guide/coolant-mql/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「クーラント・MQL・ドライ加工の選び方と管理」https://ygms3208.github.io/machine-tools/guide/coolant-mql/（更新 2026-12-04、CC BY-NC 4.0）

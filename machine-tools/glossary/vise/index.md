@@ -33,11 +33,13 @@ language: ja
 
 - [5軸マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/5-axis-machining-center/training/)
 - [汎用工作機械とは](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)工作物はバイスやクランプで必ず固定し、手で押さえない。
+- [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)荒は古い立形、5軸は仕上げ。同じバイスごと移す…
 - [旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)ラダー（シーケンス）の書き方：コメント、デバイスの番号の割り振り、異常処理の書き方のルール。
 - [段取り替えの短縮（SMED）](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)治具とバイスの位置を、ピンやゼロポイントで決まる構造にし、芯出しをなくす。
+- [つかみ代とは](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
 - [平面研削盤とは](https://ygms3208.github.io/machine-tools/surface-grinder/)アルミなど磁石につかない材料は、バイスや真空チャックで保持する。
-- [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)治具・バイスの取付けテーブルに取り付け、ダイヤルゲージで基準面の平行を出す。
+- [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-vise)

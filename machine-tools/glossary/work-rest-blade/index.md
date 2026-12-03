@@ -34,6 +34,7 @@ language: ja
 ## 受板が出てくるページ
 
 - [トルクコンバータの製造工程](https://ygms3208.github.io/parts/torque-converter/)インペラ・タービンのシェルとブレードをプレス成形する。
+- [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)ある部品加工の会社では、小形の発電用タービンのブレードを削っている。
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)センタレス研削の芯高・ブレード角が合っていない（等径ひずみ）
 - [溶接・接合とは](https://ygms3208.github.io/methods/joining/)エンジン・駆動系：吸排気バルブは傘部の耐熱鋼と軸部の鋼を摩擦圧接し、トルクコンバータはブレードを炉中ろう付けで固定する。
 - [プレス加工とは](https://ygms3208.github.io/methods/stamping/)トルクコンバータのシェルとブレードもプレス成形品である。

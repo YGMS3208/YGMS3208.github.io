@@ -272,7 +272,7 @@ language: ja
 
 精度と測定
 
-[精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[幾何公差とデータム](https://ygms3208.github.io/machine-tools/guide/gdt/)[3Dスキャナの方式と選び方](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[超精密加工機](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
+[精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)[幾何公差とデータム](https://ygms3208.github.io/machine-tools/guide/gdt/)[3Dスキャナの方式と選び方](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[超精密加工機](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
 
 研削とクーラント
 
@@ -280,7 +280,7 @@ language: ja
 
 生産技術・段取り
 
-[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)[つかみ代と素材費](https://ygms3208.github.io/machine-tools/guide/stock-grip/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 ロボット・自動化・フィジカルAI
 
@@ -288,7 +288,7 @@ language: ja
 
 保全・安全
 
-[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
+[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[長時間の無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
 
 材料と削り方
 
@@ -352,7 +352,7 @@ language: ja
 
 加工法の基本と、工作機械の違い・選び方をまとめた解説です。
 
-[工作機械の学び方：はじめての10ステップ](https://ygms3208.github.io/machine-tools/guide/learning-path/)[切削条件の決め方と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)[切削工具の種類・材種と、傷み方の見分け方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)[NCプログラムの基本：Gコード・座標系・工具補正](https://ygms3208.github.io/machine-tools/guide/nc-programming/)[精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[設備計画の基本：タクト・必要台数・OEE・投資回収](https://ygms3208.github.io/machine-tools/guide/line-planning/)[工作機械の保全：点検表・状態監視・故障の診断](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[工作機械の安全：運転モード・インターロック・法令と規格](https://ygms3208.github.io/machine-tools/guide/safety/)[工作機械の歴史と業界：年表・分類・統計・トレンド](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械：汎用旋盤・フライス盤・ボール盤](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[油圧・空圧ユニット：工作機械を支える力の源](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)[超精密加工機：ナノメートルの面をつくる](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)[AM複合加工機：盛ってから削る](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)[ツールホルダの選び方：コレット・ミーリングチャック・油圧・焼ばめ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)[主軸インタフェースの比較：BT・二面拘束・HSK・ポリゴン](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)[ツールプリセッタと工具データの管理](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)[工具管理：寿命・予備工具・工具室・データ](https://ygms3208.github.io/machine-tools/guide/tool-management/)[CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)[3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[幾何公差とデータム：図面の「形」と「位置」の決まり](https://ygms3208.github.io/machine-tools/guide/gdt/)[ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮：内段取りを外段取りに](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[クーラント・MQL・ドライ加工の選び方と管理](https://ygms3208.github.io/machine-tools/guide/coolant-mql/)[商談でよく聞かれる細かい質問：答えの目安と確かめ方](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[テーパの呼び方と旋回角：「1/20」「5度」は何度振るか](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方：振り・心間・主軸端・旋回角](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方：テーブル・主軸・ATC・送り](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ：電源・エア・基礎・搬入の決めごと](https://ygms3208.github.io/machine-tools/guide/installation/)[取付・加工可否の確認：図面を受け取ってから○×を返すまで](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く：心間・センタ穴・肩研削・定寸・重量物](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く：モジュール・歯数・段付き・逃げ・精度等級](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[工作機械メーカー一覧：機種別の代表的なメーカーと選び方](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定](https://ygms3208.github.io/machine-tools/guide/careers/)[被削材の選び方と削りやすさ比較：鋼・ステンレス・アルミ・チタン・樹脂](https://ygms3208.github.io/machine-tools/guide/work-materials/)[S45C：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-s45c/)[SS400：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-ss400/)[SCM435：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-scm435/)[SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-scm415/)[SUJ2：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-suj2/)[SKD11：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-skd11/)[SKD61：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-skd61/)[SUS304：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus304/)[SUS303：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus303/)[SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus316/)[SUS440C：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus440c/)[鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)[A5052：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a5052/)[A6061：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a6061/)[A7075：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a7075/)[ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-adc12/)[C3604（快削黄銅）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-c3604/)[Ti-6Al-4V（64チタン）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-ti64/)[インコネル718（Ni基耐熱合金）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)[エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-plastics/)[旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず](https://ygms3208.github.io/machine-tools/guide/defects-turning/)[フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損](https://ygms3208.github.io/machine-tools/guide/defects-milling/)[穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)[研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)[寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)[クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)[塑性加工とは：種類・冷間と熱間・切削との違いと選び方](https://ygms3208.github.io/machine-tools/guide/forming-basics/)[せん断・打抜き：クリアランス・切り口・抜き力の計算とファインブランキング](https://ygms3208.github.io/machine-tools/guide/shearing/)[曲げ加工：プレスブレーキの V 幅・曲げ力・スプリングバック・展開長](https://ygms3208.github.io/machine-tools/guide/bending/)[深絞り：絞り比・ブランク径・しわと割れ・再絞りとしごき](https://ygms3208.github.io/machine-tools/guide/deep-drawing/)[プレス機械と金型：機械式・サーボ・油圧の違い、能力・ダイハイト・SPM、順送とトランスファ](https://ygms3208.github.io/machine-tools/guide/press-machines/)[板金加工の流れ：展開・切断（レーザ・タレパン）・曲げ・溶接と精度の目安](https://ygms3208.github.io/machine-tools/guide/sheet-metal/)[鍛造の種類と選び方：熱間・温間・冷間、型鍛造と自由鍛造、精度と削り代](https://ygms3208.github.io/machine-tools/guide/forging-types/)[圧延・押出し・引抜き・転造：素材と形材をつくる塑性加工](https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/)[そのほかの塑性加工：へら絞り・ロール成形・パイプ曲げ・ハイドロフォーミング・ヘミング](https://ygms3208.github.io/machine-tools/guide/other-forming/)[FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全](https://ygms3208.github.io/machine-tools/guide/fa-components/)[設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育](https://ygms3208.github.io/machine-tools/guide/robot-safety/)[工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI](https://ygms3208.github.io/machine-tools/guide/machine-data/)[フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)[素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鋳造とは](https://ygms3208.github.io/methods/casting/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[モータの巻線（ヘアピン巻線）とは](https://ygms3208.github.io/methods/coil-winding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車部品の検査](https://ygms3208.github.io/methods/inspection/)[旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)[立形と横形マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/vertical-vs-horizontal-mc/)[3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)[汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)[工作機械の精度の見方](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)[EVとエンジン車の製造工程の違い](https://ygms3208.github.io/powertrain/)[工作機械のトラブル事例と対策](https://ygms3208.github.io/machine-tools/troubles/)[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)[歯車の教科書（種類・モジュール・精度・加工法）](https://ygms3208.github.io/machine-elements/gear-guide/)[工作機械 用語辞典（149語）](https://ygms3208.github.io/machine-tools/glossary/)
+[工作機械の学び方：はじめての10ステップ](https://ygms3208.github.io/machine-tools/guide/learning-path/)[切削条件の決め方と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)[切削工具の種類・材種と、傷み方の見分け方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)[NCプログラムの基本：Gコード・座標系・工具補正](https://ygms3208.github.io/machine-tools/guide/nc-programming/)[精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[設備計画の基本：タクト・必要台数・OEE・投資回収](https://ygms3208.github.io/machine-tools/guide/line-planning/)[工作機械の保全：点検表・状態監視・故障の診断](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[工作機械の安全：運転モード・インターロック・法令と規格](https://ygms3208.github.io/machine-tools/guide/safety/)[工作機械の歴史と業界：年表・分類・統計・トレンド](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械：汎用旋盤・フライス盤・ボール盤](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[油圧・空圧ユニット：工作機械を支える力の源](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)[超精密加工機：ナノメートルの面をつくる](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)[AM複合加工機：盛ってから削る](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)[ツールホルダの選び方：コレット・ミーリングチャック・油圧・焼ばめ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)[主軸インタフェースの比較：BT・二面拘束・HSK・ポリゴン](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)[ツールプリセッタと工具データの管理](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)[工具管理：寿命・予備工具・工具室・データ](https://ygms3208.github.io/machine-tools/guide/tool-management/)[CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)[3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[幾何公差とデータム：図面の「形」と「位置」の決まり](https://ygms3208.github.io/machine-tools/guide/gdt/)[ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮：内段取りを外段取りに](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[クーラント・MQL・ドライ加工の選び方と管理](https://ygms3208.github.io/machine-tools/guide/coolant-mql/)[商談でよく聞かれる細かい質問：答えの目安と確かめ方](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[テーパの呼び方と旋回角：「1/20」「5度」は何度振るか](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方：振り・心間・主軸端・旋回角](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方：テーブル・主軸・ATC・送り](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ：電源・エア・基礎・搬入の決めごと](https://ygms3208.github.io/machine-tools/guide/installation/)[取付・加工可否の確認：図面を受け取ってから○×を返すまで](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く：心間・センタ穴・肩研削・定寸・重量物](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く：モジュール・歯数・段付き・逃げ・精度等級](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[工作機械メーカー一覧：機種別の代表的なメーカーと選び方](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定](https://ygms3208.github.io/machine-tools/guide/careers/)[被削材の選び方と削りやすさ比較：鋼・ステンレス・アルミ・チタン・樹脂](https://ygms3208.github.io/machine-tools/guide/work-materials/)[S45C：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-s45c/)[SS400：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-ss400/)[SCM435：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-scm435/)[SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-scm415/)[SUJ2：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-suj2/)[SKD11：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-skd11/)[SKD61：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-skd61/)[SUS304：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus304/)[SUS303：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus303/)[SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus316/)[SUS440C：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus440c/)[鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)[A5052：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a5052/)[A6061：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a6061/)[A7075：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a7075/)[ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-adc12/)[C3604（快削黄銅）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-c3604/)[Ti-6Al-4V（64チタン）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-ti64/)[インコネル718（Ni基耐熱合金）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)[エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-plastics/)[旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず](https://ygms3208.github.io/machine-tools/guide/defects-turning/)[フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損](https://ygms3208.github.io/machine-tools/guide/defects-milling/)[穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)[研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)[寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)[クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)[塑性加工とは：種類・冷間と熱間・切削との違いと選び方](https://ygms3208.github.io/machine-tools/guide/forming-basics/)[せん断・打抜き：クリアランス・切り口・抜き力の計算とファインブランキング](https://ygms3208.github.io/machine-tools/guide/shearing/)[曲げ加工：プレスブレーキの V 幅・曲げ力・スプリングバック・展開長](https://ygms3208.github.io/machine-tools/guide/bending/)[深絞り：絞り比・ブランク径・しわと割れ・再絞りとしごき](https://ygms3208.github.io/machine-tools/guide/deep-drawing/)[プレス機械と金型：機械式・サーボ・油圧の違い、能力・ダイハイト・SPM、順送とトランスファ](https://ygms3208.github.io/machine-tools/guide/press-machines/)[板金加工の流れ：展開・切断（レーザ・タレパン）・曲げ・溶接と精度の目安](https://ygms3208.github.io/machine-tools/guide/sheet-metal/)[鍛造の種類と選び方：熱間・温間・冷間、型鍛造と自由鍛造、精度と削り代](https://ygms3208.github.io/machine-tools/guide/forging-types/)[圧延・押出し・引抜き・転造：素材と形材をつくる塑性加工](https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/)[そのほかの塑性加工：へら絞り・ロール成形・パイプ曲げ・ハイドロフォーミング・ヘミング](https://ygms3208.github.io/machine-tools/guide/other-forming/)[FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全](https://ygms3208.github.io/machine-tools/guide/fa-components/)[設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育](https://ygms3208.github.io/machine-tools/guide/robot-safety/)[工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI](https://ygms3208.github.io/machine-tools/guide/machine-data/)[フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)[5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)[つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす](https://ygms3208.github.io/machine-tools/guide/stock-grip/)[長時間の無人運転の保全：切粉・クーラント・エアで機械を止めない](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)[無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)[素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鋳造とは](https://ygms3208.github.io/methods/casting/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[モータの巻線（ヘアピン巻線）とは](https://ygms3208.github.io/methods/coil-winding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車部品の検査](https://ygms3208.github.io/methods/inspection/)[旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)[立形と横形マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/vertical-vs-horizontal-mc/)[3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)[汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)[工作機械の精度の見方](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)[EVとエンジン車の製造工程の違い](https://ygms3208.github.io/powertrain/)[工作機械のトラブル事例と対策](https://ygms3208.github.io/machine-tools/troubles/)[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)[歯車の教科書（種類・モジュール・精度・加工法）](https://ygms3208.github.io/machine-elements/gear-guide/)[工作機械 用語辞典（149語）](https://ygms3208.github.io/machine-tools/glossary/)
 
 部品の数だけ、 工程がある。
 
@@ -464,7 +464,7 @@ language: ja
 
 精度と測定
 
-[精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[幾何公差とデータム](https://ygms3208.github.io/machine-tools/guide/gdt/)[3Dスキャナの方式と選び方](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[超精密加工機](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
+[精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)[幾何公差とデータム](https://ygms3208.github.io/machine-tools/guide/gdt/)[3Dスキャナの方式と選び方](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[超精密加工機](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
 
 研削とクーラント
 
@@ -472,7 +472,7 @@ language: ja
 
 生産技術・段取り
 
-[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)[つかみ代と素材費](https://ygms3208.github.io/machine-tools/guide/stock-grip/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 ロボット・自動化・フィジカルAI
 
@@ -480,7 +480,7 @@ language: ja
 
 保全・安全
 
-[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
+[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[長時間の無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
 
 材料と削り方
 
@@ -592,7 +592,7 @@ url: https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/
 description: "3軸と5軸マシニングセンタの違いは、工具の向きを変えられるかどうかである。3軸は工具を前後・左右・上下に動かすだけで向きは一定である。5軸マシニングセンタは2つの回転軸を加え、斜めの面や複雑な曲面を少ない取付け回数で削れる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-11-25
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -634,6 +634,8 @@ language: ja
 
 工具を傾けられるため、深い部分にも短い工具で届くようになる。工具の突出しが短いほど、びびり（加工中の振動）が起きにくく、仕上げ面がよくなる。ボールエンドミル（先端が半球の工具）は先端の中心付近では刃の速度がほぼゼロで削りにくいが、工具を傾ければよく切れる部分を使える。工具の届く範囲が広がるため、3軸では専用の治具や特殊な工具が必要だった加工を、標準的な工具で行えることもある。
 
+5軸は複雑な形のためだけの機械ではない。1回の段取りで多くの面に届く性質を使い、安い部品の多数個取りと夜間の無人運転、素材と治具の共通化で稼ぐ使い方は[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)にまとめた。
+
 ## 5軸の注意点
 
 一方で、5軸は機械が高価で、プログラムの作成にはCAM（コンピュータで工具経路を作るソフト）がほぼ欠かせない。工具や[ツールホルダ](https://ygms3208.github.io/machine-tools/components/tool-holder/)が、ワークや治具、テーブルにぶつからないかを、シミュレーションで確かめる必要がある。
@@ -665,7 +667,7 @@ language: ja
 - [工作機械の精度の見方 COMPARE](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)
 
 ---
-出典：製造工程図鑑「3軸と5軸マシニングセンタの違い」https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「3軸と5軸マシニングセンタの違い」https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -675,7 +677,7 @@ url: https://ygms3208.github.io/machine-tools/guide/3d-scanner/
 description: "3Dスキャナ（非接触三次元測定）の方式と選び方を解説。三角測量の原理と死角、構造化光（パターン投影）・レーザライン・写真測量・ToF・X線CTの精度と用途、ハンディ型と固定型、精度の数字の読み方（プロービング誤差・球間距離誤差、VDI/VDE 2634・ISO 10360-8）、マーカとスプレー、不確かさと公差、CMM・レーザトラッカ・機上計測との使い分け。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -744,18 +746,18 @@ language: ja
 
 - [剛性・びびり・熱変位を数字で見る DESIGN](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
 
+- [無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方 ACCURACY IN UNATTENDED MACHINING](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
+
 - [幾何公差とデータム：図面の「形」と「位置」の決まり GD&T](https://ygms3208.github.io/machine-tools/guide/gdt/)
 
 - [点群からCAD比較・リバースエンジニアリングまで SCAN TO CAD](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)
-
-- [超精密加工機：ナノメートルの面をつくる ULTRA-PRECISION](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け」https://ygms3208.github.io/machine-tools/guide/3d-scanner/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け」https://ygms3208.github.io/machine-tools/guide/3d-scanner/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -765,7 +767,7 @@ url: https://ygms3208.github.io/machine-tools/guide/accuracy-testing/
 description: "工作機械の精度検査を数字の意味から解説。位置決め精度の統計評価（ISO 230-2 / JIS B 6190-2のA・R・B）、旧JIS B 6336との違い、ボールバーの円の形で誤差を見分けるシミュレータ、レーザ干渉計の誤差要因と環境補正、熱変形試験、5軸の回転軸の精度、主軸の回転精度、測定の不確かさと合否判定、加工品の測定条件。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -863,20 +865,20 @@ language: ja
 
 - [剛性・びびり・熱変位を数字で見る DESIGN](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
 
+- [無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方 ACCURACY IN UNATTENDED MACHINING](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
+
 - [幾何公差とデータム：図面の「形」と「位置」の決まり GD&T](https://ygms3208.github.io/machine-tools/guide/gdt/)
 
 - [3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け 3D SCANNING](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)
 
 - [点群からCAD比較・リバースエンジニアリングまで SCAN TO CAD](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)
 
-- [超精密加工機：ナノメートルの面をつくる ULTRA-PRECISION](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
-
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ」https://ygms3208.github.io/machine-tools/guide/accuracy-testing/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ」https://ygms3208.github.io/machine-tools/guide/accuracy-testing/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -916,6 +918,8 @@ language: ja
 | 熱 | 暖機、熱変位補正、空調。夜と朝の温度差 | [熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/) |
 | チョコ停 | 引っかかり・センサの誤検出・置き台のずれ。原因を記録して多いものから | [FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/) |
 | 異常時 | 止め方と知らせ方（積層表示灯・メール）、翌朝の再開の手順 | [保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/) |
+
+1日20時間・休日も動かすときの、切粉の洗浄プログラム・クーラントの濃度・圧縮空気の管理は[長時間の無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)、夜に寸法が外れる要因と機内計測の合否の分け方は[無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)、多数個取りで夜に流す仕事の作り方は[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)へ。
 
 ## 費用と回収
 
@@ -1339,7 +1343,7 @@ url: https://ygms3208.github.io/machine-tools/guide/coolant-mql/
 description: "切削油剤（クーラント）の選び方と管理を解説。水溶性・不水溶性・MQL（極微量潤滑）・ドライ加工の比較、水溶性クーラントの濃度・pH・液温・腐敗の管理、高圧クーラント（スルースピンドル）、MQLの内部給油と外部給油と機械側の対策、オイルミスト・火災・皮膚炎への注意、廃液処理とコスト。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -1366,7 +1370,7 @@ language: ja
 | 浮上油（しゅう動面の油の混入） | 毎日すくい取る | 腐敗と臭い、皮膚炎 |
 | 切りくず・スラッジ | フィルタとタンクの清掃 | ノズルの詰まり、面の傷 |
 
-濃度は屈折計で測り、補給の液で調整する。水だけを足し続けると濃度が下がる。研削盤のクーラントは[研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)で詳しく扱っている。
+濃度は屈折計で測り、補給の液で調整する。水だけを足し続けると濃度が下がる。逆に、長時間の運転と高圧クーラントでは水だけが蒸発して濃くなり、泡立ちと漏れの原因になる（[無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/#u-coolant)）。研削盤のクーラントは[研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)で詳しく扱っている。
 
 ## 高圧クーラント
 
@@ -1397,7 +1401,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「クーラント・MQL・ドライ加工の選び方と管理」https://ygms3208.github.io/machine-tools/guide/coolant-mql/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「クーラント・MQL・ドライ加工の選び方と管理」https://ygms3208.github.io/machine-tools/guide/coolant-mql/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -2915,6 +2919,158 @@ language: ja
 
 ========
 ---
+title: "5軸マシニングセンタの活用法｜多数個取り・夜間無人運転・治具と素材の共通化・荒加工の振り分け｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/
+description: "5軸マシニングセンタは複雑形状だけの機械ではない。安い部品の多数個取りと夜間の無人運転、多品種少量での素材と治具の共通化、荒加工を償却済みの立形へ振り分ける方法を、1段取りの売上の計算と事例で解説。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-03
+updated: 2026-12-04
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# 5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化
+
+5軸マシニングセンタは、羽根車や複雑な部品のための特別な機械だと思われがちだ。けれども1回の段取りで5つの面に工具が届くという性質は、安い部品をまとめて削る、部品が変わっても治具を替えない、という使い方でこそ効く。実際の活用例をもとに、会社名を伏せて、考え方と計算をまとめた。
+
+**答え：**5軸で稼ぐ鍵は**「1回の段取りで削れる量」を増やすこと**。200円の部品でも、多数個取りの治具で1段取り40個にして夜に無人で流せば、1晩で数万円の仕事になる。多品種少量では、**つかむ部分の素材と治具を共通にして、形はプログラムで変える**。荒加工は償却の終わった立形に回し、5軸の時間を付加価値の高い仕上げに使う。
+
+## 5軸は「複雑な部品の機械」だけではない
+
+「うちには5軸が要るような高度な仕事はない」という声は多い。けれども[3軸と5軸の違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)の本質は、**回転軸で工作物の向きを変え、1回の段取りで多くの面を削れる**ことにある。これは複雑な形だけでなく、単純な部品を数多く削るときにも効く。
+
+| よくある見方 | 発想を変えると |
+|---|---|
+| 5軸＝同時5軸の曲面加工（羽根車など） | 割出し（3＋2軸）で多くの面・多くの部品を1回の段取りで |
+| 高単価の部品のための機械 | 安い部品をまとめて削り、夜に無人で流すための機械にもなる |
+| 部品ごとに治具を作る | つかむ部分をそろえた素材と、1種類の治具で何種類も削る |
+| 荒から仕上げまで5軸で | 荒は古い立形、5軸は仕上げ。同じバイスごと移す |
+
+## 安い部品で稼ぐ：多数個取り
+
+単価の低い小物（例：200円のブロック）は、立形の機械でバイスに3個ずつ付けて削ると、段取りの手間と機械の時間に見合わず赤字になりやすい。単価の高い仕事とセットで受けた「駄物」でも、**1回の段取りでつかむ数**を増やせば話が変わる。
+
+（図：同じ200円の部品でも、1回の段取りで削れる数が3個から40個に増えると、1段取りあたりの売上は13倍以上になる。5軸は割り出して各面に工具を向けられるので、多数個取りの治具と相性がよい。）
+
+4面のトゥームストーン（多面の治具）の各面に10個ずつ付けると、1段取りで40個。さらにパレットを何枚も用意して[5軸マシニングセンタ](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)のパレットチェンジャで夜に順に流せば、9パレットで360個、例では1晩で7万円余りの仕事になる。次の計算で、自分の部品に置き換えて確かめられる。
+
+（計算ツール：ページ上で値を入れて試せます）
+
+**目安**売上は単価×個数の単純計算。工具費・素材費・検査の手間は別に見る。夜に流せるかは、工具の寿命、切粉、計測の仕組み（このページの最後と、関連のガイド）で決まる。
+
+## 多数個取りの治具の種類
+
+| 治具 | つけ方 | 向いている部品 | 注意 |
+|---|---|---|---|
+| 4面のトゥームストーン（角柱） | 4つの面にバイス・クランプを並べる | 小さなブロック・ブラケット | 奥の面に工具が届くか（工具長さ・主軸頭の干渉） |
+| 6面・8面の多角柱 | 面の数を増やす。6面は1面の面積、8面は付けられる数を優先 | 細長い部品・小物の大量 | 治具の重さと、回転軸の許容慣性 |
+| 3面のタワー（5軸用） | 傾けて上と横から削れるよう、面を斜めに配置 | 5面を削りたい小物 | 傾けたときのテーブル・主軸との干渉 |
+| センタリングバイスを並べる | 同じバイスをプレートに複数並べる | 中くらいの部品、品種の切替えが多い | バイスの高さと位置の繰返し |
+| 大物は複数のバイスで | 長い部品を2丁以上のバイスでつかむ | 600mm前後の長い部品 | バイスどうしの高さと芯をそろえる |
+
+クランプの種類と、必要なクランプ力の計算は[ワーク保持の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)へ。多数個取りでは、締め忘れ・座りの悪い1個が全体を止める。[着座確認](https://ygms3208.github.io/machine-tools/guide/workholding/)や、締付けトルクのそろう工具を使う。
+
+## 昼と夜で使い分ける
+
+（図：昼はオペレータが付いて段取りの多い高単価の仕事、夜は多数個取りのパレットを順に流す無人運転。夕方と朝の2時間ずつで、夜のパレットの準備と点検をする（時刻は例）。）
+
+| 時間 | 人 | 仕事 | ねらい |
+|---|---|---|---|
+| 昼（8〜18時の例） | オペレータ1人 | 段取りの多い高単価の5軸加工、試作 | 人の判断が要る仕事に人を使う |
+| 夕方・朝 | オペレータ | 夜のパレットの準備・点検・洗浄の確認 | 無人の時間を止めない準備 |
+| 夜（20〜6時の例） | 0人 | 多数個取りの単純な部品を順に | 人件費のかからない時間で利益を出す |
+
+1日20時間、30日で約600時間。機械の年間の時間が倍以上になるので、1台あたりの償却の負担は大きく下がる。ただし長く動かすほど、壊れたときに取り戻す時間がなくなる。[長時間の無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)と[無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)がセットで要る。投資の回収の計算は[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)へ。
+
+## 多品種少量：素材とジグを共通化する
+
+試作とリピート品が月に数百点ある工場では、部品ごとにバイスや専用治具を載せ替える段取りが、機械の時間の大半を食う。5軸なら、**つかむ部分の形と大きさをそろえた素材から削り出す**ことで、治具を1種類にできる。
+
+（図：つかむ部分の形と大きさをそろえた素材から削り出すと、部品が変わっても治具は1種類で済む。段取りは「素材を載せて締める」だけになり、部品ごとの治具の設計・製作・載せ替えがなくなる。）
+
+1. **素材をそろえる**：つかむ部分（下の数十mm）の断面を、品種によらず同じ寸法にする。角材でも丸材でもよい。
+2. **治具を1つにする**：同じバイス、または丸材ならゼロ点のチャック（[ゼロポイントクランプ](https://ygms3208.github.io/machine-tools/guide/workholding/)）に載せるだけ。丸材とチャックの組合せなら「差し込む・回して締める」の2つの動作で芯が出るので、経験の浅い人でも段取りできる。
+3. **形はプログラムで変える**：CAM で品種ごとのプログラムを作っておき、素材を載せたら呼び出すだけにする（[CAMと工具経路](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)）。
+4. **最後に切り離す**：部品とつかむ部分の間に薄いリブ（例：厚さ2mm前後）を残して削り、手で折る・切る。切り離した跡が機能面に残らないよう、跡の位置を決めて仕上げを足す。
+
+**段取りする人**段取りが「素材を載せて締めるだけ」になると、バリ取りなどの手の空いた時間に、ほかの人が段取りできる。手順を写真付きの標準書にし、締付けのトルクと向きをそろえる（[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)）。
+
+## 事例：発電用タービンのブレード（会社名は伏せる）
+
+ある部品加工の会社では、小形の発電用タービンのブレードを削っている。1台分のブレードは30〜40種類あり、形が少しずつ違う。種類ごとに治具を作ると段取りが膨大になるため、次のようにした。
+
+| やったこと | 結果 |
+|---|---|
+| 素材の断面とつかむ部分を全種類で同じにした | 治具は1種類。パレット32枚に同じ治具を付けた |
+| ブレードの形はプログラムで変える | どのパレットにどの種類を載せても削れる |
+| パレットを順に流して夜も休日も動かす | 1台で月に約680時間の稼働（例）。同じ機械を5台並べた |
+
+ブレードのように、品種が多く1種類あたりの数が少ない部品ほど、素材と治具の共通化の効果が大きい。
+
+## 荒加工は償却の終わった立形へ
+
+ステンレス（[SUS304](https://ygms3208.github.io/machine-tools/guide/material-sus304/)）のブロックから削る部品では、荒加工が加工時間の大半を占めることがある。例では1個あたり荒加工40分、5軸の仕上げ20分。荒加工を5軸でやると、高い5軸の時間を、どの機械でもできる仕事に使うことになる。
+
+（図：5軸で使うのと同じバイス（または同じクイックチェンジのプレート）を古い立形に載せて荒加工し、バイスごと5軸へ移して仕上げる。付け直しがないので基準が変わらず、高い5軸の時間を付加価値の高い仕上げに使える。）
+
+- **同じバイスを使う**：5軸で使うバイスを、古い立形のテーブルにもそのまま載せる（バイスの上にバイスを載せる、または同じクイックチェンジのプレートを両方の機械に付ける）。
+- **バイスごと移す**：荒加工が終わったら、工作物をバイスから外さずにバイスごと5軸へ。付け直しがないので基準が変わらない。
+- **荒加工の条件**：古い機械は剛性と主軸の力が小さいことがあるので、取り代を均一に残す（仕上げの前に数mm）。熱や応力の解放で動く材料は、荒の後に時間を置く。
+
+## 気を付けること
+
+| 項目 | 確かめること |
+|---|---|
+| 干渉 | 治具の奥の部品まで工具と主軸頭が届くか。工具を長く出すと、たわみ・びびりが増える（[剛性と熱](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)） |
+| 積載と慣性 | 治具＋工作物の質量と、回転軸（傾斜・回転テーブル）の許容慣性・許容トルク |
+| プログラムの確認 | 数が多いほど1つの誤りが全数の不良になる。シミュレーションと初品の確認（[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)） |
+| 工具の寿命と折損 | 夜の数に工具がもつか。予備工具と寿命管理、折損の検出（[工具管理](https://ygms3208.github.io/machine-tools/guide/tool-management/)） |
+| 切粉 | 多数個取りの治具は切粉が溜まりやすい。加工の後の洗浄（[無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)） |
+| 計測 | 夜の寸法の変化をどう見つけるか（[機内計測と補正](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)） |
+
+## 5軸の活用のよくある質問
+
+**Q. 同時5軸の仕事がなくても、5軸を入れる意味はある？**
+
+ある。割出し（3＋2軸）で多くの面を1回の段取りで削れるので、段取り替えの多い多品種少量の仕事や、多数個取りで夜に流す仕事に効く。仕事の中身と、1段取りで削れる量で判断する。
+
+**Q. 多数個取りの治具は、自分で作るべき？**
+
+形が単純なトゥームストーンや取付けプレートは、自社で作ることも多い。位置決めの面の平面度・直角度と、パレットへの取付けの基準（ピン・インロー）を正しく作ることが条件。
+
+**Q. 安い部品を夜に流すと、本当に利益が出る？**
+
+人が付かない時間の機械の費用（償却・電力・保全）と工具費を引いて黒字なら出る。計算ツールの「機械の費用を引いた額」で目安をつかみ、工具費・素材費を足して確かめる。
+
+**Q. 荒加工を別の機械でやると、精度が落ちない？**
+
+バイスごと移して付け直さなければ、基準は変わらない。荒の後に応力で動く材料は、仕上げの前に時間を置くか、軽く締め直して仕上げる。
+
+**Q. パレットは何枚あればよい？**
+
+夜の無人の時間÷1パレットの加工時間が目安。計算ツールで、足りない・余るが分かる。パレットとバイスを全部そろえると費用が大きいので、安いバイスで枚数をそろえる方法もある（[つかみ代と5軸バイス](https://ygms3208.github.io/machine-tools/guide/stock-grip/)）。
+
+## ほかのガイド
+
+- [ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント WORKHOLDING](https://ygms3208.github.io/machine-tools/guide/workholding/)
+
+- [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
+
+- [つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす GRIP ALLOWANCE AND MATERIAL COST](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+
+- [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
+
+- [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化」https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/（更新 2026-12-04、CC BY-NC 4.0）
+
+
+========
+---
 title: "鍛造の種類と選び方｜熱間・温間・冷間鍛造の違い、型鍛造と自由鍛造、精度・削り代・抜き勾配・鍛流線｜工作機械図鑑"
 url: https://ygms3208.github.io/machine-tools/guide/forging-types/
 description: "鍛造の種類と選び方。熱間・温間・冷間鍛造の温度・精度・用途の違い、型鍛造（バリあり・密閉）と自由鍛造・リングローリング・パーツフォーマ、鍛流線と強さ、抜き勾配と削り代、トリム・熱処理・機械加工へのつなぎ方。"
@@ -3101,7 +3257,7 @@ url: https://ygms3208.github.io/machine-tools/guide/gdt/
 description: "幾何公差（GD&T、JIS B 0021／ISO 1101）を工作機械の現場向けに解説。形状・姿勢・位置・振れの公差の種類と意味、データムとデータム系（3-2-1）、最大実体公差方式（MMR）とボーナス公差、独立の原則と包絡の条件、加工での決め方と三次元測定機・3Dスキャナでの測り方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -3159,18 +3315,18 @@ ISO の考え方（独立の原則）では、寸法公差と幾何公差は別�
 
 - [剛性・びびり・熱変位を数字で見る DESIGN](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
 
+- [無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方 ACCURACY IN UNATTENDED MACHINING](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
+
 - [3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け 3D SCANNING](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)
 
 - [点群からCAD比較・リバースエンジニアリングまで SCAN TO CAD](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)
-
-- [超精密加工機：ナノメートルの面をつくる ULTRA-PRECISION](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「幾何公差とデータム：図面の「形」と「位置」の決まり」https://ygms3208.github.io/machine-tools/guide/gdt/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「幾何公差とデータム：図面の「形」と「位置」の決まり」https://ygms3208.github.io/machine-tools/guide/gdt/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -3673,9 +3829,11 @@ AM複合加工機は、量産で同じ形を速くつくるより、**補修、�
 
 - [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
 
-- [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
+- [5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化 USING A 5-AXIS MACHINE TO EARN](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
 
-- [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+- [つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす GRIP ALLOWANCE AND MATERIAL COST](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+
+- [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
@@ -3692,7 +3850,7 @@ url: https://ygms3208.github.io/machine-tools/guide/hydraulics/
 description: "工作機械の油圧ユニットと空圧の仕組みと保全を解説。チャック・クランプ・心押し・タレット・ATCでの役割、タンク・ポンプ・リリーフ弁・減圧弁・方向制御弁・アキュムレータ・フィルタ・オイルクーラの働き、チャック圧と把握力、油温・清浄度（ISO 4406）・フィルタ差圧・封入圧の管理、エアの質（FRL・ドレン）、インバータ化による省エネ、よくあるトラブルと原因。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -3770,6 +3928,8 @@ language: ja
 
 - [工作機械の保全：点検表・状態監視・故障の診断 MAINTENANCE](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
 
+- [長時間の無人運転の保全：切粉・クーラント・エアで機械を止めない MAINTENANCE FOR LONG UNATTENDED RUNS](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
+
 - [工作機械の安全：運転モード・インターロック・法令と規格 SAFETY](https://ygms3208.github.io/machine-tools/guide/safety/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
@@ -3777,7 +3937,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「油圧・空圧ユニット：工作機械を支える力の源」https://ygms3208.github.io/machine-tools/guide/hydraulics/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「油圧・空圧ユニット：工作機械を支える力の源」https://ygms3208.github.io/machine-tools/guide/hydraulics/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -4334,9 +4494,11 @@ OEEの値は、「段取りを停止に数えるか」「基準サイクルタ�
 
 - [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
 
-- [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
+- [5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化 USING A 5-AXIS MACHINE TO EARN](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
 
-- [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+- [つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす GRIP ALLOWANCE AND MATERIAL COST](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+
+- [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
@@ -4776,7 +4938,7 @@ url: https://ygms3208.github.io/machine-tools/guide/maintenance-basics/
 description: "工作機械の保全を実務の視点で解説。事後保全・予防保全・予知保全とTPM、日常・月次・年次の点検表、振動・温度・モータ電流による状態監視と判定基準、P-F曲線、主軸のならし運転と衝突後の確認、ボールねじ・リニアガイドの潤滑、油圧・空圧ユニット、電気・NCの保全、症状から原因をたどる故障診断フロー、MTBF・MTTR。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -4879,6 +5041,8 @@ language: ja
 
 ## ほかのガイド
 
+- [長時間の無人運転の保全：切粉・クーラント・エアで機械を止めない MAINTENANCE FOR LONG UNATTENDED RUNS](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
+
 - [油圧・空圧ユニット：工作機械を支える力の源 HYDRAULICS](https://ygms3208.github.io/machine-tools/guide/hydraulics/)
 
 - [工作機械の安全：運転モード・インターロック・法令と規格 SAFETY](https://ygms3208.github.io/machine-tools/guide/safety/)
@@ -4888,7 +5052,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の保全：点検表・状態監視・故障の診断」https://ygms3208.github.io/machine-tools/guide/maintenance-basics/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の保全：点検表・状態監視・故障の診断」https://ygms3208.github.io/machine-tools/guide/maintenance-basics/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -8857,7 +9021,7 @@ url: https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/
 description: "工作機械の静剛性（ループ剛性）と動剛性（周波数応答・減衰）、びびりの安定ポケットを求める計算ツール、熱変位ΔL＝αLΔTの計算と暖機の考え方、ボールねじの危険速度・座屈・プリテンション、主軸のdmn値と軸受の組合せ、構造材料の減衰、据付とレベル、誤差の積み上げまでを数字で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -8945,20 +9109,20 @@ language: ja
 
 - [精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ ACCURACY](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)
 
+- [無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方 ACCURACY IN UNATTENDED MACHINING](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
+
 - [幾何公差とデータム：図面の「形」と「位置」の決まり GD&T](https://ygms3208.github.io/machine-tools/guide/gdt/)
 
 - [3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け 3D SCANNING](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)
 
 - [点群からCAD比較・リバースエンジニアリングまで SCAN TO CAD](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)
 
-- [超精密加工機：ナノメートルの面をつくる ULTRA-PRECISION](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
-
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「剛性・びびり・熱変位を数字で見る」https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「剛性・びびり・熱変位を数字で見る」https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -9143,7 +9307,7 @@ url: https://ygms3208.github.io/machine-tools/guide/safety/
 description: "工作機械の安全を体系的に解説。労働安全衛生法と機械の包括的な安全基準に関する指針、ISO 12100のリスク低減の3ステップ、ISO 16090-1・ISO 23125の運転モード（自動・段取り・特別）、インターロックと施錠式、機能安全（PL・停止カテゴリ）、ロボットセルの安全、研削盤とレーザの決まり、外為法の輸出管理、EU機械規則などの海外規格。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -9222,6 +9386,8 @@ ISO 16090-1（マシニングセンタなど）と ISO 23125（旋盤）では�
 
 - [工作機械の保全：点検表・状態監視・故障の診断 MAINTENANCE](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
 
+- [長時間の無人運転の保全：切粉・クーラント・エアで機械を止めない MAINTENANCE FOR LONG UNATTENDED RUNS](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
+
 - [油圧・空圧ユニット：工作機械を支える力の源 HYDRAULICS](https://ygms3208.github.io/machine-tools/guide/hydraulics/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
@@ -9229,7 +9395,7 @@ ISO 16090-1（マシニングセンタなど）と ISO 23125（旋盤）では�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の安全：運転モード・インターロック・法令と規格」https://ygms3208.github.io/machine-tools/guide/safety/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の安全：運転モード・インターロック・法令と規格」https://ygms3208.github.io/machine-tools/guide/safety/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -9430,7 +9596,7 @@ url: https://ygms3208.github.io/machine-tools/guide/scan-to-cad/
 description: "3Dスキャナの点群からCAD比較・リバースエンジニアリングまでを解説。点群→メッシュ→位置合わせ→カラーマップの流れ、全面ベストフィット・局所合わせ・データム（3-2-1）合わせの違いと合否判定、カラーマップの読み方、フィーチャモデリング、初品・金型修正・鋳物の取り代確認・治具・補修とAMでの使い方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -9487,18 +9653,18 @@ language: ja
 
 - [剛性・びびり・熱変位を数字で見る DESIGN](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
 
+- [無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方 ACCURACY IN UNATTENDED MACHINING](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
+
 - [幾何公差とデータム：図面の「形」と「位置」の決まり GD&T](https://ygms3208.github.io/machine-tools/guide/gdt/)
 
 - [3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け 3D SCANNING](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)
-
-- [超精密加工機：ナノメートルの面をつくる ULTRA-PRECISION](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「点群からCAD比較・リバースエンジニアリングまで」https://ygms3208.github.io/machine-tools/guide/scan-to-cad/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「点群からCAD比較・リバースエンジニアリングまで」https://ygms3208.github.io/machine-tools/guide/scan-to-cad/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -9566,11 +9732,13 @@ language: ja
 
 - [ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント WORKHOLDING](https://ygms3208.github.io/machine-tools/guide/workholding/)
 
+- [5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化 USING A 5-AXIS MACHINE TO EARN](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
+
+- [つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす GRIP ALLOWANCE AND MATERIAL COST](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
-
-- [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
@@ -10211,6 +10379,129 @@ language: ja
 
 ========
 ---
+title: "つかみ代とは｜素材費の計算・5軸バイス・アリ溝・下から引くクランプの比較｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/stock-grip/
+description: "つかみ代（掴み代）とは、つかむために残して最後に捨てる素材。10mmを3mmにすると素材費はどれだけ減るかの計算ツール、歯形を付ける・アリ溝・下からねじで引く方法の比較、5軸バイスの選び方、取付けプレートの自作の注意。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-03
+updated: 2026-12-04
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす
+
+つかみ代は、バイスやチャックでつかむために素材に残し、最後に捨てる部分。チタン合金やインコネルのように素材が高いと、つかみ代の数mmが年間で数百万円の差になる。つかみ代を減らす方法と、計算のしかた、5軸のバイスを選ぶときの見方をまとめた。
+
+**答え：**つかみ代を10mmから3mmにすると、150mm角のブロックで1個あたり約158cm³の素材が減る。チタン合金で年500個なら、素材の単価にもよるが年間で数百万円の差になる（計算ツールで確かめる）。減らす方法は、**素材に小さな前加工（歯形・アリ溝・ねじ穴）をして、少ない高さでも強くつかむ**こと。
+
+## つかみ代とは
+
+**つかみ代**（掴み代）は、工作物をバイスやチャックで保持するために素材に残す部分で、加工の最後に削り落とすか切り離して捨てる。平らな口金のバイスでは、工作物が浮いたり倒れたりしないよう、8〜10mm以上つかむのが普通。これを数mmにできれば、素材そのものを小さくできる。
+
+（図：つかみ代（バイスでつかむために残す部分）は、最後に削り落とすか切り離して捨てる。150mm角のブロックでつかみ代を10mmから3mmにすると、1個あたり150×150×7＝157,500mm³の素材が要らなくなる。）
+
+素材の値段が上がる一方で、加工の単価は下がりやすい。とくに[チタン合金（Ti-6Al-4V）](https://ygms3208.github.io/machine-tools/guide/material-ti64/)・[インコネル](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)・[ステンレス](https://ygms3208.github.io/machine-tools/guide/material-sus304/)のように素材の単価が高い材料では、つかみ代は「捨てるために買っている素材」になる。
+
+## つかみ代の素材費を計算する
+
+- つかみ代の体積 ＝ 幅 × 奥行 × つかみ代の高さ
+- 年間の素材費 ＝ 体積 × 比重 × 単価 × 年間の数（比重 g/cm³、単価 円/kg）
+
+（計算ツール：ページ上で値を入れて試せます）
+
+例（初めの値）：150×150mm、つかみ代10mm→3mm、年500個、比重4.43（チタン合金）、単価5,000円/kgとすると、年間の素材費は約249万円から約75万円に、約174万円（70%）減る。素材の単価は買い方と時期で大きく変わるので、自社の購入単価を入れる。
+
+**目安**素材の切断の取り代、上面と側面の取り代、つかみ代を減らすための前加工の時間と治具の費用は、別に足して比べる。
+
+## 少ないつかみ代でつかむ方法
+
+（図：平らな口金は前加工が要らないが、つかみ代が多い。歯形・アリ溝・下からのねじは、素材に小さな前加工をする代わりに、つかみ代を数mm（下から引く方法はほぼねじ穴の深さだけ）にでき、5軸で下のほうの側面まで工具が届く。）
+
+| 方法 | 前加工 | つかみ代（目安） | 長所 | 短所 |
+|---|---|---|---|---|
+| 平らな口金のバイス | なし | 8〜10mm以上 | 安い、どこにでもある | つかみ代が多い、高い力で締めると反る |
+| 歯形を押し付けてつかむ方式 | 専用の押付け装置で、素材の下端に小さな歯形を付ける | 3mm前後 | 少ない高さでも重切削でずれない、芯出しが要らない | 押付け装置と専用のバイスが要る |
+| 歯の付いた口金で直接食い込ませる | なし（口金の歯が素材に食い込む） | 3〜5mm前後（製品による） | 前加工の装置が要らない | 硬い材料では食い込みが浅い、口金の摩耗 |
+| アリ溝（ダブテール）でつかむ | 素材の下にアリ溝をダブテールカッタで削る | 3mm前後 | 2面で拘束するので強く、高い剛性 | 前加工の時間、アリ溝の寸法をそろえる |
+| 下からねじで引く | 素材の底にねじ穴をあける | ほぼ0（ねじ穴の深さ分は残る） | 丸・角を問わない。素材の形で治具を考えなくてよい | 底面は最後に別の段取りで仕上げる |
+| 丸材＋ゼロ点のチャック | 丸材を切るだけ | つかむ長さ分 | 差し込んで回すだけで芯が出る | 丸材の分の素材は要る |
+
+どの方法も、**つかみ代を減らすほど、工作物が治具から高く浮く**。そのぶん5軸で下のほうの側面まで工具が届き、1回の段取りで削れる面が増える（干渉の範囲が小さく、加工の範囲が大きい）。
+
+## 5軸バイスの選び方
+
+| 見る点 | 目安・理由 |
+|---|---|
+| センタリングの精度 | 左右の口金が同時に動き、中心に工作物を置く（自動調心）。中心の繰返しは ±0.02mm 前後の製品が多い（目安） |
+| 口金の高さ・幅 | 低く細いほど、主軸頭と工具が近づける。つかむ幅の範囲（例：数十〜百数十mm）が部品に合うか |
+| 締め方 | 手で締める・トルクレンチ・油圧。締めすぎは薄い工作物を反らせる |
+| パレット・テーブルへの取付け | クイックチェンジのプレート（数μmの繰返し）か、取付けプレートを自作するか |
+| 3Dのデータ | CAM の干渉の確かめに、バイスの3Dモデルがもらえるか |
+| 価格とパレットの数 | 高性能なバイスをパレット10〜30枚分そろえるのは負担が大きい。取付けプレート込みの安価なバイスでそろえる方法もある |
+
+同じバイスを古い立形と5軸の両方で使えるようにしておくと、荒加工を振り分けられる（[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)）。
+
+## パレットへの取付けプレートを自作する
+
+バイスやゼロ点の治具と、機械のパレットの取付けの穴が合わないときは、間に入れる**取付けプレート**を自社で作れる。単純な円板だが、精度に直接効くので次を守る。
+
+| 確かめること | 理由・目安 |
+|---|---|
+| 両面の平面度と平行度 | 傾きがそのまま工作物の傾きになる。研削か精密な仕上げで、数μm〜10μm程度（目安） |
+| 位置決めの基準（インロー・ピン） | ボルトの穴だけでは位置が決まらない。中心のボスか2本のピンで芯を合わせる |
+| ボルトの位置と締付け | パレット側とバイス側の穴の円（PCD）・ねじの大きさ。ざぐりの深さ |
+| 厚さ | 厚くするほど工作物が高くなり、Z軸のストロークと干渉に効く |
+| 質量 | パレットの積載と、回転軸の慣性の範囲に入るか |
+
+**図面**パレットの取付けの寸法は、機械メーカーの図面（パレットの上面図）で確かめる。プレートの図面は社内に残し、何枚も同じものを作れるようにする。
+
+## 気を付けること
+
+- **前加工もひとつの工程**：アリ溝・歯形・ねじ穴の前加工は、立形や鋸盤のついでにできる段取りにする（素材の切断と一緒に）。
+- **締付けをそろえる**：つかみ代が少ないほど、締め方のばらつきが寸法に出る。トルクを決める（[クランプ力の計算](https://ygms3208.github.io/machine-tools/guide/workholding/)）。
+- **重切削**：つかみ代3mmでも重切削に耐える方式かは、方式とメーカーの条件で確かめ、試し加工で振動とずれを見る。
+- **最後の面**：つかみ代の面（底面）は、最後に別の段取りで仕上げるか、仕上げの要らない面にする。
+
+## つかみ代のよくある質問
+
+**Q. つかみ代は何mmが普通？**
+
+平らな口金のバイスで8〜10mm以上、歯形やアリ溝でつかむ方式で3mm前後、下からねじで引く方式ではほぼねじ穴の深さだけが目安。重切削・工作物の高さ・材料で変わる。
+
+**Q. つかみ代を減らすと、加工中にずれない？**
+
+平らな口金のまま減らすとずれる。歯形・アリ溝・ねじのように、形でかみ合わせて保持する方式にする。工作物の高さと切削力の向き（倒す向き）も見る。
+
+**Q. 素材費は本当にそんなに変わる？**
+
+高い材料ほど変わる。チタン合金や耐熱合金では、つかみ代の数mmが年間で数百万円になることがある。計算ツールに自社の素材の寸法・数・単価を入れて確かめる。
+
+**Q. 5軸バイスはどれも同じ？**
+
+センタリングの精度、口金の高さ・幅、つかむ方式（歯形・食い込み・平ら）、パレットへの付け方、価格が違う。部品の大きさ・材料と、何枚のパレットにそろえるかで選ぶ。
+
+## ほかのガイド
+
+- [ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント WORKHOLDING](https://ygms3208.github.io/machine-tools/guide/workholding/)
+
+- [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
+
+- [5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化 USING A 5-AXIS MACHINE TO EARN](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
+
+- [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
+
+- [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす」https://ygms3208.github.io/machine-tools/guide/stock-grip/（更新 2026-12-04、CC BY-NC 4.0）
+
+
+========
+---
 title: "テーパの呼び方と旋回角｜1/20・5度・モールステーパ・7/24を何度振るか、円筒研削盤・内面研削盤の旋回｜工作機械図鑑"
 url: https://ygms3208.github.io/machine-tools/guide/taper-angles/
 description: "テーパ比（1/20、1:20）とテーパ角（全角・半角）の換算、円筒研削盤・内面研削盤でテーパを削るときにテーブル・主軸台・砥石台を何度旋回するか（旋回角＝半角）を解説。モールステーパ・7/24（BT）・1/10（HSK）・1/12（軸受）などの換算表、「5度」が全角か半角かの見分け方、旋回範囲、ダイヤルゲージとサインバーでの合わせ方、当たりの確かめ方、計算ツール付き。"
@@ -10650,7 +10941,7 @@ url: https://ygms3208.github.io/machine-tools/guide/trouble-finder/
 description: "工作機械の現場の困りごとから、原因の候補と読むべきページを引ける逆引き一覧。びびり、面粗さ、寸法のばらつき、熱、穴の位置、研削焼け、工具の欠けと抜け、切りくず、送り軸のアラーム、主軸の異音、チャックの把握力、段取りの長さ、稼働の低さ、衝突、安全。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -10677,6 +10968,7 @@ language: ja
 | エンドミルで壁が倒れる・段差が出る | 工具のたわみ（突出し）、補正値、熱 | [エンドミル加工の不良](https://ygms3208.github.io/machine-tools/guide/defects-milling/#m-size) |
 | 穴が大きい・曲がる・タップが折れる | ドリルの振れ、食い付き、下穴、同期 | [穴あけ・タップの不良](https://ygms3208.github.io/machine-tools/guide/defects-drilling/) |
 | 測るたびに寸法が違う | 温度（20℃）、測り方、測定器の校正 | [寸法と測定のトラブル](https://ygms3208.github.io/machine-tools/guide/defects-measurement/) |
+| 夜の無人運転で寸法が外れる | 室温と空調、工具の摩耗、パレットの座面、機内計測 | [無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/#a-five) |
 
 ## 工具の困りごと
 
@@ -10688,6 +10980,7 @@ language: ja
 | 切りくずが絡む・詰まる | ブレーカの範囲、送り、クーラント | [切りくずの形](https://ygms3208.github.io/machine-tools/guide/cutting-tools/#t-chip) |
 | ステンレス・チタンで工具がすぐ傷む | 加工硬化と熱。送りを小さくしすぎない、速度を下げる、クーラント | [被削材の削りやすさ](https://ygms3208.github.io/machine-tools/guide/work-materials/#w-why) |
 | クーラントがにおう・泡が出る・さびる | 濃度・pH・混入油の管理 | [クーラントのトラブル](https://ygms3208.github.io/machine-tools/guide/defects-coolant/) |
+| クーラントが泡立つ・タンクからあふれる | 蒸発による濃度の上昇（屈折計で測る）、高圧クーラント | [クーラントの濃度の管理](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/#u-coolant) |
 | 工具の長さが合わない | 工具長の方式、機内との差、温度 | [プリセッタの注意](https://ygms3208.github.io/machine-tools/guide/tool-presetter/#p-care) |
 
 ## 機械の困りごと
@@ -10699,12 +10992,16 @@ language: ja
 | チャックの把握力が不安定 | 油圧、アキュムレータ、チャックの潤滑 | [チャックの圧力](https://ygms3208.github.io/machine-tools/guide/hydraulics/#y-pressure) |
 | ボールバーの円がゆがむ | 反転の段差・45°の楕円・突起 | [円の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/#a-bb) |
 | 検収で精度の値が合わない | 規格・測り方・不確かさ | [合否判定](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/#a-unc) |
+| パレット交換の後に位置がずれる | 座面の切粉・乾いたクーラント、洗浄とエアブロー | [パレットの座面を守る](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/#u-seat) |
+| リニアスケールの異常・主軸の錆が続く | 圧縮空気の水・油・錆（ドライヤ・フィルタ・配管） | [圧縮空気の管理](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/#u-air) |
 
 ## 段取り・運用の困りごと
 
 | 困りごと | まず見ること | 読むページ |
 |---|---|---|
 | 段取りに時間がかかる | 内段取りと外段取り、調整 | [段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/) |
+| 品種が多く、治具の載せ替えばかりしている | つかむ部分の素材と治具の共通化、5軸 | [素材と治具の共通化](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/#f-common) |
+| 素材費が高い（チタン・インコネル） | つかみ代を減らす方式 | [つかみ代の素材費の計算](https://ygms3208.github.io/machine-tools/guide/stock-grip/#g-calc) |
 | 機械が止まりがち・稼働が低い | 停止の理由、可動率、OEE | [OEE](https://ygms3208.github.io/machine-tools/guide/line-planning/#l-oee) |
 | プログラムで衝突しそう | シミュレーション、エアカット | [動かす前の確かめ方](https://ygms3208.github.io/machine-tools/guide/nc-programming/#n-check) |
 | 段取り中が危ない | 運転モード、インタロック | [運転モードと扉](https://ygms3208.github.io/machine-tools/guide/safety/#s-mode) |
@@ -10730,7 +11027,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -10740,7 +11037,7 @@ url: https://ygms3208.github.io/machine-tools/guide/ultra-precision/
 description: "超精密加工機の仕組みと使い方を解説。光学レンズの金型や反射鏡をつくる単結晶ダイヤモンド工具による鏡面切削、延性モード加工、空気静圧軸受・油静圧案内、リニアモータとナノメートルの分解能、恒温室と除振、削れる材料（無電解ニッケル・銅・アルミ）と鉄が削れない理由、非接触の形状測定。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -10802,6 +11099,131 @@ language: ja
 
 - [剛性・びびり・熱変位を数字で見る DESIGN](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
 
+- [無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方 ACCURACY IN UNATTENDED MACHINING](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
+
+- [幾何公差とデータム：図面の「形」と「位置」の決まり GD&T](https://ygms3208.github.io/machine-tools/guide/gdt/)
+
+- [3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け 3D SCANNING](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「超精密加工機：ナノメートルの面をつくる」https://ygms3208.github.io/machine-tools/guide/ultra-precision/（更新 2026-12-04、CC BY-NC 4.0）
+
+
+========
+---
+title: "無人運転の寸法精度｜熱変位・室温管理・機内計測の合否と補正・三次元測定機との使い分け｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/
+description: "夜間の無人運転で寸法が外れる5つの要因（熱変位・傾斜軸・工具摩耗・段取り・パレット交換）と大きさの目安。室温を一年中23±1℃にそろえる工夫、機内計測で合格・再加工・不良に分ける流れ、計測マクロを属人化させない方法、三次元測定機との使い分け。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-03
+updated: 2026-12-04
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# 無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方
+
+昼は合っていた寸法が、夜の無人運転で外れる。原因は、室温による熱変位、回転軸の誤差、工具の摩耗、段取り、パレット交換の5つにまとめられる。室温を一年中そろえ、機内計測で合否を分けて補正すれば、夜も精度を保てる。
+
+**答え：**無人運転で寸法が外れる要因は5つ（熱変位、傾斜軸、工具の摩耗、段取り、パレット交換）。それぞれ**5〜15μm**、パレット交換で**1〜3μm**程度の誤差になりうる（目安）。室温は**休みも空調を止めず一定に**し、加工の後に**機内計測で「合格・再加工・不良」に分けて補正**すれば、夜も精度を保てる。
+
+## 夜に寸法が外れる5つの要因
+
+| 要因 | 誤差の大きさ（目安） | 主な原因 | 抑え方 |
+|---|---|---|---|
+| 環境による熱変位 | 5〜15μm | 室温の変化、日射、空調の停止、機械自身の発熱 | 室温を一年中そろえる・暖機 |
+| 傾斜軸（回転軸）による誤差 | 5〜15μm | 回転軸の中心の位置ずれ、割出しの角度の誤差、温度による変化 | 回転軸の中心の測定と補正（プローブで定期的に） |
+| 工具の摩耗 | 5〜15μm | 長時間の加工で刃先が摩耗し、寸法が少しずつ変わる | 機内計測で補正値を直す・寿命管理 |
+| 段取りによる誤差 | 5〜15μm | 締付けのばらつき、座面の切粉、素材の寸法のばらつき | 締付けトルクの統一、座面の清掃、計測での位置合わせ |
+| パレット交換による誤差 | 1〜3μm | パレットの位置決めの繰返し、座面の汚れ | [座面の清掃](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/#u-seat) |
+
+**目安**誤差の大きさは、ある機械メーカーの資料の例をもとにした目安で、機械・部品の大きさ・環境で変わる。自社の機械では、同じ部品を時間をおいて測り、どの要因がいちばん大きいかを確かめる。
+
+## 室温を一年中そろえる
+
+熱変位は、温度の**高さ**より**変化**で起きる。鋼は1℃で1mあたり約11.5μm伸びる（[熱変位を見積もる](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)）。300mmの工作物なら1℃で約3.5μm。昼と夜で室温が5℃動けば、それだけで公差を食い尽くす。
+
+（図：休みに空調を止めた工場一年中、休みも止めない工場休み明けは、機械と工作物の温度が戻るまで寸法が動く。帯は 23±1℃。）
+
+（計算ツール：ページ上で値を入れて試せます）
+
+ある精密部品の加工会社（工場は24時間運転）は、次のようにしていた。
+
+- **空調は一年中止めない**：正月休み・お盆休みも止めない。止めると、休み明けに機械と工作物の温度が戻るまで寸法が動く。
+- **空調を場所ごとに設定する**：天井の空調を何台かに分け、外気温と、朝・夕の日射の向きに合わせて、1台ずつ設定温度を変える（日の当たる壁側は低めなど）。設定の値を紙に書いて残す。
+- **温度計を高さ3か所に**：床に近い所・中・天井近くで測る。暖かい空気は上にたまるので、高さで温度が違う。
+- **機械ごとに温度計**：各機械の横に温度計をつるし、23±1℃で管理する（例）。
+
+**基準の温度**長さの基準の温度は20℃（ISO 1）。工場を必ず20℃にする必要はないが、測定は20℃の測定室か、温度を補正して行う。工場で大事なのは、温度を一定に保つこと。
+
+空調が壊れた日の夜だけ寸法が外れた、という例もある。加工の日時と、そのときの室温・機械の温度を記録しておくと、原因を後から突き止められる（[稼働データの集め方](https://ygms3208.github.io/machine-tools/guide/machine-data/)）。
+
+## 機内計測で合否を分け、補正する
+
+夜の加工の最後に、[機内計測（タッチプローブ）](https://ygms3208.github.io/machine-tools/automation/in-process-gauging/)で寸法を測り、結果によって次の動きを分ける。
+
+（図：測った値で分ける。公差の中なら次へ、削り足りないなら工具の補正値を直して再加工（直せる不良）、削り過ぎなら不良として記録して払い出す（直せない不良）。同じ不良が続いたら運転を止める。）
+
+| 測った結果 | 次の動き | 決めておくこと |
+|---|---|---|
+| 公差の中 | 次の工程・次のパレットへ | 値を記録する（傾向を見る） |
+| 削り足りない（直せる） | 工具の補正値を測った差の分だけ直して、もう一度削る | 再加工は1回まで、補正の上限（大きすぎる補正は工具の欠けを疑う） |
+| 削り過ぎ（直せない） | 不良として記録し、払い出す | 続けて起きたら運転を止める、次の部品の補正 |
+| 公差の中だが端に寄ってきた | 次の部品のために補正値を少し直す（傾向の補正） | 補正の量と回数のルール |
+
+工具の摩耗は少しずつ進むので、公差を外れる前に補正できる。工具の長さと径は[ツールプリセッタ](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)と機内の測定で二重に確かめる。
+
+## 計測マクロを1人に頼らない
+
+測った値で分岐する計測は、NC のマクロ（変数と条件分岐の IF・GOTO）で書くことが多い。ところが複雑なマクロは書いた人しか直せず、**その人が辞めると誰も編集できない**ことがよくある。
+
+- **画面で組み立てるソフトを使う**：プローブのメーカーや機械メーカーには、測る形（穴・面・溝）を選び、合否の分岐を画面で決めるとマクロを作ってくれるソフトがある。CAM のモデルから測る位置を取れるものもある。誰が作っても同じ形のプログラムになる。
+- **手で書くなら決まりを作る**：変数の番号の割り当て表、コメント、標準のサブプログラムの一覧を残す（[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)）。
+- **2人以上が直せるようにする**：教える時間を計画に入れる。
+
+## 機内計測と三次元測定機の使い分け
+
+機内計測は、測る機械と削る機械が同じなので、機械自身の誤差や温度の影響は測定にも入る。**公差の厳しい寸法の最終の保証には、測定室の三次元測定機**を使い、公差に余裕のある寸法は機内計測で済ませて、測定機の工数を減らす。
+
+| 寸法の公差（例） | 測るところ | 理由 |
+|---|---|---|
+| ±10μm 前後より広い | 機内計測で合否と補正 | 測定機に運ぶ手間を省ける |
+| ±5μm 前後 | 機内計測で補正し、抜き取りで測定機 | 機械の誤差・温度の影響が無視できない |
+| ±2〜3μm より狭い | 測定室の三次元測定機（20℃） | 機内計測の不確かさに対して公差が狭い |
+
+**目安**境目の値は機械・プローブ・環境で変わる目安で、機内計測の値は保証の値ではない。公差と測定の不確かさの比で決める（[寸法と測定のトラブル](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)、[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)の不確かさの計算）。
+
+## 無人運転の精度のよくある質問
+
+**Q. 夜だけ寸法が外れるのはなぜ？**
+
+多くは温度。夜に空調の設定が変わる、外気温が下がる、機械が長時間動いて温まる、など。加工の日時と室温を記録して突き合わせる。工具の摩耗の進み方も確かめる。
+
+**Q. 室温は何℃にすればよい？**
+
+大事なのは一定に保つこと。23±1℃のように、一年中、休みの日も同じにする例が多い。測定は20℃の測定室か、温度補正をして行う。
+
+**Q. 機内計測があれば三次元測定機は要らない？**
+
+要る。機内計測は機械自身の誤差と温度の影響を受ける。公差の厳しい寸法の保証と、機内計測の確かめ（定期的な突き合わせ）には測定機を使う。
+
+**Q. 計測のマクロが難しくて直せない**
+
+画面で組み立てる計測ソフトを使うか、変数の割り当てとコメントの決まりを作り、2人以上が直せるようにする。
+
+**Q. 傾斜軸の誤差はどう抑える？**
+
+回転軸の中心の位置を、プローブと基準球などで定期的に測って補正する機能を使う（機械メーカーの機能による）。温度が変わると中心も動くので、測る時期を決める。
+
+## ほかのガイド
+
+- [精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ ACCURACY](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)
+
+- [剛性・びびり・熱変位を数字で見る DESIGN](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
+
 - [幾何公差とデータム：図面の「形」と「位置」の決まり GD&T](https://ygms3208.github.io/machine-tools/guide/gdt/)
 
 - [3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け 3D SCANNING](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)
@@ -10813,7 +11235,163 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「超精密加工機：ナノメートルの面をつくる」https://ygms3208.github.io/machine-tools/guide/ultra-precision/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方」https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/（更新 2026-12-04、CC BY-NC 4.0）
+
+
+========
+---
+title: "無人運転の保全｜切粉の洗浄プログラム・クーラント濃度・圧縮空気の管理｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/
+description: "夜間・休日の無人運転で機械を止めない保全。止まる5つの原因、加工後の洗浄プログラムとエアブロー、パレット座面の清掃、蒸発で濃くなるクーラントの泡と漏れ、屈折計での濃度の計算、補給の自動化、汚れた圧縮空気によるスケール・主軸の故障の防ぎ方。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-03
+updated: 2026-12-04
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# 長時間の無人運転の保全：切粉・クーラント・エアで機械を止めない
+
+1日20時間、休日も機械を動かすと、壊れたときに夜や休日で取り戻す時間がない。長時間の無人運転では、止まる原因（切粉・クーラント・エア・工具・ミスト）を先に断つ保全が要る。現場で効いた方法を、会社名を伏せてまとめた。
+
+**答え：**長時間の無人運転で機械を止めるのは、多くが**切粉・クーラント・エア**。加工の後に**洗浄プログラム**で切粉を流してからパレットを交換し、クーラントは**屈折計で濃度を測って水を足し**（蒸発で濃くなり泡が出る）、圧縮空気は**ドライヤとフィルタの差圧**で管理する。壊れてから直すのではなく、止まる原因を先に断つ。
+
+## 20時間動かすと、故障を取り戻せない
+
+（図：1日8時間の機械は、壊れても夜と休日に直して取り戻せる。1日20時間・休日も動かす機械は取り戻す時間がない。だから長時間の無人運転では、壊れてから直すのではなく、止まる原因を先に断つ保全が要る。）
+
+1日8時間の機械は、故障しても徹夜や休日の出勤で遅れを取り戻せる。1日20時間・休日72時間を動かす機械には、その余白がない。だから[保全の基本](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)のうち、**予防保全と、止まる原因を作らない使い方の工夫**の比重が大きくなる。
+
+| 止まる原因 | 起きること | このページの対策 |
+|---|---|---|
+| 切粉 | パレット交換で座面に挟まり精度が出ない、ATC のシャッタ・扉の不具合、カバーの詰まり | 洗浄プログラム・座面の清掃 |
+| クーラント | 濃度が上がり泡が出る、漏れる、腐敗・さび | 濃度の管理・補給の自動化 |
+| エア（圧縮空気） | 水・油・錆が入り、リニアスケールや主軸の軸受が壊れる | ドライヤ・フィルタ・配管 |
+| 工具 | 寿命切れ・折損で不良の山 | 工具とミスト |
+| ミスト | 電気部品・センサの汚れ、作業場の環境 | 工具とミスト |
+
+## 切粉：加工の後に洗浄プログラム
+
+20時間加工すると、切粉が回転テーブルのまわり、治具のすき間、パレットの座面のまわりに溜まり続ける。**加工が終わったら、パレットを交換する前に洗浄の手順を流す**。
+
+（図：加工の最後、パレット交換の前に洗浄の手順を入れる。回転軸を動かして、ノズルの当たらない陰と、切粉の溜まる所を順に流し、最後にエア（または工具の回転で振り切る）で水を落としてから交換する。角度・位置・送り・吐出は機械と治具に合わせて決める。）
+
+| 手順 | 動き（例） | ねらい |
+|---|---|---|
+| 1 | 主軸を上げ、工具の中から出すクーラント（センタースルー）と主軸まわりのノズルを出す | 上から流す |
+| 2 | 回転軸（C軸）を何回か回しながら流す | 全周に当てる |
+| 3 | 傾斜軸を何段かの角度にして流す | 治具の陰・裏に当てる |
+| 4 | 傾斜軸を90°前後に倒して流す | 溜まった切粉を下へ落とす |
+| 5 | エアブロー（Mコードの高圧エア、または回転で水を振り切る工具） | 水と細かい切粉を飛ばす |
+| 6 | パレット交換 | きれいな座面で交換 |
+
+軸の角度・X・Yの位置・使う工具・送り速度・クーラントの吐出は、機械と治具と切粉の出方に合わせて決める。Mコードは機械ごとに違うので、機械メーカーの説明書で確かめる。切粉の溜まる場所を狙うには、首を振れる洗浄用のノズル工具（センタースルーと主軸の向きを決める機能が要る）も使える。[チップコンベヤ](https://ygms3208.github.io/machine-tools/automation/chip-conveyor/)の容量と、切粉の排出の経路も合わせて見る。
+
+## パレットの座面を守る
+
+（図：パレットの位置決めの面に細かい切粉や乾いたクーラントが挟まると、パレットがわずかに傾く。傾きは高い所ほど大きなずれになる（図の傾きは誇張）。）
+
+パレットの位置決めの面（テーパと端面の2面で拘束する形が多い）に、乾いたクーラントや粉状の切粉がこびりつくと、交換のたびにわずかに傾き、上の工作物では大きなずれになる。
+
+- **月に1回（目安）**：パレット側とテーブル側の座面を、こびりついたクーラント・粉の切粉を取り除いて掃除する。最後は油砥石で軽く当たりをとる（傷を付けないよう慎重に）。
+- **着座の確認**：エアの圧力で座りを確かめる機能があれば、異常で止まるようにしておく（[着座確認](https://ygms3208.github.io/machine-tools/guide/workholding/)）。
+- **交換の前に**：洗浄とエアブローを必ず通す。
+
+## クーラント：水だけが蒸発して濃くなる
+
+（図：長時間の運転と高圧クーラントでは、水だけが蒸発して濃度が上がる。濃いクーラントを高圧で吐くと泡が増え、泡がタンクを越えて床に漏れる。漏れを機械のシールのせいにする前に、濃度を測る。）
+
+「機械のシールが悪い」「すぐ修理に来てほしい」と言われる漏れの中に、**濃度が上がって泡立ち、泡がタンクを越えた**ものがある。サービスが来ても再現しない漏れは、まず濃度を疑う。切粉を流すためにクーラントを多く使い、液が空気に触れる面が増えると、水だけが蒸発して原液は残る。例では、24時間運転で1台あたり1日約80Lの水を足していた（機械・タンク・季節で変わる）。
+
+| 測る項目 | 頻度の目安 | 目安・理由 |
+|---|---|---|
+| 濃度 | 毎日〜週2回 | 屈折計（糖度計）の読み×クーラントの係数。メーカーの推奨の範囲（切削では数%〜10%前後が多い）に保つ |
+| 液量 | 毎日 | 蒸発した分は水で補う（原液を足すと濃くなる） |
+| pH | 週1回 | 下がると腐敗・さびの兆し。メーカーの許容の範囲（多くは 8.5〜9.5 前後）から外れたら手を打つ |
+| 混入油（潤滑油の混入） | 週1回 | 浮いた油は腐敗の原因。スキマで取り除く |
+| におい・泡・色 | 毎日 | 腐敗・濃度・混入の兆し |
+
+（計算ツール：ページ上で値を入れて試せます）
+
+**消泡剤**泡が多いときの消泡剤は、クーラントとの相性があるので、使う前にクーラントのメーカーに確かめる。入れすぎは工具や機械の油膜に影響することがある。クーラントの選び方と管理は[クーラントとMQL](https://ygms3208.github.io/machine-tools/guide/coolant-mql/)、症状からは[クーラントのトラブル](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)へ。
+
+## 補給を自動にする3つの段階
+
+1日に何十Lもの水をバケツで足すのは、人の手間であり、休日には誰も足せない。費用に応じて段階を選ぶ。
+
+| 段階 | しくみ | 費用の目安 | 向いている場合 |
+|---|---|---|---|
+| 低い：水道と節水タイマー | 水道管を機械の近くまで伸ばし、蛇口にタイマーを付けて決まった量の水を足す | 数千円〜 | 台数が少なく、蒸発の量が安定している |
+| 中：水と原液の混合器 | 水道の水圧で原液を吸い込み、決まった濃度の液を作る（ベンチュリ式など） | 数万〜数十万円 | 補給液を濃度を決めて作りたい |
+| 高：自動希釈・供給装置 | 液面センサで減りを検知し、決めた濃度の液を自動で送る。何台もまとめて管理できる | 数百万円〜 | 台数が多い、24時間運転 |
+
+液面のセンサには、電極式・フロート式・ボールタップ式・超音波式などがある。泡や液面の揺れに強いのは超音波式。濃度を一定に保つと、原液の節約、工具寿命、クーラントの寿命にも効く。
+
+## エア：汚れた空気がスケールと主軸を壊す
+
+工作機械は、リニアスケールのエアパージ（中に汚れが入らないよう空気を流す）、主軸のエアシール・オイルエア潤滑、工具の着座確認、ATC などに圧縮空気を使う。空気に**水・油・錆・ごみ**が混ざると、スケールが汚れて位置が読めなくなり（交換で100万円・2日停止の例）、主軸の軸受が錆びて壊れる（交換で200万円・4日停止の例）。
+
+（図：水と錆は配管の下にたまる。支管は主配管の上から取り出し、低い所に排水（ドレン）を付ける。機械の手前のフィルタに入口と出口の圧力計を付けると、差圧で詰まりが見え、交換の時期が分かる。）
+
+| 対策 | やること |
+|---|---|
+| ドライヤ | 水分を除く。冷凍式で圧力下露点10℃前後、より乾いた空気が要る所は吸着式（目安） |
+| フィルタ | 工場の主配管と機械の手前に。粒子と油を除く段を重ねる。入口と出口の差圧計で詰まりを見て、メーカーの指定の差圧で交換する |
+| 配管 | 古い鋼管（SGP）は中が錆びる。アルミ・ステンレス・樹脂の配管に替える。支管は主配管の上から取り出し、低い所に排水 |
+| 排水（ドレン） | コンプレッサ・タンク・フィルタのドレンを自動排水にし、詰まりを点検 |
+| 機械の指定 | 機械メーカーが指定する空気の質（粒子・露点・油分。ISO 8573-1 の等級で書かれることが多い。最新版を確かめる）に合わせる |
+
+**見えない原因**スケールの読み取りの異常や主軸の故障が続くときは、機械の中だけでなく、工場の空気の質を測る（粒子の数・露点）。空気は工場の全部の機械に効く。[油圧・空圧の基本](https://ygms3208.github.io/machine-tools/guide/hydraulics/)もあわせて。
+
+## 工具とミスト
+
+- **工具**：夜の加工の数に寿命がもつかを、寿命の記録から決める。予備の工具（同じ工具を2本）と寿命の管理、折損の検出を入れる（[工具管理](https://ygms3208.github.io/machine-tools/guide/tool-management/)）。
+- **ミスト**：長時間の運転でミストが盤・センサ・照明に付く。ミストコレクタのフィルタと、盤のファンのフィルタを定期的に替える。作業場の環境にも効く（[安全](https://ygms3208.github.io/machine-tools/guide/safety/)）。
+
+## 無人運転の点検表（例）
+
+| 周期 | 点検すること |
+|---|---|
+| 毎日（夕方の準備） | クーラントの濃度と液量、切粉の量とコンベヤ、工具の寿命の残り、パレットの着座と締付け、エアの圧力 |
+| 毎週 | pH・混入油、フィルタの差圧、ドレン、ミストコレクタ、洗浄プログラムの効き（切粉の残り） |
+| 毎月 | パレットとテーブルの座面の掃除、カバー・ワイパの傷み、タンクの底の汚泥 |
+| 季節の変わり目 | 蒸発の量の変化に合わせて補給の量を直す、空調と室温（[無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)） |
+
+## 無人運転の保全のよくある質問
+
+**Q. クーラントが漏れるのは機械のせい？**
+
+まず濃度を測る。蒸発で濃くなったクーラントを高圧で吐くと泡が増え、タンクを越えて漏れる。濃度が正常で漏れるなら、カバー・シール・戻りの経路を点検する。
+
+**Q. 屈折計の読みがそのまま濃度？**
+
+違う。屈折計（糖度計）の読み（Brix）に、クーラントごとに決まった係数を掛ける。係数はクーラントのメーカーの資料で確かめる。
+
+**Q. 洗浄プログラムは何分くらい？**
+
+治具と切粉による。数分程度にすることが多い。長くするとサイクルタイムが延びるので、切粉の残り具合を見て、当てる角度と時間を絞る。
+
+**Q. エアの質はどこで決まる？**
+
+コンプレッサ・ドライヤ・フィルタ・配管・排水の全部。機械の手前のフィルタだけでは、配管の錆や水は止めきれない。工場の空気を測って、どこで汚れているかを探す。
+
+**Q. 無人運転を始める前に、まず何をする？**
+
+止まった理由を記録し（[稼働データ](https://ygms3208.github.io/machine-tools/guide/machine-data/)）、多い順に対策する。切粉・クーラント・エア・工具の4つで、無人運転の止まりの多くを占めることが多い。
+
+## ほかのガイド
+
+- [工作機械の保全：点検表・状態監視・故障の診断 MAINTENANCE](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
+
+- [油圧・空圧ユニット：工作機械を支える力の源 HYDRAULICS](https://ygms3208.github.io/machine-tools/guide/hydraulics/)
+
+- [工作機械の安全：運転モード・インターロック・法令と規格 SAFETY](https://ygms3208.github.io/machine-tools/guide/safety/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「長時間の無人運転の保全：切粉・クーラント・エアで機械を止めない」https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -10893,9 +11471,11 @@ language: ja
 
 - [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
 
-- [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
+- [5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化 USING A 5-AXIS MACHINE TO EARN](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
 
-- [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
+- [つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす GRIP ALLOWANCE AND MATERIAL COST](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+
+- [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
@@ -11130,7 +11710,8 @@ language: ja
 - マシニングセンタで最も使う保持具。口金の平行度とテーブルへの取付けの平行度を、ダイヤルゲージで出す。
 - 口金の高さの半分以上で工作物をつかむ。下に平行台（パラレル）を敷いて高さを出し、ハンマーで軽くたたいて座らせる。
 - 締めすぎると薄い工作物は口金に沿ってそり、外すと戻る。
-- 複数の工作物を並べて削る多連のバイスで、段取り1回あたりの加工数を増やせる。
+- 複数の工作物を並べて削る多連のバイスや、角柱の各面に工作物を付けるトゥームストーンで、段取り1回あたりの加工数を増やせる（[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)）。
+- つかむために残す素材（つかみ代）を減らす5軸バイス・アリ溝・下から引く方式と、素材費の計算は[つかみ代と素材費](https://ygms3208.github.io/machine-tools/guide/stock-grip/)へ。
 
 ## ゼロポイントクランプとパレット
 
@@ -11163,11 +11744,13 @@ language: ja
 
 - [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
 
+- [5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化 USING A 5-AXIS MACHINE TO EARN](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
+
+- [つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす GRIP ALLOWANCE AND MATERIAL COST](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
-
-- [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
@@ -11275,7 +11858,7 @@ language: ja
 ---
 title: "工作機械 用語辞典｜主軸・ドレッシング・工具補正などをやさしく解説｜工作機械図鑑"
 url: https://ygms3208.github.io/machine-tools/glossary/
-description: "工作機械の用語347語を、初心者向けの「ひとこと」と実務者向けの「詳しく」の2段で解説。構造、切削、NCと段取り、研削、歯車、放電・レーザ、精度と測定、自動化、安全の9分野。"
+description: "工作機械の用語357語を、初心者向けの「ひとこと」と実務者向けの「詳しく」の2段で解説。構造、切削、NCと段取り、研削、歯車、放電・レーザ、精度と測定、自動化、安全の9分野。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 
 updated: 
@@ -11284,7 +11867,7 @@ language: ja
 ---
 # 工作機械 用語辞典
 
-工作機械の現場で使う347の言葉を、まず「ひとこと」でつかみ、必要なら「詳しく」で仕組みと実務の勘どころまで読めるようにまとめた。本文中の点線の付いた言葉からも、ここへ移動できる。
+工作機械の現場で使う357の言葉を、まず「ひとこと」でつかみ、必要なら「詳しく」で仕組みと実務の勘どころまで読めるようにまとめた。本文中の点線の付いた言葉からも、ここへ移動できる。
 
 用語を絞り込む
 
@@ -12268,6 +12851,38 @@ X・Y・Z の直線の軸を組み合わせたロボット。
 
 詳しく情報の意味の決まりとセキュリティを含めて、工場のシステムと機械をつなぐのに使う。
 
+パレットの上に立てる角柱・多角柱の治具。各面にバイスやクランプを並べ、1回の段取りで多くの工作物を取り付ける。
+
+詳しく4面の角柱が基本で、6面（1面の面積を優先）・8面（付けられる数を優先）もある。横形マシニングセンタや5軸で割り出して各面を削る。奥の面まで工具が届くか、治具と工作物の質量が回転軸の許容慣性に入るかを確かめる。
+
+1回の段取り（1つの治具や型）で、同じ部品を複数まとめて加工・成形すること。
+
+詳しく工作機械では、トゥームストーンや並べたバイスに多くの工作物を付け、段取り1回あたりの加工数を増やす。単価の低い部品でも、パレットを順に流す夜間の無人運転と組み合わせると利益が出やすい。プレスや樹脂成形でも、1つの型で複数個をつくることを同じ名で呼ぶ。
+
+バイスやチャックで工作物をつかむために素材に残し、加工の最後に削り落とすか切り離して捨てる部分。
+
+詳しく平らな口金のバイスで8〜10mm以上が普通（目安）。歯形を付ける・アリ溝・下からねじで引く方式では数mm以下にでき、高価な材料ほど素材費の差が大きい。
+
+素材の下に削ったアリ溝（ダブテール）を、同じ形の治具の爪で2面から押さえて保持する方式。
+
+詳しくアリ溝はダブテールカッタで前加工する。つかみ代を3mm前後にでき、2面で拘束するので強い。前加工の寸法をそろえることが条件。
+
+左右の口金が同時に動いて工作物を中心につかむ、背が高く幅の狭いバイス。5軸で工作物の下のほうの側面まで工具を届かせる。
+
+詳しく中心の繰返しは ±0.02mm 前後の製品が多い（目安）。歯の付いた口金や、歯形を付けた素材と組み合わせて、つかみ代を数mmにできる。クイックチェンジのプレートでパレットに付けるものが多い。
+
+人が付かずに、夜間や休日に工作機械を動かし続けること。
+
+詳しくパレットチェンジャ・ロボット・バーフィーダで工作物を補給し、工具の寿命管理、切粉とクーラントの管理、機内計測による補正を組み合わせる。長く動かすほど故障を取り戻す時間がなくなるので、止まる原因を先に断つ保全が要る。
+
+液の屈折率から、水溶性クーラントの濃度を測る手持ちの計器。
+
+詳しく数滴を載せてのぞくと、目盛り（Brix）が読める。濃度はその読みにクーラントごとの係数を掛けて求める。長時間の運転では水だけが蒸発して濃くなり、泡や漏れの原因になるので、毎日〜週2回は測る（目安）。
+
+しゅう動面の潤滑油や作動油が、水溶性クーラントに混ざって浮いた油。
+
+詳しく液の表面をふさいで腐敗（においの原因）を早め、工具寿命と仕上げ面にも響く。オイルスキマやベルト式の回収装置で取り除く。
+
 ## 安全
 
 その砥石を安全に使える、外周の速さの上限。
@@ -12638,6 +13253,14 @@ PLC・センサ・サーボアンプなどを、1本の通信線でつなぐネ�
 
 詳しく緑は運転、黄は注意・材料切れ、赤は異常など、工場で意味をそろえて使う。稼働の記録の入口にもなる（「パトライト」は登録商標）。
 
+圧縮空気から水分を取り除く装置。冷やして結露させる冷凍式と、乾燥剤に吸わせる吸着式がある。
+
+詳しく冷凍式は圧力下露点10℃前後、吸着式はさらに低い露点にできる（目安）。水を含んだ空気は、配管の錆、リニアスケールの汚れ、主軸の軸受の錆の原因になる。
+
+圧縮された状態の空気で、水分が結露し始める温度。圧縮空気の乾き具合を表す。
+
+詳しく低いほど乾いている。使う所の温度より低くないと、配管や機器の中で結露する。圧縮空気の質の等級（ISO 8573-1）でも水分の項目として使う。
+
 ## 塑性加工（プレス・鍛造・板金）
 
 金属に力を加えて、割らずに形を変えて部品をつくる加工。プレス・鍛造・圧延・押出し・引抜き・転造など。
@@ -12965,6 +13588,43 @@ FA部品・機械要素
 
 ---
 出典：製造工程図鑑「エアシリンダとは」https://ygms3208.github.io/machine-tools/glossary/air-cylinder/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "エアドライヤとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/air-dryer/
+description: "圧縮空気から水分を取り除く装置。冷やして結露させる冷凍式と、乾燥剤に吸わせる吸着式がある。冷凍式は圧力下露点10℃前後、吸着式はさらに低い露点にできる（目安）。水を含んだ空気は、配管の錆、リニアスケールの汚れ、主軸の軸受の錆の原因になる…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+FA部品・機械要素
+
+# エアドライヤとは
+
+えあどらいやCompressed air dryer
+
+圧縮空気から水分を取り除く装置。冷やして結露させる冷凍式と、乾燥剤に吸わせる吸着式がある。
+
+## エアドライヤの仕組みと実務のポイント
+
+冷凍式は圧力下露点10℃前後、吸着式はさらに低い露点にできる（目安）。水を含んだ空気は、配管の錆、リニアスケールの汚れ、主軸の軸受の錆の原因になる。
+
+別名・言い換え：除湿装置
+
+[エアドライヤをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
+
+## 関連する用語
+
+- [**圧力下露点**圧縮された状態の空気で、水分が結露し始める温度。圧縮空気の乾き具合を表す。](https://ygms3208.github.io/machine-tools/glossary/pressure-dew-point/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-air-dryer)
+
+---
+出典：製造工程図鑑「エアドライヤとは」https://ygms3208.github.io/machine-tools/glossary/air-dryer/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -13992,9 +14652,9 @@ JISの座標の決まりでは、Z軸のまわりの回転をC軸と呼ぶ。
 - [ホブ盤とは](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)主な軸は、ホブを回すホブ主軸、工作物を載せて回すテーブル（C軸）、切込みを与える径方向のX軸、ホブを歯幅方向に送るZ軸、ホブの傾きを合わせる旋回軸（A軸）である。
 - [3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)回転軸は、X軸まわりをA軸、Y軸まわりをB軸、Z軸まわりをC軸と呼ぶ。
 - [マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
 - [複合加工機とは](https://ygms3208.github.io/machine-tools/turn-mill/)
 - [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
-- [立形旋盤とは](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-c-axis)
 
@@ -14071,13 +14731,13 @@ NC・プログラム・段取り
 - [NC装置とは](https://ygms3208.github.io/machine-tools/components/cnc/)プログラムは、画面で質問に答えて作る対話形プログラミングや、設計データから工具経路を作るCAD/CAMで作成する。
 - [3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)
 - [CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)
+- [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)形はプログラムで変える：CAM で品種ごとのプログラムを作っておき、素材を載せたら呼び出すだけにする（CAMと工具経路）。
 - [幾何公差とデータムの基本](https://ygms3208.github.io/machine-tools/guide/gdt/)
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)画面で軌跡を見る：NC装置やCAMのシミュレーションで、工具の経路が図面どおりか、早送りで工作物やクランプに当たらないかを見る。
-- [汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)単純な形なら機械の画面で対話しながら作れるが、複雑な形ではCAM（コンピュータで工具経路を作るソフト）を使うことが多い。
+- [汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)
 - [フィジカルAIとは](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
-- [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)
-- [複合加工機とは](https://ygms3208.github.io/machine-tools/turn-mill/)
-- [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
+- [つかみ代とは](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+- [無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cam)
 
@@ -16720,6 +17380,43 @@ language: ja
 
 ========
 ---
+title: "アリ溝クランプとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/dovetail-clamp/
+description: "素材の下に削ったアリ溝（ダブテール）を、同じ形の治具の爪で2面から押さえて保持する方式。アリ溝はダブテールカッタで前加工する。つかみ代を3mm前後にでき、2面で拘束するので強い。前加工の寸法をそろえることが条件。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# アリ溝クランプとは
+
+ありみぞくらんぷDovetail clamping
+
+素材の下に削ったアリ溝（ダブテール）を、同じ形の治具の爪で2面から押さえて保持する方式。
+
+## アリ溝クランプの仕組みと実務のポイント
+
+アリ溝はダブテールカッタで前加工する。つかみ代を3mm前後にでき、2面で拘束するので強い。前加工の寸法をそろえることが条件。
+
+別名・言い換え：ダブテールクランプ・ダブテール治具
+
+[アリ溝クランプをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+
+## 関連する用語
+
+- [**つかみ代**バイスやチャックで工作物をつかむために素材に残し、加工の最後に削り落とすか切り離して捨てる部分。](https://ygms3208.github.io/machine-tools/glossary/grip-allowance/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-dovetail-clamp)
+
+---
+出典：製造工程図鑑「アリ溝クランプとは」https://ygms3208.github.io/machine-tools/glossary/dovetail-clamp/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
 title: "ダウンカットとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
 url: https://ygms3208.github.io/machine-tools/glossary/down-cut/
 description: "エンドミルの刃が、厚い所から食い付いて薄く抜ける向きで削る方法。刃が材料をこすらずに食い付くため、工具寿命と仕上げ面が良く、NC工作機械では基本になる。テーブルを引き込む向きの力が出るため、バックラッシの大きい汎用機では食い込みに注意す…"
@@ -17598,8 +18295,8 @@ language: ja
 - [工作機械の精度の見方](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)送り速度や円の半径で値が変わる。測定条件を確認する…
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)
 - [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)
+- [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
 - [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
-- [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-feed)
 
@@ -17828,6 +18525,50 @@ NC・プログラム・段取り
 
 ---
 出典：製造工程図鑑「初品確認とは」https://ygms3208.github.io/machine-tools/glossary/first-article/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "5軸バイスとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/five-axis-vise/
+description: "左右の口金が同時に動いて工作物を中心につかむ、背が高く幅の狭いバイス。5軸で工作物の下のほうの側面まで工具を届かせる。中心の繰返しは ±0.02mm 前後の製品が多い（目安）。歯の付いた口金や、歯形を付けた素材と組み合わせて、つかみ代を…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# 5軸バイスとは
+
+ごじくばいす5-axis vise / self-centering vise
+
+左右の口金が同時に動いて工作物を中心につかむ、背が高く幅の狭いバイス。5軸で工作物の下のほうの側面まで工具を届かせる。
+
+## 5軸バイスの仕組みと実務のポイント
+
+中心の繰返しは ±0.02mm 前後の製品が多い（目安）。
+
+歯の付いた口金や、歯形を付けた素材と組み合わせて、つかみ代を数mmにできる。クイックチェンジのプレートでパレットに付けるものが多い。
+
+別名・言い換え：セルフセンタリングバイス
+
+[5軸バイスをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+
+## 関連する用語
+
+- [**つかみ代**バイスやチャックで工作物をつかむために素材に残し、加工の最後に削り落とすか切り離して捨てる部分。](https://ygms3208.github.io/machine-tools/glossary/grip-allowance/)
+- [**ゼロポイントクランプ**治具やバイスを、決まった位置に引き込んで固定する受け。](https://ygms3208.github.io/machine-tools/glossary/zero-point/)
+
+## 5軸バイスが出てくるページ
+
+- [ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)つかむために残す素材（つかみ代）を減らす5軸バイス・アリ溝・下から引く方式と、素材費の計算はつかみ代と素材費へ。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-five-axis-vise)
+
+---
+出典：製造工程図鑑「5軸バイスとは」https://ygms3208.github.io/machine-tools/glossary/five-axis-vise/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -19814,6 +20555,7 @@ language: ja
 
 ## 治具立てが出てくるページ
 
+- [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)試作とリピート品が月に数百点ある工場では、部品ごとにバイスや専用治具を載せ替える段取りが、機械の時間の大半を食う。
 - [設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 - [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)→ 大は小を兼ねない 薄いリングに「治具立てが要る」と言われた外周を爪で締めると、はずした後に三角形にゆがむため。
 
@@ -20011,6 +20753,59 @@ language: ja
 
 ========
 ---
+title: "無人運転とは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/lights-out/
+description: "人が付かずに、夜間や休日に工作機械を動かし続けること。パレットチェンジャ・ロボット・バーフィーダで工作物を補給し、工具の寿命管理、切粉とクーラントの管理、機内計測による補正を組み合わせる。長く動かすほど故障を取り戻す時間がなくなるので、…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# 無人運転とは
+
+むじんうんてんUnattended (lights-out) machining
+
+人が付かずに、夜間や休日に工作機械を動かし続けること。
+
+## 無人運転の仕組みと実務のポイント
+
+パレットチェンジャ・ロボット・バーフィーダで工作物を補給し、工具の寿命管理、切粉とクーラントの管理、機内計測による補正を組み合わせる。長く動かすほど故障を取り戻す時間がなくなるので、止まる原因を先に断つ保全が要る。
+
+別名・言い換え：夜間無人運転・ライツアウト
+
+[無人運転をもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
+
+## 関連する用語
+
+- [**多数個取り**1回の段取り（1つの治具や型）で、同じ部品を複数まとめて加工・成形すること。](https://ygms3208.github.io/machine-tools/glossary/multi-part/)
+- [**屈折計**液の屈折率から、水溶性クーラントの濃度を測る手持ちの計器。](https://ygms3208.github.io/machine-tools/glossary/refractometer/)
+
+## 無人運転が出てくるページ
+
+- [5軸マシニングセンタとは](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)無人運転では、タッチプローブによる機上計測で工作物の位置と回転中心を確かめ、補正してから加工する。
+- [5軸マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/5-axis-machining-center/training/)トラニオンの内側にたまる切りくずと、その出しやすさは、量産や無人運転で差がつく点になる。
+- [バーフィーダとは](https://ygms3208.github.io/machine-tools/automation/bar-feeder/)
+- [FMS・自動化セルとライン構成](https://ygms3208.github.io/machine-tools/automation/fms-cell/)工具の管理は無人運転の要である。各機械のATCに大容量の工具マガジンを持たせたり、工具を集中保管して必要な機械へ配ったりして、工具切れで止まらないようにする。…
+- [機上計測・インプロセス計測](https://ygms3208.github.io/machine-tools/automation/in-process-gauging/)
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)
+- [パレットチェンジャ（APC）とパレットストッカ](https://ygms3208.github.io/machine-tools/automation/pallet-changer/)
+- [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)無人運転では工具の摩耗や折損が見つけにくい。
+- [NC旋盤とは](https://ygms3208.github.io/machine-tools/cnc-lathe/)
+- [NC旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cnc-lathe/training/)
+- [ATC（自動工具交換装置）とは](https://ygms3208.github.io/machine-tools/components/atc/)
+- [放電加工機とは](https://ygms3208.github.io/machine-tools/edm/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-lights-out)
+
+---
+出典：製造工程図鑑「無人運転とは」https://ygms3208.github.io/machine-tools/glossary/lights-out/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
 title: "リミットスイッチとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
 url: https://ygms3208.github.io/machine-tools/glossary/limit-switch/
 description: "物が機械的に当たって、内部の接点が切り替わるスイッチ。頑丈で、油や衝撃に強く、機械の移動端・原点・扉の開閉の確認に使う。小型のものはマイクロスイッチと呼ぶ。接点の摩耗があるので、頻繁に動く所は近接センサにすることも多い。…"
@@ -20168,6 +20963,8 @@ FA部品・機械要素
 - [ボールねじとは](https://ygms3208.github.io/machine-tools/components/ball-screw/)対策には、ねじ軸を引っ張って取り付けるプリテンション、中空冷却、テーブル位置を直接測るリニアスケールによるフルクローズド制御がある。
 - [サーボモータとリニアモータとは](https://ygms3208.github.io/machine-tools/components/servo-motor/)モータの回転角から位置を管理する方式をセミクローズドループ、テーブル側に付けたリニアスケール（直線位置を測る目盛り付きの検出器）で実際の位置を測る方式をフルクローズドループという。
 - [熱変位とは](https://ygms3208.github.io/machine-tools/components/thermal-displacement/)送り軸にリニアスケールを使うフルクローズドループ制御にすれば、ボールねじの伸びの影響を受けにくい。
+- [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)リニアスケールの異常・主軸の錆が続く
+- [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)水・油・錆が入り、リニアスケールや主軸の軸受が壊れる
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-linear-scale)
 
@@ -20713,6 +21510,7 @@ language: ja
 - [設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)規格と測定の不確かさを決めておく（合否判定）
 - [工作機械の剛性・びびり・熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)部品の公差に対して、機械の位置決め、熱変位、たわみ、工具の振れと摩耗、測定の不確かさを足し合わせ、合計が公差の1/3〜1/5に収まるかを見る。
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
+- [無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)機内計測の不確かさに対して公差が狭い
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-measurement-uncertainty)
 
@@ -21191,6 +21989,54 @@ language: ja
 
 ========
 ---
+title: "多数個取りとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/multi-part/
+description: "1回の段取り（1つの治具や型）で、同じ部品を複数まとめて加工・成形すること。工作機械では、トゥームストーンや並べたバイスに多くの工作物を付け、段取り1回あたりの加工数を増やす。単価の低い部品でも、パレットを順に流す夜間の無人運転と組み合…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# 多数個取りとは
+
+たすうことりMulti-part machining
+
+1回の段取り（1つの治具や型）で、同じ部品を複数まとめて加工・成形すること。
+
+## 多数個取りの仕組みと実務のポイント
+
+工作機械では、トゥームストーンや並べたバイスに多くの工作物を付け、段取り1回あたりの加工数を増やす。
+
+単価の低い部品でも、パレットを順に流す夜間の無人運転と組み合わせると利益が出やすい。プレスや樹脂成形でも、1つの型で複数個をつくることを同じ名で呼ぶ。
+
+別名・言い換え：多数個加工
+
+[多数個取りをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
+
+## 関連する用語
+
+- [**トゥームストーン**パレットの上に立てる角柱・多角柱の治具。各面にバイスやクランプを並べ、1回の段取りで多くの工作物を取り付ける。](https://ygms3208.github.io/machine-tools/glossary/tombstone/)
+- [**無人運転**人が付かずに、夜間や休日に工作機械を動かし続けること。](https://ygms3208.github.io/machine-tools/glossary/lights-out/)
+
+## 多数個取りが出てくるページ
+
+- [3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)1回の段取りで多くの面に届く性質を使い、安い部品の多数個取りと夜間の無人運転、素材と治具の共通化で稼ぐ使い方は5軸で稼ぐ使い方にまとめた。
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)日20時間・休日も動かすときの、切粉の洗浄プログラム・クーラントの濃度・圧縮空気の管理は長時間の無人運転の保全、夜に寸法が外れる要因と機内計測の合否の分け方は無人運転の寸法精度、多数個取りで夜に流す仕事の作り方は5軸で稼ぐ使い方へ。
+- [マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [ABS・ESC油圧ユニット OP20 多面穴加工](https://ygms3208.github.io/parts/abs-esc-hydraulic-unit/op20/)
+- [コネクティングロッド OP40 大端・小端穴、ボルト穴加工](https://ygms3208.github.io/parts/connecting-rod/op40/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-multi-part)
+
+---
+出典：製造工程図鑑「多数個取りとは」https://ygms3208.github.io/machine-tools/glossary/multi-part/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
 title: "針状ころ軸受とは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
 url: https://ygms3208.github.io/machine-tools/glossary/needle-bearing/
 description: "細長い針のようなころを使う、外径の小さな軸受。限られたすき間で大きな荷重を受けられる。変速機の歯車の中、カムフォロアなどに使う。…"
@@ -21599,9 +22445,9 @@ language: ja
 - [門形マシニングセンタとは](https://ygms3208.github.io/machine-tools/double-column-machining-center/)門形マシニングセンタでは工作物が大きく重いため、ロボットによる載せ降ろしよりも、パレットを交換する方式や、工具・アタッチメントの交換を自動化する方式が中心になる。
 - [放電加工機とは](https://ygms3208.github.io/machine-tools/edm/)ワイヤの自動結線や形彫りの電極ATCに加え、工作物をパレットごと交換するロボットを組み合わせ、複数の機械を順番に回す。
 - [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+- [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)
-- [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pallet-changer)
 
@@ -21770,6 +22616,7 @@ Si を含むアルミ（ADC12）、銅、樹脂、カーボン（CFRP）など�
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)鋭い刃と大きなすくい角。溶着を防ぐ。高Siの鋳造アルミの量産はPCD…
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)
 - [A6061とは](https://ygms3208.github.io/machine-tools/guide/material-a6061/)
+- [つかみ代とは](https://ygms3208.github.io/machine-tools/guide/stock-grip/)パレット側とバイス側の穴の円（PCD）・ねじの大きさ。
 - [被削材とは](https://ygms3208.github.io/machine-tools/guide/work-materials/)PCD・ダイヤモンドコート、硬い材種
 - [切削加工とは](https://ygms3208.github.io/methods/machining/)アルミ合金は刃先の鋭い無被覆またはDLC被覆の超硬工具が主流で、シリコンの多い鋳造アルミを量産で削る場合にダイヤモンド焼結体（PCD）の工具を使う。
 - [アルミホイール OP60 穴加工](https://ygms3208.github.io/parts/aluminum-wheel/op60/)
@@ -22415,6 +23262,45 @@ language: ja
 
 ========
 ---
+title: "圧力下露点とは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/pressure-dew-point/
+description: "圧縮された状態の空気で、水分が結露し始める温度。圧縮空気の乾き具合を表す。低いほど乾いている。使う所の温度より低くないと、配管や機器の中で結露する。圧縮空気の質の等級（ISO 8573-1）でも水分の項目として使う。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+FA部品・機械要素
+
+# 圧力下露点とは
+
+あつりょくかろてんPressure dew point
+
+圧縮された状態の空気で、水分が結露し始める温度。圧縮空気の乾き具合を表す。
+
+## 圧力下露点の仕組みと実務のポイント
+
+低いほど乾いている。
+
+使う所の温度より低くないと、配管や機器の中で結露する。圧縮空気の質の等級（ISO 8573-1）でも水分の項目として使う。
+
+別名・言い換え：加圧露点
+
+[圧力下露点をもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
+
+## 関連する用語
+
+- [**エアドライヤ**圧縮空気から水分を取り除く装置。冷やして結露させる冷凍式と、乾燥剤に吸わせる吸着式がある。](https://ygms3208.github.io/machine-tools/glossary/air-dryer/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pressure-dew-point)
+
+---
+出典：製造工程図鑑「圧力下露点とは」https://ygms3208.github.io/machine-tools/glossary/pressure-dew-point/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
 title: "圧力スイッチとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
 url: https://ygms3208.github.io/machine-tools/glossary/pressure-switch/
 description: "空気や油の圧力が決めた値を超えた・下回ったことを検出する機器。チャックやクランプの圧力の確認、空気の元圧の低下の検出に使う。数値で出す圧力センサもある。…"
@@ -22502,8 +23388,8 @@ language: ja
 - [ホブ盤とは](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)
 - [ギヤスカイビング盤とは](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)
 - [工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
+- [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
 - [横形マシニングセンタとは](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
-- [内面研削盤とは](https://ygms3208.github.io/machine-tools/internal-grinder/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-preventive-maintenance)
 
@@ -23011,6 +23897,58 @@ language: ja
 
 ---
 出典：製造工程図鑑「変質層とは」https://ygms3208.github.io/machine-tools/glossary/recast-layer/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "屈折計とは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/refractometer/
+description: "液の屈折率から、水溶性クーラントの濃度を測る手持ちの計器。数滴を載せてのぞくと、目盛り（Brix）が読める。濃度はその読みにクーラントごとの係数を掛けて求める。長時間の運転では水だけが蒸発して濃くなり、泡や漏れの原因になるので、毎日〜週…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# 屈折計とは
+
+くっせつけいRefractometer
+
+液の屈折率から、水溶性クーラントの濃度を測る手持ちの計器。
+
+## 屈折計の仕組みと実務のポイント
+
+数滴を載せてのぞくと、目盛り（Brix）が読める。
+
+濃度はその読みにクーラントごとの係数を掛けて求める。長時間の運転では水だけが蒸発して濃くなり、泡や漏れの原因になるので、毎日〜週2回は測る（目安）。
+
+別名・言い換え：糖度計
+
+[屈折計をもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
+
+## 関連する用語
+
+- [**混入油**しゅう動面の潤滑油や作動油が、水溶性クーラントに混ざって浮いた油。](https://ygms3208.github.io/machine-tools/glossary/tramp-oil/)
+- [**無人運転**人が付かずに、夜間や休日に工作機械を動かし続けること。](https://ygms3208.github.io/machine-tools/glossary/lights-out/)
+
+## 屈折計が出てくるページ
+
+- [センタレス研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/centerless-grinder/training/)
+- [クーラント（切削油剤）とは](https://ygms3208.github.io/machine-tools/components/coolant/)水溶性クーラントは屈折計で濃度を測る。
+- [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)
+- [クーラント・MQL・ドライ加工の選び方と管理](https://ygms3208.github.io/machine-tools/guide/coolant-mql/)濃度は屈折計で測り、補給の液で調整する。
+- [クーラントのトラブルと対策](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)屈折計で毎日（切削で 5〜10%、研削で 2〜5%が目安。
+- [研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)濃度：水溶性は屈折計で濃度を測り、薄まったら原液を足す。
+- [工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
+- [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)蒸発による濃度の上昇（屈折計で測る）、高圧クーラント
+- [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-refractometer)
+
+---
+出典：製造工程図鑑「屈折計とは」https://ygms3208.github.io/machine-tools/glossary/refractometer/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -23988,6 +24926,7 @@ NC・プログラム・段取り
 - [ガントリーローダとは](https://ygms3208.github.io/machine-tools/automation/gantry-loader/)切りくずやクーラントがワークや爪に残ると、つかみ損ないやチャックへの着座不良が起きる。エアブローや着座確認を組み込む。…
 - [パレットチェンジャ（APC）とパレットストッカ](https://ygms3208.github.io/machine-tools/automation/pallet-changer/)パレットの着座面に切りくずが挟まると、位置ずれやクランプ不良が起きる。エアブローと着座確認を欠かさない。…
 - [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)切りくずがハンドやチャックに残って、着座の不良になる（着座確認とエアブロー）。
+- [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)工作機械は、リニアスケールのエアパージ（中に汚れが入らないよう空気を流す）、主軸のエアシール・オイルエア潤滑、工具の着座確認、ATC などに圧縮空気を使う。
 - [ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)
 - [横形マシニングセンタとは](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)着座確認のエアが漏れるのはそのサイン。
@@ -24536,12 +25475,12 @@ NC・プログラム・段取り
 - [5軸マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/5-axis-machining-center/training/)
 - [門形マシニングセンタとは](https://ygms3208.github.io/machine-tools/double-column-machining-center/)主軸頭が2軸で傾き、同時5軸加工ができる
 - [CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)割出し5軸（3+2）：回転軸で工作物の向きを決めて固定し、3軸で削る。
+- [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)軸＝同時5軸の曲面加工（羽根車など）
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)
-- [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)「5軸」でも同時5軸と、割出し（3＋2）だけの機種がある
+- [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)
 - [5軸マシニングセンタで加工する部品と工程](https://ygms3208.github.io/equipment/5-axis-machining-center/)
 - [大型過給機・燃料噴射・排ガス処理の部品と製造工程](https://ygms3208.github.io/systems/large-engine-turbo-injection-aftertreatment/)
 - [ブリスク（一体翼車） OP30 翼間の荒加工](https://ygms3208.github.io/parts/blisk/op30/)
-- [ガスタービン 圧縮機翼（動翼・静翼） OP40 翼面の切削](https://ygms3208.github.io/parts/gas-turbine-compressor-blades/op40/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-simultaneous-5-axis)
 
@@ -26050,6 +26989,7 @@ language: ja
 - [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)水溶性か油性か、タンクの容量、センタースルー（工具の中から出す）
 - [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)→ 精度検査の読み方 スルースピンドルクーラントは何MPa にするか標準的には 1.5MPa、深穴や切りくずの排出を重く見るなら 3.5〜7MPa（目安）。
 - [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)
+- [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)主軸を上げ、工具の中から出すクーラント（センタースルー）と主軸まわりのノズルを出す
 - [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)プログラム確認下穴の深さを決める、主軸スルークーラントの準備をする、タップの送り速度を計算する
 
@@ -26193,6 +27133,50 @@ language: ja
 
 ---
 出典：製造工程図鑑「寸法公差とは」https://ygms3208.github.io/machine-tools/glossary/tolerance/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "トゥームストーンとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/tombstone/
+description: "パレットの上に立てる角柱・多角柱の治具。各面にバイスやクランプを並べ、1回の段取りで多くの工作物を取り付ける。4面の角柱が基本で、6面（1面の面積を優先）・8面（付けられる数を優先）もある。横形マシニングセンタや5軸で割り出して各面を削…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# トゥームストーンとは
+
+とぅーむすとーんTombstone fixture
+
+パレットの上に立てる角柱・多角柱の治具。各面にバイスやクランプを並べ、1回の段取りで多くの工作物を取り付ける。
+
+## トゥームストーンの仕組みと実務のポイント
+
+4面の角柱が基本で、6面（1面の面積を優先）・8面（付けられる数を優先）もある。
+
+横形マシニングセンタや5軸で割り出して各面を削る。奥の面まで工具が届くか、治具と工作物の質量が回転軸の許容慣性に入るかを確かめる。
+
+別名・言い換え：多面イケール・ツームストーン
+
+[トゥームストーンをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
+
+## 関連する用語
+
+- [**多数個取り**1回の段取り（1つの治具や型）で、同じ部品を複数まとめて加工・成形すること。](https://ygms3208.github.io/machine-tools/glossary/multi-part/)
+- [**ゼロポイントクランプ**治具やバイスを、決まった位置に引き込んで固定する受け。](https://ygms3208.github.io/machine-tools/glossary/zero-point/)
+
+## トゥームストーンが出てくるページ
+
+- [ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)複数の工作物を並べて削る多連のバイスや、角柱の各面に工作物を付けるトゥームストーンで、段取り1回あたりの加工数を増やせる（5軸で稼ぐ使い方）。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-tombstone)
+
+---
+出典：製造工程図鑑「トゥームストーンとは」https://ygms3208.github.io/machine-tools/glossary/tombstone/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -26774,14 +27758,14 @@ language: ja
 - [5軸マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/5-axis-machining-center/training/)
 - [門形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/double-column-machining-center/training/)
 - [工作機械の精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)測り方：基準球（キャリブレーション球）をテーブルに置き、タッチプローブで回転軸を回しながら球の中心を測る。
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)日20時間・休日も動かすときの、切粉の洗浄プログラム・クーラントの濃度・圧縮空気の管理は長時間の無人運転の保全、夜に寸法が外れる要因と機内計測の合否の分け方は無人運転の寸法精度、多数個取りで夜に流す仕事の作り方は5軸で稼ぐ使い方へ。
 - [寸法・測定のトラブルの原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)
 - [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)ツールプリセッタ・機内計測で補正値を確かめる
 - [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)摩耗補正を一定個数ごとに入れる（機内計測やインプロセスゲージで自動補正）
-- [AM複合加工機（ハイブリッド加工機）とは](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)機上のタッチプローブで盛った形を測り、削る経路を合わせる方法もある。
+- [AM複合加工機（ハイブリッド加工機）とは](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
+- [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
+- [無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
-- [平面研削盤とは](https://ygms3208.github.io/machine-tools/surface-grinder/)
-- [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
-- [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-touch-probe)
 
@@ -26825,6 +27809,48 @@ language: ja
 
 ---
 出典：製造工程図鑑「TPMとは」https://ygms3208.github.io/machine-tools/glossary/tpm/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "混入油とは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/tramp-oil/
+description: "しゅう動面の潤滑油や作動油が、水溶性クーラントに混ざって浮いた油。液の表面をふさいで腐敗（においの原因）を早め、工具寿命と仕上げ面にも響く。オイルスキマやベルト式の回収装置で取り除く。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# 混入油とは
+
+こんにゅうゆTramp oil
+
+しゅう動面の潤滑油や作動油が、水溶性クーラントに混ざって浮いた油。
+
+## 混入油の仕組みと実務のポイント
+
+液の表面をふさいで腐敗（においの原因）を早め、工具寿命と仕上げ面にも響く。オイルスキマやベルト式の回収装置で取り除く。
+
+別名・言い換え：トランプオイル
+
+[混入油をもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
+
+## 関連する用語
+
+- [**屈折計**液の屈折率から、水溶性クーラントの濃度を測る手持ちの計器。](https://ygms3208.github.io/machine-tools/glossary/refractometer/)
+
+## 混入油が出てくるページ
+
+- [クーラントのトラブルと対策](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)
+- [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-tramp-oil)
+
+---
+出典：製造工程図鑑「混入油とは」https://ygms3208.github.io/machine-tools/glossary/tramp-oil/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -27418,11 +28444,13 @@ language: ja
 
 - [5軸マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/5-axis-machining-center/training/)
 - [汎用工作機械とは](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)工作物はバイスやクランプで必ず固定し、手で押さえない。
+- [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)荒は古い立形、5軸は仕上げ。同じバイスごと移す…
 - [旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)ラダー（シーケンス）の書き方：コメント、デバイスの番号の割り振り、異常処理の書き方のルール。
 - [段取り替えの短縮（SMED）](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)治具とバイスの位置を、ピンやゼロポイントで決まる構造にし、芯出しをなくす。
+- [つかみ代とは](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
 - [平面研削盤とは](https://ygms3208.github.io/machine-tools/surface-grinder/)アルミなど磁石につかない材料は、バイスや真空チャックで保持する。
-- [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)治具・バイスの取付けテーブルに取り付け、ダイヤルゲージで基準面の平行を出す。
+- [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-vise)
@@ -27797,6 +28825,7 @@ language: ja
 ## 受板が出てくるページ
 
 - [トルクコンバータの製造工程](https://ygms3208.github.io/parts/torque-converter/)インペラ・タービンのシェルとブレードをプレス成形する。
+- [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)ある部品加工の会社では、小形の発電用タービンのブレードを削っている。
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)センタレス研削の芯高・ブレード角が合っていない（等径ひずみ）
 - [溶接・接合とは](https://ygms3208.github.io/methods/joining/)エンジン・駆動系：吸排気バルブは傘部の耐熱鋼と軸部の鋼を摩擦圧接し、トルクコンバータはブレードを炉中ろう付けで固定する。
 - [プレス加工とは](https://ygms3208.github.io/methods/stamping/)トルクコンバータのシェルとブレードもプレス成形品である。
@@ -28038,7 +29067,7 @@ language: ja
 
 精度と測定
 
-[精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[幾何公差とデータム](https://ygms3208.github.io/machine-tools/guide/gdt/)[3Dスキャナの方式と選び方](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[超精密加工機](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
+[精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)[幾何公差とデータム](https://ygms3208.github.io/machine-tools/guide/gdt/)[3Dスキャナの方式と選び方](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[超精密加工機](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
 
 研削とクーラント
 
@@ -28046,7 +29075,7 @@ language: ja
 
 生産技術・段取り
 
-[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)[つかみ代と素材費](https://ygms3208.github.io/machine-tools/guide/stock-grip/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 ロボット・自動化・フィジカルAI
 
@@ -28054,7 +29083,7 @@ language: ja
 
 保全・安全
 
-[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
+[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[長時間の無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)[油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
 
 材料と削り方
 
@@ -28358,7 +29387,7 @@ url: https://ygms3208.github.io/machine-tools/5-axis-machining-center/
 description: "5軸マシニングセンタとは、X・Y・Zの直線3軸に2つの回転軸を加え、工具と工作物の向きを変えながら回転工具で削る工作機械である。曲面や多くの面の加工を少ない取付け回数で行える。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -28451,7 +29480,7 @@ language: ja
 
 カタログの線図の読み方：[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)／[干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
 
-実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)／[設備更新の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)／[設備更新の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)／[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)／[つかみ代と素材費](https://ygms3208.github.io/machine-tools/guide/stock-grip/)／[無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**構造**テーブルが傾く形、主軸ヘッドが傾く形、両者の組合せのどれにするかワークの大きさと質量（重いワークはテーブルを傾けにくい）**回転軸の範囲と干渉**回転軸の角度範囲と、傾けたときに当たらない最大のワーク寸法治具を含めた外形。回すとワークの角が描く円で考える**5軸の使い方**5軸を同時に動かして削るか、向きを決めて止めてから3軸で削るか（割出し5軸）曲面加工の有無、斜め穴・斜め面の数**NCの機能**工具先端点制御（工具の先端位置を保ったまま向きを変える機能）、傾斜面加工の指令使うCAMと、その出力の形**CAMとシミュレーション**ポストプロセッサ（CAMの出力をこの機械用に変換する部分）と、機械モデル込みのシミュレーションを誰が用意するか社内のCAM担当の有無**精度維持**回転軸の中心位置を測って補正するキャリブレーション機能要求される位置精度
 
@@ -28581,7 +29610,7 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [門形マシニングセンタ 門形マシニングセンタとは、ベッドの両側に立てた2本のコラムに横けた（クロスレール）を渡した門形の構造を持ち、大きく重い工作物を上から回転工具…](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「5軸マシニングセンタ」https://ygms3208.github.io/machine-tools/5-axis-machining-center/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「5軸マシニングセンタ」https://ygms3208.github.io/machine-tools/5-axis-machining-center/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -35000,7 +36029,7 @@ url: https://ygms3208.github.io/machine-tools/horizontal-machining-center/
 description: "横形マシニングセンタとは、主軸を水平に置き、工作物を載せたテーブルを回して割り出しながら、ATCで持ち替えた回転工具で複数の側面を削る工作機械である。箱形部品の量産に広く使われる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -35099,7 +36128,7 @@ language: ja
 
 カタログの線図の読み方：[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)／[干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
 
-実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)／[設備更新の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)／[設備更新の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)／[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)／[つかみ代と素材費](https://ygms3208.github.io/machine-tools/guide/stock-grip/)／[無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**パレットと積載**パレットの大きさ、積載質量、パレットの枚数（2枚交換か多段パレットラインか）ワーク＋治具の寸法と質量、夜間に流したい個数**回転テーブル**決まった角度で止める割出し式か、細かく回せる連続回転（B軸）か斜めの穴・面の有無**振り（回せる大きさ）**テーブルを回したときにワーク・治具が当たらない最大の円治具を付けた状態の外形寸法**主軸と工具**主軸テーパ、トルク、マガジンの工具本数使う工具の本数×予備、品種の数**治具**油圧治具の要否、着座確認（エアで座面への密着を確かめる）取付け精度の要求、段取り替えの頻度**無人運転**工具寿命管理、工具折損検知、計測の要否夜間・休日に無人で何時間回すか**切りくず処理**機内の切りくずの流し方、コンベヤの形式材質（アルミ・鋳鉄・鋼）と切りくずの量
 
@@ -35229,7 +36258,7 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [門形マシニングセンタ 門形マシニングセンタとは、ベッドの両側に立てた2本のコラムに横けた（クロスレール）を渡した門形の構造を持ち、大きく重い工作物を上から回転工具…](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「横形マシニングセンタ」https://ygms3208.github.io/machine-tools/horizontal-machining-center/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「横形マシニングセンタ」https://ygms3208.github.io/machine-tools/horizontal-machining-center/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -39373,7 +40402,7 @@ url: https://ygms3208.github.io/machine-tools/vertical-machining-center/
 description: "立形マシニングセンタとは、主軸を垂直に置き、ATCで工具を自動で交換しながら、テーブルに固定した工作物を上から回転工具で削る工作機械である。平面・穴・ねじ・輪郭の加工を1台で行える。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -39473,7 +40502,7 @@ X・Y・Zの3軸が順に動きます。点線の箱が、工具の届く範囲�
 
 カタログの線図の読み方：[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)／[干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
 
-実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)／[設備更新の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)／[設備更新の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)／[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)／[つかみ代と素材費](https://ygms3208.github.io/machine-tools/guide/stock-grip/)／[無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**ストロークとテーブル**テーブルの大きさと積載質量、X・Y・Zの移動量ワーク＋治具の寸法と質量。Zは「治具高さ＋ワーク高さ＋最長工具の長さ」で考える**主軸**主軸テーパ（BT40・HSKなど）、最高回転数、出力とトルク鋼を重く削るのか、アルミを高速で削るのか**工具マガジン**工具の本数と、使える最大の工具径・長さ・質量1つのワークで使う工具数＋予備工具＋将来の品種**能率**早送り速度、工具交換時間目標サイクルタイムと、その内訳（削る時間と移動・交換の時間）**回転軸の追加**ロータリテーブル（第4軸）の要否1回の取付けで削りたい面の数**クーラントと切りくず**主軸の中を通して刃先に出すクーラント（スルースピンドル）の圧力、コンベヤの形式深穴加工の有無、材質**治具と計測**治具の方式（手動・油圧）、タッチプローブやツールセッタの要否段取り替えの頻度、ワーク座標を自動で測りたいか
 
@@ -39605,7 +40634,7 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [門形マシニングセンタ 門形マシニングセンタとは、ベッドの両側に立てた2本のコラムに横けた（クロスレール）を渡した門形の構造を持ち、大きく重い工作物を上から回転工具…](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「立形マシニングセンタ」https://ygms3208.github.io/machine-tools/vertical-machining-center/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「立形マシニングセンタ」https://ygms3208.github.io/machine-tools/vertical-machining-center/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/3d-scanner/
 description: "3Dスキャナ（非接触三次元測定）の方式と選び方を解説。三角測量の原理と死角、構造化光（パターン投影）・レーザライン・写真測量・ToF・X線CTの精度と用途、ハンディ型と固定型、精度の数字の読み方（プロービング誤差・球間距離誤差、VDI/VDE 2634・ISO 10360-8）、マーカとスプレー、不確かさと公差、CMM・レーザトラッカ・機上計測との使い分け。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -73,15 +73,15 @@ language: ja
 
 - [剛性・びびり・熱変位を数字で見る DESIGN](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
 
+- [無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方 ACCURACY IN UNATTENDED MACHINING](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
+
 - [幾何公差とデータム：図面の「形」と「位置」の決まり GD&T](https://ygms3208.github.io/machine-tools/guide/gdt/)
 
 - [点群からCAD比較・リバースエンジニアリングまで SCAN TO CAD](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)
-
-- [超精密加工機：ナノメートルの面をつくる ULTRA-PRECISION](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け」https://ygms3208.github.io/machine-tools/guide/3d-scanner/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け」https://ygms3208.github.io/machine-tools/guide/3d-scanner/（更新 2026-12-04、CC BY-NC 4.0）

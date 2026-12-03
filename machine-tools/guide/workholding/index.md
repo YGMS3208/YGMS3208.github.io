@@ -27,7 +27,8 @@ language: ja
 - マシニングセンタで最も使う保持具。口金の平行度とテーブルへの取付けの平行度を、ダイヤルゲージで出す。
 - 口金の高さの半分以上で工作物をつかむ。下に平行台（パラレル）を敷いて高さを出し、ハンマーで軽くたたいて座らせる。
 - 締めすぎると薄い工作物は口金に沿ってそり、外すと戻る。
-- 複数の工作物を並べて削る多連のバイスで、段取り1回あたりの加工数を増やせる。
+- 複数の工作物を並べて削る多連のバイスや、角柱の各面に工作物を付けるトゥームストーンで、段取り1回あたりの加工数を増やせる（[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)）。
+- つかむために残す素材（つかみ代）を減らす5軸バイス・アリ溝・下から引く方式と、素材費の計算は[つかみ代と素材費](https://ygms3208.github.io/machine-tools/guide/stock-grip/)へ。
 
 ## ゼロポイントクランプとパレット
 
@@ -60,11 +61,13 @@ language: ja
 
 - [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
 
+- [5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化 USING A 5-AXIS MACHINE TO EARN](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
+
+- [つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす GRIP ALLOWANCE AND MATERIAL COST](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
-
-- [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 

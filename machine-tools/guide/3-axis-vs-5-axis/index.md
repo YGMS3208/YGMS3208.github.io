@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/
 description: "3軸と5軸マシニングセンタの違いは、工具の向きを変えられるかどうかである。3軸は工具を前後・左右・上下に動かすだけで向きは一定である。5軸マシニングセンタは2つの回転軸を加え、斜めの面や複雑な曲面を少ない取付け回数で削れる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-11-25
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -46,6 +46,8 @@ language: ja
 
 工具を傾けられるため、深い部分にも短い工具で届くようになる。工具の突出しが短いほど、びびり（加工中の振動）が起きにくく、仕上げ面がよくなる。ボールエンドミル（先端が半球の工具）は先端の中心付近では刃の速度がほぼゼロで削りにくいが、工具を傾ければよく切れる部分を使える。工具の届く範囲が広がるため、3軸では専用の治具や特殊な工具が必要だった加工を、標準的な工具で行えることもある。
 
+5軸は複雑な形のためだけの機械ではない。1回の段取りで多くの面に届く性質を使い、安い部品の多数個取りと夜間の無人運転、素材と治具の共通化で稼ぐ使い方は[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)にまとめた。
+
 ## 5軸の注意点
 
 一方で、5軸は機械が高価で、プログラムの作成にはCAM（コンピュータで工具経路を作るソフト）がほぼ欠かせない。工具や[ツールホルダ](https://ygms3208.github.io/machine-tools/components/tool-holder/)が、ワークや治具、テーブルにぶつからないかを、シミュレーションで確かめる必要がある。
@@ -77,4 +79,4 @@ language: ja
 - [工作機械の精度の見方 COMPARE](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)
 
 ---
-出典：製造工程図鑑「3軸と5軸マシニングセンタの違い」https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「3軸と5軸マシニングセンタの違い」https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/（更新 2026-12-04、CC BY-NC 4.0）

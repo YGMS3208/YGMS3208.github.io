@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/vertical-machining-center/
 description: "立形マシニングセンタとは、主軸を垂直に置き、ATCで工具を自動で交換しながら、テーブルに固定した工作物を上から回転工具で削る工作機械である。平面・穴・ねじ・輪郭の加工を1台で行える。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -104,7 +104,7 @@ X・Y・Zの3軸が順に動きます。点線の箱が、工具の届く範囲�
 
 カタログの線図の読み方：[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)／[干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
 
-実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)／[設備更新の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)／[設備更新の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)／[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)／[つかみ代と素材費](https://ygms3208.github.io/machine-tools/guide/stock-grip/)／[無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**ストロークとテーブル**テーブルの大きさと積載質量、X・Y・Zの移動量ワーク＋治具の寸法と質量。Zは「治具高さ＋ワーク高さ＋最長工具の長さ」で考える**主軸**主軸テーパ（BT40・HSKなど）、最高回転数、出力とトルク鋼を重く削るのか、アルミを高速で削るのか**工具マガジン**工具の本数と、使える最大の工具径・長さ・質量1つのワークで使う工具数＋予備工具＋将来の品種**能率**早送り速度、工具交換時間目標サイクルタイムと、その内訳（削る時間と移動・交換の時間）**回転軸の追加**ロータリテーブル（第4軸）の要否1回の取付けで削りたい面の数**クーラントと切りくず**主軸の中を通して刃先に出すクーラント（スルースピンドル）の圧力、コンベヤの形式深穴加工の有無、材質**治具と計測**治具の方式（手動・油圧）、タッチプローブやツールセッタの要否段取り替えの頻度、ワーク座標を自動で測りたいか
 
@@ -236,4 +236,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [門形マシニングセンタ 門形マシニングセンタとは、ベッドの両側に立てた2本のコラムに横けた（クロスレール）を渡した門形の構造を持ち、大きく重い工作物を上から回転工具…](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「立形マシニングセンタ」https://ygms3208.github.io/machine-tools/vertical-machining-center/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「立形マシニングセンタ」https://ygms3208.github.io/machine-tools/vertical-machining-center/（更新 2026-12-04、CC BY-NC 4.0）

@@ -1,8 +1,8 @@
 # SEO 点検レポート
 
-対象 2480 ページ（うち検索に出すページ 867、意図して検索に出さないページ 1612）。`python3 tools/seo_audit.py` で作り直す。
+対象 2494 ページ（うち検索に出すページ 880、意図して検索に出さないページ 1613）。`python3 tools/seo_audit.py` で作り直す。
 - エラー：0 件
-- 注意：1435 件
+- 注意：1436 件
 
 ## エラー（直す）
 
@@ -40,7 +40,7 @@
 - /machine-tools/guide/taper-angles/（185字）
 - /machine-tools/guide/tool-presetter/（162字）
 
-### 本文からのリンクが1本だけ（1354）
+### 本文からのリンクが1本だけ（1355）
 
 - /machine-tools/glossary/balance-grade/
 - /machine-tools/glossary/cable-carrier/
@@ -50,6 +50,7 @@
 - /machine-tools/glossary/cross-roller-bearing/
 - /machine-tools/glossary/cusp-height/
 - /machine-tools/glossary/diamond-turning/
+- /machine-tools/glossary/dovetail-clamp/
 - /machine-tools/glossary/flow-sensor/
 - /machine-tools/glossary/linear-bushing/
 - /machine-tools/glossary/macro-program/
@@ -69,7 +70,6 @@
 - /methods/logistics/
 - /methods/maintenance/
 - /parts/abs-esc-hydraulic-unit/op10/
-- /parts/abs-esc-hydraulic-unit/op20/
 - /parts/abs-esc-hydraulic-unit/op30/
 - /parts/abs-esc-hydraulic-unit/op40/
 - /parts/abs-esc-hydraulic-unit/op60/
@@ -82,7 +82,7 @@
 - /parts/air-circuit-breaker/op20/
 - /parts/air-circuit-breaker/op30/
 - /parts/air-circuit-breaker/op40/
-- …ほか 1314 件
+- …ほか 1315 件
 
 ### 本文が少ない（400字未満）（60）
 
@@ -116,6 +116,7 @@
 - /machine-tools/glossary/robot-foundation-model/（245字）
 - /machine-tools/glossary/parallel-robot/（247字）
 - /machine-tools/glossary/wheel-concentration/（247字）
+- /machine-tools/glossary/tramp-oil/（248字）
 - /machine-tools/glossary/transfer-die/（249字）
 - /machine-tools/glossary/spm/（251字）
 - /machine-tools/glossary/disc-coupling/（255字）
@@ -125,5 +126,4 @@
 - /machine-tools/glossary/stepping-motor/（261字）
 - /machine-tools/glossary/cross-roller-bearing/（262字）
 - /machine-tools/glossary/balance-grade/（263字）
-- /machine-tools/glossary/gear-spindle/（263字）
 - …ほか 20 件

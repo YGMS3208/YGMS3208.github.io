@@ -41,8 +41,8 @@ language: ja
 - [工作機械の精度の見方](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)送り速度や円の半径で値が変わる。測定条件を確認する…
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)
 - [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)
+- [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
 - [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
-- [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-feed)
 

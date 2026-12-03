@@ -35,6 +35,8 @@ language: ja
 | チョコ停 | 引っかかり・センサの誤検出・置き台のずれ。原因を記録して多いものから | [FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/) |
 | 異常時 | 止め方と知らせ方（積層表示灯・メール）、翌朝の再開の手順 | [保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/) |
 
+1日20時間・休日も動かすときの、切粉の洗浄プログラム・クーラントの濃度・圧縮空気の管理は[長時間の無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)、夜に寸法が外れる要因と機内計測の合否の分け方は[無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)、多数個取りで夜に流す仕事の作り方は[5軸で稼ぐ使い方](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)へ。
+
 ## 費用と回収
 
 ロボットセルの費用は、ロボット本体のほかに、ハンド・置き台と反転台・画像・安全柵やセンサ・機械との信号のやりとり・SI（設計・教示・立上げ）がかかり、**本体の2〜3倍前後**になることが多い（目安）。回収は、人の作業時間の削減と、無人で回る時間が増えた分の生産で見積る。

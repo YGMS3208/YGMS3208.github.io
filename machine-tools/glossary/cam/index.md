@@ -33,13 +33,13 @@ NC・プログラム・段取り
 - [NC装置とは](https://ygms3208.github.io/machine-tools/components/cnc/)プログラムは、画面で質問に答えて作る対話形プログラミングや、設計データから工具経路を作るCAD/CAMで作成する。
 - [3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)
 - [CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)
+- [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)形はプログラムで変える：CAM で品種ごとのプログラムを作っておき、素材を載せたら呼び出すだけにする（CAMと工具経路）。
 - [幾何公差とデータムの基本](https://ygms3208.github.io/machine-tools/guide/gdt/)
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)画面で軌跡を見る：NC装置やCAMのシミュレーションで、工具の経路が図面どおりか、早送りで工作物やクランプに当たらないかを見る。
-- [汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)単純な形なら機械の画面で対話しながら作れるが、複雑な形ではCAM（コンピュータで工具経路を作るソフト）を使うことが多い。
+- [汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)
 - [フィジカルAIとは](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
-- [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)
-- [複合加工機とは](https://ygms3208.github.io/machine-tools/turn-mill/)
-- [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
+- [つかみ代とは](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+- [無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cam)
 

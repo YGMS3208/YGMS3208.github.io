@@ -5,6 +5,10 @@ import glob, os, re
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(SITE)
 
 FIX = [
+ # 2026-12-03: 5-axis is not only for complex shapes; link the guide on using it to earn
+ ("machine-tools/guide/3-axis-vs-5-axis/index.html",
+  "<h2>5軸の注意点</h2>",
+  '<p>5軸は複雑な形のためだけの機械ではない。1回の段取りで多くの面に届く性質を使い、安い部品の多数個取りと夜間の無人運転、素材と治具の共通化で稼ぐ使い方は<a href="/machine-tools/guide/five-axis-utilization/">5軸で稼ぐ使い方</a>にまとめた。</p><h2>5軸の注意点</h2>'),
  # cutting tools: PCD is for high-silicon cast aluminium in volume; most aluminium is cut with uncoated or DLC-coated carbide
  ("methods/machining/index.html",
   "一般に、アルミ合金にはダイヤモンド焼結体の工具、焼入れ鋼にはCBN工具が使われる。",

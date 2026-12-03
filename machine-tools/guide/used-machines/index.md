@@ -74,9 +74,11 @@ language: ja
 
 - [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
 
-- [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
+- [5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化 USING A 5-AXIS MACHINE TO EARN](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
 
-- [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
+- [つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす GRIP ALLOWANCE AND MATERIAL COST](https://ygms3208.github.io/machine-tools/guide/stock-grip/)
+
+- [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
