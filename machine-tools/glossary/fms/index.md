@@ -31,7 +31,9 @@ language: ja
 
 ## FMSが出てくるページ
 
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)工作機械の自動化は、パレットチェンジャ・バーフィーダ → ロボットによるワークの着脱（ロボットセル） → 複数台をつなぐ FMS → 専用ラインの順に段階がある。
 - [パレットチェンジャ（APC）とパレットストッカ](https://ygms3208.github.io/machine-tools/automation/pallet-changer/)
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)FMS（フレキシブル生産システム）、無人運転
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-fms)

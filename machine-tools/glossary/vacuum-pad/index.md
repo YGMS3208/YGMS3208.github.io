@@ -29,6 +29,10 @@ FA部品・機械要素
 - [**真空エジェクタ**圧縮空気を細い穴から噴き出して、その勢いで真空をつくる部品。](https://ygms3208.github.io/machine-tools/glossary/vacuum-ejector/)
 - [**エアチャック**圧縮空気で爪を開閉して、物をつかむ装置。](https://ygms3208.github.io/machine-tools/glossary/air-gripper/)
 
+## 真空パッドが出てくるページ
+
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-vacuum-pad)
 
 ---

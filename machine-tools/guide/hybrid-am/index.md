@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/hybrid-am/
 description: "AM（金属積層造形）と切削を1台で行うAM複合加工機を解説。DED（指向性エネルギー堆積：粉末・ワイヤ、レーザ・アーク）と粉末床溶融の違い、5軸機にDEDヘッドを載せた構成、補修・肉盛り・異種材料・ニアネットシェイプの使い道、熱ひずみと残留応力、削るための基準面、粉末の管理と粉じん爆発の安全、内部欠陥の検査。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -62,8 +62,6 @@ AM複合加工機は、量産で同じ形を速くつくるより、**補修、�
 
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
-- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
-
 - [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
@@ -71,4 +69,4 @@ AM複合加工機は、量産で同じ形を速くつくるより、**補修、�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「AM複合加工機：盛ってから削る」https://ygms3208.github.io/machine-tools/guide/hybrid-am/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「AM複合加工機：盛ってから削る」https://ygms3208.github.io/machine-tools/guide/hybrid-am/（更新 2026-12-04、CC BY-NC 4.0）

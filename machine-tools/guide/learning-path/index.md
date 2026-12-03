@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/learning-path/
 description: "工作機械をはじめて学ぶ人のための10ステップの学習順路。工作機械とは、切削の基本と切削条件、NC旋盤とマシニングセンタ、切削工具、NCプログラム（Gコード）、精度と測定、研削、自動化と設備計画、保全と安全まで、読む順番と各ステップで身に付けることをまとめた。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -40,7 +40,7 @@ Gコード、座標系、工具補正、プログラム例。
 [研削加工とは](https://ygms3208.github.io/methods/grinding/)[円筒研削盤](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)[研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)
 9. ### 自動化と設備計画
 ローダ・ロボット、タクトと台数、投資回収。
-[自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)
+[自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[産業用ロボットの種類](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)
 10. ### 保全と安全
 止めないための点検と、事故を起こさないための決まり。
 [工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)[トラブル事例集](https://ygms3208.github.io/machine-tools/troubles/)
@@ -68,4 +68,4 @@ Gコード、座標系、工具補正、プログラム例。
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の学び方：はじめての10ステップ」https://ygms3208.github.io/machine-tools/guide/learning-path/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の学び方：はじめての10ステップ」https://ygms3208.github.io/machine-tools/guide/learning-path/（更新 2026-12-04、CC BY-NC 4.0）

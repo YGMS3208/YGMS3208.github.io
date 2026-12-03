@@ -37,15 +37,15 @@ language: ja
 - [熱変位とは](https://ygms3208.github.io/machine-tools/components/thermal-displacement/)研削盤では、加工中の寸法を直接測るインプロセスゲージで、熱変位を含めた寸法のずれを補いながら仕上げる。
 - [円筒研削盤とは](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)加工中の直径は定寸装置（工作物に当てた測定子で径を測る装置）で監視し、狙い寸法で送りを切り替える。
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)機械が直径指令か半径指令かを確かめる。仕上げ寸法の手前で止めて測り、残りを削る。定寸装置があれば使う。…
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)機内プローブ・インプロセスゲージで寸法を測り、自動で補正。
 - [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)
 - [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)摩耗補正を一定個数ごとに入れる（機内計測やインプロセスゲージで自動補正）
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)
 - [円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)量産では、研削しながら外径を測って、狙いの寸法で止める定寸装置を使う。
-- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)実際の寸法のばらつきは、熱、砥石の減り、定寸装置の性能で決まる。
+- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 - [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)
 - [取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 - [内面研削盤とは](https://ygms3208.github.io/machine-tools/internal-grinder/)
-- [内面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/internal-grinder/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-in-process-gauge)
 

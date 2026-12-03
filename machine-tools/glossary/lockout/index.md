@@ -29,6 +29,7 @@ language: ja
 ## ロックアウトが出てくるページ
 
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)エネルギーの遮断：保全で入るときに、電気・油圧・エア・重力（落ちてくる部分）を遮断して施錠できる場所と表示（ロックアウト）。
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)教示と保全のときの手順（モード・イネーブルスイッチ・ロックアウト）。
 - [専用機・トランスファーマシンとは](https://ygms3208.github.io/machine-tools/transfer-machine/)異常処置で機械に入るときは、電源とエネルギーを遮断して施錠する（ロックアウト）。
 - [専用機・トランスファーマシンの段取り・操作手順](https://ygms3208.github.io/machine-tools/transfer-machine/training/)
 - [工作機械のトラブル事例381件](https://ygms3208.github.io/machine-tools/troubles/)

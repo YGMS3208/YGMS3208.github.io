@@ -34,6 +34,7 @@ language: ja
 
 ## 設備総合効率が出てくるページ
 
+- [工作機械のデータ活用とは](https://ygms3208.github.io/machine-tools/guide/machine-data/)稼働の見える化、OEE（設備計画とOEE）
 - [段取り替えの短縮（SMED）](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)可動率とOEEの計算は設備計画の基本の計算ツールで確かめられる。
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 

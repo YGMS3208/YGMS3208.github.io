@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/
 description: "工作機械を選ぶときは、まずワークの形（丸いか角いか）で機種の系統を決め、次に求める精度、生産量と自動化、ワークの大きさや材質で絞り込む。カタログの数値だけで決めず、実際のワークで試し削りをして確かめることが大切である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,11 @@ language: ja
 
 生産技術・段取り
 
-[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+
+ロボット・自動化・フィジカルAI
+
+[産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/)[工作機械のデータ活用](https://ygms3208.github.io/machine-tools/guide/machine-data/)[フィジカルAIの動き](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)
 
 保全・安全
 
@@ -142,4 +146,4 @@ language: ja
 - [フィジカルAIと工作機械 ESSAY](https://ygms3208.github.io/machine-tools/physical-ai/)
 
 ---
-出典：製造工程図鑑「工作機械の選び方」https://ygms3208.github.io/machine-tools/guide/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の選び方」https://ygms3208.github.io/machine-tools/guide/（更新 2026-12-04、CC BY-NC 4.0）

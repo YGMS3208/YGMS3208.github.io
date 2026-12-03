@@ -36,10 +36,10 @@ NC・プログラム・段取り
 - [幾何公差とデータムの基本](https://ygms3208.github.io/machine-tools/guide/gdt/)
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)画面で軌跡を見る：NC装置やCAMのシミュレーションで、工具の経路が図面どおりか、早送りで工作物やクランプに当たらないかを見る。
 - [汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)単純な形なら機械の画面で対話しながら作れるが、複雑な形ではCAM（コンピュータで工具経路を作るソフト）を使うことが多い。
+- [フィジカルAIとは](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
 - [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)
 - [複合加工機とは](https://ygms3208.github.io/machine-tools/turn-mill/)
 - [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
-- [5軸マシニングセンタで加工する部品と工程](https://ygms3208.github.io/equipment/5-axis-machining-center/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cam)
 

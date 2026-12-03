@@ -1,10 +1,10 @@
 ---
-title: "フィジカルAIと工作機械｜1,232工程のデータで読む、AIが現場に入る順番｜工作機械図鑑"
+title: "フィジカルAIと工作機械｜1,421工程のデータで読む、AIが現場に入る順番｜工作機械図鑑"
 url: https://ygms3208.github.io/machine-tools/physical-ai/
 description: "フィジカルAIは工作機械の現場のどこに入るのか。製造工程図鑑の1,421工程と工作機械18機種・133の作業手順のデータから、検査・補正・条件・段取り・技能継承の5つの層と、量産と一品物の違い、AI搭載機を選ぶときの10の質問まで、工作機械商社の現場目線で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-15
-updated: 2026-12-01
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -12,7 +12,7 @@ language: ja
 
 工作機械は半世紀前から「プログラムどおりに動く」機械だった。だからAIの出番は、削る動作ではなくその前後にある。この図鑑の1,421工程と133の作業手順のデータから、AIとロボットが現場のどこに、どの順番で入ってくるかを読み解く。
 
-**この記事の立場**工作機械商社で量産ラインの設備検討に立ち会ってきた立場から、この図鑑に収めた1,232の工程と、18機種の作業手順のデータを使って書く。AIの未来予想ではなく、「現場のどこに、どの順番で入ってくるか」の見立てである。数字はこの図鑑の分類で数えたもので、世の中の工場の割合を表すものではない。
+**この記事の立場**工作機械商社で量産ラインの設備検討に立ち会ってきた立場から、この図鑑に収めた1,421の工程と、18機種の作業手順のデータを使って書く。AIの未来予想ではなく、「現場のどこに、どの順番で入ってくるか」の見立てである。数字はこの図鑑の分類で数えたもので、世の中の工場の割合を表すものではない。
 
 ## フィジカルAIとは、工場にとって何か
 
@@ -112,6 +112,18 @@ language: ja
 9. 機能の**更新（アップデート）**で動きが変わったとき、検収した条件は保証されるか。
 10. 使いこなすための**教育**と、社内に誰が必要か。
 
+## 2025〜2026年の動き
+
+ロボットとAIの組合せは、ここ数年で大きく動いている。**言葉と画像からロボットの動作を決める基盤モデル、仮想の工場（デジタルツイン）で学ばせてから実機に移す方法、人型ロボットの工場での試行、生成AIによるプログラムと作業の支援**である。ただし工作機械の現場で効果が出やすい順番は、上の5つの層のとおり、今も「見る・補正する」からである。技術ごとの段階の見立ては[フィジカルAIの動き](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)にまとめた。
+
+## ロボットの数と、安全の決まり
+
+国際ロボット連盟（IFR）の World Robotics 2025 によると、2024年に世界で新しく設置された産業用ロボットは約54万2,000台（10年前の2倍以上）、日本は約4万4,500台で世界2番目の市場だった。人のそばで働く協働ロボットも増えたが、安全の考え方は変わらない。日本では定格出力80Wを超えるロボットに柵などが求められ（労働安全衛生規則 第150条の4）、2013年の通達でリスクアセスメントなどによる協働が認められた。国際規格の ISO 10218-1・-2 は2025年に改訂された。詳しくは[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/)と[産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)へ（法令と規格は最新版を確かめる）。
+
+## データをつなぐ
+
+AIに学ばせる材料は、機械の稼働・負荷・温度・振動と、加工の結果の記録である。メーカーの違う機械をつなぐには MTConnect や OPC UA（工作機械向けの共通仕様）などの共通の決まりを使う。最初の一歩は、止まっている理由の見える化。進め方は[工作機械のデータ活用](https://ygms3208.github.io/machine-tools/guide/machine-data/)、ロボットセルの組み方は[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)へ。
+
 ## それでも人が要る理由
 
 この図鑑の各機種のページに書いた「知っておくべきこと」を読み返すと、その多くは「なぜそうなるか」を理解していないと防げない現象である。[ドレッシング](https://ygms3208.github.io/machine-tools/glossary/dressing/)の条件で砥石の性格が変わること。締め付けで薄いリングが楕円になること。センタレス研削で[おむすび形](https://ygms3208.github.io/machine-tools/glossary/lobing/)が生まれること。AIは条件と結果の関係を見つけるのは得意だが、初めて起きた不良の理由を物理で説明し、対策を決めて、その責任を持つのは人である。
@@ -122,6 +134,12 @@ language: ja
 
 - [工作機械のトラブル事例集 TROUBLES](https://ygms3208.github.io/machine-tools/troubles/)
 
+- [フィジカルAIの動き：基盤モデル・デジタルツイン・生成AI TRENDS](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
+
+- [工作機械の自動化の進め方 AUTOMATION](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+
+- [産業用ロボットの種類と選び方 ROBOTS](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
 - [自動化・周辺機器 AUTOMATION](https://ygms3208.github.io/machine-tools/automation/)
 
 - [工作機械 用語辞典 GLOSSARY](https://ygms3208.github.io/machine-tools/glossary/)
@@ -129,4 +147,4 @@ language: ja
 - [全工程マップ MAP](https://ygms3208.github.io/map/)
 
 ---
-出典：製造工程図鑑「フィジカルAIと工作機械」https://ygms3208.github.io/machine-tools/physical-ai/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「フィジカルAIと工作機械」https://ygms3208.github.io/machine-tools/physical-ai/（更新 2026-12-04、CC BY-NC 4.0）

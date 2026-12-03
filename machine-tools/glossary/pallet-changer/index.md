@@ -35,14 +35,14 @@ language: ja
 - [5軸マシニングセンタとは](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)多段のパレットストッカを付けて多品種を順に加工する構成や、ロボットで工作物を出し入れする構成が使われる。
 - [FMS・自動化セルとライン構成](https://ygms3208.github.io/machine-tools/automation/fms-cell/)
 - [機上計測・インプロセス計測](https://ygms3208.github.io/machine-tools/automation/in-process-gauging/)ロボットやパレットで無人運転する場合、取付けの位置ずれや工具の折損を人が見つけられないため、計測と組み合わせることが多い。
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)工作機械の自動化は、パレットチェンジャ・バーフィーダ → ロボットによるワークの着脱（ロボットセル） → 複数台をつなぐ FMS → 専用ラインの順に段階がある。
 - [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)ワークは、整列させたトレーやパレット、コンベヤから供給する。
 - [門形マシニングセンタとは](https://ygms3208.github.io/machine-tools/double-column-machining-center/)門形マシニングセンタでは工作物が大きく重いため、ロボットによる載せ降ろしよりも、パレットを交換する方式や、工具・アタッチメントの交換を自動化する方式が中心になる。
 - [放電加工機とは](https://ygms3208.github.io/machine-tools/edm/)ワイヤの自動結線や形彫りの電極ATCに加え、工作物をパレットごと交換するロボットを組み合わせ、複数の機械を順番に回す。
-- [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)自動化と工程集約：人手不足を背景に、ロボットによるワークの着脱、パレットの自動交換、夜間の無人運転が標準に近づいている。
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+- [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)
 - [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
-- [工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)
-- [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pallet-changer)
 

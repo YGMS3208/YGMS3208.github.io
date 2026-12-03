@@ -39,10 +39,11 @@ language: ja
 - [ツールホルダと主軸テーパとは](https://ygms3208.github.io/machine-tools/components/tool-holder/)多角形断面でトルクを伝え、着脱の繰返し精度が高い
 - [タレットとは](https://ygms3208.github.io/machine-tools/components/turret/)歯のかみ合いで位置が決まるため、割出しの繰返し精度が高い。
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)機械の精度を比べるときは、カタログの位置決め精度や繰返し精度が、同じ規格・同じ表示方法で示されているかを確認する。
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
 - [工作機械の精度の見方](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 - [ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)治具やバイスの下に、決まった位置に引き込んで固定する受け（ゼロポイントクランプ）を付けておくと、治具ごと載せ替えても位置が数μm（繰返し精度5μm以下が目安）で戻る。
-- [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)パレットごとの位置の差（交換したときの位置の繰返し精度）と、機上計測で補正できるかは、精度の厳しい箱物で必ず聞かれる。
+- [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 - [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-repeatability)

@@ -32,6 +32,7 @@ language: ja
 
 ## 外段取りが出てくるページ
 
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)パレットチェンジャで外段取り、バーフィーダで棒材を連続供給
 - [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)ATC の本数、パレットの数、外段取り、ロボット
 - [工具管理の基本](https://ygms3208.github.io/machine-tools/guide/tool-management/)ホルダが足りないと、外段取りができない。
 - [ツールプリセッタとは](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)外で測っておけば、機械は加工を続けたまま次の段取りの準備ができる（外段取り）。

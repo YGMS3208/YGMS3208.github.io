@@ -34,6 +34,7 @@ FA部品・機械要素
 ## PLCが出てくるページ
 
 - [データセンター用発電機並列盤（同期・負荷分担）の製造工程](https://ygms3208.github.io/parts/generator-paralleling-switchgear/)
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)進め方・費用と回収・SIer との進め方は工作機械の自動化の進め方、ロボットの種類と選び方は産業用ロボットの種類と選び方、安全（80W の規定・協働ロボット・ISO 10218）はロボットの安全、データとAIは工作機械の…
 - [NC装置とは](https://ygms3208.github.io/machine-tools/components/cnc/)工具交換やチャックの開閉、扉のインターロックなどの順序制御は、内蔵のPLC（プログラマブルロジックコントローラ）が受け持つ。
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)指定メーカー：PLC・NC・サーボ・インバータ・センサ・安全機器のメーカーと型式が指定されている。
 - [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)安全PLCや、NC装置の安全機能（安全速度の監視など）を使うことが多い。

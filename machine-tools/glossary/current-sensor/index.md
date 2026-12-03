@@ -28,6 +28,10 @@ FA部品・機械要素
 
 - [**振動センサ**機械の振動を加速度・速度などの信号にして測るセンサ。](https://ygms3208.github.io/machine-tools/glossary/vibration-sensor/)
 
+## 電流センサが出てくるページ
+
+- [工作機械のデータ活用とは](https://ygms3208.github.io/machine-tools/guide/machine-data/)積層表示灯の信号や、電流センサで運転・停止を取るだけでも、稼働の見える化はできる。
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-current-sensor)
 
 ---

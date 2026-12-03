@@ -30,6 +30,7 @@ language: ja
 ## ゼロポイントクランプが出てくるページ
 
 - [5軸マシニングセンタとは](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)回転時に当たりにくい、低くて細い治具（ゼロポイントクランプなど）で固定する。
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)パレット・ゼロポイントクランプ（治具の段取りを速くする）と、協働ロボット・ツールチェンジャで、品種の切り替えを短くする。
 - [段取り替えの短縮（SMED）](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-zero-point)

@@ -29,6 +29,10 @@ language: ja
 - [**非常停止**危ないときに、機械のすべての動きをすぐに止める赤いボタン。](https://ygms3208.github.io/machine-tools/glossary/emergency-stop/)
 - [**ライトカーテン**並んだ光の線で、人の手や体が危険な所に入ったことを検出する安全装置。](https://ygms3208.github.io/machine-tools/glossary/light-curtain/)
 
+## 安全リレーが出てくるページ
+
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)柵と安全ドアスイッチ（電磁ロック）、ライトカーテン・エリアセンサ、安全マット、非常停止スイッチを、安全リレー（セーフティコントローラ）で確実に動力を切る回路につなぐ。
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-safety-relay)
 
 ---

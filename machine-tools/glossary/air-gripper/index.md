@@ -31,6 +31,7 @@ FA部品・機械要素
 ## エアチャックが出てくるページ
 
 - [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)先端のハンド（グリッパ）でワークをつかみ、機械の前面の自動扉から機内へ入れて、チャックや治具に取り付ける。
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-air-gripper)
 

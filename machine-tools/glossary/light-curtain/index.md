@@ -32,6 +32,7 @@ language: ja
 ## ライトカーテンが出てくるページ
 
 - [プレス機械の種類と選び方](https://ygms3208.github.io/machine-tools/guide/press-machines/)安全装置：光線式安全装置（ライトカーテン）・両手操作式・ガードで、スライドが動く間は手が危険な所に入らないようにする。
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)柵と安全ドアスイッチ（電磁ロック）、ライトカーテン・エリアセンサ、安全マット、非常停止スイッチを、安全リレー（セーフティコントローラ）で確実に動力を切る回路につなぐ。
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-light-curtain)

@@ -9,8 +9,8 @@ title: "製造工程図鑑｜自動車・航空機・建機・鉄道・医療機
 url: https://ygms3208.github.io/
 description: "自動車・航空機・建設機械・鉄道車両・医療機器・ロボット・半導体製造装置・舶用エンジン・発電設備・機械要素の部品が、どんな工程と工作機械・検査機でつくられるかを図解で解説。183部品・1421工程・283設備と、EV・ハイブリッド・エンジン車の違いまで。"
 author: Machine Tool Scout（製造工程図鑑）
-published: 2026-12-03
-updated: 2026-12-03
+published: 2026-12-04
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -280,7 +280,11 @@ language: ja
 
 生産技術・段取り
 
-[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+
+ロボット・自動化・フィジカルAI
+
+[産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/)[工作機械のデータ活用](https://ygms3208.github.io/machine-tools/guide/machine-data/)[フィジカルAIの動き](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)
 
 保全・安全
 
@@ -348,7 +352,7 @@ language: ja
 
 加工法の基本と、工作機械の違い・選び方をまとめた解説です。
 
-[工作機械の学び方：はじめての10ステップ](https://ygms3208.github.io/machine-tools/guide/learning-path/)[切削条件の決め方と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)[切削工具の種類・材種と、傷み方の見分け方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)[NCプログラムの基本：Gコード・座標系・工具補正](https://ygms3208.github.io/machine-tools/guide/nc-programming/)[精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[設備計画の基本：タクト・必要台数・OEE・投資回収](https://ygms3208.github.io/machine-tools/guide/line-planning/)[工作機械の保全：点検表・状態監視・故障の診断](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[工作機械の安全：運転モード・インターロック・法令と規格](https://ygms3208.github.io/machine-tools/guide/safety/)[工作機械の歴史と業界：年表・分類・統計・トレンド](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械：汎用旋盤・フライス盤・ボール盤](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[油圧・空圧ユニット：工作機械を支える力の源](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)[超精密加工機：ナノメートルの面をつくる](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)[AM複合加工機：盛ってから削る](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)[ツールホルダの選び方：コレット・ミーリングチャック・油圧・焼ばめ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)[主軸インタフェースの比較：BT・二面拘束・HSK・ポリゴン](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)[ツールプリセッタと工具データの管理](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)[工具管理：寿命・予備工具・工具室・データ](https://ygms3208.github.io/machine-tools/guide/tool-management/)[CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)[3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[幾何公差とデータム：図面の「形」と「位置」の決まり](https://ygms3208.github.io/machine-tools/guide/gdt/)[ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮：内段取りを外段取りに](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[クーラント・MQL・ドライ加工の選び方と管理](https://ygms3208.github.io/machine-tools/guide/coolant-mql/)[商談でよく聞かれる細かい質問：答えの目安と確かめ方](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[テーパの呼び方と旋回角：「1/20」「5度」は何度振るか](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方：振り・心間・主軸端・旋回角](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方：テーブル・主軸・ATC・送り](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ：電源・エア・基礎・搬入の決めごと](https://ygms3208.github.io/machine-tools/guide/installation/)[取付・加工可否の確認：図面を受け取ってから○×を返すまで](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く：心間・センタ穴・肩研削・定寸・重量物](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く：モジュール・歯数・段付き・逃げ・精度等級](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[工作機械メーカー一覧：機種別の代表的なメーカーと選び方](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定](https://ygms3208.github.io/machine-tools/guide/careers/)[被削材の選び方と削りやすさ比較：鋼・ステンレス・アルミ・チタン・樹脂](https://ygms3208.github.io/machine-tools/guide/work-materials/)[S45C：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-s45c/)[SS400：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-ss400/)[SCM435：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-scm435/)[SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-scm415/)[SUJ2：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-suj2/)[SKD11：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-skd11/)[SKD61：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-skd61/)[SUS304：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus304/)[SUS303：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus303/)[SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus316/)[SUS440C：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus440c/)[鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)[A5052：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a5052/)[A6061：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a6061/)[A7075：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a7075/)[ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-adc12/)[C3604（快削黄銅）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-c3604/)[Ti-6Al-4V（64チタン）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-ti64/)[インコネル718（Ni基耐熱合金）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)[エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-plastics/)[旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず](https://ygms3208.github.io/machine-tools/guide/defects-turning/)[フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損](https://ygms3208.github.io/machine-tools/guide/defects-milling/)[穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)[研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)[寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)[クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)[塑性加工とは：種類・冷間と熱間・切削との違いと選び方](https://ygms3208.github.io/machine-tools/guide/forming-basics/)[せん断・打抜き：クリアランス・切り口・抜き力の計算とファインブランキング](https://ygms3208.github.io/machine-tools/guide/shearing/)[曲げ加工：プレスブレーキの V 幅・曲げ力・スプリングバック・展開長](https://ygms3208.github.io/machine-tools/guide/bending/)[深絞り：絞り比・ブランク径・しわと割れ・再絞りとしごき](https://ygms3208.github.io/machine-tools/guide/deep-drawing/)[プレス機械と金型：機械式・サーボ・油圧の違い、能力・ダイハイト・SPM、順送とトランスファ](https://ygms3208.github.io/machine-tools/guide/press-machines/)[板金加工の流れ：展開・切断（レーザ・タレパン）・曲げ・溶接と精度の目安](https://ygms3208.github.io/machine-tools/guide/sheet-metal/)[鍛造の種類と選び方：熱間・温間・冷間、型鍛造と自由鍛造、精度と削り代](https://ygms3208.github.io/machine-tools/guide/forging-types/)[圧延・押出し・引抜き・転造：素材と形材をつくる塑性加工](https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/)[そのほかの塑性加工：へら絞り・ロール成形・パイプ曲げ・ハイドロフォーミング・ヘミング](https://ygms3208.github.io/machine-tools/guide/other-forming/)[FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全](https://ygms3208.github.io/machine-tools/guide/fa-components/)[設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鋳造とは](https://ygms3208.github.io/methods/casting/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[モータの巻線（ヘアピン巻線）とは](https://ygms3208.github.io/methods/coil-winding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車部品の検査](https://ygms3208.github.io/methods/inspection/)[旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)[立形と横形マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/vertical-vs-horizontal-mc/)[3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)[汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)[工作機械の精度の見方](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)[EVとエンジン車の製造工程の違い](https://ygms3208.github.io/powertrain/)[工作機械のトラブル事例と対策](https://ygms3208.github.io/machine-tools/troubles/)[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)[歯車の教科書（種類・モジュール・精度・加工法）](https://ygms3208.github.io/machine-elements/gear-guide/)[工作機械 用語辞典（149語）](https://ygms3208.github.io/machine-tools/glossary/)
+[工作機械の学び方：はじめての10ステップ](https://ygms3208.github.io/machine-tools/guide/learning-path/)[切削条件の決め方と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)[切削工具の種類・材種と、傷み方の見分け方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)[NCプログラムの基本：Gコード・座標系・工具補正](https://ygms3208.github.io/machine-tools/guide/nc-programming/)[精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[設備計画の基本：タクト・必要台数・OEE・投資回収](https://ygms3208.github.io/machine-tools/guide/line-planning/)[工作機械の保全：点検表・状態監視・故障の診断](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[工作機械の安全：運転モード・インターロック・法令と規格](https://ygms3208.github.io/machine-tools/guide/safety/)[工作機械の歴史と業界：年表・分類・統計・トレンド](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械：汎用旋盤・フライス盤・ボール盤](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[油圧・空圧ユニット：工作機械を支える力の源](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)[超精密加工機：ナノメートルの面をつくる](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)[AM複合加工機：盛ってから削る](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)[ツールホルダの選び方：コレット・ミーリングチャック・油圧・焼ばめ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)[主軸インタフェースの比較：BT・二面拘束・HSK・ポリゴン](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)[ツールプリセッタと工具データの管理](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)[工具管理：寿命・予備工具・工具室・データ](https://ygms3208.github.io/machine-tools/guide/tool-management/)[CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)[3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[幾何公差とデータム：図面の「形」と「位置」の決まり](https://ygms3208.github.io/machine-tools/guide/gdt/)[ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮：内段取りを外段取りに](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[クーラント・MQL・ドライ加工の選び方と管理](https://ygms3208.github.io/machine-tools/guide/coolant-mql/)[商談でよく聞かれる細かい質問：答えの目安と確かめ方](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[テーパの呼び方と旋回角：「1/20」「5度」は何度振るか](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方：振り・心間・主軸端・旋回角](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方：テーブル・主軸・ATC・送り](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ：電源・エア・基礎・搬入の決めごと](https://ygms3208.github.io/machine-tools/guide/installation/)[取付・加工可否の確認：図面を受け取ってから○×を返すまで](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く：心間・センタ穴・肩研削・定寸・重量物](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く：モジュール・歯数・段付き・逃げ・精度等級](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[工作機械メーカー一覧：機種別の代表的なメーカーと選び方](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定](https://ygms3208.github.io/machine-tools/guide/careers/)[被削材の選び方と削りやすさ比較：鋼・ステンレス・アルミ・チタン・樹脂](https://ygms3208.github.io/machine-tools/guide/work-materials/)[S45C：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-s45c/)[SS400：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-ss400/)[SCM435：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-scm435/)[SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-scm415/)[SUJ2：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-suj2/)[SKD11：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-skd11/)[SKD61：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-skd61/)[SUS304：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus304/)[SUS303：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus303/)[SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus316/)[SUS440C：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus440c/)[鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)[A5052：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a5052/)[A6061：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a6061/)[A7075：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a7075/)[ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-adc12/)[C3604（快削黄銅）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-c3604/)[Ti-6Al-4V（64チタン）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-ti64/)[インコネル718（Ni基耐熱合金）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)[エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-plastics/)[旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず](https://ygms3208.github.io/machine-tools/guide/defects-turning/)[フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損](https://ygms3208.github.io/machine-tools/guide/defects-milling/)[穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)[研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)[寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)[クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)[塑性加工とは：種類・冷間と熱間・切削との違いと選び方](https://ygms3208.github.io/machine-tools/guide/forming-basics/)[せん断・打抜き：クリアランス・切り口・抜き力の計算とファインブランキング](https://ygms3208.github.io/machine-tools/guide/shearing/)[曲げ加工：プレスブレーキの V 幅・曲げ力・スプリングバック・展開長](https://ygms3208.github.io/machine-tools/guide/bending/)[深絞り：絞り比・ブランク径・しわと割れ・再絞りとしごき](https://ygms3208.github.io/machine-tools/guide/deep-drawing/)[プレス機械と金型：機械式・サーボ・油圧の違い、能力・ダイハイト・SPM、順送とトランスファ](https://ygms3208.github.io/machine-tools/guide/press-machines/)[板金加工の流れ：展開・切断（レーザ・タレパン）・曲げ・溶接と精度の目安](https://ygms3208.github.io/machine-tools/guide/sheet-metal/)[鍛造の種類と選び方：熱間・温間・冷間、型鍛造と自由鍛造、精度と削り代](https://ygms3208.github.io/machine-tools/guide/forging-types/)[圧延・押出し・引抜き・転造：素材と形材をつくる塑性加工](https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/)[そのほかの塑性加工：へら絞り・ロール成形・パイプ曲げ・ハイドロフォーミング・ヘミング](https://ygms3208.github.io/machine-tools/guide/other-forming/)[FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全](https://ygms3208.github.io/machine-tools/guide/fa-components/)[設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育](https://ygms3208.github.io/machine-tools/guide/robot-safety/)[工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI](https://ygms3208.github.io/machine-tools/guide/machine-data/)[フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)[素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鋳造とは](https://ygms3208.github.io/methods/casting/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[モータの巻線（ヘアピン巻線）とは](https://ygms3208.github.io/methods/coil-winding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車部品の検査](https://ygms3208.github.io/methods/inspection/)[旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)[立形と横形マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/vertical-vs-horizontal-mc/)[3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)[汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)[工作機械の精度の見方](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)[EVとエンジン車の製造工程の違い](https://ygms3208.github.io/powertrain/)[工作機械のトラブル事例と対策](https://ygms3208.github.io/machine-tools/troubles/)[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)[歯車の教科書（種類・モジュール・精度・加工法）](https://ygms3208.github.io/machine-elements/gear-guide/)[工作機械 用語辞典（149語）](https://ygms3208.github.io/machine-tools/glossary/)
 
 部品の数だけ、 工程がある。
 
@@ -357,7 +361,7 @@ language: ja
 Manufacturing Process Atlas183 Parts · 1421 Operations · 283 Equipment
 
 ---
-出典：製造工程図鑑「製造工程図鑑：部品の製造工程と工作機械を図解」https://ygms3208.github.io/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「製造工程図鑑：部品の製造工程と工作機械を図解」https://ygms3208.github.io/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -436,7 +440,7 @@ url: https://ygms3208.github.io/machine-tools/guide/
 description: "工作機械を選ぶときは、まずワークの形（丸いか角いか）で機種の系統を決め、次に求める精度、生産量と自動化、ワークの大きさや材質で絞り込む。カタログの数値だけで決めず、実際のワークで試し削りをして確かめることが大切である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -468,7 +472,11 @@ language: ja
 
 生産技術・段取り
 
-[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+
+ロボット・自動化・フィジカルAI
+
+[産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/)[工作機械のデータ活用](https://ygms3208.github.io/machine-tools/guide/machine-data/)[フィジカルAIの動き](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)
 
 保全・安全
 
@@ -574,7 +582,7 @@ language: ja
 - [フィジカルAIと工作機械 ESSAY](https://ygms3208.github.io/machine-tools/physical-ai/)
 
 ---
-出典：製造工程図鑑「工作機械の選び方」https://ygms3208.github.io/machine-tools/guide/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の選び方」https://ygms3208.github.io/machine-tools/guide/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -869,6 +877,97 @@ language: ja
 
 ---
 出典：製造工程図鑑「精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ」https://ygms3208.github.io/machine-tools/guide/accuracy-testing/（更新 2026-11-29、CC BY-NC 4.0）
+
+
+========
+---
+title: "工作機械の自動化の進め方｜ロボットセル・APC・FMSの段階、夜間無人運転の条件、費用と回収、SIerとの進め方｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/automation-planning/
+description: "工作機械の自動化（マシンテンディング）の進め方。APC・バーフィーダ・ロボットセル・FMS・ラインの段階と向く生産量、夜間無人運転の条件（工具寿命と折損検出・切りくず・計測補正・熱・チョコ停）、費用の内訳と回収、SIerとの進め方と立会い、失敗しやすい点。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-03
+updated: 2026-12-04
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# 工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方
+
+工作機械の自動化は、パレットチェンジャ・バーフィーダから、ロボットによるワークの着脱、複数台をつなぐ FMS・ラインへと段階がある。夜間や休日に人なしで回すには、ロボットより先に、工具の寿命と折損の検出・切りくず・計測と補正・熱・チョコ停の対策を固める。費用はロボット本体だけでなく、ハンド・周辺装置・SI で本体の2〜3倍になることが多い（目安）。
+
+**答え：**自動化の効果は「人がいない時間に機械が回る時間」で決まる。**ロボットを入れる前に、①工具の寿命管理と折損の検出、②切りくずの排出、③計測と自動補正、④熱変位、⑤チョコ停の原因**を片付ける。これができていない機械にロボットを付けても、夜中に止まって朝まで動かない。
+
+## 自動化の段階
+
+| 段階 | しくみ | 向いている生産 | 目安の効果 |
+|---|---|---|---|
+| 人が着脱 | 1人で1〜数台を受け持つ | 試作・一品物 | — |
+| APC・バーフィーダ | [パレットチェンジャ](https://ygms3208.github.io/machine-tools/automation/pallet-changer/)で外段取り、[バーフィーダ](https://ygms3208.github.io/machine-tools/automation/bar-feeder/)で棒材を連続供給 | 多品種の中物、小物の旋削 | 段取り中も機械が回る |
+| ロボットセル | ロボットが1〜2台の機械へ[ワークを着脱](https://ygms3208.github.io/machine-tools/automation/robot-loading/)、置き台・反転台・計測 | 中量・繰り返しのある部品 | 昼休み・夜間に数時間〜一晩の無人運転 |
+| FMS・多段パレット | [複数台とパレットストッカ](https://ygms3208.github.io/machine-tools/automation/fms-cell/)をつなぎ、順番と工具をコンピュータで管理 | 多品種の箱物・中量 | 週末を含む長時間の無人運転 |
+| 専用ライン | ガントリローダ・コンベヤで工程をつなぐ | 1つの部品の大量生産 | タクト通りの量産 |
+
+## 夜間・無人運転の条件
+
+| 条件 | やること | 関連 |
+|---|---|---|
+| 工具 | 工具寿命の管理（個数・時間）、予備工具（スペアツール）、折損の検出（タッチ・レーザ・負荷） | [工具管理](https://ygms3208.github.io/machine-tools/guide/tool-management/) |
+| 切りくず | 切りくずを機内に残さない（チップコンベヤ・クーラントの流し方）、切りくずの形を切れる形に | [切りくず処理](https://ygms3208.github.io/machine-tools/automation/chip-conveyor/) |
+| 計測と補正 | 機内プローブ・インプロセスゲージで寸法を測り、自動で補正。外れたら止める | [機上計測](https://ygms3208.github.io/machine-tools/automation/in-process-gauging/) |
+| 熱 | 暖機、熱変位補正、空調。夜と朝の温度差 | [熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/) |
+| チョコ停 | 引っかかり・センサの誤検出・置き台のずれ。原因を記録して多いものから | [FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/) |
+| 異常時 | 止め方と知らせ方（積層表示灯・メール）、翌朝の再開の手順 | [保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/) |
+
+## 費用と回収
+
+ロボットセルの費用は、ロボット本体のほかに、ハンド・置き台と反転台・画像・安全柵やセンサ・機械との信号のやりとり・SI（設計・教示・立上げ）がかかり、**本体の2〜3倍前後**になることが多い（目安）。回収は、人の作業時間の削減と、無人で回る時間が増えた分の生産で見積る。
+
+（計算ツール：ページ上で値を入れて試せます）
+
+1台の機械の稼働が、昼だけ（1日8時間前後）から夜も回る（16〜20時間）になれば、同じ機械で生産量を2倍近くにできる。新しい機械をもう1台買うのと比べるのも1つの見方。投資の考え方は[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)へ。
+
+## 進め方（SIer と一緒に）
+
+1. **対象を決める**：繰り返しの多い部品、段取りの少ない部品から。ワークの形・質量・向き・数・サイクルタイムを一覧にする。
+2. **レイアウトと動き**：機械の扉・チャック・置き台・反転・計測・洗浄の順番と、人と保全の通路。シミュレーションで干渉とサイクルタイムを確かめる。
+3. **仕様書**：ハンド・つかみ方、画像、安全（柵・センサ）、機械との信号（扉・チャック・サイクル起動）、異常時の動き、検収の条件（連続運転の時間、サイクルタイム、チョコ停の回数）。
+4. **立会い（FAT）と現地での立上げ（SAT）**：実際のワークで連続運転し、チョコ停と寸法を記録する。
+5. **運用**：教示を直せる人を社内に育てる。品種を足すときの手順を決める。
+
+## 失敗しやすい点
+
+- ワークの向き・基準が決まっていない（素材のばらつき、バリ）。
+- 機械側の改造（自動ドア・チャックの信号・エアブロー）の費用と手間を見ていない。
+- 切りくずがハンドやチャックに残って、着座の不良になる（着座確認とエアブロー）。
+- 品種が増えたときに教示を直せる人がいない。
+
+## 自動化のよくある質問
+
+**Q. 少量多品種でも自動化できる？**
+
+できる。パレット・ゼロポイントクランプ（治具の段取りを速くする）と、協働ロボット・ツールチェンジャで、品種の切り替えを短くする。段取りの考え方は[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)へ。
+
+**Q. ロボットは工作機械メーカーとロボットメーカーのどちらに頼む？**
+
+工作機械とロボットの信号のやりとりと、全体の責任をどこが持つかで決める。工作機械メーカーの純正のセルは信号と保証がまとまり、SIer はいろいろなメーカーを組み合わせられる。
+
+## ほかのガイド
+
+- [産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR INDUSTRIAL ROBOTS](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+- [ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育 ROBOT SAFETY](https://ygms3208.github.io/machine-tools/guide/robot-safety/)
+
+- [工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI MACHINE DATA & IoT](https://ygms3208.github.io/machine-tools/guide/machine-data/)
+
+- [フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方 PHYSICAL AI TRENDS](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
+
+- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方」https://ygms3208.github.io/machine-tools/guide/automation-planning/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -2701,7 +2800,7 @@ url: https://ygms3208.github.io/machine-tools/guide/fa-components/
 description: "FA（工場の自動化）部品の基礎。近接・光電・ファイバ・変位・画像センサ、エアシリンダ・電動シリンダ・サーボとステッピングモータ、電磁弁とFRL、カップリング・ベルト・ボールねじ・減速機、軸受、PLC・リレー・インバータ、ライトカーテン・安全リレーの種類と選び方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -2796,22 +2895,22 @@ language: ja
 
 ## ほかのガイド
 
-- [ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント WORKHOLDING](https://ygms3208.github.io/machine-tools/guide/workholding/)
+- [産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR INDUSTRIAL ROBOTS](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
 
-- [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
+- [工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方 AUTOMATING MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
 
-- [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
+- [ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育 ROBOT SAFETY](https://ygms3208.github.io/machine-tools/guide/robot-safety/)
 
-- [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
+- [工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI MACHINE DATA & IoT](https://ygms3208.github.io/machine-tools/guide/machine-data/)
 
-- [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+- [フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方 PHYSICAL AI TRENDS](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全」https://ygms3208.github.io/machine-tools/guide/fa-components/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全」https://ygms3208.github.io/machine-tools/guide/fa-components/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -3518,7 +3617,7 @@ url: https://ygms3208.github.io/machine-tools/guide/hybrid-am/
 description: "AM（金属積層造形）と切削を1台で行うAM複合加工機を解説。DED（指向性エネルギー堆積：粉末・ワイヤ、レーザ・アーク）と粉末床溶融の違い、5軸機にDEDヘッドを載せた構成、補修・肉盛り・異種材料・ニアネットシェイプの使い道、熱ひずみと残留応力、削るための基準面、粉末の管理と粉じん爆発の安全、内部欠陥の検査。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -3576,8 +3675,6 @@ AM複合加工機は、量産で同じ形を速くつくるより、**補修、�
 
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
-- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
-
 - [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
@@ -3585,7 +3682,7 @@ AM複合加工機は、量産で同じ形を速くつくるより、**補修、�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「AM複合加工機：盛ってから削る」https://ygms3208.github.io/machine-tools/guide/hybrid-am/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「AM複合加工機：盛ってから削る」https://ygms3208.github.io/machine-tools/guide/hybrid-am/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -3681,6 +3778,108 @@ language: ja
 
 ---
 出典：製造工程図鑑「油圧・空圧ユニット：工作機械を支える力の源」https://ygms3208.github.io/machine-tools/guide/hydraulics/（更新 2026-12-03、CC BY-NC 4.0）
+
+
+========
+---
+title: "産業用ロボットの種類と選び方｜垂直多関節・スカラ・パラレル・直交・協働ロボット・AMR、可搬質量とリーチ｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/industrial-robots/
+description: "産業用ロボットの種類（垂直多関節・スカラ・パラレルリンク・直交・協働・AMR/AGV）と選び方。可搬質量（ハンド込み）・許容モーメント・リーチ・繰返し位置決め精度・速さの見方、ハンド（グリッパ・真空・ツールチェンジャ）、画像によるバラ積みピッキング、教示の方法、2024年の世界の導入台数。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-03
+updated: 2026-12-04
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# 産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR
+
+産業用ロボットは、腕の形で垂直多関節・スカラ・パラレルリンク・直交に分かれ、人のそばで働ける協働ロボット、工場の中を走る AMR・AGV がある。選ぶときは、可搬質量（ハンドとワークの合計）とリーチ、繰返し位置決め精度、速さ、設置の場所を、運ぶ物と動きから決める。
+
+**答え：**工作機械へのワークの着脱なら、6軸の垂直多関節ロボットが基本。机の上の速い組立はスカラ、軽い物の高速の仕分けはパラレルリンク、長い距離の直線の搬送は直交ロボット、人のそばで柵なしに近い形で使いたいなら協働ロボット、工程の間の運搬は AMR・AGV。**可搬質量はハンドとワークの合計で、重心の位置（モーメント）まで含めて**余裕を持って選ぶ。
+
+## ロボットの種類
+
+| 種類 | 動き方 | 得意なこと | 工作機械まわりの使い方 |
+|---|---|---|---|
+| 垂直多関節（6軸） | 人の腕のように6つの関節で回る | 向きを変えながら3次元のどこへでも | ワークの着脱・反転・洗浄・バリ取り |
+| スカラ | 水平に回る2つの腕＋上下の軸 | 平面の上の速く正確な移動 | 小物の組立・はめ込み・ねじ締め |
+| パラレルリンク | 3〜4本の腕で1つの手先を支える | 軽い物の高速の取り出し・仕分け | 小物の整列・箱詰め |
+| 直交（ガントリ） | X・Y・Z の直線の軸 | 長い距離・重い物・正確な直線 | 複数の機械にまたがるローダ（[ガントリローダ](https://ygms3208.github.io/machine-tools/automation/gantry-loader/)） |
+| 協働ロボット | 力や速度を監視し、人のそばで働ける | 人と同じ場所での軽い作業、段取り替えが多い現場 | 少量多品種のワーク着脱・検査の補助 |
+| AMR・AGV（移動ロボット） | 工場の中を走る（AMR は自分で経路を考える） | 工程と工程の間の運搬 | 材料・完成品・工具の運搬。腕を載せた移動マニピュレータも |
+| 双腕・ヒューマノイド | 2本の腕、人型 | 人の作業をそのまま置き換える試み | まだ試行の段階が多い（[フィジカルAI](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)） |
+
+## 仕様の見方
+
+| 仕様 | 意味 | 選ぶときの注意 |
+|---|---|---|
+| 可搬質量 | 手首に付けて運べる質量 | **ハンド＋ワーク**の合計。重心が手首から離れると、許容モーメント・慣性モーメントで制限される |
+| リーチ（動作範囲） | 手首が届く範囲 | 機械の扉の中の奥、反転台、置き台まで届くか。姿勢を変えると届く範囲は狭くなる |
+| 繰返し位置決め精度 | 同じ点に何度戻れるか（±0.02〜0.1mm 前後が目安） | 「絶対位置の精度」とは別。チャックへの挿入の余裕と比べる |
+| 速さ・サイクルタイム | 軸ごとの最大速度 | 工作機械の加工時間より十分短いか。扉の開閉・機械側の待ちを含めて見積る |
+| 保護等級（IP） | 粉じん・水への強さ | クーラントのミストがかかる場所は、等級の高いものかカバー |
+| 設置 | 床・天吊り・壁・走行軸 | 機械の前の作業スペース、保全の通路 |
+
+## ハンド（エンドエフェクタ）
+
+| 方式 | 向いているワーク | 注意 |
+|---|---|---|
+| 空圧の爪（エアチャック） | 丸物・角物の外径や内径をつかむ | つかむ力と、つかんだことの確認（センサ） |
+| 電動グリッパ | 力と位置を変えたい・多品種 | 空圧より重く高い |
+| 真空パッド | 板・平らな面 | 穴や油で吸えない、落下の防止 |
+| マグネット | 鋼の板・ブロック | 切りくずを吸う、外したあとの残留磁気 |
+| ダブルハンド | 未加工と加工済みを1回で入れ換える | サイクルタイムが短くなる。重くなる |
+| ツールチェンジャ | ワークに合わせてハンドを交換 | 多品種の自動化。費用と重さ |
+
+ハンドはロボット本体と同じくらい費用と手間がかかることが多い。ワークの形・材質・向き・つかむ場所を、図面の段階で決めておく（つかみしろ、基準面）。
+
+## 画像と教示
+
+- **画像（ビジョン）**：2D カメラで平らに並んだワークの位置と向きを測り、3D カメラでバラ積みのワークをつかむ（ビンピッキング）。照明と、ワークの光り方（光沢・油）が成否を分ける。
+- **教示（ティーチング）**：ティーチングペンダントで点を覚えさせる方法、手でロボットを動かして覚えさせる方法（ダイレクトティーチ、主に協働ロボット）、パソコンのシミュレーションで経路をつくるオフラインティーチングがある。教示の業務には特別教育が要る（[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/)）。
+
+## 数字で見るロボット
+
+国際ロボット連盟（IFR）の World Robotics 2025 によると、**2024年に世界で新しく設置された産業用ロボットは約54万2,000台**で、10年前の2倍以上、稼働している台数は約466万台。日本は約4万4,500台（前年比 4%減）で、世界で2番目の市場。製造業の従業員1万人あたりのロボットの台数（ロボット密度）は、日本で446台だった。
+
+**出典**国際ロボット連盟（IFR）World Robotics 2025（2025年公表、2024年の値）。最新の数字は IFR の公表で確かめる。
+
+## ロボットの部品のつくり方
+
+ロボットの関節の[精密減速機](https://ygms3208.github.io/parts/rv-reducer/)・[波動歯車](https://ygms3208.github.io/parts/flexspline/)・[アーム](https://ygms3208.github.io/parts/robot-arm/)の製造工程は、この図鑑の[ロボット・半導体製造装置](https://ygms3208.github.io/robotics-semiconductor/)の業界のページにある。FA部品の基礎は[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)へ。
+
+## 産業用ロボットのよくある質問
+
+**Q. 可搬質量 10kg のロボットで 10kg のワークを運べる？**
+
+多くの場合は運べない。ハンドの質量を足し、重心が手首から離れる分の許容モーメントも確かめる。ハンド＋ワークで可搬質量の7〜8割に収めるのが目安。
+
+**Q. 協働ロボットと産業用ロボット、どちらがよい？**
+
+人と同じ場所で、軽い物を、段取り替えが多い現場なら協働ロボット。重い物を速く、ずっと同じ作業をさせるなら、柵で囲った産業用ロボットのほうが速く安いことが多い。
+
+**Q. ロボットの導入は誰に頼む？**
+
+ロボットメーカー・工作機械メーカー・商社・SIer（システムインテグレータ）。ハンド・画像・周辺装置・安全まで含めた全体を、誰がまとめて責任を持つかを最初に決める。
+
+## ほかのガイド
+
+- [工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方 AUTOMATING MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+
+- [ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育 ROBOT SAFETY](https://ygms3208.github.io/machine-tools/guide/robot-safety/)
+
+- [工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI MACHINE DATA & IoT](https://ygms3208.github.io/machine-tools/guide/machine-data/)
+
+- [フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方 PHYSICAL AI TRENDS](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
+
+- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR」https://ygms3208.github.io/machine-tools/guide/industrial-robots/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -3952,7 +4151,7 @@ url: https://ygms3208.github.io/machine-tools/guide/learning-path/
 description: "工作機械をはじめて学ぶ人のための10ステップの学習順路。工作機械とは、切削の基本と切削条件、NC旋盤とマシニングセンタ、切削工具、NCプログラム（Gコード）、精度と測定、研削、自動化と設備計画、保全と安全まで、読む順番と各ステップで身に付けることをまとめた。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -3988,7 +4187,7 @@ Gコード、座標系、工具補正、プログラム例。
 [研削加工とは](https://ygms3208.github.io/methods/grinding/)[円筒研削盤](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)[研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)
 9. ### 自動化と設備計画
 ローダ・ロボット、タクトと台数、投資回収。
-[自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)
+[自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[産業用ロボットの種類](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)
 10. ### 保全と安全
 止めないための点検と、事故を起こさないための決まり。
 [工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)[トラブル事例集](https://ygms3208.github.io/machine-tools/troubles/)
@@ -4016,7 +4215,7 @@ Gコード、座標系、工具補正、プログラム例。
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の学び方：はじめての10ステップ」https://ygms3208.github.io/machine-tools/guide/learning-path/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の学び方：はじめての10ステップ」https://ygms3208.github.io/machine-tools/guide/learning-path/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -4026,7 +4225,7 @@ url: https://ygms3208.github.io/machine-tools/guide/line-planning/
 description: "工作機械の設備計画を生産技術の視点で解説。タクトタイムとサイクルタイムの違い、必要台数の計算、稼働率と可動率、設備総合効率（OEE）の計算、投資回収と1個あたりの設備費、購入仕様書の項目、検収条件（Cmk・Cpk・連続運転）、相見積の比較表、据付・ユーティリティ、量産立上げの日程。計算ツール付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -4135,8 +4334,6 @@ OEEの値は、「段取りを停止に数えるか」「基準サイクルタ�
 
 - [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
 
-- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
-
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
 
 - [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
@@ -4146,7 +4343,7 @@ OEEの値は、「段取りを停止に数えるか」「基準サイクルタ�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「設備計画の基本：タクト・必要台数・OEE・投資回収」https://ygms3208.github.io/machine-tools/guide/line-planning/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「設備計画の基本：タクト・必要台数・OEE・投資回収」https://ygms3208.github.io/machine-tools/guide/line-planning/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -4231,6 +4428,87 @@ language: ja
 
 ---
 出典：製造工程図鑑「工作機械の精度の見方」https://ygms3208.github.io/machine-tools/guide/machine-accuracy/（更新 2026-11-28、CC BY-NC 4.0）
+
+
+========
+---
+title: "工作機械のデータ活用とは｜稼働監視・MTConnect・OPC UA・予知保全とAI、IoTの進め方｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/machine-data/
+description: "工作機械のIoT・データ活用の進め方。集めるデータ（稼働状態・アラーム・負荷・温度・振動・加工の記録）、稼働監視とOEE、MTConnect と OPC UA（工作機械向け共通仕様）、予知保全とAIへのつなげ方、セキュリティ、つなぐときの確認項目。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-03
+updated: 2026-12-04
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# 工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI
+
+工作機械のデータ活用は、まず稼働状態（運転・停止・アラーム）を集めて止まっている理由を見える化し、次に負荷・温度・振動で故障と品質の予兆をつかむ、という順に進む。メーカーの違う機械をつなぐには、MTConnect や OPC UA（工作機械向けの共通仕様）などの共通の決まりを使う。
+
+**答え：**最初の一歩は、**機械の「運転・停止・アラーム」の時間を自動で集めて、止まっている理由の上位を潰す**こと。数台からでも効果が出る。予知保全や AI は、その上に、負荷・温度・振動と、加工の結果（寸法・不良）をつないでから進める。
+
+## 集めるデータ
+
+| データ | わかること | 使い方 |
+|---|---|---|
+| 運転・停止・アラームの状態と時間 | 稼働率・止まっている理由 | 稼働の見える化、OEE（[設備計画とOEE](https://ygms3208.github.io/machine-tools/guide/line-planning/)） |
+| 主軸・送りの負荷 | 工具の摩耗・折損、過負荷 | 工具寿命の管理、異常の検出 |
+| 温度 | 熱変位、冷却の異常 | 補正、暖機の管理 |
+| 振動 | 軸受・主軸・ポンプの傷み | 予知保全 |
+| プログラム・工具・条件 | どの条件で何を削ったか | トレーサビリティ、条件の比較 |
+| 測定の結果 | 寸法の傾向、不良 | 補正、品質の予兆（SPC） |
+
+## 機械をつなぐ共通の決まり
+
+| 名前 | 内容 | 使いどころ |
+|---|---|---|
+| MTConnect | 工作機械の状態を共通の形式で読み出すための規格（米国発） | メーカーの違う機械の稼働監視 |
+| OPC UA（工作機械向けの共通仕様） | 産業機器の通信の規格に、工作機械の情報の決まりを加えたもの（欧州を中心に普及。umati の取り組み） | 工場のシステムとの接続、セキュリティを含めた通信 |
+| NC メーカーの通信ライブラリ・接点信号 | NC 装置から直接読む方法、古い機械は積層表示灯の信号から | 古い機械を含めた見える化 |
+
+**規格**規格の内容と対応している機種は、工作機械メーカーと NC 装置メーカーの最新の情報で確かめる。
+
+## 進め方
+
+1. **見える化**：稼働状態を集め、止まっている理由（段取り・材料待ち・アラーム・チョコ停）を分類する。
+2. **対策**：止まる理由の上位から潰す。段取りは[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)、チョコ停は原因を記録。
+3. **予兆**：負荷・温度・振動と、故障・不良の記録をつなぎ、しきい値で知らせる。
+4. **AI**：データと結果がそろってから、予測と最適化に進む（[フィジカルAIの動き](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)）。
+
+## セキュリティとデータの持ち主
+
+- 工場のネットワークと事務所・インターネットを分ける。機械のソフトの更新の方法を決める。
+- 集めたデータがどこに保存され、誰が使えるか（機械メーカーのクラウドに送られるか）を契約で確かめる。
+- 古い OS の機器をそのままつながない。
+
+## データ活用のよくある質問
+
+**Q. 古い工作機械でもデータを取れる？**
+
+積層表示灯の信号や、電流センサで運転・停止を取るだけでも、稼働の見える化はできる。NC 装置から読めるかは、機種と NC のバージョンで確かめる。
+
+**Q. 予知保全は何から始める？**
+
+止まると困る機械の、主軸と油圧・クーラントのポンプから。振動・温度・負荷をしきい値で監視し、故障の記録とつなぐ。保全の考え方は[工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)へ。
+
+## ほかのガイド
+
+- [産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR INDUSTRIAL ROBOTS](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+- [工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方 AUTOMATING MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+
+- [ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育 ROBOT SAFETY](https://ygms3208.github.io/machine-tools/guide/robot-safety/)
+
+- [フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方 PHYSICAL AI TRENDS](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
+
+- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI」https://ygms3208.github.io/machine-tools/guide/machine-data/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -8388,6 +8666,89 @@ language: ja
 
 ========
 ---
+title: "フィジカルAIとは｜ロボット基盤モデル・デジタルツイン・ヒューマノイド・生成AIと工作機械、導入の始め方｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/
+description: "フィジカルAIの最近の動きと工作機械の現場への入り方。ロボット基盤モデル（言葉と画像から動作を決める）、シミュレーションとデジタルツインでの学習、ヒューマノイドの試行、生成AIによるNC・CAMの支援、画像検査・補正・段取りへの使い方、導入の始め方と確認すること。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-03
+updated: 2026-12-04
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方
+
+フィジカルAIは、カメラやセンサで現実を認識し、ロボットや機械を動かして物に仕事をする AI。言葉と画像から動作を決めるロボットの基盤モデル、シミュレーション（デジタルツイン）での学習、人型ロボットの工場での試行、生成AIによるプログラム作成の支援が進んでいる。工作機械の現場では、検査・補正・段取り・技能の継承から入るのが現実的。
+
+**答え：**いま進んでいるのは、**①言葉と画像から動作を決めるロボットの基盤モデル、②シミュレーション（デジタルツイン）で学ばせてから実機に移す方法、③人型・双腕ロボットの工場での試行、④生成AIによるプログラムと作業の支援**。ただし工作機械の現場で効果が出やすいのは、今も**検査・補正・段取り・技能の継承**の順。現場のデータの裏付けは[フィジカルAIと工作機械（データで読む）](https://ygms3208.github.io/machine-tools/physical-ai/)にまとめた。
+
+## 技術の動き
+
+| 技術 | 何ができるようになるか | 工作機械の現場での意味 | いまの段階（筆者の見立て） |
+|---|---|---|---|
+| ロボット基盤モデル（VLA など） | 言葉の指示と画像から、つかむ・置くなどの動作を決める | 品種ごとの細かい教示が減る | 研究と試行が進む。量産での信頼性はこれから |
+| シミュレーション・デジタルツイン | 仮想の工場でロボットや設備を動かし、学ばせ・確かめる | レイアウト・サイクルタイム・干渉を導入前に確かめる | 設備計画では使われている |
+| 人型・双腕ロボット | 人の作業場所を変えずに置き換える | 段取り・運搬などの補助 | 試行の段階が多い |
+| 生成AI（言葉の AI） | 図面・作業標準・取扱説明書から答える、プログラムの下書き | 技能の継承、NC・CAM の支援、トラブルの原因の候補 | 使われ始めている。確認は人が行う |
+| 画像検査の AI | 傷・欠け・溶接の良否を判定 | 全数の外観検査 | 量産で使われている |
+| 補正・最適化の AI | 温度・負荷から熱変位や摩耗を予測、びびりの回避 | 精度の安定、工具寿命 | 機械の機能として入りつつある |
+
+## 工作機械のまわりで効く順番
+
+1. **見る**：画像検査と計測。効果が数字で見えやすい。
+2. **補正する**：熱変位・摩耗。機械の機能として選べる。
+3. **動かす**：段取り・ワークの着脱（[自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)）。画像でつかむ位置を補正する。
+4. **考える**：条件とプログラム。生成AIの下書きを人が確かめる。
+5. **伝える**：技能の継承。作業記録とトラブルの記録が材料になる。
+
+## 始め方
+
+| 段階 | やること | 必要なもの |
+|---|---|---|
+| データを残す | 稼働・停止の理由、トラブルと対策、条件と結果を記録する | [工作機械のデータ活用](https://ygms3208.github.io/machine-tools/guide/machine-data/) |
+| 小さく試す | 画像検査・補正・作業支援など、1つの工程で効果を測る | 効果の物差し（不良率・時間） |
+| 広げる | ロボットセル・ラインに広げる | [産業用ロボット](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)・[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/) |
+| 人を育てる | AI の出す答えを確かめ、直せる人 | [学びの順路](https://ygms3208.github.io/machine-tools/guide/learning-path/) |
+
+## AI をうたう製品で確かめること
+
+- 何を入力にして何を出すか。効果はどの条件で測った数字か、自社のワークで試せるか。
+- 判断を誤ったときの止まり方と、人の最終確認。AI の機能を切って従来どおり使えるか。
+- データの持ち主とセキュリティ、更新で動きが変わったときの保証、費用（買い切りか使用料か）。
+
+10の質問の全文は[フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/#a-ask)へ。
+
+## フィジカルAIのよくある質問
+
+**Q. フィジカルAIと産業用ロボットは何が違う？**
+
+これまでの産業用ロボットは、教えた位置と動きを正確に繰り返す。フィジカルAIは、カメラやセンサで状況を見て、その場で動きを決める部分が加わる。両方を組み合わせて使う。
+
+**Q. 中小の工場でも使える？**
+
+使える部分から。画像検査、機械の補正機能、作業記録を生成AIで検索できるようにする、などは小さく始められる。まず止まる理由と不良の記録を残すことが土台になる。
+
+## ほかのガイド
+
+- [産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR INDUSTRIAL ROBOTS](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+- [工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方 AUTOMATING MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+
+- [ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育 ROBOT SAFETY](https://ygms3208.github.io/machine-tools/guide/robot-safety/)
+
+- [工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI MACHINE DATA & IoT](https://ygms3208.github.io/machine-tools/guide/machine-data/)
+
+- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方」https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/（更新 2026-12-04、CC BY-NC 4.0）
+
+
+========
+---
 title: "プレス機械の種類と選び方｜機械式・サーボ・油圧の違い、加圧能力・ダイハイト・SPM、順送型とトランスファ型｜工作機械図鑑"
 url: https://ygms3208.github.io/machine-tools/guide/press-machines/
 description: "プレス機械の種類（機械式・サーボ・油圧）と選び方。加圧能力と能力発生位置、ストローク・ダイハイト・ボルスタ・SPM、順送型・トランスファ型・タンデムラインの違い、金型の構成、安全（安全装置・特定自主検査・作業主任者）。"
@@ -8598,6 +8959,95 @@ language: ja
 
 ---
 出典：製造工程図鑑「剛性・びびり・熱変位を数字で見る」https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/（更新 2026-11-29、CC BY-NC 4.0）
+
+
+========
+---
+title: "ロボットの安全とは｜80Wの規定と協働ロボット、柵とセンサ、ISO 10218（2025年版）と特別教育｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/robot-safety/
+description: "産業用ロボットの安全の基本。労働安全衛生規則第150条の4（80W超のロボットの柵）と2013年の通達による協働作業、リスクアセスメント、ISO 10218-1/-2（2025年版）と ISO/TS 15066、協働の4つの方式、柵・ライトカーテン・安全リレー、教示の特別教育。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-03
+updated: 2026-12-04
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育
+
+日本では、定格出力が80Wを超える産業用ロボットで人に危険が及ぶおそれがあるとき、柵や囲いなどが求められる（労働安全衛生規則 第150条の4）。2013年12月の通達で、リスクアセスメントや ISO の規格の措置によって危険がないと評価できれば、柵なしで人と協働することが認められた。協働ロボットでも、ハンドとワーク・作業の中身まで含めた評価が要る。
+
+**答え：**ロボットの安全は、**リスクアセスメントで危険を洗い出し、柵・センサ・速度と力の制限などで下げ、残った危険を表示と教育で伝える**順に考える。協働ロボットだから柵が要らない、とは限らない。ハンドの形、運ぶワーク（刃物・重い物・熱い物）、人の体のどこに当たるかで、必要な対策が変わる。
+
+## 日本の規定（労働安全衛生規則）
+
+| 規定 | 内容 |
+|---|---|
+| 第150条の4 | 定格出力が80Wを超える産業用ロボットで、人が接触して危険が生じるおそれがあるときは、柵や囲いなどを設ける |
+| 2013年12月の通達 | リスクアセスメントで危険のおそれがなくなったと評価できる場合や、ISO の規格に定める措置を行った場合は、柵なしで人と協働作業ができることが明確になった（技術ファイル・適合宣言書など） |
+| 特別教育 | ロボットの教示（ティーチング）や検査などの業務を行う人には、特別教育が要る |
+
+**法令**法令・通達の条文と運用は、厚生労働省・労働局の最新の案内で確かめる。80W 以下なら柵も教育も要らない、という解釈は誤りとの指摘もあるので、原文で確かめる。
+
+## 国際規格（ISO 10218 と ISO/TS 15066）
+
+| 規格 | 内容 |
+|---|---|
+| ISO 10218-1:2025 | ロボット本体の安全の要求（2025年2月に改訂版が発行） |
+| ISO 10218-2:2025 | ロボットを組み込んだシステム・セルの安全の要求（同上） |
+| ISO/TS 15066 | 協働ロボットの運用の技術仕様（人の体の部位ごとの力・圧力の目安など） |
+| ISO 13849-1（PL） | 安全にかかわる制御の信頼性の水準（パフォーマンスレベル） |
+
+改訂の内容と国内の規格（JIS）への反映は、最新の規格と、ロボットメーカー・SIer の案内で確かめる。
+
+## 協働の4つの方式
+
+| 方式 | しくみ | 向いている作業 |
+|---|---|---|
+| 安全適合監視停止 | 人が協働の場所に入るとロボットが止まり、出ると動き出す | 人がワークを置いて、ロボットが加工機へ運ぶ |
+| ハンドガイド | 人がロボットの手先を持って動かす | 重い物の位置合わせ、教示 |
+| 速度と距離の監視 | 人との距離に応じて速度を落とし、近づくと止まる | 人とロボットが同じ通路を使う |
+| 動力と力の制限 | 当たっても人の体に害のない力・圧力に制限する（協働ロボットの代表） | 軽い物の着脱・組立 |
+
+## 対策の部品
+
+柵と安全ドアスイッチ（電磁ロック）、ライトカーテン・エリアセンサ、安全マット、非常停止スイッチを、安全リレー（セーフティコントローラ）で確実に動力を切る回路につなぐ。ライトカーテンの取付け位置は、ロボットが止まるまでの時間から計算した安全距離で決める。部品の基礎は[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)、工作機械側の安全は[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)へ。
+
+## 導入のときの確認項目
+
+- リスクアセスメントの結果と、残った危険の表示・教育。
+- ハンドとワークの形（尖った所・挟まれ）、速度と力の設定値、人の体のどこに当たりうるか。
+- 機械（工作機械）との連携：扉が開いているときにロボットが入らない・機械が動かないインタロック。
+- 教示と保全のときの手順（モード・イネーブルスイッチ・ロックアウト）。
+- 技術ファイル・適合宣言書（協働の場合）と、変更したときの再評価。
+
+## ロボットの安全のよくある質問
+
+**Q. 協働ロボットなら柵は要らない？**
+
+リスクアセスメントで危険のおそれがないと評価できれば柵なしで使えるが、ハンドやワークが危ない形なら柵やセンサが要ることもある。ロボットだけでなく、作業全体で評価する。
+
+**Q. 80W 以下のロボットなら何も要らない？**
+
+第150条の4 の柵の規定の対象外になるが、危険がなくなるわけではない。リスクアセスメントと必要な対策・教育は行う（最新の法令と通達で確かめる）。
+
+## ほかのガイド
+
+- [産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR INDUSTRIAL ROBOTS](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+- [工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方 AUTOMATING MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+
+- [工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI MACHINE DATA & IoT](https://ygms3208.github.io/machine-tools/guide/machine-data/)
+
+- [フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方 PHYSICAL AI TRENDS](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
+
+- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育」https://ygms3208.github.io/machine-tools/guide/robot-safety/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -9058,7 +9508,7 @@ url: https://ygms3208.github.io/machine-tools/guide/setup-reduction/
 description: "工作機械の段取り替え時間を短縮する方法（SMED、シングル段取り）を解説。内段取りと外段取りの区別、動画で作業を測って分ける手順、外段取りにする道具（ツールプリセッタ・ゼロポイントクランプ・工具セット・台車）、調整をなくして1個目で合格させる考え方、標準書と安全、段取り短縮の効果の計算。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -9118,8 +9568,6 @@ language: ja
 
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
-- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
-
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
 
 - [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
@@ -9129,7 +9577,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「段取り替えの短縮：内段取りを外段取りに」https://ygms3208.github.io/machine-tools/guide/setup-reduction/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「段取り替えの短縮：内段取りを外段取りに」https://ygms3208.github.io/machine-tools/guide/setup-reduction/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -10375,7 +10823,7 @@ url: https://ygms3208.github.io/machine-tools/guide/used-machines/
 description: "中古の工作機械を買うときに見るところを解説。年式とNC装置・サーボの保守期限、主軸の振れ・音・温度、ボールバーとバックラッシ、摺動面とリニアガイド、油圧・潤滑・電気、書類、立会いでの試し加工、レトロフィット（NCの換装）とオーバーホール、外為法と移設検知、古い機械の安全対策、搬出入と据付けの費用。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -10447,8 +10895,6 @@ language: ja
 
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
-- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
-
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
@@ -10456,7 +10902,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「中古機・レトロフィットの見方」https://ygms3208.github.io/machine-tools/guide/used-machines/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「中古機・レトロフィットの見方」https://ygms3208.github.io/machine-tools/guide/used-machines/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -10661,7 +11107,7 @@ url: https://ygms3208.github.io/machine-tools/guide/workholding/
 description: "工作機械のワーク保持と治具設計の基本を解説。6自由度と3-2-1の位置決めの原則、バイスの選び方と使い方、ゼロポイントクランプとパレットの繰返し精度、油圧・空圧治具と着座確認、必要なクランプ力の計算ツール、クランプによる変形、治具の点検と検収。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -10719,8 +11165,6 @@ language: ja
 
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
-- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
-
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
 
 - [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
@@ -10730,7 +11174,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント」https://ygms3208.github.io/machine-tools/guide/workholding/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント」https://ygms3208.github.io/machine-tools/guide/workholding/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -10831,7 +11275,7 @@ language: ja
 ---
 title: "工作機械 用語辞典｜主軸・ドレッシング・工具補正などをやさしく解説｜工作機械図鑑"
 url: https://ygms3208.github.io/machine-tools/glossary/
-description: "工作機械の用語330語を、初心者向けの「ひとこと」と実務者向けの「詳しく」の2段で解説。構造、切削、NCと段取り、研削、歯車、放電・レーザ、精度と測定、自動化、安全の9分野。"
+description: "工作機械の用語347語を、初心者向けの「ひとこと」と実務者向けの「詳しく」の2段で解説。構造、切削、NCと段取り、研削、歯車、放電・レーザ、精度と測定、自動化、安全の9分野。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 
 updated: 
@@ -10840,7 +11284,7 @@ language: ja
 ---
 # 工作機械 用語辞典
 
-工作機械の現場で使う330の言葉を、まず「ひとこと」でつかみ、必要なら「詳しく」で仕組みと実務の勘どころまで読めるようにまとめた。本文中の点線の付いた言葉からも、ここへ移動できる。
+工作機械の現場で使う347の言葉を、まず「ひとこと」でつかみ、必要なら「詳しく」で仕組みと実務の勘どころまで読めるようにまとめた。本文中の点線の付いた言葉からも、ここへ移動できる。
 
 用語を絞り込む
 
@@ -11756,6 +12200,74 @@ ATCで、主軸の工具が次の工具に替わる時間。
 
 詳しく薄いリング・形の複雑なワーク・つかむ所の少ないワークで使う。治具の費用と、治具の付け替えの段取り時間がかかるので、見積りで扱いを決める。
 
+人の腕のように、いくつもの回転の関節を持つロボット。6軸が代表的。
+
+詳しく向きを変えながら3次元のどこへでも手先を動かせる。工作機械へのワークの着脱、溶接、塗装、バリ取りに使う。
+
+水平に回る2つの腕と上下の軸を持つロボット。
+
+詳しく平面の上の移動が速く正確で、小物の組立・はめ込み・ねじ締めに使う。
+
+3〜4本の腕で1つの手先を支える、天井から吊るす形の多いロボット。
+
+詳しく軽い物を高速で取り出し・仕分けるのが得意。食品・電子部品の整列や箱詰めに使う。
+
+X・Y・Z の直線の軸を組み合わせたロボット。
+
+詳しく長い距離・重い物・正確な直線の動きが得意。工作機械のガントリーローダもこの形。
+
+力や速度を監視し、人のそばで柵なしに近い形で働けるように設計されたロボット。
+
+詳しく日本では、リスクアセスメントなどで危険がないと評価できれば、80W を超えるロボットでも柵なしで協働できる（2013年の通達）。ハンドとワークを含めた評価が要る。
+
+地図とセンサで自分の位置を知り、障害物をよけながら経路を決めて走る搬送ロボット。
+
+詳しく床に誘導線が要らず、レイアウトの変更に強い。決められた経路を走るものは AGV（無人搬送車）と呼ぶ。
+
+床の磁気テープやマーカなどに沿って、決められた経路を走る搬送車。
+
+詳しく工程の間の部品・材料の運搬に使う。経路を自分で考えるものは AMR と呼ぶ。
+
+ロボットに動きの位置と順番を覚えさせること。
+
+詳しくティーチングペンダントで点を登録する方法、手で動かして覚えさせる方法（ダイレクトティーチ）、パソコンのシミュレーションでつくる方法（オフラインティーチング）がある。教示の業務には特別教育が要る。
+
+ロボットの動きを、実機を止めずにパソコンのシミュレーションでつくること。
+
+詳しく干渉とサイクルタイムを導入前に確かめられる。実機との誤差は、基準点の合わせ込み（キャリブレーション）で直す。
+
+箱の中にばらばらに入ったワークを、3Dカメラで位置と向きを測ってロボットが取り出すこと。
+
+詳しくワークの形・光沢・重なり方で成否が変わる。取り出した後に持ち替えて向きをそろえる工程が要ることが多い。
+
+ロボットの手首に付けて運べる質量。
+
+詳しくハンドとワークの合計で考える。重心が手首から離れると、許容モーメント・慣性モーメントで運べる質量が減る。可搬質量の7〜8割に収めるのが目安。
+
+ロボット・周辺装置・制御・安全を組み合わせて、自動化の設備を設計し立ち上げる会社。
+
+詳しくハンド・画像・機械との信号・安全・教示までまとめる。誰が全体の責任を持つかを最初に決める。
+
+実際の機械や工場を、コンピュータの中に双子のように再現したもの。
+
+詳しく導入前にレイアウト・干渉・サイクルタイムを確かめ、運転中のデータで状態を映して予測に使う。ロボットの AI を仮想の世界で学ばせる用途も広がっている。
+
+言葉の指示と画像から、ロボットの動作を決める大きな AI モデル。
+
+詳しく品種ごとの細かい教示を減らせる可能性がある。量産の現場での信頼性と安全の確かめ方は、これからの課題。
+
+人に近い形（2本の腕・脚または車輪）を持つロボット。
+
+詳しく人の作業場所を変えずに置き換えることをねらい、工場での試行が進む。速さ・信頼性・安全・費用が課題。
+
+工作機械の状態（運転・停止・負荷など）を共通の形式で読み出すための規格。
+
+詳しくメーカーの違う機械の稼働監視に使う。対応する機種と NC のバージョンを確かめる。
+
+産業機器のデータをやりとりする通信の規格。工作機械向けの共通仕様（umati の取り組み）もある。
+
+詳しく情報の意味の決まりとセキュリティを含めて、工場のシステムと機械をつなぐのに使う。
+
 ## 安全
 
 その砥石を安全に使える、外周の速さの上限。
@@ -12371,6 +12883,49 @@ language: ja
 
 ========
 ---
+title: "AGVとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/agv/
+description: "床の磁気テープやマーカなどに沿って、決められた経路を走る搬送車。工程の間の部品・材料の運搬に使う。経路を自分で考えるものは AMR と呼ぶ。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# AGVとは
+
+えーじーぶいAutomated guided vehicle
+
+床の磁気テープやマーカなどに沿って、決められた経路を走る搬送車。
+
+## AGVの仕組みと実務のポイント
+
+工程の間の部品・材料の運搬に使う。経路を自分で考えるものは AMR と呼ぶ。
+
+別名・言い換え：無人搬送車
+
+[AGVをもっと詳しく（図解のページへ）](https://ygms3208.github.io/equipment/agv-material-handling/)
+
+## 関連する用語
+
+- [**AMR**地図とセンサで自分の位置を知り、障害物をよけながら経路を決めて走る搬送ロボット。](https://ygms3208.github.io/machine-tools/glossary/amr/)
+
+## AGVが出てくるページ
+
+- [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)無人搬送車などに載せ、必要な機械へ移動して作業する
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+- [組立工場 OP40 シャシーライン：ドッキング](https://ygms3208.github.io/parts/final-assembly/op40/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-agv)
+
+---
+出典：製造工程図鑑「AGVとは」https://ygms3208.github.io/machine-tools/glossary/agv/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
 title: "エアシリンダとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
 url: https://ygms3208.github.io/machine-tools/glossary/air-cylinder/
 description: "圧縮空気でピストンを動かし、ロッドを直線に押し引きする装置。安く、速く、扱いやすいので、クランプ・押し出し・扉の開閉など FA で最も多く使われる。止められるのは両端だけが基本。出せる力は、圧力×ピストンの面積（0.5MPa・φ40で約…"
@@ -12446,11 +13001,49 @@ FA部品・機械要素
 ## エアチャックが出てくるページ
 
 - [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)先端のハンド（グリッパ）でワークをつかみ、機械の前面の自動扉から機内へ入れて、チャックや治具に取り付ける。
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-air-gripper)
 
 ---
 出典：製造工程図鑑「エアチャックとは」https://ygms3208.github.io/machine-tools/glossary/air-gripper/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "AMRとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/amr/
+description: "地図とセンサで自分の位置を知り、障害物をよけながら経路を決めて走る搬送ロボット。床に誘導線が要らず、レイアウトの変更に強い。決められた経路を走るものは AGV（無人搬送車）と呼ぶ。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# AMRとは
+
+えーえむあーるAutonomous mobile robot
+
+地図とセンサで自分の位置を知り、障害物をよけながら経路を決めて走る搬送ロボット。
+
+## AMRの仕組みと実務のポイント
+
+床に誘導線が要らず、レイアウトの変更に強い。決められた経路を走るものは AGV（無人搬送車）と呼ぶ。
+
+別名・言い換え：自律走行搬送ロボット・自律移動ロボット
+
+[AMRをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+## 関連する用語
+
+- [**AGV**床の磁気テープやマーカなどに沿って、決められた経路を走る搬送車。](https://ygms3208.github.io/machine-tools/glossary/agv/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-amr)
+
+---
+出典：製造工程図鑑「AMRとは」https://ygms3208.github.io/machine-tools/glossary/amr/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -12495,6 +13088,51 @@ FA部品・機械要素
 
 ---
 出典：製造工程図鑑「アンギュラ玉軸受とは」https://ygms3208.github.io/machine-tools/glossary/angular-bearing/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "垂直多関節ロボットとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/articulated-robot/
+description: "人の腕のように、いくつもの回転の関節を持つロボット。6軸が代表的。向きを変えながら3次元のどこへでも手先を動かせる。工作機械へのワークの着脱、溶接、塗装、バリ取りに使う。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# 垂直多関節ロボットとは
+
+すいちょくたかんせつろぼっとArticulated robot
+
+人の腕のように、いくつもの回転の関節を持つロボット。6軸が代表的。
+
+## 垂直多関節ロボットの仕組みと実務のポイント
+
+向きを変えながら3次元のどこへでも手先を動かせる。工作機械へのワークの着脱、溶接、塗装、バリ取りに使う。
+
+別名・言い換え：6軸ロボット・多関節ロボット
+
+[垂直多関節ロボットをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+## 関連する用語
+
+- [**スカラロボット**水平に回る2つの腕と上下の軸を持つロボット。](https://ygms3208.github.io/machine-tools/glossary/scara-robot/)
+- [**協働ロボット**力や速度を監視し、人のそばで柵なしに近い形で働けるように設計されたロボット。](https://ygms3208.github.io/machine-tools/glossary/cobot/)
+
+## 垂直多関節ロボットが出てくるページ
+
+- [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)ロボット6軸の多関節ロボット。工作物を出し入れする…
+- [NC旋盤とは](https://ygms3208.github.io/machine-tools/cnc-lathe/)少量多品種では、機械の前に多関節ロボットを置き、ストッカから素材を供給する形も多い。
+- [立形旋盤とは](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)立形旋盤は上から工作物を載せ降ろしできるため、ガントリーローダや多関節ロボットとの相性がよい。
+- [アーク溶接ロボットとは](https://ygms3208.github.io/equipment/arc-welding-robot/)アーク溶接ロボットは、溶接トーチを持った多関節ロボットが、電極と母材の間に起こしたアーク放電の熱で金属を溶かしながら、決められた経路に沿って線状に溶接する設備である。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-articulated-robot)
+
+---
+出典：製造工程図鑑「垂直多関節ロボットとは」https://ygms3208.github.io/machine-tools/glossary/articulated-robot/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -13047,6 +13685,47 @@ language: ja
 
 ========
 ---
+title: "ビンピッキングとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/bin-picking/
+description: "箱の中にばらばらに入ったワークを、3Dカメラで位置と向きを測ってロボットが取り出すこと。ワークの形・光沢・重なり方で成否が変わる。取り出した後に持ち替えて向きをそろえる工程が要ることが多い。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# ビンピッキングとは
+
+びんぴっきんぐBin picking
+
+箱の中にばらばらに入ったワークを、3Dカメラで位置と向きを測ってロボットが取り出すこと。
+
+## ビンピッキングの仕組みと実務のポイント
+
+ワークの形・光沢・重なり方で成否が変わる。取り出した後に持ち替えて向きをそろえる工程が要ることが多い。
+
+別名・言い換え：バラ積みピッキング
+
+[ビンピッキングをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+## 関連する用語
+
+- [**画像センサ**カメラで撮った画像を処理して、有無・位置・寸法・外観を判定する装置。](https://ygms3208.github.io/machine-tools/glossary/vision-sensor/)
+
+## ビンピッキングが出てくるページ
+
+- [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)数年で広がるカメラでワークの位置と向きを認識してつかむロボット、バラ積みピッキング、ワークの自動計測と座標の自動設定。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-bin-picking)
+
+---
+出典：製造工程図鑑「ビンピッキングとは」https://ygms3208.github.io/machine-tools/glossary/bin-picking/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
 title: "しわ押さえとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
 url: https://ygms3208.github.io/machine-tools/glossary/blank-holder/
 description: "深絞りで、フランジの部分を押さえて、しわが出ないようにする型の部品。押さえる力が弱いとしわ、強すぎると割れが出る。ダイクッションの力で調整する。…"
@@ -13395,10 +14074,10 @@ NC・プログラム・段取り
 - [幾何公差とデータムの基本](https://ygms3208.github.io/machine-tools/guide/gdt/)
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)画面で軌跡を見る：NC装置やCAMのシミュレーションで、工具の経路が図面どおりか、早送りで工作物やクランプに当たらないかを見る。
 - [汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)単純な形なら機械の画面で対話しながら作れるが、複雑な形ではCAM（コンピュータで工具経路を作るソフト）を使うことが多い。
+- [フィジカルAIとは](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
 - [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)
 - [複合加工機とは](https://ygms3208.github.io/machine-tools/turn-mill/)
 - [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
-- [5軸マシニングセンタで加工する部品と工程](https://ygms3208.github.io/equipment/5-axis-machining-center/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cam)
 
@@ -13538,6 +14217,43 @@ language: ja
 
 ---
 出典：製造工程図鑑「ケレとは」https://ygms3208.github.io/machine-tools/glossary/carrier/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "直交ロボットとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/cartesian-robot/
+description: "X・Y・Z の直線の軸を組み合わせたロボット。長い距離・重い物・正確な直線の動きが得意。工作機械のガントリーローダもこの形。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# 直交ロボットとは
+
+ちょっこうろぼっとCartesian (gantry) robot
+
+X・Y・Z の直線の軸を組み合わせたロボット。
+
+## 直交ロボットの仕組みと実務のポイント
+
+長い距離・重い物・正確な直線の動きが得意。工作機械のガントリーローダもこの形。
+
+別名・言い換え：ガントリロボット
+
+[直交ロボットをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+## 関連する用語
+
+- [**ガントリーローダ**機械の上を走る門形の搬送装置で、工作物を自動で出し入れする。](https://ygms3208.github.io/machine-tools/glossary/gantry-loader/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cartesian-robot)
+
+---
+出典：製造工程図鑑「直交ロボットとは」https://ygms3208.github.io/machine-tools/glossary/cartesian-robot/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -14076,14 +14792,14 @@ language: ja
 - [NC旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cnc-lathe/training/)
 - [ホブ盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/training/)
 - [ギヤスカイビング盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-skiving-machine/training/)
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)切りくずを機内に残さない（チップコンベヤ・クーラントの流し方）、切りくずの形を切れる形に
 - [工作機械の据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)複数台の同時の立ち上がりと、周辺機器（チップコンベヤ、ミストコレクタ、ロボット）を足す
 - [設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)工作機械の電力は、削っている時間だけでなく、待機中や周辺機器（クーラントのポンプ、油圧ユニット、チップコンベヤ、ミストコレクタ、盤の冷却）で多く使われる。
 - [工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
-- [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)Mコードの多くは機械メーカーが決めるため、チャックの開閉、ドア、チップコンベヤ、ロボットとの信号などは機種ごとに番号が違う。
+- [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 - [専用機・トランスファーマシンの段取り・操作手順](https://ygms3208.github.io/machine-tools/transfer-machine/training/)
 - [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
-- [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-chip-conveyor)
 
@@ -14467,6 +15183,54 @@ language: ja
 
 ---
 出典：製造工程図鑑「同軸度とは」https://ygms3208.github.io/machine-tools/glossary/coaxiality/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "協働ロボットとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/cobot/
+description: "力や速度を監視し、人のそばで柵なしに近い形で働けるように設計されたロボット。日本では、リスクアセスメントなどで危険がないと評価できれば、80W を超えるロボットでも柵なしで協働できる（2013年の通達）。ハンドとワークを含めた評価が要る…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# 協働ロボットとは
+
+きょうどうろぼっとCollaborative robot (cobot)
+
+力や速度を監視し、人のそばで柵なしに近い形で働けるように設計されたロボット。
+
+## 協働ロボットの仕組みと実務のポイント
+
+日本では、リスクアセスメントなどで危険がないと評価できれば、80W を超えるロボットでも柵なしで協働できる（2013年の通達）。ハンドとワークを含めた評価が要る。
+
+別名・言い換え：協働型ロボット・コボット
+
+[協働ロボットをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/robot-safety/)
+
+## 関連する用語
+
+- [**垂直多関節ロボット**人の腕のように、いくつもの回転の関節を持つロボット。6軸が代表的。](https://ygms3208.github.io/machine-tools/glossary/articulated-robot/)
+
+## 協働ロボットが出てくるページ
+
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)進め方・費用と回収・SIer との進め方は工作機械の自動化の進め方、ロボットの種類と選び方は産業用ロボットの種類と選び方、安全（80W の規定・協働ロボット・ISO 10218）はロボットの安全、データとAIは工作機械の…
+- [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)安全柵人が近づくと止まるよう囲う（協働ロボットでは省けることもある）
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)パレット・ゼロポイントクランプ（治具の段取りを速くする）と、協働ロボット・ツールチェンジャで、品種の切り替えを短くする。
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+- [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)産業用ロボットの安全規格は ISO 10218 で、協働ロボットの要求も含めて改訂が進んでいる。
+- [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)人のそばで働く協働ロボットも増えたが、安全の考え方は変わらない。
+- [ハンドリングロボットで加工する部品と工程](https://ygms3208.github.io/equipment/material-handling-robot/)
+- [組立工場 OP20 トリムライン](https://ygms3208.github.io/parts/final-assembly/op20/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cobot)
+
+---
+出典：製造工程図鑑「協働ロボットとは」https://ygms3208.github.io/machine-tools/glossary/cobot/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -15091,6 +15855,10 @@ FA部品・機械要素
 ## 関連する用語
 
 - [**振動センサ**機械の振動を加速度・速度などの信号にして測るセンサ。](https://ygms3208.github.io/machine-tools/glossary/vibration-sensor/)
+
+## 電流センサが出てくるページ
+
+- [工作機械のデータ活用とは](https://ygms3208.github.io/machine-tools/guide/machine-data/)積層表示灯の信号や、電流センサで運転・停止を取るだけでも、稼働の見える化はできる。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-current-sensor)
 
@@ -15791,6 +16559,45 @@ language: ja
 
 ========
 ---
+title: "デジタルツインとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/digital-twin/
+description: "実際の機械や工場を、コンピュータの中に双子のように再現したもの。導入前にレイアウト・干渉・サイクルタイムを確かめ、運転中のデータで状態を映して予測に使う。ロボットの AI を仮想の世界で学ばせる用途も広がっている。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# デジタルツインとは
+
+でじたるついんDigital twin
+
+実際の機械や工場を、コンピュータの中に双子のように再現したもの。
+
+## デジタルツインの仕組みと実務のポイント
+
+導入前にレイアウト・干渉・サイクルタイムを確かめ、運転中のデータで状態を映して予測に使う。ロボットの AI を仮想の世界で学ばせる用途も広がっている。
+
+[デジタルツインをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
+
+## 関連する用語
+
+- [**オフラインティーチング**ロボットの動きを、実機を止めずにパソコンのシミュレーションでつくること。](https://ygms3208.github.io/machine-tools/glossary/offline-teaching/)
+
+## デジタルツインが出てくるページ
+
+- [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)言葉と画像からロボットの動作を決める基盤モデル、仮想の工場（デジタルツイン）で学ばせてから実機に移す方法、人型ロボットの工場での試行、生成AIによるプログラムと作業の支援である。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-digital-twin)
+
+---
+出典：製造工程図鑑「デジタルツインとは」https://ygms3208.github.io/machine-tools/glossary/digital-twin/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
 title: "ディスクカップリングとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
 url: https://ygms3208.github.io/machine-tools/glossary/disc-coupling/
 description: "薄い金属の板ばねで芯ずれを吸収する、ねじれ剛性の高いカップリング。バックラッシがなく、ねじれにくいので、サーボモータとボールねじの連結など精密な位置決めに使う。許容できる芯ずれは小さいので、取付けの芯出しが要る。…"
@@ -15900,6 +16707,10 @@ language: ja
 ## 関連する用語
 
 - [**インターロック**扉が開いているときなど、危険な状態では機械が動かないようにする仕組み。](https://ygms3208.github.io/machine-tools/glossary/interlock/)
+
+## 安全ドアスイッチが出てくるページ
+
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)柵と安全ドアスイッチ（電磁ロック）、ライトカーテン・エリアセンサ、安全マット、非常停止スイッチを、安全リレー（セーフティコントローラ）で確実に動力を切る回路につなぐ。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-door-switch)
 
@@ -16413,6 +17224,10 @@ language: ja
 - [**インターロック**扉が開いているときなど、危険な状態では機械が動かないようにする仕組み。](https://ygms3208.github.io/machine-tools/glossary/interlock/)
 - [**リスクアセスメント**機械の危険を洗い出し、大きさを見積もって、減らす対策を決める手順。](https://ygms3208.github.io/machine-tools/glossary/risk-assessment/)
 
+## イネーブルスイッチが出てくるページ
+
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)教示と保全のときの手順（モード・イネーブルスイッチ・ロックアウト）。
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-enabling-switch)
 
 ---
@@ -16600,6 +17415,7 @@ language: ja
 
 ## 外段取りが出てくるページ
 
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)パレットチェンジャで外段取り、バーフィーダで棒材を連続供給
 - [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)ATC の本数、パレットの数、外段取り、ロボット
 - [工具管理の基本](https://ygms3208.github.io/machine-tools/guide/tool-management/)ホルダが足りないと、外段取りができない。
 - [ツールプリセッタとは](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)外で測っておけば、機械は加工を続けたまま次の段取りの準備ができる（外段取り）。
@@ -17304,7 +18120,9 @@ language: ja
 
 ## FMSが出てくるページ
 
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)工作機械の自動化は、パレットチェンジャ・バーフィーダ → ロボットによるワークの着脱（ロボットセル） → 複数台をつなぐ FMS → 専用ラインの順に段階がある。
 - [パレットチェンジャ（APC）とパレットストッカ](https://ygms3208.github.io/machine-tools/automation/pallet-changer/)
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)FMS（フレキシブル生産システム）、無人運転
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-fms)
@@ -18244,6 +19062,48 @@ language: ja
 
 ========
 ---
+title: "ヒューマノイドとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/humanoid/
+description: "人に近い形（2本の腕・脚または車輪）を持つロボット。人の作業場所を変えずに置き換えることをねらい、工場での試行が進む。速さ・信頼性・安全・費用が課題。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# ヒューマノイドとは
+
+ひゅーまのいどHumanoid robot
+
+人に近い形（2本の腕・脚または車輪）を持つロボット。
+
+## ヒューマノイドの仕組みと実務のポイント
+
+人の作業場所を変えずに置き換えることをねらい、工場での試行が進む。速さ・信頼性・安全・費用が課題。
+
+別名・言い換え：人型ロボット
+
+[ヒューマノイドをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
+
+## 関連する用語
+
+- [**ロボット基盤モデル**言葉の指示と画像から、ロボットの動作を決める大きな AI モデル。](https://ygms3208.github.io/machine-tools/glossary/robot-foundation-model/)
+
+## ヒューマノイドが出てくるページ
+
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+- [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)言葉と画像からロボットの動作を決める基盤モデル、仮想の工場（デジタルツイン）で学ばせてから実機に移す方法、人型ロボットの工場での試行、生成AIによるプログラムと作業の支援である。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-humanoid)
+
+---
+出典：製造工程図鑑「ヒューマノイドとは」https://ygms3208.github.io/machine-tools/glossary/humanoid/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
 title: "AM複合加工機とは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
 url: https://ygms3208.github.io/machine-tools/glossary/hybrid-machine/
 description: "金属を盛り付けるAM（積層造形）と、削る切削を1台で行う機械。5軸機にDEDのヘッドを載せたものが多い。同じ段取りのまま盛る・削るを繰り返せるので、補修、異種材料、高価な材料のニアネットシェイプに使う。熱ひずみ、基準面の取り方、粉末の安…"
@@ -18465,15 +19325,15 @@ language: ja
 - [熱変位とは](https://ygms3208.github.io/machine-tools/components/thermal-displacement/)研削盤では、加工中の寸法を直接測るインプロセスゲージで、熱変位を含めた寸法のずれを補いながら仕上げる。
 - [円筒研削盤とは](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)加工中の直径は定寸装置（工作物に当てた測定子で径を測る装置）で監視し、狙い寸法で送りを切り替える。
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)機械が直径指令か半径指令かを確かめる。仕上げ寸法の手前で止めて測り、残りを削る。定寸装置があれば使う。…
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)機内プローブ・インプロセスゲージで寸法を測り、自動で補正。
 - [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)
 - [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)摩耗補正を一定個数ごとに入れる（機内計測やインプロセスゲージで自動補正）
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)
 - [円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)量産では、研削しながら外径を測って、狙いの寸法で止める定寸装置を使う。
-- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)実際の寸法のばらつきは、熱、砥石の減り、定寸装置の性能で決まる。
+- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 - [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)
 - [取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 - [内面研削盤とは](https://ygms3208.github.io/machine-tools/internal-grinder/)
-- [内面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/internal-grinder/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-in-process-gauge)
 
@@ -19140,6 +20000,7 @@ language: ja
 ## ライトカーテンが出てくるページ
 
 - [プレス機械の種類と選び方](https://ygms3208.github.io/machine-tools/guide/press-machines/)安全装置：光線式安全装置（ライトカーテン）・両手操作式・ガードで、スライドが動く間は手が危険な所に入らないようにする。
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)柵と安全ドアスイッチ（電磁ロック）、ライトカーテン・エリアセンサ、安全マット、非常停止スイッチを、安全リレー（セーフティコントローラ）で確実に動力を切る回路につなぐ。
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-light-curtain)
@@ -19533,6 +20394,7 @@ language: ja
 ## ロックアウトが出てくるページ
 
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)エネルギーの遮断：保全で入るときに、電気・油圧・エア・重力（落ちてくる部分）を遮断して施錠できる場所と表示（ロックアウト）。
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)教示と保全のときの手順（モード・イネーブルスイッチ・ロックアウト）。
 - [専用機・トランスファーマシンとは](https://ygms3208.github.io/machine-tools/transfer-machine/)異常処置で機械に入るときは、電源とエネルギーを遮断して施錠する（ロックアウト）。
 - [専用機・トランスファーマシンの段取り・操作手順](https://ygms3208.github.io/machine-tools/transfer-machine/training/)
 - [工作機械のトラブル事例381件](https://ygms3208.github.io/machine-tools/troubles/)
@@ -20060,6 +20922,12 @@ language: ja
 - [**設備総合効率**設備が、止まらず・遅れず・不良を出さずに働いた割合。](https://ygms3208.github.io/machine-tools/glossary/oee/)
 - [**平均故障間隔**故障から次の故障までの、動いていた時間の平均。設備の壊れにくさを表す。](https://ygms3208.github.io/machine-tools/glossary/mtbf/)
 
+## チョコ停が出てくるページ
+
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)どの段階でも、夜間に人なしで回すには、工具の寿命と折損の検出、切りくずの排出、計測と自動補正、熱変位、チョコ停の対策が先に要る。
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+- [工作機械のデータ活用とは](https://ygms3208.github.io/machine-tools/guide/machine-data/)見える化：稼働状態を集め、止まっている理由（段取り・材料待ち・アラーム・チョコ停）を分類する。
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-minor-stoppage)
 
 ---
@@ -20238,6 +21106,47 @@ language: ja
 
 ---
 出典：製造工程図鑑「平均故障間隔とは」https://ygms3208.github.io/machine-tools/glossary/mtbf/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "MTConnectとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/mtconnect/
+description: "工作機械の状態（運転・停止・負荷など）を共通の形式で読み出すための規格。メーカーの違う機械の稼働監視に使う。対応する機種と NC のバージョンを確かめる。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# MTConnectとは
+
+えむてぃーこねくとMTConnect
+
+工作機械の状態（運転・停止・負荷など）を共通の形式で読み出すための規格。
+
+## MTConnectの仕組みと実務のポイント
+
+メーカーの違う機械の稼働監視に使う。対応する機種と NC のバージョンを確かめる。
+
+[MTConnectをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/machine-data/)
+
+## 関連する用語
+
+- [**OPC UA**産業機器のデータをやりとりする通信の規格。工作機械向けの共通仕様（umati の取り組み）もある。](https://ygms3208.github.io/machine-tools/glossary/opc-ua/)
+
+## MTConnectが出てくるページ
+
+- [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)米国発の MTConnect、産業用の通信規格 OPC UA と、それを工作機械向けにまとめた umati などである。
+- [ツールプリセッタとは](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)工具の在庫・寿命・測定値を一元管理し、MTConnect・OPC UAなどで機械とつなぐ
+- [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)メーカーの違う機械をつなぐには MTConnect や OPC UA（工作機械向けの共通仕様）などの共通の決まりを使う。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-mtconnect)
+
+---
+出典：製造工程図鑑「MTConnectとは」https://ygms3208.github.io/machine-tools/glossary/mtconnect/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -20453,6 +21362,7 @@ language: ja
 
 ## 設備総合効率が出てくるページ
 
+- [工作機械のデータ活用とは](https://ygms3208.github.io/machine-tools/guide/machine-data/)稼働の見える化、OEE（設備計画とOEE）
 - [段取り替えの短縮（SMED）](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)可動率とOEEの計算は設備計画の基本の計算ツールで確かめられる。
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 
@@ -20460,6 +21370,91 @@ language: ja
 
 ---
 出典：製造工程図鑑「設備総合効率とは」https://ygms3208.github.io/machine-tools/glossary/oee/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "オフラインティーチングとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/offline-teaching/
+description: "ロボットの動きを、実機を止めずにパソコンのシミュレーションでつくること。干渉とサイクルタイムを導入前に確かめられる。実機との誤差は、基準点の合わせ込み（キャリブレーション）で直す。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# オフラインティーチングとは
+
+おふらいんてぃーちんぐOffline programming
+
+ロボットの動きを、実機を止めずにパソコンのシミュレーションでつくること。
+
+## オフラインティーチングの仕組みと実務のポイント
+
+干渉とサイクルタイムを導入前に確かめられる。実機との誤差は、基準点の合わせ込み（キャリブレーション）で直す。
+
+別名・言い換え：オフラインプログラミング
+
+[オフラインティーチングをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+## 関連する用語
+
+- [**ティーチング**ロボットに動きの位置と順番を覚えさせること。](https://ygms3208.github.io/machine-tools/glossary/teaching/)
+- [**デジタルツイン**実際の機械や工場を、コンピュータの中に双子のように再現したもの。](https://ygms3208.github.io/machine-tools/glossary/digital-twin/)
+
+## オフラインティーチングが出てくるページ
+
+- [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)動作の教え込み（ティーチング）には時間がかかるため、パソコン上で動作を作るオフラインティーチングを使うこともある。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-offline-teaching)
+
+---
+出典：製造工程図鑑「オフラインティーチングとは」https://ygms3208.github.io/machine-tools/glossary/offline-teaching/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "OPC UAとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/opc-ua/
+description: "産業機器のデータをやりとりする通信の規格。工作機械向けの共通仕様（umati の取り組み）もある。情報の意味の決まりとセキュリティを含めて、工場のシステムと機械をつなぐのに使う。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# OPC UAとは
+
+おーぴーしーゆーえーOPC Unified Architecture
+
+産業機器のデータをやりとりする通信の規格。工作機械向けの共通仕様（umati の取り組み）もある。
+
+## OPC UAの仕組みと実務のポイント
+
+情報の意味の決まりとセキュリティを含めて、工場のシステムと機械をつなぐのに使う。
+
+別名・言い換え：umati
+
+[OPC UAをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/machine-data/)
+
+## 関連する用語
+
+- [**MTConnect**工作機械の状態（運転・停止・負荷など）を共通の形式で読み出すための規格。](https://ygms3208.github.io/machine-tools/glossary/mtconnect/)
+
+## OPC UAが出てくるページ
+
+- [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)米国発の MTConnect、産業用の通信規格 OPC UA と、それを工作機械向けにまとめた umati などである。
+- [ツールプリセッタとは](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)工具の在庫・寿命・測定値を一元管理し、MTConnect・OPC UAなどで機械とつなぐ
+- [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)メーカーの違う機械をつなぐには MTConnect や OPC UA（工作機械向けの共通仕様）などの共通の決まりを使う。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-opc-ua)
+
+---
+出典：製造工程図鑑「OPC UAとは」https://ygms3208.github.io/machine-tools/glossary/opc-ua/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -20599,19 +21594,56 @@ language: ja
 - [5軸マシニングセンタとは](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)多段のパレットストッカを付けて多品種を順に加工する構成や、ロボットで工作物を出し入れする構成が使われる。
 - [FMS・自動化セルとライン構成](https://ygms3208.github.io/machine-tools/automation/fms-cell/)
 - [機上計測・インプロセス計測](https://ygms3208.github.io/machine-tools/automation/in-process-gauging/)ロボットやパレットで無人運転する場合、取付けの位置ずれや工具の折損を人が見つけられないため、計測と組み合わせることが多い。
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)工作機械の自動化は、パレットチェンジャ・バーフィーダ → ロボットによるワークの着脱（ロボットセル） → 複数台をつなぐ FMS → 専用ラインの順に段階がある。
 - [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)ワークは、整列させたトレーやパレット、コンベヤから供給する。
 - [門形マシニングセンタとは](https://ygms3208.github.io/machine-tools/double-column-machining-center/)門形マシニングセンタでは工作物が大きく重いため、ロボットによる載せ降ろしよりも、パレットを交換する方式や、工具・アタッチメントの交換を自動化する方式が中心になる。
 - [放電加工機とは](https://ygms3208.github.io/machine-tools/edm/)ワイヤの自動結線や形彫りの電極ATCに加え、工作物をパレットごと交換するロボットを組み合わせ、複数の機械を順番に回す。
-- [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)自動化と工程集約：人手不足を背景に、ロボットによるワークの着脱、パレットの自動交換、夜間の無人運転が標準に近づいている。
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+- [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)
 - [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
-- [工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)
-- [設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pallet-changer)
 
 ---
 出典：製造工程図鑑「パレットチェンジャとは」https://ygms3208.github.io/machine-tools/glossary/pallet-changer/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "パラレルリンクロボットとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/parallel-robot/
+description: "3〜4本の腕で1つの手先を支える、天井から吊るす形の多いロボット。軽い物を高速で取り出し・仕分けるのが得意。食品・電子部品の整列や箱詰めに使う。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# パラレルリンクロボットとは
+
+ぱられるりんくろぼっとParallel (delta) robot
+
+3〜4本の腕で1つの手先を支える、天井から吊るす形の多いロボット。
+
+## パラレルリンクロボットの仕組みと実務のポイント
+
+軽い物を高速で取り出し・仕分けるのが得意。食品・電子部品の整列や箱詰めに使う。
+
+別名・言い換え：デルタロボット
+
+[パラレルリンクロボットをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+## 関連する用語
+
+- [**垂直多関節ロボット**人の腕のように、いくつもの回転の関節を持つロボット。6軸が代表的。](https://ygms3208.github.io/machine-tools/glossary/articulated-robot/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-parallel-robot)
+
+---
+出典：製造工程図鑑「パラレルリンクロボットとは」https://ygms3208.github.io/machine-tools/glossary/parallel-robot/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -20660,6 +21692,45 @@ language: ja
 
 ---
 出典：製造工程図鑑「平行度とは」https://ygms3208.github.io/machine-tools/glossary/parallelism/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "可搬質量とは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/payload/
+description: "ロボットの手首に付けて運べる質量。ハンドとワークの合計で考える。重心が手首から離れると、許容モーメント・慣性モーメントで運べる質量が減る。可搬質量の7〜8割に収めるのが目安。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# 可搬質量とは
+
+かはんしつりょうPayload
+
+ロボットの手首に付けて運べる質量。
+
+## 可搬質量の仕組みと実務のポイント
+
+ハンドとワークの合計で考える。重心が手首から離れると、許容モーメント・慣性モーメントで運べる質量が減る。可搬質量の7〜8割に収めるのが目安。
+
+[可搬質量をもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+## 関連する用語
+
+- [**垂直多関節ロボット**人の腕のように、いくつもの回転の関節を持つロボット。6軸が代表的。](https://ygms3208.github.io/machine-tools/glossary/articulated-robot/)
+
+## 可搬質量が出てくるページ
+
+- [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)条件を満たせば柵なしで使え、移設もしやすい。動作速度と可搬質量は小さめ…
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-payload)
+
+---
+出典：製造工程図鑑「可搬質量とは」https://ygms3208.github.io/machine-tools/glossary/payload/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -20958,6 +22029,7 @@ FA部品・機械要素
 ## PLCが出てくるページ
 
 - [データセンター用発電機並列盤（同期・負荷分担）の製造工程](https://ygms3208.github.io/parts/generator-paralleling-switchgear/)
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)進め方・費用と回収・SIer との進め方は工作機械の自動化の進め方、ロボットの種類と選び方は産業用ロボットの種類と選び方、安全（80W の規定・協働ロボット・ISO 10218）はロボットの安全、データとAIは工作機械の…
 - [NC装置とは](https://ygms3208.github.io/machine-tools/components/cnc/)工具交換やチャックの開閉、扉のインターロックなどの順序制御は、内蔵のPLC（プログラマブルロジックコントローラ）が受け持つ。
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)指定メーカー：PLC・NC・サーボ・インバータ・センサ・安全機器のメーカーと型式が指定されている。
 - [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)安全PLCや、NC装置の安全機能（安全速度の監視など）を使うことが多い。
@@ -21230,6 +22302,7 @@ language: ja
 ## 予知保全が出てくるページ
 
 - [FA部品とは](https://ygms3208.github.io/machine-tools/guide/fa-components/)振動・電流・温度のセンサで予知保全につなげる。
+- [工作機械のデータ活用とは](https://ygms3208.github.io/machine-tools/guide/machine-data/)
 - [異音・振動診断装置とは](https://ygms3208.github.io/equipment/noise-vibration-analyzer/)設備保全では振動の傾向を継続して記録し、値が上がり始めた段階で軸受交換などを計画する予知保全に使われる。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-predictive-maintenance)
@@ -22116,10 +23189,11 @@ language: ja
 - [ツールホルダと主軸テーパとは](https://ygms3208.github.io/machine-tools/components/tool-holder/)多角形断面でトルクを伝え、着脱の繰返し精度が高い
 - [タレットとは](https://ygms3208.github.io/machine-tools/components/turret/)歯のかみ合いで位置が決まるため、割出しの繰返し精度が高い。
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)機械の精度を比べるときは、カタログの位置決め精度や繰返し精度が、同じ規格・同じ表示方法で示されているかを確認する。
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
 - [工作機械の精度の見方](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 - [ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)治具やバイスの下に、決まった位置に引き込んで固定する受け（ゼロポイントクランプ）を付けておくと、治具ごと載せ替えても位置が数μm（繰返し精度5μm以下が目安）で戻る。
-- [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)パレットごとの位置の差（交換したときの位置の繰返し精度）と、機上計測で補正できるかは、精度の厳しい箱物で必ず聞かれる。
+- [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 - [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-repeatability)
@@ -22399,12 +23473,51 @@ language: ja
 - [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)国内では、モータの定格出力が80Wを超える産業用ロボットには柵などの措置が求められるが、リスクアセスメントで危険のおそれがなくなったと評価できれば、柵を設けずに人と協働させることができる。
 - [FA部品とは](https://ygms3208.github.io/machine-tools/guide/fa-components/)必要な安全の水準は、リスクアセスメントで決め、機能安全の規格（ISO 13849 の PL など、最新版を確かめる）に沿って設計する。
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)リスクアセスメント：機械の危険源の洗い出しと対策の記録（ISO 12100の考え方）。
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)
 - [中古工作機械の選び方とレトロフィット](https://ygms3208.github.io/machine-tools/guide/used-machines/)リスクアセスメントをして、使う前に対策する（工作機械の安全）。
+- [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)日本では定格出力80Wを超えるロボットに柵などが求められ（労働安全衛生規則 第150条の4）、2013年の通達でリスクアセスメントなどによる協働が認められた。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-risk-assessment)
 
 ---
 出典：製造工程図鑑「リスクアセスメントとは」https://ygms3208.github.io/machine-tools/glossary/risk-assessment/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "ロボット基盤モデルとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/robot-foundation-model/
+description: "言葉の指示と画像から、ロボットの動作を決める大きな AI モデル。品種ごとの細かい教示を減らせる可能性がある。量産の現場での信頼性と安全の確かめ方は、これからの課題。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# ロボット基盤モデルとは
+
+ろぼっときばんもでるRobot foundation model
+
+言葉の指示と画像から、ロボットの動作を決める大きな AI モデル。
+
+## ロボット基盤モデルの仕組みと実務のポイント
+
+品種ごとの細かい教示を減らせる可能性がある。量産の現場での信頼性と安全の確かめ方は、これからの課題。
+
+別名・言い換え：VLAモデル
+
+[ロボット基盤モデルをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
+
+## 関連する用語
+
+- [**デジタルツイン**実際の機械や工場を、コンピュータの中に双子のように再現したもの。](https://ygms3208.github.io/machine-tools/glossary/digital-twin/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-robot-foundation-model)
+
+---
+出典：製造工程図鑑「ロボット基盤モデルとは」https://ygms3208.github.io/machine-tools/glossary/robot-foundation-model/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -22702,6 +23815,10 @@ language: ja
 - [**非常停止**危ないときに、機械のすべての動きをすぐに止める赤いボタン。](https://ygms3208.github.io/machine-tools/glossary/emergency-stop/)
 - [**ライトカーテン**並んだ光の線で、人の手や体が危険な所に入ったことを検出する安全装置。](https://ygms3208.github.io/machine-tools/glossary/light-curtain/)
 
+## 安全リレーが出てくるページ
+
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)柵と安全ドアスイッチ（電磁ロック）、ライトカーテン・エリアセンサ、安全マット、非常停止スイッチを、安全リレー（セーフティコントローラ）で確実に動力を切る回路につなぐ。
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-safety-relay)
 
 ---
@@ -22748,6 +23865,43 @@ language: ja
 
 ---
 出典：製造工程図鑑「3Dスキャナとは」https://ygms3208.github.io/machine-tools/glossary/scanner-3d/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "スカラロボットとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/scara-robot/
+description: "水平に回る2つの腕と上下の軸を持つロボット。平面の上の移動が速く正確で、小物の組立・はめ込み・ねじ締めに使う。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# スカラロボットとは
+
+すからろぼっとSCARA robot
+
+水平に回る2つの腕と上下の軸を持つロボット。
+
+## スカラロボットの仕組みと実務のポイント
+
+平面の上の移動が速く正確で、小物の組立・はめ込み・ねじ締めに使う。
+
+別名・言い換え：水平多関節ロボット
+
+[スカラロボットをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+## 関連する用語
+
+- [**垂直多関節ロボット**人の腕のように、いくつもの回転の関節を持つロボット。6軸が代表的。](https://ygms3208.github.io/machine-tools/glossary/articulated-robot/)
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-scara-robot)
+
+---
+出典：製造工程図鑑「スカラロボットとは」https://ygms3208.github.io/machine-tools/glossary/scara-robot/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -22833,6 +23987,7 @@ NC・プログラム・段取り
 
 - [ガントリーローダとは](https://ygms3208.github.io/machine-tools/automation/gantry-loader/)切りくずやクーラントがワークや爪に残ると、つかみ損ないやチャックへの着座不良が起きる。エアブローや着座確認を組み込む。…
 - [パレットチェンジャ（APC）とパレットストッカ](https://ygms3208.github.io/machine-tools/automation/pallet-changer/)パレットの着座面に切りくずが挟まると、位置ずれやクランプ不良が起きる。エアブローと着座確認を欠かさない。…
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)切りくずがハンドやチャックに残って、着座の不良になる（着座確認とエアブロー）。
 - [ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)
 - [横形マシニングセンタとは](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)着座確認のエアが漏れるのはそのサイン。
@@ -23326,6 +24481,11 @@ FA部品・機械要素
 別名・言い換え：シグナルタワー・パトライト
 
 [積層表示灯をもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/fa-components/)
+
+## 積層表示灯が出てくるページ
+
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)止め方と知らせ方（積層表示灯・メール）、翌朝の再開の手順
+- [工作機械のデータ活用とは](https://ygms3208.github.io/machine-tools/guide/machine-data/)NC 装置から直接読む方法、古い機械は積層表示灯の信号から
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-signal-tower)
 
@@ -24426,6 +25586,50 @@ language: ja
 
 ========
 ---
+title: "SIerとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/system-integrator/
+description: "ロボット・周辺装置・制御・安全を組み合わせて、自動化の設備を設計し立ち上げる会社。ハンド・画像・機械との信号・安全・教示までまとめる。誰が全体の責任を持つかを最初に決める。…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# SIerとは
+
+えすあいやーSystem integrator
+
+ロボット・周辺装置・制御・安全を組み合わせて、自動化の設備を設計し立ち上げる会社。
+
+## SIerの仕組みと実務のポイント
+
+ハンド・画像・機械との信号・安全・教示までまとめる。誰が全体の責任を持つかを最初に決める。
+
+別名・言い換え：システムインテグレータ・ロボットSIer
+
+[SIerをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+
+## 関連する用語
+
+- [**協働ロボット**力や速度を監視し、人のそばで柵なしに近い形で働けるように設計されたロボット。](https://ygms3208.github.io/machine-tools/glossary/cobot/)
+
+## SIerが出てくるページ
+
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)進め方・費用と回収・SIer との進め方は工作機械の自動化の進め方、ロボットの種類と選び方は産業用ロボットの種類と選び方、安全（80W の規定・協働ロボット・ISO 10218）はロボットの安全、データとAIは工作機械の…
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)ロボットメーカー・工作機械メーカー・商社・SIer（システムインテグレータ）。
+- [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)改訂の内容と国内の規格（JIS）への反映は、最新の規格と、ロボットメーカー・SIer の案内で確かめる。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-system-integrator)
+
+---
+出典：製造工程図鑑「SIerとは」https://ygms3208.github.io/machine-tools/glossary/system-integrator/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
 title: "心押台とは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
 url: https://ygms3208.github.io/machine-tools/glossary/tailstock/
 description: "主軸の反対側から、長い工作物の端をセンタで押さえて支える台。細長い軸は片持ちでは工具に押されてたわみ、びびりやテーパの原因になる。心押台で両端を支えると剛性が上がる。押す力が強すぎると工作物が熱で伸びたときに曲がるため、推力の管理や、伸…"
@@ -24515,6 +25719,7 @@ language: ja
 ## タクトタイムが出てくるページ
 
 - [FMS・自動化セルとライン構成](https://ygms3208.github.io/machine-tools/automation/fms-cell/)トランスファーラインは、特定のワーク専用に作った専用機・トランスファーマシンを工程順に並べ、決まったタクト（1個を送り出す時間間隔）でワークを送るラインである。
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
 - [工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
 - [工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)ローダ・ロボット、タクトと台数、投資回収。
 - [専用機・トランスファーマシンとは](https://ygms3208.github.io/machine-tools/transfer-machine/)必要な生産量（タクトタイム）を満たすか
@@ -24664,6 +25869,51 @@ NC・プログラム・段取り
 
 ---
 出典：製造工程図鑑「工具先端点制御とは」https://ygms3208.github.io/machine-tools/glossary/tcp/（更新 None、CC BY-NC 4.0）
+
+
+========
+---
+title: "ティーチングとは｜意味と仕組みをやさしく解説｜工作機械 用語辞典"
+url: https://ygms3208.github.io/machine-tools/glossary/teaching/
+description: "ロボットに動きの位置と順番を覚えさせること。ティーチングペンダントで点を登録する方法、手で動かして覚えさせる方法（ダイレクトティーチ）、パソコンのシミュレーションでつくる方法（オフラインティーチング）がある。教示の業務には特別教育が要る…"
+author: Machine Tool Scout（製造工程図鑑）
+published: 
+updated: 
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+自動化と周辺機器
+
+# ティーチングとは
+
+てぃーちんぐRobot teaching
+
+ロボットに動きの位置と順番を覚えさせること。
+
+## ティーチングの仕組みと実務のポイント
+
+ティーチングペンダントで点を登録する方法、手で動かして覚えさせる方法（ダイレクトティーチ）、パソコンのシミュレーションでつくる方法（オフラインティーチング）がある。教示の業務には特別教育が要る。
+
+別名・言い換え：教示・ティーチングペンダント・ダイレクトティーチ
+
+[ティーチングをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
+## 関連する用語
+
+- [**オフラインティーチング**ロボットの動きを、実機を止めずにパソコンのシミュレーションでつくること。](https://ygms3208.github.io/machine-tools/glossary/offline-teaching/)
+
+## ティーチングが出てくるページ
+
+- [ロボットによるワーク着脱とは](https://ygms3208.github.io/machine-tools/automation/robot-loading/)動作の教え込み（ティーチング）には時間がかかるため、パソコン上で動作を作るオフラインティーチングを使うこともある。
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)ロボットセルの費用は、ロボット本体のほかに、ハンド・置き台と反転台・画像・安全柵やセンサ・機械との信号のやりとり・SI（設計・教示・立上げ）がかかり、本体の2〜3倍前後になることが多い（目安）。
+- [フィジカルAIとは](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)ロボットの教示（ティーチング）や検査などの業務を行う人には、特別教育が要る
+- [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)日本では、定格出力80Wを超えるロボットの可動範囲内での教示などの作業には、特別教育が要る。
+
+[用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-teaching)
+
+---
+出典：製造工程図鑑「ティーチングとは」https://ygms3208.github.io/machine-tools/glossary/teaching/（更新 None、CC BY-NC 4.0）
 
 
 ========
@@ -26076,6 +27326,10 @@ FA部品・機械要素
 - [**真空エジェクタ**圧縮空気を細い穴から噴き出して、その勢いで真空をつくる部品。](https://ygms3208.github.io/machine-tools/glossary/vacuum-ejector/)
 - [**エアチャック**圧縮空気で爪を開閉して、物をつかむ装置。](https://ygms3208.github.io/machine-tools/glossary/air-gripper/)
 
+## 真空パッドが出てくるページ
+
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-vacuum-pad)
 
 ---
@@ -26392,10 +27646,11 @@ language: ja
 - [門形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/double-column-machining-center/training/)つり上げ荷重1t以上のクレーンの玉掛けは玉掛け技能講習の修了者が、1t未満は特別教育を受けた者が行う（クレーン等安全規則）。
 - [歯車研削盤とは](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)砥石の取替えと試運転は特別教育を受けた人が行う業務で、保護カバーを外したままの運転は厳禁である。
 - [歯車研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-grinding-machine/training/)取替えと試運転は、特別教育を受けた人が行う。
-- [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)日本では、定格出力80Wを超えるロボットの可動範囲内での教示などの作業には、特別教育が要る。
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)教示の業務には特別教育が要る（ロボットの安全）。
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)
+- [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
 - [内面研削盤とは](https://ygms3208.github.io/machine-tools/internal-grinder/)
 - [内面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/internal-grinder/training/)
-- [平面研削盤とは](https://ygms3208.github.io/machine-tools/surface-grinder/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-wheel-trial-run)
 
@@ -26716,6 +27971,7 @@ language: ja
 ## ゼロポイントクランプが出てくるページ
 
 - [5軸マシニングセンタとは](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)回転時に当たりにくい、低くて細い治具（ゼロポイントクランプなど）で固定する。
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)パレット・ゼロポイントクランプ（治具の段取りを速くする）と、協働ロボット・ツールチェンジャで、品種の切り替えを短くする。
 - [段取り替えの短縮（SMED）](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-zero-point)
@@ -26731,7 +27987,7 @@ url: https://ygms3208.github.io/machine-tools/
 description: "工作機械とは、金属などを刃物・砥石・放電・光で削って、部品を決まった形と寸法に仕上げる機械。旋盤・マシニングセンタ・研削盤・歯車加工機など18機種の種類と違い、仕組み、価格の目安、選び方を図と3Dで解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -26790,7 +28046,11 @@ language: ja
 
 生産技術・段取り
 
-[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+
+ロボット・自動化・フィジカルAI
+
+[産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/)[工作機械のデータ活用](https://ygms3208.github.io/machine-tools/guide/machine-data/)[フィジカルAIの動き](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)
 
 保全・安全
 
@@ -26968,6 +28228,7 @@ language: ja
 | 材料ごとの削り方（S45C・SUS304・アルミ・チタンなど20材料） | [被削材の削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/) |
 | 加工不良の原因と対策（旋削・エンドミル・穴あけ・研削・測定・クーラント） | [加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/) |
 | 塑性加工（打抜き・曲げ・深絞り・プレス・鍛造・板金・転造） | [塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/) |
+| ロボットと自動化・フィジカルAI（ロボットの選び方・無人運転・安全・データ活用） | [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)・[フィジカルAI](https://ygms3208.github.io/machine-tools/physical-ai/) |
 | FA部品（センサ・シリンダ・減速機・軸受・PLC・安全機器） | [FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/) |
 | 機種別のメーカー | [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/) |
 | 仕事と資格（技能検定） | [工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/) |
@@ -27087,7 +28348,7 @@ NC化と合わせて、加工以外の作業の自動化も進んだ。マシニ
 [工作機械の学び方（10のステップ）](https://ygms3208.github.io/machine-tools/guide/learning-path/)から読むのがおすすめです。用語は[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)、数字は[実務ハンドブック](https://ygms3208.github.io/machine-tools/guide/)の計算ツールで確かめられます。
 
 ---
-出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -27641,7 +28902,7 @@ url: https://ygms3208.github.io/machine-tools/automation/
 description: "ガントリーローダ、ロボット、パレットチェンジャ、バーフィーダ、機上計測、切りくず処理、FMSまで。工作機械を無人で動かすための周辺機器を図解。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-10-19
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -27679,8 +28940,21 @@ language: ja
 
 - [FMS・自動化セルとライン構成 FMS（フレキシブル生産システム）とは、複数の工作機械を自動搬送装置とパレットストッカで…](https://ygms3208.github.io/machine-tools/automation/fms-cell/)
 
+## 自動化は、どこから始めるか
+
+**工作機械の自動化は、パレットチェンジャ・バーフィーダ → ロボットによるワークの着脱（ロボットセル） → 複数台をつなぐ FMS → 専用ライン**の順に段階がある。どの段階でも、夜間に人なしで回すには、工具の寿命と折損の検出、切りくずの排出、計測と自動補正、熱変位、チョコ停の対策が先に要る。
+
+| 段階 | 向いている生産 | 詳しく |
+|---|---|---|
+| パレットチェンジャ・バーフィーダ | 多品種の中物、小物の旋削 | [パレットチェンジャ](https://ygms3208.github.io/machine-tools/automation/pallet-changer/)・[バーフィーダ](https://ygms3208.github.io/machine-tools/automation/bar-feeder/) |
+| ロボットセル | 中量・繰り返しのある部品 | [ロボットによるワーク着脱](https://ygms3208.github.io/machine-tools/automation/robot-loading/) |
+| FMS・多段パレット | 多品種の箱物・長時間の無人運転 | [FMS・自動化セル](https://ygms3208.github.io/machine-tools/automation/fms-cell/) |
+| 専用ライン | 1つの部品の大量生産 | [ガントリーローダ](https://ygms3208.github.io/machine-tools/automation/gantry-loader/)・[専用機](https://ygms3208.github.io/machine-tools/transfer-machine/) |
+
+進め方・費用と回収・SIer との進め方は[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)、ロボットの種類と選び方は[産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)、安全（80W の規定・協働ロボット・ISO 10218）は[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/)、データとAIは[工作機械のデータ活用](https://ygms3208.github.io/machine-tools/guide/machine-data/)・[フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)、センサ・シリンダ・PLC などの部品は[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)へ。
+
 ---
-出典：製造工程図鑑「工作機械の自動化・周辺機器」https://ygms3208.github.io/machine-tools/automation/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の自動化・周辺機器」https://ygms3208.github.io/machine-tools/automation/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========
@@ -35328,12 +36602,12 @@ SUS304の3mm板。切った部品は、このあと溶接と塗装をする。�
 
 ========
 ---
-title: "フィジカルAIと工作機械｜1,232工程のデータで読む、AIが現場に入る順番｜工作機械図鑑"
+title: "フィジカルAIと工作機械｜1,421工程のデータで読む、AIが現場に入る順番｜工作機械図鑑"
 url: https://ygms3208.github.io/machine-tools/physical-ai/
 description: "フィジカルAIは工作機械の現場のどこに入るのか。製造工程図鑑の1,421工程と工作機械18機種・133の作業手順のデータから、検査・補正・条件・段取り・技能継承の5つの層と、量産と一品物の違い、AI搭載機を選ぶときの10の質問まで、工作機械商社の現場目線で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-15
-updated: 2026-12-01
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -35341,7 +36615,7 @@ language: ja
 
 工作機械は半世紀前から「プログラムどおりに動く」機械だった。だからAIの出番は、削る動作ではなくその前後にある。この図鑑の1,421工程と133の作業手順のデータから、AIとロボットが現場のどこに、どの順番で入ってくるかを読み解く。
 
-**この記事の立場**工作機械商社で量産ラインの設備検討に立ち会ってきた立場から、この図鑑に収めた1,232の工程と、18機種の作業手順のデータを使って書く。AIの未来予想ではなく、「現場のどこに、どの順番で入ってくるか」の見立てである。数字はこの図鑑の分類で数えたもので、世の中の工場の割合を表すものではない。
+**この記事の立場**工作機械商社で量産ラインの設備検討に立ち会ってきた立場から、この図鑑に収めた1,421の工程と、18機種の作業手順のデータを使って書く。AIの未来予想ではなく、「現場のどこに、どの順番で入ってくるか」の見立てである。数字はこの図鑑の分類で数えたもので、世の中の工場の割合を表すものではない。
 
 ## フィジカルAIとは、工場にとって何か
 
@@ -35441,6 +36715,18 @@ language: ja
 9. 機能の**更新（アップデート）**で動きが変わったとき、検収した条件は保証されるか。
 10. 使いこなすための**教育**と、社内に誰が必要か。
 
+## 2025〜2026年の動き
+
+ロボットとAIの組合せは、ここ数年で大きく動いている。**言葉と画像からロボットの動作を決める基盤モデル、仮想の工場（デジタルツイン）で学ばせてから実機に移す方法、人型ロボットの工場での試行、生成AIによるプログラムと作業の支援**である。ただし工作機械の現場で効果が出やすい順番は、上の5つの層のとおり、今も「見る・補正する」からである。技術ごとの段階の見立ては[フィジカルAIの動き](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)にまとめた。
+
+## ロボットの数と、安全の決まり
+
+国際ロボット連盟（IFR）の World Robotics 2025 によると、2024年に世界で新しく設置された産業用ロボットは約54万2,000台（10年前の2倍以上）、日本は約4万4,500台で世界2番目の市場だった。人のそばで働く協働ロボットも増えたが、安全の考え方は変わらない。日本では定格出力80Wを超えるロボットに柵などが求められ（労働安全衛生規則 第150条の4）、2013年の通達でリスクアセスメントなどによる協働が認められた。国際規格の ISO 10218-1・-2 は2025年に改訂された。詳しくは[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/)と[産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)へ（法令と規格は最新版を確かめる）。
+
+## データをつなぐ
+
+AIに学ばせる材料は、機械の稼働・負荷・温度・振動と、加工の結果の記録である。メーカーの違う機械をつなぐには MTConnect や OPC UA（工作機械向けの共通仕様）などの共通の決まりを使う。最初の一歩は、止まっている理由の見える化。進め方は[工作機械のデータ活用](https://ygms3208.github.io/machine-tools/guide/machine-data/)、ロボットセルの組み方は[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)へ。
+
 ## それでも人が要る理由
 
 この図鑑の各機種のページに書いた「知っておくべきこと」を読み返すと、その多くは「なぜそうなるか」を理解していないと防げない現象である。[ドレッシング](https://ygms3208.github.io/machine-tools/glossary/dressing/)の条件で砥石の性格が変わること。締め付けで薄いリングが楕円になること。センタレス研削で[おむすび形](https://ygms3208.github.io/machine-tools/glossary/lobing/)が生まれること。AIは条件と結果の関係を見つけるのは得意だが、初めて起きた不良の理由を物理で説明し、対策を決めて、その責任を持つのは人である。
@@ -35451,6 +36737,12 @@ language: ja
 
 - [工作機械のトラブル事例集 TROUBLES](https://ygms3208.github.io/machine-tools/troubles/)
 
+- [フィジカルAIの動き：基盤モデル・デジタルツイン・生成AI TRENDS](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
+
+- [工作機械の自動化の進め方 AUTOMATION](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+
+- [産業用ロボットの種類と選び方 ROBOTS](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
+
 - [自動化・周辺機器 AUTOMATION](https://ygms3208.github.io/machine-tools/automation/)
 
 - [工作機械 用語辞典 GLOSSARY](https://ygms3208.github.io/machine-tools/glossary/)
@@ -35458,7 +36750,7 @@ language: ja
 - [全工程マップ MAP](https://ygms3208.github.io/map/)
 
 ---
-出典：製造工程図鑑「フィジカルAIと工作機械」https://ygms3208.github.io/machine-tools/physical-ai/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「フィジカルAIと工作機械」https://ygms3208.github.io/machine-tools/physical-ai/（更新 2026-12-04、CC BY-NC 4.0）
 
 
 ========

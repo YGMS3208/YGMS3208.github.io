@@ -29,6 +29,10 @@ language: ja
 - [**インターロック**扉が開いているときなど、危険な状態では機械が動かないようにする仕組み。](https://ygms3208.github.io/machine-tools/glossary/interlock/)
 - [**リスクアセスメント**機械の危険を洗い出し、大きさを見積もって、減らす対策を決める手順。](https://ygms3208.github.io/machine-tools/glossary/risk-assessment/)
 
+## イネーブルスイッチが出てくるページ
+
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)教示と保全のときの手順（モード・イネーブルスイッチ・ロックアウト）。
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-enabling-switch)
 
 ---

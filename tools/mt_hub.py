@@ -76,6 +76,7 @@ MORE = (
  f'<tr><td>材料ごとの削り方（S45C・SUS304・アルミ・チタンなど20材料）</td><td><a href="{G}work-materials/">被削材の削りやすさ比較</a></td></tr>'
  f'<tr><td>加工不良の原因と対策（旋削・エンドミル・穴あけ・研削・測定・クーラント）</td><td><a href="{G}defects-turning/">加工不良の原因と対策</a></td></tr>'
  f'<tr><td>塑性加工（打抜き・曲げ・深絞り・プレス・鍛造・板金・転造）</td><td><a href="{G}forming-basics/">塑性加工とは</a></td></tr>'
+ f'<tr><td>ロボットと自動化・フィジカルAI（ロボットの選び方・無人運転・安全・データ活用）</td><td><a href="{G}automation-planning/">工作機械の自動化の進め方</a>・<a href="/machine-tools/physical-ai/">フィジカルAI</a></td></tr>'
  f'<tr><td>FA部品（センサ・シリンダ・減速機・軸受・PLC・安全機器）</td><td><a href="{G}fa-components/">FA部品の基礎</a></td></tr>'
  f'<tr><td>機種別のメーカー</td><td><a href="{G}machine-tool-makers/">工作機械メーカー一覧</a></td></tr>'
  f'<tr><td>仕事と資格（技能検定）</td><td><a href="{G}careers/">工作機械の仕事と資格</a></td></tr>'
@@ -112,7 +113,29 @@ if 'id="types"' not in s:
     s = s[:k] + FAQ + s[k:]
     s = s.replace("</style>", ".mtshort{max-width:860px}.mtshort ul{margin-top:.6em}#types table td:last-child{white-space:nowrap}</style>", 1)
 open(P, "w", encoding="utf-8").write(s)
+
+# ---- the automation index (/machine-tools/automation/): how to choose, where to read next ----
+AP = "machine-tools/automation/index.html"
+a = open(AP, encoding="utf-8").read()
+if 'id="auto-guide"' not in a:
+    AUTO = (
+     '<section class="sec tight" id="auto-guide"><div class="wrap"><article class="prose"><h2>自動化は、どこから始めるか</h2>'
+     '<p><b>工作機械の自動化は、パレットチェンジャ・バーフィーダ → ロボットによるワークの着脱（ロボットセル） → 複数台をつなぐ FMS → 専用ライン</b>の順に段階がある。'
+     'どの段階でも、夜間に人なしで回すには、工具の寿命と折損の検出、切りくずの排出、計測と自動補正、熱変位、チョコ停の対策が先に要る。</p>'
+     '<div class="tw"><table><thead><tr><th>段階</th><th>向いている生産</th><th>詳しく</th></tr></thead><tbody>'
+     f'<tr><td>パレットチェンジャ・バーフィーダ</td><td>多品種の中物、小物の旋削</td><td><a href="/machine-tools/automation/pallet-changer/">パレットチェンジャ</a>・<a href="/machine-tools/automation/bar-feeder/">バーフィーダ</a></td></tr>'
+     f'<tr><td>ロボットセル</td><td>中量・繰り返しのある部品</td><td><a href="/machine-tools/automation/robot-loading/">ロボットによるワーク着脱</a></td></tr>'
+     f'<tr><td>FMS・多段パレット</td><td>多品種の箱物・長時間の無人運転</td><td><a href="/machine-tools/automation/fms-cell/">FMS・自動化セル</a></td></tr>'
+     f'<tr><td>専用ライン</td><td>1つの部品の大量生産</td><td><a href="/machine-tools/automation/gantry-loader/">ガントリーローダ</a>・<a href="/machine-tools/transfer-machine/">専用機</a></td></tr></tbody></table></div>'
+     f'<p>進め方・費用と回収・SIer との進め方は<a href="{G}automation-planning/">工作機械の自動化の進め方</a>、ロボットの種類と選び方は<a href="{G}industrial-robots/">産業用ロボットの種類と選び方</a>、'
+     f'安全（80W の規定・協働ロボット・ISO 10218）は<a href="{G}robot-safety/">ロボットの安全</a>、データとAIは<a href="{G}machine-data/">工作機械のデータ活用</a>・<a href="/machine-tools/physical-ai/">フィジカルAIと工作機械</a>、'
+     f'センサ・シリンダ・PLC などの部品は<a href="{G}fa-components/">FA部品の基礎</a>へ。</p>'
+     '</article></div></section>')
+    h1 = a.index("<h1")
+    i = a.index("</section>", h1) + len("</section>")
+    a = a[:i] + AUTO + a[i:]
+    open(AP, "w", encoding="utf-8").write(a)
 S = os.path.join(SITE, "tools", "extra_chars.txt")
 cur = set(open(S, encoding="utf-8").read()) if os.path.exists(S) else set()
-open(S, "w", encoding="utf-8").write("".join(sorted(cur | set("工作機械とは、ひとことで工作機械の種類一覧（18機種）工作機械のよくある質問NC工作機械と CNC工作機械の違い工作機械の市場（いまの数字）もっと深く知る"))))
+open(S, "w", encoding="utf-8").write("".join(sorted(cur | set("工作機械とは、ひとことで工作機械の種類一覧（18機種）工作機械のよくある質問NC工作機械と CNC工作機械の違い工作機械の市場（いまの数字）もっと深く知る自動化は、どこから始めるか"))))
 print("machine-tool hub: short answer, 18-type table, FAQ")

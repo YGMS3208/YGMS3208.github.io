@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/used-machines/
 description: "中古の工作機械を買うときに見るところを解説。年式とNC装置・サーボの保守期限、主軸の振れ・音・温度、ボールバーとバックラッシ、摺動面とリニアガイド、油圧・潤滑・電気、書類、立会いでの試し加工、レトロフィット（NCの換装）とオーバーホール、外為法と移設検知、古い機械の安全対策、搬出入と据付けの費用。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -76,8 +76,6 @@ language: ja
 
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
-- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
-
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
@@ -85,4 +83,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「中古機・レトロフィットの見方」https://ygms3208.github.io/machine-tools/guide/used-machines/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「中古機・レトロフィットの見方」https://ygms3208.github.io/machine-tools/guide/used-machines/（更新 2026-12-04、CC BY-NC 4.0）

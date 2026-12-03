@@ -282,7 +282,7 @@ gitems = _top + [("そのほか", total_ops - sum(v for _, v in _top))]
 sitems = [(r[0], sc[r[0]]) for r in RULES] + ([("その他", sc["その他"])] if sc["その他"] else [])
 
 ai_body = f'''
-<p class="note"><b>この記事の立場</b>工作機械商社で量産ラインの設備検討に立ち会ってきた立場から、この図鑑に収めた1,232の工程と、18機種の作業手順のデータを使って書く。AIの未来予想ではなく、「現場のどこに、どの順番で入ってくるか」の見立てである。数字はこの図鑑の分類で数えたもので、世の中の工場の割合を表すものではない。</p>
+<p class="note"><b>この記事の立場</b>工作機械商社で量産ラインの設備検討に立ち会ってきた立場から、この図鑑に収めた{total_ops:,}の工程と、18機種の作業手順のデータを使って書く。AIの未来予想ではなく、「現場のどこに、どの順番で入ってくるか」の見立てである。数字はこの図鑑の分類で数えたもので、世の中の工場の割合を表すものではない。</p>
 
 <h2 id="a-what">フィジカルAIとは、工場にとって何か</h2>
 <p>フィジカルAIは、カメラやセンサで現実の世界を認識し、ロボットや機械を動かして、物に対して直接仕事をするAIのことである。文章や画像をつくる生成AIが画面の中で完結するのに対し、フィジカルAIは「つかむ・置く・押す・削る」の結果が現物として残る。</p>
@@ -329,6 +329,13 @@ ai_body = f'''
 <li>機能の<b>更新（アップデート）</b>で動きが変わったとき、検収した条件は保証されるか。</li>
 <li>使いこなすための<b>教育</b>と、社内に誰が必要か。</li></ol>
 
+<h2 id="a-now">2025〜2026年の動き</h2>
+<p>ロボットとAIの組合せは、ここ数年で大きく動いている。<b>言葉と画像からロボットの動作を決める基盤モデル、仮想の工場（デジタルツイン）で学ばせてから実機に移す方法、人型ロボットの工場での試行、生成AIによるプログラムと作業の支援</b>である。ただし工作機械の現場で効果が出やすい順番は、上の5つの層のとおり、今も「見る・補正する」からである。技術ごとの段階の見立ては<a href="/machine-tools/guide/physical-ai-trends/">フィジカルAIの動き</a>にまとめた。</p>
+<h2 id="a-robots">ロボットの数と、安全の決まり</h2>
+<p>国際ロボット連盟（IFR）の World Robotics 2025 によると、2024年に世界で新しく設置された産業用ロボットは約54万2,000台（10年前の2倍以上）、日本は約4万4,500台で世界2番目の市場だった。人のそばで働く協働ロボットも増えたが、安全の考え方は変わらない。日本では定格出力80Wを超えるロボットに柵などが求められ（労働安全衛生規則 第150条の4）、2013年の通達でリスクアセスメントなどによる協働が認められた。国際規格の ISO 10218-1・-2 は2025年に改訂された。詳しくは<a href="/machine-tools/guide/robot-safety/">ロボットの安全</a>と<a href="/machine-tools/guide/industrial-robots/">産業用ロボットの種類と選び方</a>へ（法令と規格は最新版を確かめる）。</p>
+<h2 id="a-connect">データをつなぐ</h2>
+<p>AIに学ばせる材料は、機械の稼働・負荷・温度・振動と、加工の結果の記録である。メーカーの違う機械をつなぐには MTConnect や OPC UA（工作機械向けの共通仕様）などの共通の決まりを使う。最初の一歩は、止まっている理由の見える化。進め方は<a href="/machine-tools/guide/machine-data/">工作機械のデータ活用</a>、ロボットセルの組み方は<a href="/machine-tools/guide/automation-planning/">工作機械の自動化の進め方</a>へ。</p>
+
 <h2 id="a-human">それでも人が要る理由</h2>
 <p>この図鑑の各機種のページに書いた「知っておくべきこと」を読み返すと、その多くは「なぜそうなるか」を理解していないと防げない現象である。<a href="/machine-tools/glossary/dressing/">ドレッシング</a>の条件で砥石の性格が変わること。締め付けで薄いリングが楕円になること。センタレス研削で<a href="/machine-tools/glossary/lobing/">おむすび形</a>が生まれること。AIは条件と結果の関係を見つけるのは得意だが、初めて起きた不良の理由を物理で説明し、対策を決めて、その責任を持つのは人である。</p>
 <p>だから工作機械とAIの関係は「人の仕事を置き換える」よりも、<b>人が、なぜそうなるかを考える時間を取り戻すための道具</b>と考えるのが、現場の実感に近い。段取りと検査の手間をAIとロボットが引き受け、人は原因と対策を考える。そこに向けて、まずは自分たちの工程と知恵を、言葉と図とデータで残しておくこと。それが、この図鑑をつくっている理由のひとつでもある。</p>
@@ -340,11 +347,14 @@ ai_main = ('<main id="main"><div class="page">' + crumbs_html(cr) +
            f'<section class="sec tight"><div class="wrap"><article class="prose gx">{ai_body}</article></div></section>'
            '<section class="sec tight paper"><div class="wrap"><div class="hd"><p class="eyebrow" lang="en">READ NEXT</p><h2 class="d3">あわせて読む</h2></div><div class="list">'
            '<a class="li" href="/machine-tools/troubles/"><span class="t">工作機械のトラブル事例集</span><span class="n" lang="en">TROUBLES</span></a>'
+           '<a class="li" href="/machine-tools/guide/physical-ai-trends/"><span class="t">フィジカルAIの動き：基盤モデル・デジタルツイン・生成AI</span><span class="n" lang="en">TRENDS</span></a>'
+           '<a class="li" href="/machine-tools/guide/automation-planning/"><span class="t">工作機械の自動化の進め方</span><span class="n" lang="en">AUTOMATION</span></a>'
+           '<a class="li" href="/machine-tools/guide/industrial-robots/"><span class="t">産業用ロボットの種類と選び方</span><span class="n" lang="en">ROBOTS</span></a>'
            '<a class="li" href="/machine-tools/automation/"><span class="t">自動化・周辺機器</span><span class="n" lang="en">AUTOMATION</span></a>'
            '<a class="li" href="/machine-tools/glossary/"><span class="t">工作機械 用語辞典</span><span class="n" lang="en">GLOSSARY</span></a>'
            '<a class="li" href="/map/"><span class="t">全工程マップ</span><span class="n" lang="en">MAP</span></a></div></div></section>'
            "</div>" + MFOOT + "</main>")
-ai_page = page(TPL, "フィジカルAIと工作機械｜1,232工程のデータで読む、AIが現場に入る順番｜工作機械図鑑",
+ai_page = page(TPL, f"フィジカルAIと工作機械｜{total_ops:,}工程のデータで読む、AIが現場に入る順番｜工作機械図鑑",
                f"フィジカルAIは工作機械の現場のどこに入るのか。製造工程図鑑の{total_ops:,}工程と工作機械18機種・{nsteps}の作業手順のデータから、検査・補正・条件・段取り・技能継承の5つの層と、量産と一品物の違い、AI搭載機を選ぶときの10の質問まで、工作機械商社の現場目線で解説。",
                "/machine-tools/physical-ai/", cr, ai_main).replace("</style>", CSS + "</style>", 1)
 write("machine-tools/physical-ai/index.html", ai_page)

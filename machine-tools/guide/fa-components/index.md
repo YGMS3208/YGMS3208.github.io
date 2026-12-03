@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/fa-components/
 description: "FA（工場の自動化）部品の基礎。近接・光電・ファイバ・変位・画像センサ、エアシリンダ・電動シリンダ・サーボとステッピングモータ、電磁弁とFRL、カップリング・ベルト・ボールねじ・減速機、軸受、PLC・リレー・インバータ、ライトカーテン・安全リレーの種類と選び方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -99,19 +99,19 @@ language: ja
 
 ## ほかのガイド
 
-- [ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント WORKHOLDING](https://ygms3208.github.io/machine-tools/guide/workholding/)
+- [産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR INDUSTRIAL ROBOTS](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)
 
-- [段取り替えの短縮：内段取りを外段取りに SETUP REDUCTION](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)
+- [工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方 AUTOMATING MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
 
-- [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
+- [ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育 ROBOT SAFETY](https://ygms3208.github.io/machine-tools/guide/robot-safety/)
 
-- [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
+- [工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI MACHINE DATA & IoT](https://ygms3208.github.io/machine-tools/guide/machine-data/)
 
-- [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+- [フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方 PHYSICAL AI TRENDS](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全」https://ygms3208.github.io/machine-tools/guide/fa-components/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全」https://ygms3208.github.io/machine-tools/guide/fa-components/（更新 2026-12-04、CC BY-NC 4.0）

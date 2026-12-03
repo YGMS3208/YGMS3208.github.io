@@ -145,7 +145,7 @@
 - **規格・法令**：番号に年版を付けるときは、最新版を確かめてから書く。確かめられないときは年版を省き「最新版を確認する」と書く。
 - **売り手と買い手の両方の視点**：仕様の打ち合わせ（メーカー・商社）だけでなく、生産技術（台数・投資・検収）、保全（点検・診断）、オペレータ（安全・段取り）の視点を入れる。
 - **用語を区別する**：タクトタイムとサイクルタイム、稼働率と可動率、位置決め精度と繰返し精度、校正と繰返し性など、混同されやすい言葉は別の語として扱う。
-- **実務ハンドブック**（`/machine-tools/guide/` の80ページ、`tools/handbook*.py`。トップ・ハブ・ガイド一覧では `handbook.py` の `GROUPS` と `GROUP_NAMES` で10の分野にまとめて表示する。新しいページは必ずどれかの分野に入れ、公開日はページの `pub` に固定で書く）を、機種ページから参照する。新しい機種ページを足したら、`handbook.py` の `CUT`／`GRIND` に入れて、関係するハンドブックへのリンクが付くようにする。学びの順路（`STEPS`）に入れるべきページなら順路にも足す。
+- **実務ハンドブック**（`/machine-tools/guide/` の85ページ、`tools/handbook*.py`。トップ・ハブ・ガイド一覧では `handbook.py` の `GROUPS` と `GROUP_NAMES` で11の分野にまとめて表示する。新しいページは必ずどれかの分野に入れ、公開日はページの `pub` に固定で書く）を、機種ページから参照する。新しい機種ページを足したら、`handbook.py` の `CUT`／`GRIND` に入れて、関係するハンドブックへのリンクが付くようにする。学びの順路（`STEPS`）に入れるべきページなら順路にも足す。
 - 用語を足すときは `tools/glossary_more.py` に書き、誤った箇所に当たる語は `BLOCKERS` に入れる。別名と英語名は検索でも引ける（`searchx.py`）。
 - **共有画像（OGP）**：用語とハンドブックのページは、1ページごとの共有画像（1200×630）を持つ。用語やハンドブックを足したら `python3 tools/og/export.py && node tools/og/make_cards.js` で画像をつくり（`tools/og/img/` に保存される）、パイプラインの `ogmeta.py` がページに設定する。
 - **公式X（@kotei_zukan）**：フッターのリンク、`twitter:site`、運営者の `sameAs`、「この図鑑について」の案内、`llms.txt` は `tools/social.py` が入れる。アカウント名を変えるときは `social.py` の `HANDLE` と `atlas.js` の `SOCIAL_X` の2か所を直す。
@@ -156,6 +156,7 @@
 - **メーカー・市場・仕事**（`machine-tool-makers` `market-trends` `careers`、`tools/handbook_k.py`）：メーカーは機種別の例で、国内（五十音）→海外（アルファベット）の順、順位や推奨ではないと書く。確かでない会社は載せない。受注額などの統計と展示会の日程は、年と出典を書き、毎年1月（日工会の年間確報の後）に `market-trends` とハブ（`mt_hub.py` の `MORE`）の数字を更新する。
 - **塑性加工**（`forming-basics` `shearing` `bending` `deep-drawing` `press-machines` `sheet-metal` `forging-types` `rolling-extrusion` `other-forming`、`tools/handbook_l.py`、分野「塑性加工」）：答え（`.lead-a`）→ しくみ・種類 → 計算（式と計算ツール）→ トラブルと対策 → この図鑑の部品（工程の設備から自動で一覧。`parts_block` に設備の slug を渡す）→ 質問、の順。法令（プレスの特定自主検査など）は「最新の法令を確かめる」を添える。
 - **FA部品**（`fa-components`、`tools/handbook_l.py`）と、用語辞典の分類「FA部品・機械要素」「塑性加工」（`tools/glossary_fa.py`）：センサ・アクチュエータ・空圧・伝動・減速機・軸受・締結・制御・安全・保全の用語を足すときは `glossary_fa.py` に `t(...)` で書く。短い語や他の語の一部になる語（キー・ピン・ばね など）は用語にしないか、`BLOCKERS` に入れる。登録商標の語（ハーモニックドライブ・ケーブルベア など）は、その旨を説明に書く。
+- **ロボット・自動化・フィジカルAI**（`industrial-robots` `automation-planning` `robot-safety` `machine-data` `physical-ai-trends`、`tools/handbook_n.py`、分野「ロボット・自動化・フィジカルAI」、`fa-components` も同じ分野）：エッセイ `/machine-tools/physical-ai/`（`guides.py`。工程の数などは図鑑のデータから毎回計算する）と、`/machine-tools/automation/` の「自動化は、どこから始めるか」（`mt_hub.py`）から案内する。ロボットの統計（IFR World Robotics）・規格（ISO 10218 など）・法令（労働安全衛生規則 第150条の4、協働の通達、特別教育）は、年と出典を書き、法令と規格は「最新版を確かめる」を添える。技術の動き（基盤モデル・デジタルツイン・ヒューマノイドなど）は、段階の見立てが筆者の判断であることを書き、特定の製品や会社の宣伝にしない。用語は `glossary_fa.py` の分類「自動化と周辺機器」（`auto`）に足す。
 - **困りごとから探す**（`trouble-finder`）：新しいガイドに困りごとへの答えがあれば、`handbook_f.py` の `_ROWS` に1行足す。
 - **業界を足すとき**：自動車・舶用・発電（基準のサイト）、機械要素・金型（`products_data.py`）に加え、航空機・宇宙、建設機械・農業機械、鉄道車両、医療機器、ロボット・半導体製造装置は `tools/industries_data.py` にある。新しい業界・部品は `industries_data.py` の `INDUSTRIES` に足し、部品の等角図を `drawings_ind.py` の `ALL` に描く（既存の業界に部品を足すときは `industries_more.py` の `PARTS`、新しい系統は `SYSTEMS`、系統のカードの部品名は `SUB`）。工程で使う設備は既存の設備ページから選ぶ（`industries.py` が存在を確かめる）。件数・トップ・メニュー・業界一覧・工程マップ・設備ページの逆リンク・検索・サイトマップ・llms.txt は自動で更新される。新しい見出しの文字は2回目の実行で明朝体に入るので、パイプラインは2回続けて実行する。
 - **工作機械のハブ**（`/machine-tools/`、検索語「工作機械」の受け皿）：冒頭の短い答え、18機種の種類一覧表、よくある質問は `tools/mt_hub.py`。機種を足したら `ROWS` に1行足す。

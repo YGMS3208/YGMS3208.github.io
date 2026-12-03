@@ -29,6 +29,12 @@ language: ja
 - [**設備総合効率**設備が、止まらず・遅れず・不良を出さずに働いた割合。](https://ygms3208.github.io/machine-tools/glossary/oee/)
 - [**平均故障間隔**故障から次の故障までの、動いていた時間の平均。設備の壊れにくさを表す。](https://ygms3208.github.io/machine-tools/glossary/mtbf/)
 
+## チョコ停が出てくるページ
+
+- [工作機械の自動化・周辺機器](https://ygms3208.github.io/machine-tools/automation/)どの段階でも、夜間に人なしで回すには、工具の寿命と折損の検出、切りくずの排出、計測と自動補正、熱変位、チョコ停の対策が先に要る。
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
+- [工作機械のデータ活用とは](https://ygms3208.github.io/machine-tools/guide/machine-data/)見える化：稼働状態を集め、止まっている理由（段取り・材料待ち・アラーム・チョコ停）を分類する。
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-minor-stoppage)
 
 ---

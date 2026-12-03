@@ -28,6 +28,10 @@ language: ja
 
 - [**インターロック**扉が開いているときなど、危険な状態では機械が動かないようにする仕組み。](https://ygms3208.github.io/machine-tools/glossary/interlock/)
 
+## 安全ドアスイッチが出てくるページ
+
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)柵と安全ドアスイッチ（電磁ロック）、ライトカーテン・エリアセンサ、安全マット、非常停止スイッチを、安全リレー（セーフティコントローラ）で確実に動力を切る回路につなぐ。
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-door-switch)
 
 ---

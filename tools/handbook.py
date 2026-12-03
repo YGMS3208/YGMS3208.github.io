@@ -6,7 +6,7 @@ import glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, S)
 from gxstyle import CSS
 from handbook_lib import G
-import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m
+import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n
 
 # helpers from products.py (same loader as guides.py)
 _src = open(os.path.join(S, "products.py"), encoding="utf-8").read()
@@ -19,7 +19,7 @@ exec(_helpers, _g)
 e, write, read, page, crumbs_html = _g["e"], _g["write"], _g["read"], _g["page"], _g["crumbs_html"]
 
 PAGES = {}
-for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m): PAGES.update(m.PAGES)
+for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n): PAGES.update(m.PAGES)
 def pub(s): return PAGES[s].get("pub", (PUB, PUB_J))
 # display order
 ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming", "accuracy-testing", "grinding-conditions",
@@ -29,7 +29,7 @@ ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming
          "3d-scanner", "scan-to-cad", "gdt", "workholding", "setup-reduction", "coolant-mql",
          "sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation",
          "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines"]
-ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J + handbook_l.ORDER_L + handbook_l.ORDER_L_FA + handbook_m.ORDER_M
+ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J + handbook_l.ORDER_L + handbook_l.ORDER_L_FA + handbook_m.ORDER_M + handbook_n.ORDER_N
 assert set(ORDER) == set(PAGES), set(ORDER) ^ set(PAGES)
 
 # ---- the learning path: each step names pages to read; handbook pages show "previous / next" along it ----
@@ -42,7 +42,7 @@ STEPS = [
  ("NCプログラム", "Gコード、座標系、工具補正、プログラム例。", [(G + "nc-programming/", "NCプログラムの基本"), ("/machine-tools/training/", "操作トレーニング")]),
  ("精度と測定", "精度の種類、検査の方法、数字の読み方。", [(G + "machine-accuracy/", "工作機械の精度の見方"), (G + "accuracy-testing/", "精度検査の読み方"), (G + "gdt/", "幾何公差とデータム")]),
  ("研削", "砥石で仕上げる機械と、研削条件・ドレス。", [("/methods/grinding/", "研削加工とは"), ("/machine-tools/cylindrical-grinder/", "円筒研削盤"), (G + "grinding-conditions/", "研削条件と砥石の選び方")]),
- ("自動化と設備計画", "ローダ・ロボット、タクトと台数、投資回収。", [("/machine-tools/automation/", "自動化・周辺機器"), (G + "line-planning/", "設備計画の基本"), (G + "spindle-torque-chart/", "主軸のトルク線図の見方")]),
+ ("自動化と設備計画", "ローダ・ロボット、タクトと台数、投資回収。", [("/machine-tools/automation/", "自動化・周辺機器"), (G + "automation-planning/", "工作機械の自動化の進め方"), (G + "industrial-robots/", "産業用ロボットの種類"), (G + "line-planning/", "設備計画の基本"), (G + "spindle-torque-chart/", "主軸のトルク線図の見方")]),
  ("保全と安全", "止めないための点検と、事故を起こさないための決まり。", [(G + "maintenance-basics/", "工作機械の保全"), (G + "safety/", "工作機械の安全"), ("/machine-tools/troubles/", "トラブル事例集")]),
 ]
 ADV = [(G + "trouble-finder/", "困りごとから探す"), (G + "defects-turning/", "加工不良の原因と対策"), (G + "machine-tool-makers/", "工作機械メーカー一覧"), (G + "rigidity-thermal/", "剛性・びびり・熱変位を数字で見る"), (G + "maintenance-standards/", "設備規格と完成立会いの指摘事項"), ("/machine-tools/physical-ai/", "フィジカルAIと工作機械"), ("/machine-tools/glossary/", "用語辞典")]
@@ -83,7 +83,8 @@ GROUPS = [["learning-path", "history-industry", "conventional-machines", "machin
           ["cutting-conditions", "cutting-tools", "tool-holders", "spindle-interfaces", "tool-presetter", "tool-management", "cam-toolpaths", "nc-programming"],
           ["accuracy-testing", "rigidity-thermal", "gdt", "3d-scanner", "scan-to-cad", "ultra-precision"],
           ["grinding-conditions", "grinding-coolant", "coolant-mql"],
-          ["workholding", "setup-reduction", "line-planning", "fa-components", "hybrid-am", "used-machines"],
+          ["workholding", "setup-reduction", "line-planning", "hybrid-am", "used-machines"],
+          handbook_n.ORDER_N + ["fa-components"],
           ["maintenance-basics", "hydraulics", "safety", "maintenance-standards"],
           handbook_i.ORDER_I,
           handbook_l.ORDER_L,
@@ -134,7 +135,7 @@ for s in ORDER: build(s)
 # ---------------------------------------------------------------------
 # links
 # ---------------------------------------------------------------------
-GROUP_NAMES = ["入門・全体", "切削と工具", "精度と測定", "研削とクーラント", "生産技術・段取り", "保全・安全", "材料と削り方", "塑性加工（プレス・鍛造・板金）", "加工不良の原因と対策", "仕様書と商談"]
+GROUP_NAMES = ["入門・全体", "切削と工具", "精度と測定", "研削とクーラント", "生産技術・段取り", "ロボット・自動化・フィジカルAI", "保全・安全", "材料と削り方", "塑性加工（プレス・鍛造・板金）", "加工不良の原因と対策", "仕様書と商談"]
 def grouped():
     rows = []
     for name, grp in zip(GROUP_NAMES, GROUPS):

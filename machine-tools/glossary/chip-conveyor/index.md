@@ -33,14 +33,14 @@ language: ja
 - [NC旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cnc-lathe/training/)
 - [ホブ盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/training/)
 - [ギヤスカイビング盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-skiving-machine/training/)
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)切りくずを機内に残さない（チップコンベヤ・クーラントの流し方）、切りくずの形を切れる形に
 - [工作機械の据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)複数台の同時の立ち上がりと、周辺機器（チップコンベヤ、ミストコレクタ、ロボット）を足す
 - [設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)工作機械の電力は、削っている時間だけでなく、待機中や周辺機器（クーラントのポンプ、油圧ユニット、チップコンベヤ、ミストコレクタ、盤の冷却）で多く使われる。
 - [工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
-- [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)Mコードの多くは機械メーカーが決めるため、チャックの開閉、ドア、チップコンベヤ、ロボットとの信号などは機種ごとに番号が違う。
+- [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 - [専用機・トランスファーマシンの段取り・操作手順](https://ygms3208.github.io/machine-tools/transfer-machine/training/)
 - [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
-- [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-chip-conveyor)
 

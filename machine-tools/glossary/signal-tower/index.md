@@ -24,6 +24,11 @@ FA部品・機械要素
 
 [積層表示灯をもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/fa-components/)
 
+## 積層表示灯が出てくるページ
+
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)止め方と知らせ方（積層表示灯・メール）、翌朝の再開の手順
+- [工作機械のデータ活用とは](https://ygms3208.github.io/machine-tools/guide/machine-data/)NC 装置から直接読む方法、古い機械は積層表示灯の信号から
+
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-signal-tower)
 
 ---

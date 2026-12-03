@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/workholding/
 description: "工作機械のワーク保持と治具設計の基本を解説。6自由度と3-2-1の位置決めの原則、バイスの選び方と使い方、ゼロポイントクランプとパレットの繰返し精度、油圧・空圧治具と着座確認、必要なクランプ力の計算ツール、クランプによる変形、治具の点検と検収。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -62,8 +62,6 @@ language: ja
 
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
-- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
-
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
 
 - [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
@@ -73,4 +71,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント」https://ygms3208.github.io/machine-tools/guide/workholding/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント」https://ygms3208.github.io/machine-tools/guide/workholding/（更新 2026-12-04、CC BY-NC 4.0）

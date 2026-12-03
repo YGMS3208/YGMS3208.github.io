@@ -36,10 +36,11 @@ language: ja
 - [門形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/double-column-machining-center/training/)つり上げ荷重1t以上のクレーンの玉掛けは玉掛け技能講習の修了者が、1t未満は特別教育を受けた者が行う（クレーン等安全規則）。
 - [歯車研削盤とは](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)砥石の取替えと試運転は特別教育を受けた人が行う業務で、保護カバーを外したままの運転は厳禁である。
 - [歯車研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-grinding-machine/training/)取替えと試運転は、特別教育を受けた人が行う。
-- [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)日本では、定格出力80Wを超えるロボットの可動範囲内での教示などの作業には、特別教育が要る。
+- [産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)教示の業務には特別教育が要る（ロボットの安全）。
+- [ロボットの安全とは](https://ygms3208.github.io/machine-tools/guide/robot-safety/)
+- [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
 - [内面研削盤とは](https://ygms3208.github.io/machine-tools/internal-grinder/)
 - [内面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/internal-grinder/training/)
-- [平面研削盤とは](https://ygms3208.github.io/machine-tools/surface-grinder/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-wheel-trial-run)
 

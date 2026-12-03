@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/automation/
 description: "ガントリーローダ、ロボット、パレットチェンジャ、バーフィーダ、機上計測、切りくず処理、FMSまで。工作機械を無人で動かすための周辺機器を図解。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-10-19
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -42,5 +42,18 @@ language: ja
 
 - [FMS・自動化セルとライン構成 FMS（フレキシブル生産システム）とは、複数の工作機械を自動搬送装置とパレットストッカで…](https://ygms3208.github.io/machine-tools/automation/fms-cell/)
 
+## 自動化は、どこから始めるか
+
+**工作機械の自動化は、パレットチェンジャ・バーフィーダ → ロボットによるワークの着脱（ロボットセル） → 複数台をつなぐ FMS → 専用ライン**の順に段階がある。どの段階でも、夜間に人なしで回すには、工具の寿命と折損の検出、切りくずの排出、計測と自動補正、熱変位、チョコ停の対策が先に要る。
+
+| 段階 | 向いている生産 | 詳しく |
+|---|---|---|
+| パレットチェンジャ・バーフィーダ | 多品種の中物、小物の旋削 | [パレットチェンジャ](https://ygms3208.github.io/machine-tools/automation/pallet-changer/)・[バーフィーダ](https://ygms3208.github.io/machine-tools/automation/bar-feeder/) |
+| ロボットセル | 中量・繰り返しのある部品 | [ロボットによるワーク着脱](https://ygms3208.github.io/machine-tools/automation/robot-loading/) |
+| FMS・多段パレット | 多品種の箱物・長時間の無人運転 | [FMS・自動化セル](https://ygms3208.github.io/machine-tools/automation/fms-cell/) |
+| 専用ライン | 1つの部品の大量生産 | [ガントリーローダ](https://ygms3208.github.io/machine-tools/automation/gantry-loader/)・[専用機](https://ygms3208.github.io/machine-tools/transfer-machine/) |
+
+進め方・費用と回収・SIer との進め方は[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)、ロボットの種類と選び方は[産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)、安全（80W の規定・協働ロボット・ISO 10218）は[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/)、データとAIは[工作機械のデータ活用](https://ygms3208.github.io/machine-tools/guide/machine-data/)・[フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)、センサ・シリンダ・PLC などの部品は[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)へ。
+
 ---
-出典：製造工程図鑑「工作機械の自動化・周辺機器」https://ygms3208.github.io/machine-tools/automation/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の自動化・周辺機器」https://ygms3208.github.io/machine-tools/automation/（更新 2026-12-04、CC BY-NC 4.0）

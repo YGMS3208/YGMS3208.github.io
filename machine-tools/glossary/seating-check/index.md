@@ -29,6 +29,7 @@ NC・プログラム・段取り
 
 - [ガントリーローダとは](https://ygms3208.github.io/machine-tools/automation/gantry-loader/)切りくずやクーラントがワークや爪に残ると、つかみ損ないやチャックへの着座不良が起きる。エアブローや着座確認を組み込む。…
 - [パレットチェンジャ（APC）とパレットストッカ](https://ygms3208.github.io/machine-tools/automation/pallet-changer/)パレットの着座面に切りくずが挟まると、位置ずれやクランプ不良が起きる。エアブローと着座確認を欠かさない。…
+- [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)切りくずがハンドやチャックに残って、着座の不良になる（着座確認とエアブロー）。
 - [ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)
 - [横形マシニングセンタとは](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)着座確認のエアが漏れるのはそのサイン。

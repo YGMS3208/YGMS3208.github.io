@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/
 description: "工作機械とは、金属などを刃物・砥石・放電・光で削って、部品を決まった形と寸法に仕上げる機械。旋盤・マシニングセンタ・研削盤・歯車加工機など18機種の種類と違い、仕組み、価格の目安、選び方を図と3Dで解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -63,7 +63,11 @@ language: ja
 
 生産技術・段取り
 
-[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+[ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)[AM複合加工機](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)
+
+ロボット・自動化・フィジカルAI
+
+[産業用ロボットの種類と選び方](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[ロボットの安全](https://ygms3208.github.io/machine-tools/guide/robot-safety/)[工作機械のデータ活用](https://ygms3208.github.io/machine-tools/guide/machine-data/)[フィジカルAIの動き](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)[FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/)
 
 保全・安全
 
@@ -241,6 +245,7 @@ language: ja
 | 材料ごとの削り方（S45C・SUS304・アルミ・チタンなど20材料） | [被削材の削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/) |
 | 加工不良の原因と対策（旋削・エンドミル・穴あけ・研削・測定・クーラント） | [加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/) |
 | 塑性加工（打抜き・曲げ・深絞り・プレス・鍛造・板金・転造） | [塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/) |
+| ロボットと自動化・フィジカルAI（ロボットの選び方・無人運転・安全・データ活用） | [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)・[フィジカルAI](https://ygms3208.github.io/machine-tools/physical-ai/) |
 | FA部品（センサ・シリンダ・減速機・軸受・PLC・安全機器） | [FA部品の基礎](https://ygms3208.github.io/machine-tools/guide/fa-components/) |
 | 機種別のメーカー | [工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/) |
 | 仕事と資格（技能検定） | [工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/) |
@@ -360,4 +365,4 @@ NC化と合わせて、加工以外の作業の自動化も進んだ。マシニ
 [工作機械の学び方（10のステップ）](https://ygms3208.github.io/machine-tools/guide/learning-path/)から読むのがおすすめです。用語は[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)、数字は[実務ハンドブック](https://ygms3208.github.io/machine-tools/guide/)の計算ツールで確かめられます。
 
 ---
-出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-04、CC BY-NC 4.0）

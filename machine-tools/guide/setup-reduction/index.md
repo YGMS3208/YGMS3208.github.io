@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/setup-reduction/
 description: "工作機械の段取り替え時間を短縮する方法（SMED、シングル段取り）を解説。内段取りと外段取りの区別、動画で作業を測って分ける手順、外段取りにする道具（ツールプリセッタ・ゼロポイントクランプ・工具セット・台車）、調整をなくして1個目で合格させる考え方、標準書と安全、段取り短縮の効果の計算。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -64,8 +64,6 @@ language: ja
 
 - [設備計画の基本：タクト・必要台数・OEE・投資回収 PLANNING](https://ygms3208.github.io/machine-tools/guide/line-planning/)
 
-- [FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全 FA COMPONENTS](https://ygms3208.github.io/machine-tools/guide/fa-components/)
-
 - [AM複合加工機：盛ってから削る HYBRID AM](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
 
 - [中古機・レトロフィットの見方 USED & RETROFIT](https://ygms3208.github.io/machine-tools/guide/used-machines/)
@@ -75,4 +73,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「段取り替えの短縮：内段取りを外段取りに」https://ygms3208.github.io/machine-tools/guide/setup-reduction/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「段取り替えの短縮：内段取りを外段取りに」https://ygms3208.github.io/machine-tools/guide/setup-reduction/（更新 2026-12-04、CC BY-NC 4.0）
