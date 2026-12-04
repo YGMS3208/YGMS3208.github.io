@@ -33,6 +33,7 @@ FA部品・機械要素
 - [舶用減速機（ケース・組立試験）の製造工程](https://ygms3208.github.io/parts/marine-gearbox-assembly/)
 - [舶用過給機（ケーシング・組立・試験）の製造工程](https://ygms3208.github.io/parts/marine-turbocharger-assembly-test/)
 - [中速機関主軸受メタルの製造工程](https://ygms3208.github.io/parts/medium-speed-engine-main-bearing/)
+- [はめあいとは（H7/g6・H7/p6）](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)すべり軸受で回る軸、潤滑のある回転部
 - [遠心鋳造機とは](https://ygms3208.github.io/equipment/centrifugal-casting-machine/)舶用減速機（ケース・組立試験）のすべり軸受や船尾管軸受・シールの大径ブッシュでは、鋼や鋳鉄の裏金を回しながら内面にホワイトメタル（すずを主成分とする軸受合金）を遠心鋳込みする。
 - [舶用過給機（ケーシング・組立・試験） OP50 軸受・ロータの組付け](https://ygms3208.github.io/parts/marine-turbocharger-assembly-test/op50/)
 

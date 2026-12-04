@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/conventional-machines/
 description: "汎用工作機械（汎用旋盤・フライス盤・ボール盤）を解説。往復台・刃物台・親ねじ・送り軸の仕組み、ハンドルの目盛での寸法の出し方、ねじ切り、フライス盤のテーブルと主軸頭、ボール盤の種類、NC工作機械との使い分け（試作・補修・治具・教育・技能検定）、回転部への巻き込みを防ぐ安全の決まり（手袋の禁止など）。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -47,6 +47,8 @@ NCのない、人がハンドルを回して動かす工作機械。いまも試
 
 穴の位置はけがき線とセンタポンチで決め、センタ穴ドリルで位置を決めてから、ドリルで穴をあける。工作物はバイスやクランプで必ず固定し、手で押さえない。
 
+形削り盤・中ぐり盤・ブローチ盤・のこ盤など、ほかの昔からある機械は[そのほかの工作機械](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)を参照。
+
 ## 汎用機の安全
 
 汎用機は扉で囲われていない機械が多く、回る主軸やチャックに人が直接近づく。事故の多くは**巻き込まれ**である。
@@ -66,15 +68,15 @@ NCのない、人がハンドルを回して動かす工作機械。いまも試
 
 - [工作機械の歴史と業界：年表・分類・統計・トレンド INDUSTRY](https://ygms3208.github.io/machine-tools/guide/history-industry/)
 
+- [中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類 OTHER MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
+
 - [工作機械メーカー一覧：機種別の代表的なメーカーと選び方 MACHINE TOOL MAKERS](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
 
 - [工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI MARKET & TRENDS](https://ygms3208.github.io/machine-tools/guide/market-trends/)
-
-- [工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定 CAREERS & SKILLS](https://ygms3208.github.io/machine-tools/guide/careers/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「汎用工作機械：汎用旋盤・フライス盤・ボール盤」https://ygms3208.github.io/machine-tools/guide/conventional-machines/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「汎用工作機械：汎用旋盤・フライス盤・ボール盤」https://ygms3208.github.io/machine-tools/guide/conventional-machines/（更新 2026-12-04、CC BY-NC 4.0）

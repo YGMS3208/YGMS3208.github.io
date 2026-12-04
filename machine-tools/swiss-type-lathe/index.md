@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/swiss-type-lathe/
 description: "主軸移動形自動旋盤とは、棒材をつかんだ主軸が軸方向に動いて材料を送り出し、ガイドブッシュで支えたすぐ近くの位置で工具が削っていく自動旋盤である。細長い小径部品の精密加工に使われる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -97,7 +97,7 @@ language: ja
 
 カタログの線図の読み方：[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)／[干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
 
-実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[ねじの下穴](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**加工できる径**棒材の最大径（φ12、φ20、φ32など）部品の最大径と、材料の径**加工長とガイドブッシュ**1回のつかみで削れる長さ、ガイドブッシュを使うかどうか部品の長さ、材料の残り（端材）をどこまで減らすか**工具**工具本数、回転工具、背面加工用の工具横穴・溝・背面側の加工の有無**背面主軸**背面主軸で裏側を削るかどうか両端の加工が必要か**バーフィーダ**棒材の長さ（2.5mや3m）、振れ止め1日の生産数、無人運転の時間**切削油と防火**不水溶性切削油が基本。消火装置の要否工場の消防の決まり、無人運転の有無**製品の取り出し**パーツキャッチャ、コンベヤ部品の大きさ、傷の付きやすさ
 
@@ -215,4 +215,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [複合加工機 複合加工機とは、工作物を回して削る旋削と、工具を回して削るミーリング・穴あけを1台で行える工作機械である。旋削主体の機種では、旋削主軸に加え…](https://ygms3208.github.io/machine-tools/turn-mill/)
 
 ---
-出典：製造工程図鑑「主軸移動形自動旋盤」https://ygms3208.github.io/machine-tools/swiss-type-lathe/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「主軸移動形自動旋盤」https://ygms3208.github.io/machine-tools/swiss-type-lathe/（更新 2026-12-04、CC BY-NC 4.0）

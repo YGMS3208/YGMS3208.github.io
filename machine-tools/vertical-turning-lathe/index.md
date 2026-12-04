@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/vertical-turning-lathe/
 description: "立形旋盤とは、主軸を垂直に置き、水平に回転するテーブル上に工作物を載せて回し、上方の刃物台の工具で外径・内径・端面を削る工作機械である。大径で重い部品の旋削に使われる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -100,7 +100,7 @@ language: ja
 
 カタログの線図の読み方：[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)／[干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
 
-実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[ねじの下穴](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**加工範囲**テーブル径、最大の振り（回せる径）、最大の高さ最大ワークの外径と高さ**積載と重心**積載質量と、重心がずれたワークの回転ワークの質量、形の偏り**テーブル**最高回転数とトルク大径の荒加工と小径の仕上げの両方**刃物台**ラム式・タレット式・ATC、ミーリングや穴あけ（C軸）の要否横穴やボルト穴を立形旋盤で削るか**チャック**爪を1本ずつ動かせる単動チャックか、そろって動く連動チャックか偏ったワークや鋳物の有無**搬入**クレーン、床のピット、ワークの置き場工場のクレーン能力
 
@@ -226,4 +226,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [主軸移動形自動旋盤 主軸移動形自動旋盤とは、棒材をつかんだ主軸が軸方向に動いて材料を送り出し、ガイドブッシュで支えたすぐ近くの位置で工具が削っていく自動旋盤であ…](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)
 
 ---
-出典：製造工程図鑑「立形旋盤」https://ygms3208.github.io/machine-tools/vertical-turning-lathe/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「立形旋盤」https://ygms3208.github.io/machine-tools/vertical-turning-lathe/（更新 2026-12-04、CC BY-NC 4.0）

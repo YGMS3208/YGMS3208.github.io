@@ -39,6 +39,7 @@ language: ja
 - [SS400とは](https://ygms3208.github.io/machine-tools/guide/material-ss400/)やわらかく粘るので、構成刃先とバリが出やすい。
 - [SUS303とは](https://ygms3208.github.io/machine-tools/guide/material-sus303/)
 - [SUS304とは](https://ygms3208.github.io/machine-tools/guide/material-sus304/)粘る：構成刃先と切りくずの溶着が起きやすい。
+- [表面粗さRa・Rzとは](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)
 - [被削材とは](https://ygms3208.github.io/machine-tools/guide/work-materials/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-built-up-edge)

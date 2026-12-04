@@ -24,10 +24,13 @@ language: ja
 
 別名・言い換え：公差
 
+[寸法公差をもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)
+
 ## 関連する用語
 
 - [**工程能力**量産で、寸法が公差の中にどれだけ余裕を持って収まっているかを表す指標。](https://ygms3208.github.io/machine-tools/glossary/process-capability/)
 - [**位置決め精度**指令した位置に、どれだけ正確に止まれるかを表す値。](https://ygms3208.github.io/machine-tools/glossary/positioning-accuracy/)
+- [**はめあい**穴と軸を組んだときの、すきまか、しめしろ（押し込む量）の関係。](https://ygms3208.github.io/machine-tools/glossary/fit/)
 
 ## 寸法公差が出てくるページ
 

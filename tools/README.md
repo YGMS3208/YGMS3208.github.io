@@ -30,10 +30,11 @@ bash tools/pipeline.sh
 | `guides.py` | ガイド（トルク線図、干渉図、案内面、クーラント、保全基準）とフィジカルAIのページ |
 | `glossary.py` + `glossary_data.py`（＋`glossary_more.py`・`glossary_fa.py`） | 用語辞典（FA部品・塑性加工を含む12の分類）、用語ページ、本文中の用語リンク |
 | `m3d.py` + `m3d/` | 3D ビュー。`m3d/src.js`（シーン）を `m3d/build.sh` で `m3d/m3d.bundle.js` にビルドしてコミットする（Node と `npm install` が必要なのはこのときだけ）。`m3d.py` がバンドルを `/assets` へ置き、`PAGES` のページに図を入れる。工作機械は `src.js` の `MACHINES`（機種ごとの組み立て）と `m3d.py` の `MACHINE_TEXT` |
-| `handbook.py` + `handbook_a〜o.py` + `handbook_lib.py` | 実務ハンドブック89ページ（7分野）、学びの順路、困りごとから探す、トップ・ハブ・機種ページからのリンク |
+| `handbook.py` + `handbook_a〜p.py` + `handbook_lib.py` | 実務ハンドブック94ページ（7分野）、学びの順路、困りごとから探す、トップ・ハブ・機種ページからのリンク |
 | `searchx.py` | 検索の索引に用語の別名・読み・英語名を入れる |
 | `og/export.py` + `og/make_cards.js` + `ogmeta.py` | 用語・ハンドブックの共有画像。画像は `og/make_cards.js`（Playwright が必要）で `tools/og/img/` につくって保存し、`ogmeta.py` が `/og` に写してページに設定する |
 | `social.py` | 公式X（@kotei_zukan）：フッター、`twitter:site`、`sameAs`、「この図鑑について」、`llms.txt` |
+| `profile.py` | 運営者の紹介（工作機械に携わる人間）と図鑑の説明：「この図鑑について」、トップの導入、全ページの Person・WebSite の構造化データ |
 | `callouts.py` + `callout_parts.json` | 構造図の番号ごとに、指す部品（分解の部品番号）を固定する。部品番号は図を `class="el"` で区切った順（0 始まり）。最初の部品に引出線の点が付いて動く |
 | `seo_boost.py` | 検索：1つの話題に1ページ（用語と詳しいページの重複をまとめる）、用語ページの使われ方の文、FAQPage、短い説明文の補い、フォントの先読みと app.js の後読み |
 | `geo.py` | AI検索・LLM向け：robots.txt（AIクローラーの方針）、各ページの Markdown 版と alternate リンク、Article の構造化データ（作成者・日付・ライセンス）、用語の DefinedTermSet、`data/atlas.json` と Dataset、llms.txt の案内と llms-full.txt、「この図鑑について」の引用とAI利用（`geo.py pre`） |

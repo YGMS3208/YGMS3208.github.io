@@ -40,8 +40,8 @@ language: ja
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)一般砥石は WA 60 K 7 V のように、砥粒・粒度・結合度・組織・結合剤の順で表す。
 - [研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)
+- [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
 - [内面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/internal-grinder/training/)
-- [平面研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/surface-grinder/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-abrasive-grain)
 

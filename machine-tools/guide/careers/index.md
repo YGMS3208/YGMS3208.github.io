@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/careers/
 description: "工作機械にかかわる仕事と資格のまとめ。メーカーの設計・組立・サービス・アプリケーション・営業、商社の技術営業、部品メーカーの生産技術・保全・オペレータ・品質の仕事内容と身につける力、技能検定（機械加工・機械保全・仕上げ・機械製図）と学び方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -75,13 +75,13 @@ language: ja
 
 - [汎用工作機械：汎用旋盤・フライス盤・ボール盤 CONVENTIONAL](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
 
-- [工作機械メーカー一覧：機種別の代表的なメーカーと選び方 MACHINE TOOL MAKERS](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
+- [中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類 OTHER MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
 
-- [工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI MARKET & TRENDS](https://ygms3208.github.io/machine-tools/guide/market-trends/)
+- [工作機械メーカー一覧：機種別の代表的なメーカーと選び方 MACHINE TOOL MAKERS](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定」https://ygms3208.github.io/machine-tools/guide/careers/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定」https://ygms3208.github.io/machine-tools/guide/careers/（更新 2026-12-04、CC BY-NC 4.0）

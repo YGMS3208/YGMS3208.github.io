@@ -71,13 +71,13 @@ language: ja
 
 - [精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ ACCURACY](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)
 
+- [はめあいと寸法公差：H7/g6とは、公差等級ITとすきま・しめしろの計算 FITS & TOLERANCES](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)
+
+- [表面粗さRa・Rzとは：図面の記号、仕上げ記号（▽）との対応、加工法ごとの目安 SURFACE ROUGHNESS](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)
+
 - [剛性・びびり・熱変位を数字で見る DESIGN](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)
 
 - [無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方 ACCURACY IN UNATTENDED MACHINING](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
-
-- [幾何公差とデータム：図面の「形」と「位置」の決まり GD&T](https://ygms3208.github.io/machine-tools/guide/gdt/)
-
-- [点群からCAD比較・リバースエンジニアリングまで SCAN TO CAD](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 

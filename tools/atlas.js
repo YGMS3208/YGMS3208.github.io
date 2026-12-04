@@ -556,8 +556,8 @@ figs.forEach(function(f){ io.observe(f); });
 var d = document, boxes = d.querySelectorAll(".calc[data-calc]"); if(!boxes.length) return;
 var PI = Math.PI;
 function dms(a){ var dg = Math.floor(a), m = (a - dg) * 60, mi = Math.floor(m), sc = Math.round((m - mi) * 60); if(sc === 60){ mi++; sc = 0; } if(mi === 60){ dg++; mi = 0; } return dg + "°" + String(mi).padStart(2, "0") + "′" + String(sc).padStart(2, "0") + "″"; }
-function f(x, n){ if(!isFinite(x)) return "—"; return x.toLocaleString("ja-JP", { minimumFractionDigits: n, maximumFractionDigits: n }); }
-/* inputs: [key, label, unit, default, step]; outputs: [key, label, unit, digits] */
+function f(x, n){ if(!isFinite(x)) return "—"; return x.toLocaleString("ja-JP", { minimumFractionDigits: n < 0 ? 0 : n, maximumFractionDigits: Math.abs(n) }); }
+/* inputs: [key, label, unit, default, step, (choices)]; outputs: [key, label, unit, digits (negative: up to that many, only when needed)] */
 var CALC = {
   turning: {
     inputs: [["D", "工作物の直径 D", "mm", 60, 1], ["vc", "切削速度 Vc", "m/min", 200, 5], ["f", "送り f", "mm/rev", 0.2, 0.01], ["ap", "切込み ap", "mm", 2, 0.1], ["re", "ノーズR rε", "mm", 0.8, 0.1], ["L", "削る長さ L", "mm", 100, 1], ["kc", "比切削抵抗 kc", "N/mm²", 2000, 50]],
@@ -726,6 +726,51 @@ var CALC = {
       var m = c > v.target * 1.2 ? "濃い：泡・漏れ・皮膚のかぶれ・原液のむだの原因。水を足す（タンクの空きが足りなければ、液を抜いてから）。" : (c < v.target * 0.8 ? "薄い：さび・腐敗・工具寿命の低下の原因。原液を足すか、濃いめの補給液を使う。" : "目標の近く。蒸発で減った分は水だけで補う。");
       return { c: c, water: w, stock: s, msg: m + "濃度＝屈折計の読み×係数。係数はクーラントごとに違うので、メーカーの資料で確かめる。" }; }
   },
+  fit: {
+    inputs: [["D", "基準寸法（1〜500）", "mm", 25, 1],
+      ["h", "穴の公差クラス", "", 1, 1, [[0, "H6"], [1, "H7"], [2, "H8"], [3, "H9"], [4, "G7"], [5, "F8"], [6, "JS7"]]],
+      ["s", "軸の公差クラス", "", 3, 1, [[0, "d9"], [1, "e8"], [2, "f7"], [3, "g6"], [4, "h6"], [5, "h7"], [6, "h9"], [7, "js6"], [8, "k6"], [9, "m6"], [10, "n6"], [11, "p6"], [12, "r6"], [13, "s6"]]]],
+    out: [["hu", "穴の上の許容差", "μm", -1], ["hl", "穴の下の許容差", "μm", -1], ["su", "軸の上の許容差", "μm", -1], ["sl", "軸の下の許容差", "μm", -1], ["cmax", "最大すきま（−はしめしろ）", "μm", -1], ["cmin", "最小すきま（−はしめしろ）", "μm", -1]],
+    calc: function(v){
+      /* ISO 286-1 / JIS B 0401: standard tolerance grades and fundamental deviations (μm), size steps up to 500 mm */
+      var B = [3, 6, 10, 18, 30, 50, 80, 120, 180, 250, 315, 400, 500], i = B.findIndex(function(b){ return v.D <= b; });
+      if(!(v.D > 0) || i < 0) return { hu: NaN, hl: NaN, su: NaN, sl: NaN, cmax: NaN, cmin: NaN };
+      var IT = { 6: [6, 8, 9, 11, 13, 16, 19, 22, 25, 29, 32, 36, 40], 7: [10, 12, 15, 18, 21, 25, 30, 35, 40, 46, 52, 57, 63],
+        8: [14, 18, 22, 27, 33, 39, 46, 54, 63, 72, 81, 89, 97], 9: [25, 30, 36, 43, 52, 62, 74, 87, 100, 115, 130, 140, 155] };
+      var UP = { d: [-20, -30, -40, -50, -65, -80, -100, -120, -145, -170, -190, -210, -230], e: [-14, -20, -25, -32, -40, -50, -60, -72, -85, -100, -110, -125, -135],
+        f: [-6, -10, -13, -16, -20, -25, -30, -36, -43, -50, -56, -62, -68], g: [-2, -4, -5, -6, -7, -9, -10, -12, -14, -15, -17, -18, -20] };
+      var LO = { k: [0, 1, 1, 1, 2, 2, 2, 3, 3, 4, 4, 4, 5], m: [2, 4, 6, 7, 8, 9, 11, 13, 15, 17, 20, 21, 23],
+        n: [4, 8, 10, 12, 15, 17, 20, 23, 27, 31, 34, 37, 40], p: [6, 12, 15, 18, 22, 26, 32, 37, 43, 50, 56, 62, 68] };
+      var RS = { r: [[3, 10], [6, 15], [10, 19], [18, 23], [30, 28], [50, 34], [65, 41], [80, 43], [100, 51], [120, 54], [140, 63], [160, 65], [180, 68], [200, 77], [225, 80], [250, 84], [280, 94], [315, 98], [355, 108], [400, 114], [450, 126], [500, 132]],
+        s: [[3, 14], [6, 19], [10, 23], [18, 28], [30, 35], [50, 43], [65, 53], [80, 59], [100, 71], [120, 79], [140, 92], [160, 100], [180, 108], [200, 122], [225, 130], [250, 140], [280, 158], [315, 170], [355, 190], [400, 208], [450, 232], [500, 252]] };
+      function half(g){ var t = IT[g][i]; return g >= 7 && t % 2 ? (t - 1) / 2 : t / 2; }
+      var H = [["H", 6], ["H", 7], ["H", 8], ["H", 9], ["G", 7], ["F", 8], ["JS", 7]][Math.round(v.h)] || ["H", 7];
+      var S = [["d", 9], ["e", 8], ["f", 7], ["g", 6], ["h", 6], ["h", 7], ["h", 9], ["js", 6], ["k", 6], ["m", 6], ["n", 6], ["p", 6], ["r", 6], ["s", 6]][Math.round(v.s)] || ["g", 6];
+      var hl, hu, sl, su, t = IT[H[1]][i];
+      if(H[0] === "JS"){ hu = half(H[1]); hl = -hu; } else { hl = H[0] === "H" ? 0 : -UP[H[0].toLowerCase()][i]; hu = hl + t; }
+      var ts = IT[S[1]][i], L = S[0];
+      if(L === "js"){ su = half(S[1]); sl = -su; }
+      else if(UP[L]){ su = UP[L][i]; sl = su - ts; }
+      else if(L === "h"){ su = 0; sl = -ts; }
+      else { sl = LO[L] ? LO[L][i] : RS[L].find(function(r){ return v.D <= r[0]; })[1]; su = sl + ts; }
+      var cmax = hu - sl, cmin = hl - su, name = H[0] + H[1] + "/" + S[0] + S[1], kind,
+        mm = function(x){ return (v.D + x / 1000).toFixed(3); };
+      if(cmin >= 0) kind = "すきまばめ（いつもすきまがある）";
+      else if(cmax <= 0) kind = "しまりばめ（いつもしめしろがある。圧入・焼ばめ）";
+      else kind = "中間ばめ（組み合わせによって、すきまにも、しめしろにもなる）";
+      return { hu: hu, hl: hl, su: su, sl: sl, cmax: cmax, cmin: cmin,
+        msg: name + " は " + kind + "。穴 " + mm(hl) + "〜" + mm(hu) + " mm、軸 " + mm(sl) + "〜" + mm(su) + " mm。JIS B 0401（ISO 286）の表による。実際の部品は規格の本文と図面の指示で確かめる。" };
+    }
+  },
+  tapdrill: {
+    inputs: [["D", "ねじの呼び径 D", "mm", 10, 1], ["P", "ピッチ P", "mm", 1.5, 0.25], ["rate", "ねらうひっかかり率", "%", 85, 5], ["L", "必要なねじの長さ", "mm", 15, 1]],
+    out: [["cut", "切削タップの下穴径", "mm", 2], ["dp", "よく使う下穴径 D−P", "mm", 2], ["roll", "盛上げタップの下穴径（目安）", "mm", 2], ["d1", "めねじの谷の径 D1（基準）", "mm", 3], ["depth", "止まり穴の下穴の深さ（目安）", "mm", 1]],
+    calc: function(v){
+      var H1 = 0.54127 * v.P, cut = v.D - 2 * H1 * v.rate / 100, dp = v.D - v.P;
+      return { cut: cut, dp: dp, roll: v.D - 0.5 * v.P, d1: v.D - 2 * H1, depth: v.L + 3 * v.P,
+        msg: "メートルねじのひっかかりの高さ H1＝0.541×P。D−P の下穴は、ひっかかり率およそ92%にあたる。ひっかかり率を75〜85%に下げてもねじの強さはほとんど変わらず、タップの負担は大きく減る。盛上げタップは削らずに材料を押し上げるので、下穴はD−0.5P前後と大きくなる（タップメーカーの表を優先）。止まり穴は食付き部の山の分（3P前後）とドリルの先端（約0.3×下穴径）を足した深さにする。" };
+    }
+  },
   clamp: {
     inputs: [["Fc", "切削力（工作物を動かす向き）", "N", 1500, 50], ["sf", "安全率", "", 2.5, 0.5], ["mu", "摩擦係数", "", 0.15, 0.01], ["nc", "クランプの数", "個", 2, 1]],
     out: [["Ft", "必要なクランプ力（合計）", "N", 0], ["Fe", "クランプ1個あたり", "N", 0], ["kN", "1個あたり", "kN", 2]],
@@ -738,11 +783,14 @@ boxes.forEach(function(box){
   var form = d.createElement("form"), read = d.createElement("div"), msg = d.createElement("p"), ins = {}, outs = {};
   form.setAttribute("onsubmit", "return false"); read.className = "read"; msg.className = "msg"; read.setAttribute("aria-live", "polite");
   def.inputs.forEach(function(i){
-    var lb = d.createElement("label"), sp = d.createElement("span"), inp = d.createElement("input");
+    /* i[5] (optional): a list of [value, label] turns the field into a choice */
+    var lb = d.createElement("label"), sp = d.createElement("span"), inp = d.createElement(i[5] ? "select" : "input");
     sp.textContent = i[1] + (i[2] ? "（" + i[2] + "）" : "");
-    inp.type = "number"; inp.inputMode = "decimal"; inp.step = i[4]; inp.value = box.getAttribute("data-" + i[0].toLowerCase()) || i[3];
+    if(i[5]) i[5].forEach(function(o){ var op = d.createElement("option"); op.value = o[0]; op.textContent = o[1]; inp.appendChild(op); });
+    else { inp.type = "number"; inp.inputMode = "decimal"; inp.step = i[4]; }
+    inp.value = box.getAttribute("data-" + i[0].toLowerCase()) || i[3];
     lb.appendChild(sp); lb.appendChild(inp); form.appendChild(lb); ins[i[0]] = inp;
-    inp.addEventListener("input", run);
+    inp.addEventListener(i[5] ? "change" : "input", run);
   });
   def.out.forEach(function(o){
     var dv = d.createElement("div"), b = d.createElement("b"), s = d.createElement("span");

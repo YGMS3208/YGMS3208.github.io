@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/market-trends/
 description: "日本の工作機械受注額は2025年に1兆6,043億円（前年比8.0%増、外需比率72.5%、日工会の確報）。受注統計の読み方、内需と外需、需要産業（自動車・半導体・航空機）、EV・自動化・AI・脱炭素・人手不足のトレンドと、現場・設備計画への影響。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -22,6 +22,23 @@ language: ja
 | 2026年（見通し） | 1兆7,000億円程度 | — | 日工会が年初に示した見通し。自動化・効率化の需要が続くとみる |
 
 **出典と確かめ方**日本工作機械工業会（日工会）が毎月「工作機械受注」の速報と確報を公表している。最新の数字と内訳（内需の業種別、外需の地域別、機種別）は日工会の公式サイトで確かめる。この表は2025年分の確報と、2026年1月の発表を報じた記事による。
+
+## 世界の工作機械の生産と輸出（国別）
+
+2025年の世界の工作機械の生産は、**中国が約37%、ドイツが約12%、日本が約10%**で、この3か国で6割近くを占める（ドイツ工作機械工業会 VDW の集計）。2025年には**中国が初めてドイツを抜いて輸出額で世界1位**になった。
+
+| 国・地域 | 2025年の数字（目安） | 出典 |
+|---|---|---|
+| 中国 | 世界の生産の約37%（36.9%）。生産額はおよそ300億ユーロで過去最高。輸出で初めて世界1位 | VDW、Gardner World Machine Tool Survey |
+| ドイツ | 世界の生産の約12%（11.7%）。生産額 約136億ユーロ（前年より約8%減）。輸出は2位に | VDW |
+| 日本 | 世界の生産の約10%（9.7%）。受注額は1兆6,043億円で外需が7割超（上の表） | VDW、Gardner、日工会 |
+| 米国 | 世界の生産の約9%。消費（国内で買う額）は世界2位で、輸入が多い | VDW、Gardner |
+| イタリア | 世界の生産の約7% | VDW |
+| 欧州（CECIMO 加盟国） | 生産 約235億ユーロ（前年より約6.6%減、2年続けて減少）。世界の生産に占める割合は約31% | CECIMO（推計） |
+
+**数字の見方**国ごとの集計の方法（部品・付属品を含むか、為替の換算）が出典で違うので、割合は目安として読む。米国の Gardner の調査（World Machine Tool Survey）は、生産・消費・輸出入の上位の国を毎年まとめている。数字は毎年1月〜春に前の年の分が出るので、最新の発表を確かめる。
+
+日本は高精度の機種（5軸、複合加工機、研削盤、歯車機械）と数値制御装置・主軸などの部品に強く、中国は量の多い標準的な機種で生産と輸出を伸ばしている。世界の展示会は[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)の「世界の展示会」、主なメーカーは[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)にまとめた。
 
 ## 受注統計の読み方
 
@@ -95,13 +112,13 @@ language: ja
 
 - [汎用工作機械：汎用旋盤・フライス盤・ボール盤 CONVENTIONAL](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
 
-- [工作機械メーカー一覧：機種別の代表的なメーカーと選び方 MACHINE TOOL MAKERS](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
+- [中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類 OTHER MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
 
-- [工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定 CAREERS & SKILLS](https://ygms3208.github.io/machine-tools/guide/careers/)
+- [工作機械メーカー一覧：機種別の代表的なメーカーと選び方 MACHINE TOOL MAKERS](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI」https://ygms3208.github.io/machine-tools/guide/market-trends/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI」https://ygms3208.github.io/machine-tools/guide/market-trends/（更新 2026-12-04、CC BY-NC 4.0）

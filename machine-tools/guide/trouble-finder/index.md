@@ -21,6 +21,9 @@ language: ja
 | びびる・面に模様が出る | 突出し、回転数、工具の刃数、保持 | [びびりを避ける](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/#c-chatter) |
 | 面が粗い | 送りとノーズR（理論粗さ）、工具の摩耗、振れ | [理論粗さの計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/#c-basic) |
 | 寸法がばらつく | 繰返し精度、熱、保持、工具の摩耗 | [熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/#r-thermal) |
+| ねじゲージが入らない・タップが折れる | 下穴径（ひっかかり率）、タップの種類、止まり穴の深さ | [ねじの下穴径](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/#td-rate) |
+| はめあいがきつい・ゆるい | 公差の記号の読み違い、測る温度、めっきの厚さ | [はめあいと寸法公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/#ft-shop) |
+| 図面の粗さ（Ra・Rz・▽）が分からない | Ra と Rz の違い、古い三角記号、カットオフ | [表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/#sr-old) |
 | 朝と昼で寸法が違う | 暖機、室温、クーラントの温度 | [熱変位の見積り](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/#r-thermal) |
 | 穴の位置がずれる | データムと治具の基準、位置決め精度 | [幾何公差](https://ygms3208.github.io/machine-tools/guide/gdt/#g-shop) |
 | 真円度が悪い（研削） | センタ穴、速度比、砥石のバランス | [研削の症状と原因](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/#g-trouble) |

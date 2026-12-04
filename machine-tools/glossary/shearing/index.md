@@ -37,12 +37,12 @@ language: ja
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)せん断型・むしれ型：途中で割れる、または材料がむしれる。
 - [塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/)
 - [SKD11とは](https://ygms3208.github.io/machine-tools/guide/material-skd11/)
+- [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)旋削、フライス、穴あけ、研削、ホーニング、放電加工、レーザ切断、{A('shearing', 'せん断')}
 - [プレス機械の種類と選び方](https://ygms3208.github.io/machine-tools/guide/press-machines/)
-- [工作機械とは](https://ygms3208.github.io/machine-tools/)塑性加工（打抜き・曲げ・深絞り・プレス・鍛造・板金・転造）
+- [工作機械とは](https://ygms3208.github.io/machine-tools/)
 - [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)
 - [プレス加工とは](https://ygms3208.github.io/methods/stamping/)
 - [ブスバー加工機とは](https://ygms3208.github.io/equipment/busbar-processing-machine/)
-- [レーザ加工機で加工する部品と工程](https://ygms3208.github.io/equipment/laser-processing-machine/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-shearing)
 

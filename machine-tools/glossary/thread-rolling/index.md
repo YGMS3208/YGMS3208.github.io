@@ -40,8 +40,8 @@ language: ja
 - [歯車の教科書](https://ygms3208.github.io/machine-elements/gear-guide/)
 - [機械要素・金型の製造工程](https://ygms3208.github.io/machine-elements/)
 - [ボールねじとは](https://ygms3208.github.io/machine-tools/components/ball-screw/)
-- [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)
+- [塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-thread-rolling)
 

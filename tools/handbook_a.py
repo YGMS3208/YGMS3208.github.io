@@ -46,6 +46,7 @@ PAGES["cutting-conditions"] = dict(
 <li>同期タップでは、送り速度＝ピッチ×回転数で主軸と送り軸を同期させる。</li>
 </ul>
 
+<p>タップの下穴径の早見表（M3〜M30、細目・ユニファイ）とひっかかり率の計算は<a href="/machine-tools/guide/threads-tap-drill/">ねじの下穴径</a>に、送りとノーズRで決まる仕上げ面は<a href="/machine-tools/guide/surface-roughness/">表面粗さ</a>にまとめた。</p>
 <h2 id="c-vc">被削材ごとの切削速度の目安</h2>
 <p>工具メーカーは、被削材を ISO の記号 P・M・K・N・S・H の6つに分けて推奨条件を示す。下は超硬（コーティング付き）工具で旋削する場合のおおよその範囲。</p>
 {T(["記号", "被削材", "切削速度の目安（m/min）", "削るときの要点"], [

@@ -24,6 +24,8 @@ language: ja
 
 別名・言い換え：表面粗さ
 
+[面粗さをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)
+
 ## 関連する用語
 
 - [**送り**工具を材料に対して進める速さ。旋削では1回転あたり、ミーリングでは1刃あたりの量で考える。](https://ygms3208.github.io/machine-tools/glossary/feed/)

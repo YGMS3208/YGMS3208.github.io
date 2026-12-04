@@ -34,6 +34,7 @@ language: ja
 - [高精度治具の製造工程](https://ygms3208.github.io/parts/precision-jig/)
 - [精密プレス金型（順送金型）の製造工程](https://ygms3208.github.io/parts/precision-press-die/)焼入れ後に仕上げる: パンチとダイは焼入れした工具鋼や超硬で、ワイヤ放電・成形研削・ジグ研削で最終の形にする。
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)ジグ研削：砥石を自転させながら穴の中心のまわりを公転（遊星運動）させ、上下に往復（チョッピング）して、焼入れ後の穴の位置と径を仕上げる。
+- [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)今は高精度の立形MC・ジグ研削盤に移った
 - [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)μm単位の精度を出す研削盤やジグ研削盤では、温度の管理そのものが品質を決めるため、効果が大きい。
 - [治具・金型・成形ロールの部品と製造工程](https://ygms3208.github.io/systems/jigs-dies/)
 - [高精度治具（加工・検査治具） OP50 仕上げ加工・穴加工](https://ygms3208.github.io/parts/precision-jig/op50/)

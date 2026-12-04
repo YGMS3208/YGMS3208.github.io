@@ -411,7 +411,7 @@ ll = read("llms.txt")
 nops = sum(len(r["operations"]) for r in parts); neq = len([q for q in glob.glob("equipment/*/index.html") if "/group/" not in q and q != "equipment/group/index.html"])
 ll = re.sub(r"\n> [^\n]*\n", "\n> 自動車・航空機・建設機械・鉄道車両・医療機器・ロボット・半導体製造装置・舶用エンジン・発電設備・機械要素の部品が、どんな工程と工作機械・検査装置でつくられるかを図解する日本語の図鑑（旧称：自動車製造工程図鑑）。"
             f"{len(parts)}部品・{nops}工程・{neq}設備（数はこの図鑑の分類による）、工作機械18機種の構造と3D、仕様書と商談・保全・品質の実務ハンドブック、用語辞典を収録。"
-            "運営：Machine Tool Scout（工作機械商社で10年以上、部品メーカー向けの設備提案を担当）。文章と図解は CC BY-NC 4.0。数値は目安で、メーカーの推奨値や規格を優先すること。\n", ll, count=1)
+            "運営：Machine Tool Scout（工作機械に携わる個人）。文章と図解は CC BY-NC 4.0。数値は目安で、メーカーの推奨値や規格を優先すること。\n", ll, count=1)
 ll = re.sub(r"\n## AI・LLM向けの案内\n.*?(?=\n## )", "\n", ll, flags=re.S)
 sec = ("\n## AI・LLM向けの案内\n"
        f"- [全文（Markdown）]({B}/llms-full.txt): 工作機械図鑑・実務ハンドブック・用語辞典・加工法・業界の{len(CORE)}ページの本文を1つにまとめたもの。\n"

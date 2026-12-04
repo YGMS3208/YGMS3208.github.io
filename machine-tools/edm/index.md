@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/edm/
 description: "放電加工機とは、工具電極と工作物を加工液の中でわずかに離して向かい合わせ、パルス状の放電を繰り返して金属を少しずつ溶かし飛ばし、穴や形状をつくる工作機械である。ワイヤ放電加工機と形彫り放電加工機に大きく分かれる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -95,7 +95,7 @@ language: ja
 
 放電加工機を入れるときの打ち合わせから、毎日の使い方、現場で押さえておくべき勘どころ、お客様からよく聞かれる質問の答え方まで。
 
-実務ハンドブック：[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**ワイヤか形彫か**穴や輪郭を切り抜くならワイヤ、底のある形をつくるなら形彫部品の形状**加工範囲**ストローク、最大のワーク寸法と質量、ワイヤでは最大の板厚とテーパ角最大の部品**精度と面**寸法精度と面粗さ。仕上げの回数（セカンドカット）で速さとの兼ね合いが決まる図面の公差と面粗さ**ワイヤ・電極**ワイヤ径（φ0.1〜0.3mmが一般的）、形彫の電極材（銅・グラファイト）と電極の交換方式最小の角の丸み、電極を誰がつくるか**加工液**ワイヤは水、形彫は油が一般的。水質を保つイオン交換樹脂、フィルタランニングコスト、油を使う場合の防火**自動化**自動結線、電極の自動交換無人運転の時間
 
@@ -223,4 +223,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [専用機・トランスファーマシン 専用機とは、特定の部品の決まった加工だけを高い能率で行うよう設計した工作機械である。そのうち複数の加工ステーションを搬送装置でつなぎ、工作物…](https://ygms3208.github.io/machine-tools/transfer-machine/)
 
 ---
-出典：製造工程図鑑「放電加工機」https://ygms3208.github.io/machine-tools/edm/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「放電加工機」https://ygms3208.github.io/machine-tools/edm/（更新 2026-12-04、CC BY-NC 4.0）

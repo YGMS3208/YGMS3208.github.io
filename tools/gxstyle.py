@@ -20,7 +20,7 @@ CSS = ("/*gx*/.gx{max-width:860px}.gx h2{scroll-margin-top:calc(var(--gn) + 20px
        ".lab .read div{background:var(--bg);border-radius:6px;padding:10px 14px}.lab .read b{display:block;font:300 26px var(--f-en);color:var(--ink)}.lab .read span{font-size:12px;color:var(--muted)}"
        ".lab .msg{margin-top:12px;font-size:14.5px;line-height:1.9;color:var(--ink2)}.lab .msg strong{color:var(--mark)}"
        ".lab form{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px 18px}.lab label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--ink2)}"
-       ".lab label input{height:40px;border:1px solid var(--hair);border-radius:6px;background:var(--bg);color:var(--ink);font:400 16px var(--f-en);padding:0 12px}"
+       ".lab label input,.lab label select{height:40px;border:1px solid var(--hair);border-radius:6px;background:var(--bg);color:var(--ink);font:400 16px var(--f-en);padding:0 12px}"
        ".lab .ok{color:#1F7A5C}.lab .ng{color:var(--mark)}"
        ".legend2{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--ink2);margin-top:8px}.legend2 i{display:inline-block;width:22px;height:0;border-top:2.4px solid var(--ink);vertical-align:middle;margin-right:6px}"
        ".legend2 i.p{border-color:var(--mark)}.legend2 i.d{border-top-style:dashed;border-top-width:1.6px}"

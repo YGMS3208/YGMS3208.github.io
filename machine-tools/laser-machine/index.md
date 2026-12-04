@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/laser-machine/
 description: "レーザ加工機とは、レーザ光をレンズや鏡で小さな点に集め、その高いエネルギーで材料を溶かしたり蒸発させたりして、切断・溶接・穴あけ・マーキングなどを非接触で行う工作機械である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -90,7 +90,7 @@ language: ja
 
 レーザ加工機を入れるときの打ち合わせから、毎日の使い方、現場で押さえておくべき勘どころ、お客様からよく聞かれる質問の答え方まで。
 
-実務ハンドブック：[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**加工の種類と材料**切断・溶接・マーキングのどれか、材料と最大の板厚部品の材料と板厚の一覧**発振器と出力**ファイバレーザかCO2レーザか、出力最大板厚、加工速度の目標**テーブル**定尺材（4×8尺、5×10尺など）に合う大きさ使う材料の大きさ**アシストガス**酸素・窒素・エアの使い分けと、供給方法（ボンベ、液体窒素、窒素発生装置）ステンレスやアルミを酸化させずに切る必要があるか**集じんと排気**煙（ヒューム）を集める装置の能力材料の種類と量**自動化**材料の自動供給、製品の仕分け1日の材料使用量、夜間運転**安全**レーザ光を遮る囲い、安全装置、管理体制工場のレイアウト
 
@@ -218,4 +218,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [専用機・トランスファーマシン 専用機とは、特定の部品の決まった加工だけを高い能率で行うよう設計した工作機械である。そのうち複数の加工ステーションを搬送装置でつなぎ、工作物…](https://ygms3208.github.io/machine-tools/transfer-machine/)
 
 ---
-出典：製造工程図鑑「レーザ加工機」https://ygms3208.github.io/machine-tools/laser-machine/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「レーザ加工機」https://ygms3208.github.io/machine-tools/laser-machine/（更新 2026-12-04、CC BY-NC 4.0）

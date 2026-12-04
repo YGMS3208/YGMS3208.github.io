@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/gear-hobbing-machine/
 description: "ホブ盤とは、ねじ状に切れ刃が並んだ工具（ホブ）と工作物を、かみ合う歯車のように一定の比率で同期回転させながら送り、外歯の平歯車やはすば歯車、スプラインの歯を連続して削り出す工作機械である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -93,7 +93,7 @@ language: ja
 
 ホブ盤を入れるときの打ち合わせから、毎日の使い方、現場で押さえておくべき勘どころ、お客様からよく聞かれる質問の答え方まで。
 
-実務ハンドブック：[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**歯車の諸元**最大の外径、モジュール、歯幅、ねじれ角歯車の図面**ホブ**材質（高速度工具鋼・超硬）、条数、外径と長さ、コーティング生産量、工具費の目標**切削の方式**切削油を使わない乾式か、湿式か工場の環境、切りくずと熱の扱い**精度**精度等級と、後に研削やシェービングがあるか後工程の取り代**面取り**歯の端のバリ取り・面取りを同じ機械で行うか後工程の数**自動化**ローダと治具の交換段取り替えの頻度
 
@@ -217,4 +217,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [ギヤスカイビング盤 ギヤスカイビング盤とは、歯車状の工具と工作物を、軸を互いに傾けた状態で高速に同期回転させ、そのとき生じる刃のすべりで歯を少しずつ削り取り、内…](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)
 
 ---
-出典：製造工程図鑑「ホブ盤」https://ygms3208.github.io/machine-tools/gear-hobbing-machine/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「ホブ盤」https://ygms3208.github.io/machine-tools/gear-hobbing-machine/（更新 2026-12-04、CC BY-NC 4.0）

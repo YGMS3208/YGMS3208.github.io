@@ -6,7 +6,7 @@ import glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, S)
 from gxstyle import CSS
 from handbook_lib import G
-import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o
+import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p
 
 # helpers from products.py (same loader as guides.py)
 _src = open(os.path.join(S, "products.py"), encoding="utf-8").read()
@@ -19,7 +19,7 @@ exec(_helpers, _g)
 e, write, read, page, crumbs_html = _g["e"], _g["write"], _g["read"], _g["page"], _g["crumbs_html"]
 
 PAGES = {}
-for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o): PAGES.update(m.PAGES)
+for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p): PAGES.update(m.PAGES)
 def pub(s): return PAGES[s].get("pub", (PUB, PUB_J))
 # display order
 ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming", "accuracy-testing", "grinding-conditions",
@@ -29,7 +29,7 @@ ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming
          "3d-scanner", "scan-to-cad", "gdt", "workholding", "setup-reduction", "coolant-mql",
          "sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation",
          "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines"]
-ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J + handbook_l.ORDER_L + handbook_l.ORDER_L_FA + handbook_m.ORDER_M + handbook_n.ORDER_N + handbook_o.ORDER_O
+ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J + handbook_l.ORDER_L + handbook_l.ORDER_L_FA + handbook_m.ORDER_M + handbook_n.ORDER_N + handbook_o.ORDER_O + handbook_p.ORDER_P
 assert set(ORDER) == set(PAGES), set(ORDER) ^ set(PAGES)
 
 # ---- the learning path: each step names pages to read; handbook pages show "previous / next" along it ----
@@ -79,14 +79,14 @@ LP_CSS = (".lp>li h3{margin:0 0 4px}.lp-links{display:flex;flex-wrap:wrap;gap:8p
           "@media (max-width:640px){.lpnav{grid-template-columns:1fr}.lpnav .nx{grid-column:1}}")
 
 ALL_GUIDES = None
-GROUPS = [["learning-path", "history-industry", "conventional-machines", "machine-tool-makers", "market-trends", "careers"],
-          ["cutting-conditions", "cutting-tools", "tool-holders", "spindle-interfaces", "tool-presetter", "tool-management", "cam-toolpaths", "nc-programming"],
-          ["accuracy-testing", "rigidity-thermal", "unattended-accuracy", "gdt", "3d-scanner", "scan-to-cad", "ultra-precision"],
+GROUPS = [["learning-path", "history-industry", "conventional-machines", "other-machine-tools", "machine-tool-makers", "market-trends", "careers"],
+          ["cutting-conditions", "cutting-tools", "tool-holders", "spindle-interfaces", "tool-presetter", "tool-management", "cam-toolpaths", "nc-programming", "threads-tap-drill"],
+          ["accuracy-testing", "fits-tolerances", "surface-roughness", "rigidity-thermal", "unattended-accuracy", "gdt", "3d-scanner", "scan-to-cad", "ultra-precision"],
           ["grinding-conditions", "grinding-coolant", "coolant-mql"],
           ["workholding", "setup-reduction", "five-axis-utilization", "stock-grip", "line-planning", "hybrid-am", "used-machines"],
           handbook_n.ORDER_N + ["fa-components"],
           ["maintenance-basics", "unattended-maintenance", "hydraulics", "safety", "maintenance-standards"],
-          handbook_i.ORDER_I,
+          handbook_i.ORDER_I + ["hardness-conversion"],
           handbook_l.ORDER_L,
           handbook_j.ORDER_J + ["trouble-finder"],
           ["sales-qa", "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines", "meeting-machine-renewal", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation"]]
@@ -193,6 +193,8 @@ for p in glob.glob("machine-tools/*/index.html"):
     if mt_meet: links += [(mt_meet, "打ち合わせの読み方")]
     if "machining-center" in slug: links += [("meeting-machine-renewal", "設備更新の打ち合わせ")]
     if slug in ("5-axis-machining-center", "horizontal-machining-center", "vertical-machining-center"): links += [("five-axis-utilization", "5軸で稼ぐ使い方"), ("stock-grip", "つかみ代と素材費"), ("unattended-maintenance", "無人運転の保全")]
+    links += [("fits-tolerances", "はめあいと公差"), ("surface-roughness", "表面粗さ")]
+    if slug in CUT: links += [("threads-tap-drill", "ねじの下穴")]
     links += [("workpiece-feasibility", "取付・加工可否の確認")]
     links += [("accuracy-testing", "精度検査"), ("maintenance-basics", "保全"), ("hydraulics", "油圧・空圧"), ("safety", "安全"), ("installation", "据付け"), ("sales-qa", "商談の細かい質問")]
     tip = ('<p class="tal hbline" style="margin-top:10px;font-size:14px">実務ハンドブック：'

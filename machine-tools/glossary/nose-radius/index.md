@@ -40,11 +40,13 @@ language: ja
 
 - [骨用ドリルの製造工程](https://ygms3208.github.io/parts/bone-drill/)刃先の丸みと逃げ角がそろっていないと、穴が曲がる。
 - [NC旋盤とは](https://ygms3208.github.io/machine-tools/cnc-lathe/)刃先の丸み（ノーズR）の値も設定する。
+- [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)タップの下穴径の早見表（M3〜M30、細目・ユニファイ）とひっかかり率の計算はねじの下穴径に、送りとノーズRで決まる仕上げ面は表面粗さにまとめた。
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)ノーズR：0.8mm（04＝0.4、12＝1.2）
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)旋盤では、刃先の丸み（ノーズR）のためにテーパや円弧で削り残しや削り込みが出る。
+- [表面粗さRa・Rzとは](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)送りとノーズRで決まる（下の式）。ワイパーチップで 0.4 も…
 - [ツールプリセッタとは](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)刃先の影を撮って、長さ・径・ノーズR・角度を測る。
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)送りとノーズR（理論粗さ）、工具の摩耗、振れ
-- [超精密加工機とは](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)単結晶ダイヤモンド（刃先の丸みが数十nm）
+- [超精密加工機とは](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-nose-radius)
 

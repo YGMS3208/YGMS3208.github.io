@@ -30,6 +30,7 @@ language: ja
 ## サーメットが出てくるページ
 
 - [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)切削速度を上げる、すくい角の大きいチップ、サーメット
+- [硬さの換算表（HRC・HV・HB）](https://ygms3208.github.io/machine-tools/guide/hardness-conversion/)ふつうの切削。超硬・サーメットで標準の条件…
 - [S45Cとは](https://ygms3208.github.io/machine-tools/guide/material-s45c/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cermet)

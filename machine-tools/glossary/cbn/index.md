@@ -43,7 +43,7 @@ language: ja
 - [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)
 - [研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)
-- [鋳鉄とは](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)
+- [硬さの換算表（HRC・HV・HB）](https://ygms3208.github.io/machine-tools/guide/hardness-conversion/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cbn)
 

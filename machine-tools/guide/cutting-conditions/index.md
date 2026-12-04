@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/cutting-conditions/
 description: "切削条件（切削速度・送り・切込み）の決め方を、回転数 n=1000Vc/πD、送り速度、除去量、切削動力、理論粗さの式と計算ツールで解説。エンドミルのチップシニング、ダウンカット、穴あけ・タップ下穴、被削材別の切削速度の目安、テイラーの寿命式、びびりの安定ポケットまで。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-11-29
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -53,6 +53,8 @@ language: ja
 - 深さが直径の3倍を超えたら、切りくずを出すためのステップ送り（ペック、G83）か、内部給油（[スルースピンドルクーラント](https://ygms3208.github.io/machine-tools/glossary/through-coolant/)）のドリルを使う。
 - 切削タップの下穴径は「呼び径−ピッチ」（M10×1.5なら8.5mm）。転造タップは材料を押し広げてねじをつくるため、下穴を大きめ（呼び径−0.45×ピッチ程度）にする。転造タップの下穴はメーカーの表で必ず確認する。
 - 同期タップでは、送り速度＝ピッチ×回転数で主軸と送り軸を同期させる。
+
+タップの下穴径の早見表（M3〜M30、細目・ユニファイ）とひっかかり率の計算は[ねじの下穴径](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)に、送りとノーズRで決まる仕上げ面は[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)にまとめた。
 
 ## 被削材ごとの切削速度の目安
 
@@ -112,4 +114,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「切削条件の決め方と計算」https://ygms3208.github.io/machine-tools/guide/cutting-conditions/（更新 2026-11-29、CC BY-NC 4.0）
+出典：製造工程図鑑「切削条件の決め方と計算」https://ygms3208.github.io/machine-tools/guide/cutting-conditions/（更新 2026-12-04、CC BY-NC 4.0）

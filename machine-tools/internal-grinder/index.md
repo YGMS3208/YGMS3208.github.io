@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/internal-grinder/
 description: "内面研削盤とは、チャックなどで保持して回転させた工作物の穴に、穴より小さな砥石を差し込んで高速回転させ、穴の内周面や奥の端面を高い寸法精度と真円度に仕上げる工作機械である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -93,7 +93,7 @@ language: ja
 
 研削の仕上がりを左右する：[研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)
 
-実務ハンドブック：[研削条件と砥石](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)／[テーパと旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[研削条件と砥石](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)／[テーパと旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**工作物の条件**外径、穴径、穴の深さ（深さと径の比）、端面も削るか図面、熱処理後の硬さ、前工程の取り代**保持方法**ダイヤフラムチャック、コレット、外周を支えるシュー（センタレス式）など薄肉か、外径と穴の同軸度の要求**砥石軸（内研スピンドル）**最高回転数（小径の穴は毎分数万〜十数万回転）、砥石を付けるクイル（軸）の太さと長さ最小の穴径と最大の深さ**砥石**一般砥石かCBN砥石か生産量、砥石交換の頻度**ドレッサと計測**ドレス装置の方式と自動化、定寸装置寸法を自動で保ちたいか**工程の集約**穴と端面、複数の穴を1台で削るための複数の砥石軸同軸度の要求、サイクルタイム
 
@@ -223,4 +223,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [センタレス研削盤 センタレス研削盤とは、工作物をセンタで支えずに、研削砥石・調整車・受板（ブレード）の3点で支えて回しながら、外周面を研削する工作機械である。…](https://ygms3208.github.io/machine-tools/centerless-grinder/)
 
 ---
-出典：製造工程図鑑「内面研削盤」https://ygms3208.github.io/machine-tools/internal-grinder/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「内面研削盤」https://ygms3208.github.io/machine-tools/internal-grinder/（更新 2026-12-04、CC BY-NC 4.0）

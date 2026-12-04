@@ -35,9 +35,10 @@ language: ja
 - [歯車研削盤とは](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)Qホブ切り＋シェービングから研削に替える必要はありますか。
 - [ホブ盤とは](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)熱処理後は歯車研削盤やホーニングで歯面を仕上げるのが代表的な流れで、熱処理前にシェービングで歯面を整える場合もある。
 - [歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)熱処理ひずみをどこで取るか（焼入れ前のシェービング・焼入れ後の研削）も打ち合わせで決める。
+- [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
 - [歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)一般的な工程は、ブランクの旋削→歯切り→面取り・バリ取り→シェービング→浸炭焼入れ→内径・端面研削→歯面研削またはギヤホーニングの順である。
 - [ホブ盤で加工する部品と工程](https://ygms3208.github.io/equipment/gear-hobbing-machine/)歯切りは焼入れ前に行い、後工程のシェービングや歯車研削で仕上げる。
-- [歯車かみあい試験機とは](https://ygms3208.github.io/equipment/gear-rolling-tester/)図鑑では、変速機ギヤのシェービング後に両歯面かみあい試験で全数を確認し、洗浄・最終検査で片歯面かみあいと騒音判定を行う。
+- [歯車かみあい試験機とは](https://ygms3208.github.io/equipment/gear-rolling-tester/)
 - [シェービング盤とは](https://ygms3208.github.io/equipment/gear-shaving-machine/)
 - [量産歯車（はすば歯車） OP60 シェービング](https://ygms3208.github.io/parts/gear-mass-production/op60/)
 - [変速機ギヤ OP60 シェービング](https://ygms3208.github.io/parts/transmission-gear/op60/)

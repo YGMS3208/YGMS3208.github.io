@@ -35,6 +35,7 @@ language: ja
 - [SUS304とは](https://ygms3208.github.io/machine-tools/guide/material-sus304/)
 - [Ti-6Al-4Vとは](https://ygms3208.github.io/machine-tools/guide/material-ti64/)
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)
+- [ねじの下穴径の早見表（M3〜M30）](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)
 - [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)主軸の回転と送りを同期させる同期タップが一般的である。
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 

@@ -458,7 +458,7 @@ main .pn-h{scroll-margin-top:calc(var(--gn,56px) + 16px)}
   main .lab{padding:14px 12px}
   main .lab form{grid-template-columns:1fr 1fr;gap:8px 10px}
   main .lab label{font-size:11.5px;gap:3px}
-  main .lab label input{height:36px;font-size:15px;padding:0 8px}
+  main .lab label input,main .lab label select{height:36px;font-size:15px;padding:0 8px}
   main .lab .read{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
   main .lab .read div{padding:7px 8px}
   main .lab .read b{font-size:18px}
@@ -471,11 +471,11 @@ main .pn-h{scroll-margin-top:calc(var(--gn,56px) + 16px)}
 /* ---------- usability pass (2026-11 review 3) ---------- */
 /* calculators never push the page sideways; 16px inputs so iOS does not zoom */
 main .lab form>*,main .lab label{min-width:0}
-main .lab label input,main .lab textarea{width:100%;min-width:0;box-sizing:border-box}
+main .lab label input,main .lab label select,main .lab textarea{width:100%;min-width:0;box-sizing:border-box}
 @media (max-width:760px){
   main .lab form,main .calc-lobes form,main .ncpeck form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   main .lab label{font-size:12px}
-  main .lab label input{font-size:16px}
+  main .lab label input,main .lab label select{font-size:16px}
   main .lab .read{grid-template-columns:repeat(3,minmax(0,1fr))}
   main .lab .read span{font-size:12px}
   main .calc-pos textarea{white-space:pre;overflow-x:auto;font-size:13px}

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/history-industry/
 description: "工作機械の歴史年表（中ぐり盤、ねじ切り旋盤、フライス盤、NCの誕生、マシニングセンタ、CNC、FMS、AM複合加工機）、JIS B 0105の分類、受注統計の読み方、JIMTOF・EMO・IMTSなどの展示会、自動化・5軸・AM・データ連携（MTConnect・OPC UA・umati）・脱炭素の技術トレンド、中古機・レトロフィットのチェック項目。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -49,6 +49,8 @@ JIS B 0105 は工作機械の用語と分類を定めている。この図鑑で
 | 歯車加工機械 | ホブ盤・歯車形削り盤・スカイビング盤・歯車研削盤 | [ホブ盤](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)ほか |
 | 特殊加工機 | 放電加工機・レーザ加工機・ウォータジェット | [放電加工機](https://ygms3208.github.io/machine-tools/edm/)、[レーザ加工機](https://ygms3208.github.io/machine-tools/laser-machine/) |
 | 超精密加工機 | 空気軸受・静圧案内とダイヤモンド工具で、ナノメートルの面をつくる | [超精密加工機](https://ygms3208.github.io/machine-tools/guide/ultra-precision/) |
+
+中ぐり盤・ブローチ盤・ホーニング盤・ラップ盤・ねじ転造盤など、この図鑑の18機種に入らない機械のしくみと使い分け、加工法の6つのグループ（DIN 8580）は[そのほかの工作機械と加工法の分類](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)にまとめた。
 
 ## 業界統計の読み方
 
@@ -103,15 +105,15 @@ JIS B 0105 は工作機械の用語と分類を定めている。この図鑑で
 
 - [汎用工作機械：汎用旋盤・フライス盤・ボール盤 CONVENTIONAL](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
 
+- [中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類 OTHER MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
+
 - [工作機械メーカー一覧：機種別の代表的なメーカーと選び方 MACHINE TOOL MAKERS](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
 
 - [工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI MARKET & TRENDS](https://ygms3208.github.io/machine-tools/guide/market-trends/)
-
-- [工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定 CAREERS & SKILLS](https://ygms3208.github.io/machine-tools/guide/careers/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の歴史と業界：年表・分類・統計・トレンド」https://ygms3208.github.io/machine-tools/guide/history-industry/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の歴史と業界：年表・分類・統計・トレンド」https://ygms3208.github.io/machine-tools/guide/history-industry/（更新 2026-12-04、CC BY-NC 4.0）

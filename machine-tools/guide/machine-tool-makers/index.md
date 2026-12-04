@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/
 description: "工作機械メーカーを機種別に一覧。NC旋盤・自動旋盤・複合加工機・立形と横形MC・5軸・門形・円筒/内面/平面/センタレス研削盤・ホブ盤・歯車研削盤・放電加工機・レーザ加工機の代表的な国内外メーカーと得意分野、選び方、商社とSIerの役割。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -243,13 +243,13 @@ NC旋盤・マシニングセンタ・5軸・複合加工機・研削盤・歯�
 
 - [汎用工作機械：汎用旋盤・フライス盤・ボール盤 CONVENTIONAL](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
 
-- [工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI MARKET & TRENDS](https://ygms3208.github.io/machine-tools/guide/market-trends/)
+- [中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類 OTHER MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
 
-- [工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定 CAREERS & SKILLS](https://ygms3208.github.io/machine-tools/guide/careers/)
+- [工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI MARKET & TRENDS](https://ygms3208.github.io/machine-tools/guide/market-trends/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械メーカー一覧：機種別の代表的なメーカーと選び方」https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械メーカー一覧：機種別の代表的なメーカーと選び方」https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/（更新 2026-12-04、CC BY-NC 4.0）

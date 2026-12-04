@@ -31,6 +31,7 @@ language: ja
 ## ジグボーラが出てくるページ
 
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)中ぐり盤（横中ぐり盤・ジグ中ぐり盤）
+- [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-jig-borer)
 

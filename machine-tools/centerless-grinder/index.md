@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/centerless-grinder/
 description: "センタレス研削盤とは、工作物をセンタで支えずに、研削砥石・調整車・受板（ブレード）の3点で支えて回しながら、外周面を研削する工作機械である。JISでは心なし円筒研削盤と呼ぶ。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -92,7 +92,7 @@ language: ja
 
 研削の仕上がりを左右する：[研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)
 
-実務ハンドブック：[研削条件と砥石](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)／[テーパと旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[研削条件と砥石](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)／[テーパと旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**工作物の条件**径の範囲、長さ、段の有無図面、前工程の真直度と真円度**研削の方式**工作物を砥石の間に通し続ける通し送り（スルーフィード）か、所定の位置で砥石を送り込む送り込み（インフィード）かまっすぐなピンか、段付きか**砥石と調整車**砥石の幅、調整車（工作物を回して送る車）の寸法生産量、取り代**受板（ブレード）**材質（超硬・セラミックなど）と角度材質、真円度の要求**ドレス装置**砥石と調整車の両方のドレス、総形ドレスの要否部品の形**ローディング**通し送りのガイド、送り込みのローダ生産量と自動化の程度
 
@@ -226,4 +226,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [平面研削盤 平面研削盤とは、テーブルに固定した工作物を往復または回転させながら、高速で回る砥石を当てて、平らな面や溝・段を高い平面度と平行度、滑らかな面…](https://ygms3208.github.io/machine-tools/surface-grinder/)
 
 ---
-出典：製造工程図鑑「センタレス研削盤」https://ygms3208.github.io/machine-tools/centerless-grinder/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「センタレス研削盤」https://ygms3208.github.io/machine-tools/centerless-grinder/（更新 2026-12-04、CC BY-NC 4.0）

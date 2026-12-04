@@ -38,11 +38,11 @@ FA部品・機械要素
 - [ボールねじとは](https://ygms3208.github.io/machine-tools/components/ball-screw/)サーボモータカップリングでねじ軸を回す
 - [サーボモータとリニアモータとは](https://ygms3208.github.io/machine-tools/components/servo-motor/)出力軸カップリングでボールねじや主軸につなぐ
 - [タレットとは](https://ygms3208.github.io/machine-tools/components/turret/)カップリング歯形の噛み合いで割出し位置を固定する
+- [はめあいとは（H7/g6・H7/p6）](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)転がり軸受の内輪（回る荷重のとき）、カップリング
 - [工作機械の油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)
 - [工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
 - [ガスタービン タービンディスク OP70 結合部・穴の加工](https://ygms3208.github.io/parts/gas-turbine-disk/op70/)
 - [同期発電機 組立・試験 OP30 軸受・ブラケットの組付け](https://ygms3208.github.io/parts/generator-assembly-testing/op30/)
-- [同期発電機 回転子軸 OP40 仕上げ旋削](https://ygms3208.github.io/parts/generator-rotor-shaft/op40/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-coupling)
 

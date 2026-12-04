@@ -17,6 +17,7 @@ python3 searchx.py                 # search index: glossary aliases, readings an
 python3 m3d.py                     # 3D views (bundle from m3d/m3d.bundle.js; pages listed in m3d.py)
 python3 callouts.py                # pin each callout number to the parts it names (callout_parts.json)
 python3 social.py                  # official X account: footer, twitter:site, sameAs, about page
+python3 profile.py                 # operator profile and site description on every page (about, home, JSON-LD)
 python3 ogmeta.py                  # share cards for glossary terms and guides (images: og/make_cards.js)
 python3 seo_boost.py                # search: one page per topic, usage sentences on glossary pages, FAQPage, non-blocking fonts
 python3 geo.py pre                # AI search: how to cite and how AI may use the content (about page text)

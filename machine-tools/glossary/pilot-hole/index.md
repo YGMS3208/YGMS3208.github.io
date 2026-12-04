@@ -33,11 +33,11 @@ language: ja
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)下穴の位置は直せない。リーマは寸法と面、ボーリングは位置も直せる…
 - [穴あけ・タップの不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)
 - [SCM435とは](https://ygms3208.github.io/machine-tools/guide/material-scm435/)タップは下穴をきちんとあけ、同期タップで送りを合わせる。
+- [ねじの下穴径の早見表（M3〜M30）](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 - [専用機・トランスファーマシンの段取り・操作手順](https://ygms3208.github.io/machine-tools/transfer-machine/training/)
 - [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
-- [溶接・接合とは](https://ygms3208.github.io/methods/joining/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pilot-hole)
 

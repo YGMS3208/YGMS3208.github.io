@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/work-materials/
 description: "被削材の削りやすさは硬さ・粘り・熱伝導率・硬い粒子で決まる。鋼・ステンレス・鋳鉄・アルミ・銅合金・チタン・ニッケル合金・樹脂の20材料を、削りやすさと切削速度の目安、ISO の P・M・K・N・S・H 区分、用途別の選び方で比較。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -40,6 +40,8 @@ language: ja
 | [エンジニアリングプラスチック](https://ygms3208.github.io/machine-tools/guide/material-plastics/) | 樹脂 | 切削加工に使う樹脂 | ●●●●○ | 150〜500 |
 
 **見方**削りやすさは S45C（焼ならし）を ●●●○○ とした目安。切削速度はコーテッド超硬など一般的な工具の出発点で、工具メーカーの推奨と試し加工を優先する。
+
+材料の硬さ（HRC・HV・HB）の換算と、硬さで変わる削り方は[硬さの換算表](https://ygms3208.github.io/machine-tools/guide/hardness-conversion/)にまとめた。
 
 ## 削りやすさを決める4つの性質
 
@@ -109,4 +111,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「被削材の選び方と削りやすさ比較：鋼・ステンレス・アルミ・チタン・樹脂」https://ygms3208.github.io/machine-tools/guide/work-materials/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「被削材の選び方と削りやすさ比較：鋼・ステンレス・アルミ・チタン・樹脂」https://ygms3208.github.io/machine-tools/guide/work-materials/（更新 2026-12-04、CC BY-NC 4.0）

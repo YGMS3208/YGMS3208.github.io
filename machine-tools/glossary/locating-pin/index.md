@@ -36,12 +36,12 @@ FA部品・機械要素
 - [パレットチェンジャ（APC）とパレットストッカ](https://ygms3208.github.io/machine-tools/automation/pallet-changer/)機械のテーブルには、パレットを決まった位置に戻すための位置決めピンやテーパ状の受け面と、パレットを固定するクランプ機構がある。
 - [チャックとワーク保持とは](https://ygms3208.github.io/machine-tools/components/chuck/)治具の位置決めピンや着座面の摩耗、クランプの押付け力も定期的に確認する。
 - [穴あけ・タップの不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)
+- [はめあいとは（H7/g6・H7/p6）](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)ガイドピン、スライドする軸、治具の位置決めピン（抜き差し）
 - [点群とCADの比較・リバースエンジニアリング](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)
-- [ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)受け面と位置決めピンの摩耗、打痕、切りくずの付着を毎日見る。
+- [ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)
 - [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 - [専用機・トランスファーマシンの段取り・操作手順](https://ygms3208.github.io/machine-tools/transfer-machine/training/)
 - [ガスタービン ケーシング OP40 割り面の仕上げ・ボルト穴](https://ygms3208.github.io/parts/gas-turbine-casing/op40/)
-- [高精度治具（加工・検査治具） OP60 ジグ研削（位置決め穴）](https://ygms3208.github.io/parts/precision-jig/op60/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-locating-pin)
 
