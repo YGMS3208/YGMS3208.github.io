@@ -41,8 +41,8 @@ NC・プログラム・段取り
 - [門形マシニングセンタとは](https://ygms3208.github.io/machine-tools/double-column-machining-center/)主軸頭が2軸で傾き、同時5軸加工ができる
 - [CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)割出し5軸（3+2）：回転軸で工作物の向きを決めて固定し、3軸で削る。
 - [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)軸＝同時5軸の曲面加工（羽根車など）
-- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)
-- [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)[工作機械の選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
+- [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)「5軸」でも同時5軸と、割出し（3＋2）だけの機種がある
 - [5軸マシニングセンタで加工する部品と工程](https://ygms3208.github.io/equipment/5-axis-machining-center/)
 - [大型過給機・燃料噴射・排ガス処理の部品と製造工程](https://ygms3208.github.io/systems/large-engine-turbo-injection-aftertreatment/)
 - [ブリスク（一体翼車） OP30 翼間の荒加工](https://ygms3208.github.io/parts/blisk/op30/)

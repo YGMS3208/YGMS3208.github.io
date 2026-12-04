@@ -37,6 +37,7 @@ NEW_HERO = "クルマから航空機、建設機械、医療機器、船のエ�
 
 HIST_AT = "<h2 id=\"history\">更新履歴</h2><ul>"
 HIST_ADS = "<li>2026年12月4日　AIのクローラーとAIアシスタントによる閲覧の許可を広げ、Cookieについての説明を追加</li>"
+HIST_NAV = "<li>2026年12月4日　加工の条件から機種・仕様の範囲・台数を出す<a href=\"/machine-tools/guide/machine-selection/\">工作機械の選定ナビ</a>を追加</li>"
 HIST_NEW = ("<li>2026年12月4日　図鑑の説明と運営者の紹介を改め、はめあい・ねじの下穴・表面粗さ・硬さの換算・そのほかの工作機械の"
             "ガイドと、はめあい・下穴の計算ツールを追加</li>")
 
@@ -68,6 +69,7 @@ for p in glob.glob("**/*.html", recursive=True):
         if 'id="cookie"' not in t:
             assert ADS_AT in t; t = t.replace(ADS_AT, ADS + ADS_AT, 1)
         if HIST_ADS not in t: t = t.replace(HIST_AT, HIST_AT + HIST_ADS, 1)
+        if HIST_NAV not in t: t = t.replace(HIST_AT, HIST_AT + HIST_NAV, 1)
         t = t.replace("製造工程図鑑（旧・自動車製造工程図鑑）の運営者（Machine Tool Scout）、編集方針",
                       "製造工程図鑑の説明（9分野の部品と工程、工作機械18機種、実務ハンドブック）、運営者（Machine Tool Scout、工作機械に携わる個人）、編集方針")
     if p == "index.html": t = t.replace(OLD_HERO, NEW_HERO)

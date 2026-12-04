@@ -25,7 +25,7 @@ SHORT = (
  '<ul><li><b>回すのは工作物か工具か</b>：工作物を回して削るのが旋盤、工具を回して削るのがフライス盤・マシニングセンタ。仕上げは研削盤、歯車は歯車加工機、硬い材料や細かい形は放電加工機・レーザ加工機。</li>'
  '<li><b>動きは軸で表す</b>：X・Y・Z の直線の軸と、A・B・C の回転の軸。軸の数と組み合わせが、削れる形を決める。</li>'
  '<li><b>いまはほとんどが NC</b>：数値のプログラムでサーボモータが軸を動かし、工具の交換や工作物の着脱まで自動で行う。</li></ul>'
- '<p><a class="lnk" href="#types">18機種の種類を一覧で比べる</a>　<a class="lnk" href="#faq">よくある質問</a>　<a class="lnk" href="' + G + 'learning-path/">はじめての人の学び方</a></p>'
+ '<p><a class="lnk" href="#types">18機種の種類を一覧で比べる</a>　<a class="lnk" href="#faq">よくある質問</a>　<a class="lnk" href="' + G + 'learning-path/">はじめての人の学び方</a>　<a class="lnk" href="' + G + 'machine-selection/">加工の条件から機種を選ぶ（選定ナビ）</a></p>'
  '</article></div></section>')
 
 # ---- all machine types in one table ----

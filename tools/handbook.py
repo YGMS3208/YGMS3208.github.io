@@ -6,7 +6,7 @@ import glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, S)
 from gxstyle import CSS
 from handbook_lib import G
-import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p
+import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q
 
 # helpers from products.py (same loader as guides.py)
 _src = open(os.path.join(S, "products.py"), encoding="utf-8").read()
@@ -19,7 +19,7 @@ exec(_helpers, _g)
 e, write, read, page, crumbs_html = _g["e"], _g["write"], _g["read"], _g["page"], _g["crumbs_html"]
 
 PAGES = {}
-for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p): PAGES.update(m.PAGES)
+for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q): PAGES.update(m.PAGES)
 def pub(s): return PAGES[s].get("pub", (PUB, PUB_J))
 # display order
 ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming", "accuracy-testing", "grinding-conditions",
@@ -29,7 +29,7 @@ ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming
          "3d-scanner", "scan-to-cad", "gdt", "workholding", "setup-reduction", "coolant-mql",
          "sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation",
          "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines"]
-ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J + handbook_l.ORDER_L + handbook_l.ORDER_L_FA + handbook_m.ORDER_M + handbook_n.ORDER_N + handbook_o.ORDER_O + handbook_p.ORDER_P
+ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J + handbook_l.ORDER_L + handbook_l.ORDER_L_FA + handbook_m.ORDER_M + handbook_n.ORDER_N + handbook_o.ORDER_O + handbook_p.ORDER_P + handbook_q.ORDER_Q
 assert set(ORDER) == set(PAGES), set(ORDER) ^ set(PAGES)
 
 # ---- the learning path: each step names pages to read; handbook pages show "previous / next" along it ----
@@ -79,7 +79,7 @@ LP_CSS = (".lp>li h3{margin:0 0 4px}.lp-links{display:flex;flex-wrap:wrap;gap:8p
           "@media (max-width:640px){.lpnav{grid-template-columns:1fr}.lpnav .nx{grid-column:1}}")
 
 ALL_GUIDES = None
-GROUPS = [["learning-path", "history-industry", "conventional-machines", "other-machine-tools", "machine-tool-makers", "market-trends", "careers"],
+GROUPS = [["learning-path", "machine-selection", "history-industry", "conventional-machines", "other-machine-tools", "machine-tool-makers", "market-trends", "careers"],
           ["cutting-conditions", "cutting-tools", "tool-holders", "spindle-interfaces", "tool-presetter", "tool-management", "cam-toolpaths", "nc-programming", "threads-tap-drill"],
           ["accuracy-testing", "fits-tolerances", "surface-roughness", "rigidity-thermal", "unattended-accuracy", "gdt", "3d-scanner", "scan-to-cad", "ultra-precision"],
           ["grinding-conditions", "grinding-coolant", "coolant-mql"],
@@ -195,7 +195,7 @@ for p in glob.glob("machine-tools/*/index.html"):
     if slug in ("5-axis-machining-center", "horizontal-machining-center", "vertical-machining-center"): links += [("five-axis-utilization", "5軸で稼ぐ使い方"), ("stock-grip", "つかみ代と素材費"), ("unattended-maintenance", "無人運転の保全")]
     links += [("fits-tolerances", "はめあいと公差"), ("surface-roughness", "表面粗さ")]
     if slug in CUT: links += [("threads-tap-drill", "ねじの下穴")]
-    links += [("workpiece-feasibility", "取付・加工可否の確認")]
+    links += [("workpiece-feasibility", "取付・加工可否の確認"), ("machine-selection", "選定ナビ")]
     links += [("accuracy-testing", "精度検査"), ("maintenance-basics", "保全"), ("hydraulics", "油圧・空圧"), ("safety", "安全"), ("installation", "据付け"), ("sales-qa", "商談の細かい質問")]
     tip = ('<p class="tal hbline" style="margin-top:10px;font-size:14px">実務ハンドブック：'
            + "／".join(f'<a href="{G}{a}/">{b}</a>' for a, b in links) + "</p>")
@@ -258,7 +258,7 @@ feat = [(G + "learning-path/", "はじめての人へ", "学びの順路（10ス
         (G + "cutting-conditions/#c-basic", "計算ツール", "回転数・送り・切削動力"),
         (G + "accuracy-testing/#a-bb", "シミュレータ", "ボールバーの円の読み方"),
         ("/machine-elements/gear-guide/", "3Dで見る", "歯車のかみ合い"),
-        (G + "tool-holders/#h-types", "比較", "ツールホルダの選び方")]
+        (G + "machine-selection/", "選定ナビ", "条件から工作機械を選ぶ")]
 HOME_CSS = (".hbfeat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:clamp(28px,4vw,44px)}"
             ".hbfeat a{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border-radius:12px;background:var(--bg);box-shadow:0 0 0 1px var(--hair);transition:box-shadow .25s,transform .45s var(--spring)}"
             ".hbfeat a:hover{box-shadow:0 0 0 1px var(--accent);transform:translateY(-2px)}.hbfeat small{font-size:11.5px;letter-spacing:.14em;color:var(--mark)}.hbfeat b{font-size:16px;font-weight:500;line-height:1.5}"

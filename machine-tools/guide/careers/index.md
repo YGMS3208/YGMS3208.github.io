@@ -71,13 +71,13 @@ language: ja
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
+- [工作機械の選び方：加工の条件から機種と仕様を決める選定ナビ MACHINE SELECTION NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
+
 - [工作機械の歴史と業界：年表・分類・統計・トレンド INDUSTRY](https://ygms3208.github.io/machine-tools/guide/history-industry/)
 
 - [汎用工作機械：汎用旋盤・フライス盤・ボール盤 CONVENTIONAL](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
 
 - [中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類 OTHER MACHINE TOOLS](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
-
-- [工作機械メーカー一覧：機種別の代表的なメーカーと選び方 MACHINE TOOL MAKERS](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 

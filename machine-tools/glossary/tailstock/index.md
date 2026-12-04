@@ -42,8 +42,8 @@ language: ja
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)テーブルのねじれ、心押台の位置、内面研削ではクイルのたわみ
 - [工作機械の油圧・空圧ユニット](https://ygms3208.github.io/machine-tools/guide/hydraulics/)
 - [干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
 - [円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)
-- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-tailstock)
 

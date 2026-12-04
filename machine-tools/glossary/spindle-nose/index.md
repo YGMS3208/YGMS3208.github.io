@@ -35,9 +35,10 @@ A2形（短いテーパ7/24とボルト）、D1形（カムロック）などが
 - [ツールホルダと主軸テーパとは](https://ygms3208.github.io/machine-tools/components/tool-holder/)JIS B 6064-1:2013 2面拘束形中空テーパシャンク及び主軸端－第1部：中空テーパシャンク－寸法
 - [工作機械の精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)振れは主軸端と、300mm先の両方で測り、差から傾きを読む。
 - [干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)各軸が動ける範囲、主軸端とテーブルの距離、テーブルの大きさなど、加工できる空間の大きさ
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)X は長さ＋100mm、Y は幅＋100mm、主軸端からテーブルまではワークの高さ＋350mm（工具・ホルダ・治具の分）
 - [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)主軸端（ゲージライン）から刃先までの長さ（＋の値）
 - [工作機械の剛性・びびり・熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)マシニングセンタの主軸端の静剛性は、BT40クラスで数十N/μmが目安になる。
-- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)主軸端 A2-6 とはチャックを付ける主軸の先端の形（A2 形、短いテーパ 7/24 とボルト）と大きさ（6）。
+- [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 - [テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)
 - [ツールホルダの選び方](https://ygms3208.github.io/machine-tools/guide/tool-holders/)
 

@@ -3,7 +3,7 @@
 import json, os, re, sys
 T = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, T)
 from glossary_data import TERMS, CATS
-import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p
+import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q
 CATN = {c[0]: c[1] for c in CATS}
 cards = []
 for t in TERMS:
@@ -12,7 +12,7 @@ for t in TERMS:
     sub = (t[2] + "　" if t[2] != t[1] and t[2] != t[1].lower() else "") + t[3]
     cards.append({"file": f"g-{t[0]}.jpg", "eyebrow": "工作機械 用語辞典 ／ " + CATN[t[4]], "title": t[1], "sub": sub,
                   "panel": "ひとことで言うと", "lines": [t[6]], "detail": det, "foot": "／".join(t[5][:3])})
-for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p):
+for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q):
     for slug, p in m.PAGES.items():
         hs = [re.sub(r"<[^>]+>", "", h) for h in re.findall(r"<h2[^>]*>(.*?)</h2>", p.get("body", ""))]
         if slug == "learning-path": hs = ["工作機械とは何か", "削る仕組みと条件", "旋盤とマシニングセンタ", "工具・NCプログラム・精度・研削", "自動化・保全・安全"]

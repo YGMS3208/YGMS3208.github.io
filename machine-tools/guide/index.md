@@ -20,7 +20,7 @@ language: ja
 
 入門・全体
 
-[工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
+[工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
 
 切削と工具
 

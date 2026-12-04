@@ -38,9 +38,9 @@ language: ja
 - [サーボモータとリニアモータとは](https://ygms3208.github.io/machine-tools/components/servo-motor/)送り駆動は、位置決め精度と輪郭精度（円弧や斜めの形を指令どおりになぞる精度）を決める。
 - [工作機械の精度検査の読み方](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)
 - [幾何公差とデータムの基本](https://ygms3208.github.io/machine-tools/guide/gdt/)機械の位置決め精度、治具の基準、熱変位
-- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)機械の精度を比べるときは、カタログの位置決め精度や繰返し精度が、同じ規格・同じ表示方法で示されているかを確認する。
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)[工作機械の選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
 - [設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)据付け後の幾何精度・位置決め精度が規定値以内
-- [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
+- [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)リスト規制では、位置決め精度や同時に制御できる軸の数などの性能が基準以上の機械は、輸出に経済産業大臣の許可が要る。
 - [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 - [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)

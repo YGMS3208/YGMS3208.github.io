@@ -22,7 +22,7 @@ language: ja
 - **動きは軸で表す**：X・Y・Z の直線の軸と、A・B・C の回転の軸。軸の数と組み合わせが、削れる形を決める。
 - **いまはほとんどが NC**：数値のプログラムでサーボモータが軸を動かし、工具の交換や工作物の着脱まで自動で行う。
 
-18機種の種類を一覧で比べる よくある質問 [はじめての人の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+18機種の種類を一覧で比べる よくある質問 [はじめての人の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/) [加工の条件から機種を選ぶ（選定ナビ）](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
 
 ## はじめての人へ。
 
@@ -47,7 +47,7 @@ language: ja
 
 入門・全体
 
-[工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
+[工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
 
 切削と工具
 
@@ -220,7 +220,7 @@ language: ja
 | [レーザ加工機](https://ygms3208.github.io/machine-tools/laser-machine/) | （光） | X・Y・Z | 板の輪郭の切断 | 板金部品、フレーム | [構造図・3D](https://ygms3208.github.io/machine-tools/laser-machine/) |
 | [専用機・トランスファーマシン](https://ygms3208.github.io/machine-tools/transfer-machine/) | 工具 | ユニットごと | 1つの部品の大量生産 | エンジン部品、バルブボディ | [構造図・3D](https://ygms3208.github.io/machine-tools/transfer-machine/) |
 
-どれを選ぶかは、工作物の形・大きさ・精度・生産量で決まる。[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)で条件から機種を絞り込める。よく比べられる組み合わせは[旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)、[立形と横形の違い](https://ygms3208.github.io/machine-tools/guide/vertical-vs-horizontal-mc/)、[3軸と5軸の違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)にまとめた。
+どれを選ぶかは、工作物の形・大きさ・精度・生産量で決まる。[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)[工作機械の選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)で条件から機種を絞り込める。よく比べられる組み合わせは[旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)、[立形と横形の違い](https://ygms3208.github.io/machine-tools/guide/vertical-vs-horizontal-mc/)、[3軸と5軸の違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)にまとめた。
 
 ## NC工作機械と CNC工作機械の違い
 

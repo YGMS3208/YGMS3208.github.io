@@ -37,10 +37,10 @@ language: ja
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)
 - [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)センタの当たり、振れ止め、チャックの状態
 - [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)心押しで支える、長物は振れ止めを使う
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
 - [円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)
 - [旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 - [主軸移動形自動旋盤とは](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)
-- [クランクシャフト研削盤とは](https://ygms3208.github.io/equipment/crankshaft-grinder/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-steady-rest)
 

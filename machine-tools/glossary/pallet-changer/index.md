@@ -42,7 +42,7 @@ language: ja
 - [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)
 - [5軸マシニングセンタの活用法](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)
-- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)[工作機械の選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pallet-changer)
 

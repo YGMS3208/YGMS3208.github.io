@@ -33,6 +33,7 @@ language: ja
 - [コネクティングロッドの製造工程](https://ygms3208.github.io/parts/connecting-rod/)
 - [円筒研削盤とは](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 - [円筒研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/cylindrical-grinder/training/)細長い軸を削るかどうかで、必要なセンタ間距離、心押台の押付け力の調整、振れ止め（自動で追従する形式もある）の話が変わる。
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
 - [円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)心間距離：主軸台のセンタと心押台のセンタの最大の間隔。
 - [自動計測機（エア・電気マイクロ）とは](https://ygms3208.github.io/equipment/automatic-gauging-system/)図鑑では、シリンダーブロックのボア径・円筒度、コネクティングロッドの穴径や中心間距離、ピストンのピン穴、バルブボディ（AT油圧制御）のスプール穴、ブレーキディスクロータの厚み差（DTV）と面振れを全数測定する。
 - [舶用推進系の部品と製造工程](https://ygms3208.github.io/systems/marine-propulsion/)歯車研削盤やホブ盤では最大加工径と最大モジュール、旋盤では心間距離・振り・積載重量が機種選びの第一条件になる。

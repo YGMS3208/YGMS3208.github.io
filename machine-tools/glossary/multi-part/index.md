@@ -35,6 +35,7 @@ language: ja
 
 - [3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)1回の段取りで多くの面に届く性質を使い、安い部品の多数個取りと夜間の無人運転、素材と治具の共通化で稼ぐ使い方は5軸で稼ぐ使い方にまとめた。
 - [工作機械の自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)日20時間・休日も動かすときの、切粉の洗浄プログラム・クーラントの濃度・圧縮空気の管理は長時間の無人運転の保全、夜に寸法が外れる要因と機内計測の合否の分け方は無人運転の寸法精度、多数個取りで夜に流す仕事の作り方は5軸で稼ぐ使い方へ。
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)多数個取りと夜の無人運転で稼ぐ（5軸で稼ぐ使い方）
 - [マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
 - [ABS・ESC油圧ユニット OP20 多面穴加工](https://ygms3208.github.io/parts/abs-esc-hydraulic-unit/op20/)
 - [コネクティングロッド OP40 大端・小端穴、ボルト穴加工](https://ygms3208.github.io/parts/connecting-rod/op40/)
