@@ -36,6 +36,7 @@ OLD_HERO = "クルマ、船のエンジン、データセンターの非常用�
 NEW_HERO = "クルマから航空機、建設機械、医療機器、船のエンジンまで。部品をつくる工程と、そこで働く工作機械・検査機を、ひとつずつ解き明かす図鑑。"
 
 HIST_AT = "<h2 id=\"history\">更新履歴</h2><ul>"
+HIST_ADS = "<li>2026年12月4日　AIのクローラーとAIアシスタントによる閲覧の許可を広げ、Cookieについての説明を追加</li>"
 HIST_NEW = ("<li>2026年12月4日　図鑑の説明と運営者の紹介を改め、はめあい・ねじの下穴・表面粗さ・硬さの換算・そのほかの工作機械の"
             "ガイドと、はめあい・下穴の計算ツールを追加</li>")
 
@@ -43,6 +44,16 @@ WEBSITE_OLD = '"@type":"WebSite","@id":"https://ygms3208.github.io/#website","na
 WEBSITE_NEW = ('"@type":"WebSite","@id":"https://ygms3208.github.io/#website","name":"製造工程図鑑",'
                f'"description":"部品の製造工程と、工作機械・検査機のしくみを図解で説明する図鑑。{parts}部品・{ops}工程・{eq}設備、'
                f'工作機械18機種、実務ハンドブックとガイド{guides}ページ、用語{terms}語。",')
+
+# 2026-12-04: the old "no ads, no affiliate links" sentence goes; a short cookie note is added
+OLD_INDEP = "<p>本サイトは所属する企業とは関係のない、個人のサイトです。特定の企業や製品を推奨・宣伝するものではなく、広告やアフィリエイトリンクも掲載していません。</p>"
+NEW_INDEP = "<p>本サイトは所属する企業とは関係のない、個人のサイトです。特定の企業や製品を推奨するものではありません。</p>"
+ADS_AT = '<h2 id="analytics">アクセス解析</h2>'
+# third-party cookies: the privacy note ad programs ask for, written without announcing ads
+ADS = ('<h2 id="cookie">Cookieについて</h2>'
+       "<p>このサイトでは、Google などの第三者の配信事業者が Cookie を使い、このサイトやほかのサイトへの訪問に基づいた広告を表示することがあります。"
+       "パーソナライズ広告は、各事業者の設定（Google の場合は<a href=\"https://myadcenter.google.com/\" rel=\"nofollow noopener\" target=\"_blank\">マイアド センター</a>）で無効にできます。"
+       "Google による情報の使い方は<a href=\"https://policies.google.com/technologies/partner-sites?hl=ja\" rel=\"nofollow noopener\" target=\"_blank\">Google のポリシー</a>をご覧ください。</p>")
 
 changed = 0
 for p in glob.glob("**/*.html", recursive=True):
@@ -52,6 +63,11 @@ for p in glob.glob("**/*.html", recursive=True):
     if p == "about/index.html":
         t = OLD_SITE.sub(NEW_SITE, t)
         if HIST_NEW not in t: t = t.replace(HIST_AT, HIST_AT + HIST_NEW, 1)
+        assert OLD_INDEP in t or NEW_INDEP in t, "about page: independence paragraph not found"
+        t = t.replace(OLD_INDEP, NEW_INDEP)
+        if 'id="cookie"' not in t:
+            assert ADS_AT in t; t = t.replace(ADS_AT, ADS + ADS_AT, 1)
+        if HIST_ADS not in t: t = t.replace(HIST_AT, HIST_AT + HIST_ADS, 1)
         t = t.replace("製造工程図鑑（旧・自動車製造工程図鑑）の運営者（Machine Tool Scout）、編集方針",
                       "製造工程図鑑の説明（9分野の部品と工程、工作機械18機種、実務ハンドブック）、運営者（Machine Tool Scout、工作機械に携わる個人）、編集方針")
     if p == "index.html": t = t.replace(OLD_HERO, NEW_HERO)

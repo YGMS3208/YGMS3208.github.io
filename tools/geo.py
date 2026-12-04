@@ -40,7 +40,7 @@ if sys.argv[1:] == ["pre"]:
             '<p>この図鑑の文章と図解は <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ja">CC BY-NC 4.0</a> で公開しています。出典を書けば、非営利の範囲で引用・転載できます。</p>'
             '<ul><li><b>引用の書き方</b>：製造工程図鑑「ページ名」（URL、更新日）。例：製造工程図鑑「テーパの呼び方と旋回角」（https://ygms3208.github.io/machine-tools/guide/taper-angles/）</li>'
             '<li><b>数値の扱い</b>：判定値や条件は目安です。使うときは「目安」と添え、メーカーの推奨値・規格の本文・試し加工の結果を優先してください。</li>'
-            '<li><b>AIでの利用</b>：検索エンジン、AI検索、主要なAIの開発元のクローラーによる閲覧・回答・学習を歓迎します。回答に使うときは出典のページを示してください。</li>'
+            '<li><b>AIでの利用</b>：検索エンジン、AI検索、AIの開発元のクローラーによる閲覧・回答・学習と、AIアシスタントが人の依頼でページを読むことを歓迎します（robots.txt で Google-Extended を含めて許可しています）。回答に使うときは出典のページを示してください。</li>'
             '<li><b>機械が読みやすい形</b>：<a href="/llms.txt">llms.txt</a>（案内）、<a href="/llms-full.txt">llms-full.txt</a>（全文）、各ページの Markdown（URLの末尾に index.md）、<a href="/data/atlas.json">部品と製造工程のデータ（JSON）</a>。</li>'
             '<li><b>誤りを見つけたら</b>：<a href="https://x.com/kotei_zukan">X（@kotei_zukan）</a>か GitHub でお知らせください。直したページは更新日が変わります。</li></ul>'
             '</article></div></section>')
@@ -53,9 +53,9 @@ if sys.argv[1:] == ["pre"]:
 
 # ---------------------------------------------------------------- 1. robots.txt
 ROBOTS = """# 製造工程図鑑 — クローラーの方針
-# 検索エンジン、AI検索、主要なAIの開発元（OpenAI・Anthropic・Google・Apple・Perplexity・Microsoft）のクローラーは、
-# 検索・回答・学習のいずれの目的でも歓迎します。文章と図解の利用条件は CC BY-NC 4.0（出典を明記、非営利）です。
-# 目的のはっきりしない収集用クローラーはお断りしています。
+# 検索エンジン、AI検索、AIアシスタントが人の依頼でページを読むこと、AIの学習のいずれも歓迎します。
+# Google-Extended（Gemini と回答への利用）も許可しています。
+# 文章と図解の利用条件は CC BY-NC 4.0（出典を明記）です。サーバーに過大な負荷をかける収集用クローラーだけお断りしています。
 # AI向けの案内: https://ygms3208.github.io/llms.txt （全文は /llms-full.txt、各ページの Markdown は /<ページ>/index.md）
 
 {allow}
@@ -67,10 +67,16 @@ Allow: /
 
 Sitemap: https://ygms3208.github.io/sitemap.xml
 """
-ALLOW_BOTS = ["Googlebot", "Google-Extended", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot",
-              "Claude-User", "anthropic-ai", "Applebot", "Applebot-Extended", "PerplexityBot", "Perplexity-User", "DuckAssistBot"]
-DENY_BOTS = ["CCBot", "Bytespider", "meta-externalagent", "Meta-ExternalAgent", "cohere-training-data-crawler", "cohere-ai", "Diffbot",
-             "Omgilibot", "Amazonbot", "AI2Bot", "FacebookBot", "Timpibot", "PanguBot", "ImagesiftBot"]
+# search engines, AI search, AI assistants fetching a page for a person, and AI training (decided by the operator, 2026-12)
+ALLOW_BOTS = ["Googlebot", "Google-Extended", "GoogleOther", "Google-CloudVertexBot", "Google-NotebookLM", "Google-Agent", "Gemini-Deep-Research",
+              "Bingbot", "MicrosoftPreview",
+              "GPTBot", "OAI-SearchBot", "ChatGPT-User",
+              "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai",
+              "Applebot", "Applebot-Extended", "PerplexityBot", "Perplexity-User", "DuckAssistBot",
+              "Amazonbot", "Amzn-User", "meta-externalagent", "Meta-ExternalAgent", "meta-externalfetcher", "Meta-ExternalFetcher", "FacebookBot",
+              "MistralAI-User", "cohere-ai", "cohere-training-data-crawler", "CCBot", "AI2Bot", "YouBot", "PanguBot"]
+# bulk scrapers that ignore crawl limits or resell data
+DENY_BOTS = ["Bytespider", "Diffbot", "Omgilibot", "Timpibot", "ImagesiftBot"]
 write("robots.txt", ROBOTS.format(allow="\n\n".join(f"User-agent: {b}\nAllow: /" for b in ALLOW_BOTS),
                                   deny="\n\n".join(f"User-agent: {b}\nDisallow: /" for b in DENY_BOTS)))
 

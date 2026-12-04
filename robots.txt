@@ -1,7 +1,7 @@
 # 製造工程図鑑 — クローラーの方針
-# 検索エンジン、AI検索、主要なAIの開発元（OpenAI・Anthropic・Google・Apple・Perplexity・Microsoft）のクローラーは、
-# 検索・回答・学習のいずれの目的でも歓迎します。文章と図解の利用条件は CC BY-NC 4.0（出典を明記、非営利）です。
-# 目的のはっきりしない収集用クローラーはお断りしています。
+# 検索エンジン、AI検索、AIアシスタントが人の依頼でページを読むこと、AIの学習のいずれも歓迎します。
+# Google-Extended（Gemini と回答への利用）も許可しています。
+# 文章と図解の利用条件は CC BY-NC 4.0（出典を明記）です。サーバーに過大な負荷をかける収集用クローラーだけお断りしています。
 # AI向けの案内: https://ygms3208.github.io/llms.txt （全文は /llms-full.txt、各ページの Markdown は /<ページ>/index.md）
 
 User-agent: Googlebot
@@ -10,7 +10,25 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: Google-NotebookLM
+Allow: /
+
+User-agent: Google-Agent
+Allow: /
+
+User-agent: Gemini-Deep-Research
+Allow: /
+
 User-agent: Bingbot
+Allow: /
+
+User-agent: MicrosoftPreview
 Allow: /
 
 User-agent: GPTBot
@@ -49,22 +67,49 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-User-agent: CCBot
-Disallow: /
+User-agent: Amazonbot
+Allow: /
 
-User-agent: Bytespider
-Disallow: /
+User-agent: Amzn-User
+Allow: /
 
 User-agent: meta-externalagent
-Disallow: /
+Allow: /
 
 User-agent: Meta-ExternalAgent
-Disallow: /
+Allow: /
 
-User-agent: cohere-training-data-crawler
-Disallow: /
+User-agent: meta-externalfetcher
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
 
 User-agent: cohere-ai
+Allow: /
+
+User-agent: cohere-training-data-crawler
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: AI2Bot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: PanguBot
+Allow: /
+
+User-agent: Bytespider
 Disallow: /
 
 User-agent: Diffbot
@@ -73,19 +118,7 @@ Disallow: /
 User-agent: Omgilibot
 Disallow: /
 
-User-agent: Amazonbot
-Disallow: /
-
-User-agent: AI2Bot
-Disallow: /
-
-User-agent: FacebookBot
-Disallow: /
-
 User-agent: Timpibot
-Disallow: /
-
-User-agent: PanguBot
 Disallow: /
 
 User-agent: ImagesiftBot
