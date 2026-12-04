@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/
 description: "ホブ盤・歯車研削盤・ギヤスカイビング盤の商談で出る言葉を解説。加工できるモジュール・歯数・外径・歯幅・ねじれ角の範囲、段付き歯車のホブの逃げと肩、内歯車の加工法の選び方、精度等級と歯車研削の要否、アーバと治具、歯車測定、取付・加工可否の確かめ方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -35,6 +35,8 @@ language: ja
 | 歯車形削り（シェーパ） | 肩が近い・小ロット | 加工が遅い |
 | ブローチ | 大量生産・貫通した内歯 | 工具が高価で、歯車ごとに専用 |
 | ギヤスカイビング | 中〜大量、速く削りたい | 機械の剛性と同期の精度が要る（[仕組み](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)） |
+
+（図：内歯車は、ホブが入らないので別の方法で削る。歯車形削りは小さな歯車形の工具が上下に往復して削る（肩が近い・小ロット向き、遅い）。ブローチは歯形の刃が並んだ長い工具を引き抜いて一度に削る（大量・貫通した内歯向き、工具は専用で高価）。ギヤスカイビングは工具の軸を傾けて工作物と同期して回し、速く削る（機械の剛性と同期の精度が要る）。）
 
 ## ウォームの歯形（ZA・ZN・ZK・ZI）とウォーム研削
 
@@ -94,4 +96,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「歯車加工機の打ち合わせを読み解く：モジュール・歯数・段付き・逃げ・精度等級」https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「歯車加工機の打ち合わせを読み解く：モジュール・歯数・段付き・逃げ・精度等級」https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/（更新 2026-12-04、CC BY-NC 4.0）

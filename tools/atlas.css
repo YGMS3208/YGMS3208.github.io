@@ -677,3 +677,52 @@ main .selnav .sn-form{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
   .selnav .sn-check li{flex-direction:column;gap:0}
 }
 @media (prefers-reduced-motion:reduce){.selnav .sn-chip{transition:none}}
+/* ---------- explanatory figures in the guides (gx2d.py): shaded steel, wheels with grain, gold tools ---------- */
+.lab .x-st{fill:url(#x-st)}
+.lab .x-stv{fill:url(#x-stv)}
+.lab .x-ste{fill:url(#x-ste);stroke:var(--il-edge,#2b2f33);stroke-width:1}
+.lab .x-gw{fill:url(#x-gw);stroke:#6E6556;stroke-width:1}
+.lab .x-gwv{fill:url(#x-gwv);stroke:#6E6556;stroke-width:1}
+.lab .x-gwe{fill:url(#x-gwe);stroke:#6E6556;stroke-width:1}
+.lab .x-grn{fill:#5E5546;opacity:.38}
+.lab .x-tl{fill:url(#x-tl);stroke:#6F5726;stroke-width:1}
+.lab .x-tlv{fill:url(#x-tlv);stroke:#6F5726;stroke-width:1}
+.lab .x-fl{fill:none;stroke:#6F5726;stroke-width:.9;opacity:.75}
+.lab .x-dk{fill:url(#x-dk);stroke:#1E2226;stroke-width:1}
+.lab .x-dkv{fill:url(#x-dkv);stroke:#1E2226;stroke-width:1}
+.lab .x-pt{fill:url(#x-pt);stroke:#8E8C84;stroke-width:1}
+.lab .x-top{fill:url(#x-top);stroke:#4A5158;stroke-width:1}
+.lab .x-side{fill:url(#x-side);stroke:#4A5158;stroke-width:1}
+.lab .x-fr{fill:url(#x-fr);stroke:#4A5158;stroke-width:1}
+.lab .x-cut{fill:url(#x-hatch);stroke:#4A5158;stroke-width:1}
+.lab .x-cutw{fill:url(#x-hatchw);stroke:#6E6556;stroke-width:1}
+.lab .x-ol{fill:none;stroke:#3A4046;stroke-width:1.2;stroke-linejoin:round}
+.lab .x-st,.lab .x-stv{stroke:#4A5158;stroke-width:.8}
+.lab .x-bore{fill:#3B4148;stroke:#1E2226;stroke-width:1}
+.lab .x-hid{fill:none;stroke:#4A5158;stroke-width:.9;stroke-dasharray:3 2}
+.lab .x-shd{fill:url(#x-shd)}
+.lab .x-cl{fill:none;stroke:var(--muted);stroke-width:.8;stroke-dasharray:14 3 2 3}
+.lab .x-mfe{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round}
+.lab .x-ng{fill:none;stroke:var(--mark);stroke-width:2.4;stroke-linecap:round}
+.lab .x-ngf{fill:var(--mark);fill-opacity:.18;stroke:var(--mark);stroke-width:1.4}
+.lab .x-okf{fill:var(--accent);fill-opacity:.14;stroke:var(--accent);stroke-width:1.2}
+.lab .x-ar{fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round}
+.lab .x-ah{fill:var(--accent)}
+.lab .x-arm{fill:none;stroke:var(--mark);stroke-width:2;stroke-linecap:round}
+.lab .x-ahm{fill:var(--mark)}
+.lab .x-dim{fill:none;stroke:var(--ink2);stroke-width:.8}
+.lab .x-dh{fill:var(--ink2)}
+.lab .x-ldr{fill:none;stroke:var(--ink2);stroke-width:.8}
+.lab .x-ld{fill:var(--ink2)}
+.lab .x-ldm{fill:var(--mark);stroke:var(--paper);stroke-width:1.2}
+.lab .x-chip{fill:none;stroke:#8A6A2E;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lab .x-spk{stroke:#E2662F;stroke-width:1.2;stroke-linecap:round;opacity:.85}
+.lab .x-cool{fill:none;stroke:#6FA6D8;stroke-width:2.2;stroke-dasharray:1 4;stroke-linecap:round}
+.lab .x-gh{fill:none;stroke:var(--ink2);stroke-width:1;stroke-dasharray:4 3;opacity:.6}
+.lab .x-flr{fill:none;stroke:var(--ink2);stroke-width:1}
+.lab text.x-view{font-size:10.5px;letter-spacing:.12em;fill:var(--muted)}
+.lab text.ttl{font-weight:700;fill:var(--ink);font-size:13px}
+.lab.x-ill svg{max-width:720px;margin:0 auto}
+@media (max-width:760px){.lab.x-ill .x-sc{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:thin}.lab.x-ill .x-sc svg{min-width:560px}.lab.x-ill::before{content:"横にスクロールして全体を見る →";display:block;text-align:right;font-size:11px;letter-spacing:.04em;color:var(--muted);margin-bottom:4px}}
+@media print{.lab.x-ill::before{content:none}}
+@media print{.lab.x-ill .x-sc svg{min-width:0}}

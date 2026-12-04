@@ -319,19 +319,10 @@ PAGES["meeting-machining-center"] = dict(
 {NOTE("数値の扱い", "仕様の値は機種で大きく違う。仕様書と、メーカーの干渉図で確かめること。")}
 ''')
 
-# ---- figure: cylindrical grinder — centres, shoulder, gauge
+# ---- figure: cylindrical grinder seen from above (2026-12-04: redrawn; the wheel's axis is parallel to the work, so it is a rectangle)
 def fig_cyl():
-    b = poly([(30, 230), (610, 230), (610, 250), (30, 250)], "body2")
-    b += poly([(40, 150), (110, 150), (110, 230), (40, 230)], "body") + poly([(530, 160), (600, 160), (600, 230), (530, 230)], "body")
-    b += poly([(110, 182), (130, 190), (110, 198)], "jaw") + poly([(530, 182), (510, 190), (530, 198)], "jaw")
-    b += poly([(130, 170), (300, 170), (300, 160), (420, 160), (420, 175), (510, 175), (510, 205), (420, 205), (420, 220), (300, 220), (300, 210), (130, 210)], "wk")
-    b += line(30, 190, 610, 190, "cl")
-    b += circ(330, 98, 58, "body") + circ(330, 98, 16, "body2")
-    b += dim(110, 270, 530, 270, "心間距離（センタ間の最大の長さ）", (0, 18))
-    b += arrow(420, 112, 420, 150) + txt(426, 108, "肩", "acc")
-    b += poly([(470, 120), (490, 120), (490, 172), (470, 172)], "ghost") + txt(492, 116, "定寸装置の測定子", "sm")
-    b += txt(330, 24, "砥石", "b", "middle")
-    return fig(640, 300, "円筒研削盤の心間・肩・定寸", b, "工作物を両端のセンタで支えて回し、砥石で外径を仕上げる。肩（段）のすぐ横を削れるか、定寸装置の測定子が入る場所があるか、心間距離に収まるかを確かめる。")
+    import figs_a
+    return figs_a.fig_cyl_plan()
 
 PAGES["meeting-cylindrical-grinder"] = dict(
  pub=PUB_H,

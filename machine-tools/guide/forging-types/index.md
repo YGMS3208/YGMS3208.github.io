@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/forging-types/
 description: "鍛造の種類と選び方。熱間・温間・冷間鍛造の温度・精度・用途の違い、型鍛造（バリあり・密閉）と自由鍛造・リングローリング・パーツフォーマ、鍛流線と強さ、抜き勾配と削り代、トリム・熱処理・機械加工へのつなぎ方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -29,6 +29,8 @@ language: ja
 ## 鍛造品が強い理由（鍛流線）
 
 鍛造では、金属の組織が形に沿って流れるように並ぶ（鍛流線）。途切れずに流れていると、疲れと衝撃に強い。丸棒から削り出すと鍛流線が切れるので、繰り返しの力を受けるクランクシャフト・コンロッド・ランディングギアは鍛造でつくる。
+
+（図：鍛造では、金属の組織が形に沿って流れるように並ぶ（鍛流線、右）。丸棒から削り出すと流れが角で切れ（左）、そこから疲れの割れが始まりやすい。繰り返しの力を受けるクランクシャフト・コンロッド・ランディングギアは鍛造でつくる。）
 
 ## 機械加工へのつなぎ方
 
@@ -85,4 +87,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「鍛造の種類と選び方：熱間・温間・冷間、型鍛造と自由鍛造、精度と削り代」https://ygms3208.github.io/machine-tools/guide/forging-types/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「鍛造の種類と選び方：熱間・温間・冷間、型鍛造と自由鍛造、精度と削り代」https://ygms3208.github.io/machine-tools/guide/forging-types/（更新 2026-12-04、CC BY-NC 4.0）

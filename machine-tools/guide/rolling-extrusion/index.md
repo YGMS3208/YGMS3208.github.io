@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/
 description: "素材をつくる塑性加工の基本。熱間圧延と冷間圧延（鋼板・形鋼）、押出し（アルミ形材）、引抜き（管・線・磨き棒）、転造（ねじ・スプライン・フィレット）のしくみと特徴、削る前の素材の状態（残留応力・黒皮・加工硬化）との関係。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-04
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -27,6 +27,8 @@ language: ja
 ## 転造（ねじ・スプライン・フィレット）
 
 転造は、切りくずを出さずに表面を押し込んで形をつくる。**金属の流れが途切れず、表面が加工硬化し、圧縮の残留応力が残る**ので、削ったねじより疲れに強い。航空機のボルトは、熱処理の後に転造するのが決まり（[チタン合金](https://ygms3208.github.io/machine-tools/guide/material-ti64/)のページ・[チタンファスナ](https://ygms3208.github.io/parts/titanium-fastener/)）。クランクシャフトの軸の付け根の丸みを押し固めるフィレットロールも同じ考え方。
+
+（図：削ったねじは、素材の組織の流れ（青の線）が山の側面で切れる（左）。転造は表面を押し込んで山をつくるので、流れが途切れず形に沿い、表面が加工硬化して圧縮の残留応力が残る（右）。そのため削ったねじより疲れに強い。）
 
 | 項目 | 目安 |
 |---|---|
@@ -80,4 +82,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「圧延・押出し・引抜き・転造：素材と形材をつくる塑性加工」https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「圧延・押出し・引抜き・転造：素材と形材をつくる塑性加工」https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/（更新 2026-12-04、CC BY-NC 4.0）

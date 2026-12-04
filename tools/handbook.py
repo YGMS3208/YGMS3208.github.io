@@ -20,6 +20,16 @@ e, write, read, page, crumbs_html = _g["e"], _g["write"], _g["read"], _g["page"]
 
 PAGES = {}
 for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q): PAGES.update(m.PAGES)
+# explanatory figures for sections that were text only (figs_*.py): each goes right after the first paragraph or list of its section
+import figs_a, figs_b, figs_c
+def _put_fig(slug, sec, html):
+    b = PAGES[slug]["body"]; i = b.find(f'<h2 id="{sec}">')
+    assert i >= 0, f"figure: section {slug}#{sec} not found"
+    m = re.compile(r"</p>|</ul>|</ol>|</table></div>").search(b, i)
+    j = m.end() if m and (b.find("<h2", i + 4) < 0 or m.start() < b.find("<h2", i + 4)) else (b.find("<h2", i + 4) if b.find("<h2", i + 4) >= 0 else len(b))
+    PAGES[slug]["body"] = b[:j] + "\n" + html + "\n" + b[j:]
+for _m in (figs_a, figs_b, figs_c):
+    for (_slug, _sec), _f in _m.FIGS.items(): _put_fig(_slug, _sec, _f())
 def pub(s): return PAGES[s].get("pub", (PUB, PUB_J))
 # display order
 ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming", "accuracy-testing", "grinding-conditions",

@@ -25,6 +25,7 @@ bash tools/pipeline.sh
 | `industries.py` + `industries_data.py` + `industries_more.py` + `drawings_ind.py` | 航空機・建設機械・鉄道・医療機器・ロボット・半導体製造装置の業界・系統・部品・工程ページと、件数・メニュー・逆リンク・検索などの更新 |
 | `mt_hub.py` | 工作機械のハブ：短い答え・18機種の一覧表・よくある質問 |
 | `ilu_check.py` | 図の水準の点検（図形の数・輪郭線・文字・大きさ・未定義クラス）。満たさなければパイプラインを止める。`/_preview_ilu.html` で元の図と並べて見る |
+| `gx2d.py` + `figs_a.py`〜`figs_c.py` + `figdefs.py` + `fig_audit.py` | ガイドの説明図（2D）：`gx2d.py` が部品（鋼の軸・砥石・刃物・断面・寸法・引出線）とグラデーション、`figs_*.py` が節ごとの図（`handbook.py` が節に入れる）、`figdefs.py` が説明図のあるページにグラデーションを入れ、`fig_audit.py` がまだ文字だけの節を `figure-report.md` に出す。`python3 tools/gx2d.py` で `/_preview_fig.html` |
 | `drawings.py` + `iso.py` | 新しい部品・設備の等角図（SVG）を描くライブラリと図 |
 | `gear_guide.py` | 歯車の解説ページ |
 | `guides.py` | ガイド（トルク線図、干渉図、案内面、クーラント、保全基準）とフィジカルAIのページ |
