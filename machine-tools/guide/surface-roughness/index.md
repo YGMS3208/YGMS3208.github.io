@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/surface-roughness/
 description: "Raは平均線からの凸凹の平均、Rzは最も高い山から深い谷まで。Ra 1.6は旋削・フライスの仕上げ、Ra 0.4以下は研削の目安。図面記号の読み方、▽▽▽との対応表、加工法ごとの粗さ、理論粗さf²/8r、測り方を解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,6 +36,8 @@ language: ja
 | √ に丸（○） | 除去加工をしない面（鋳肌・鍛造肌のまま） |
 | Ra 1.6 の上下2つの値 | 上限と下限（U・L を付けて書くこともある） |
 | 筋目の方向の記号（＝、⊥、X、M、C、R） | 加工の跡の向き。＝は投影面に平行、C は同心円、X は交差（ホーニングなど） |
+
+粗さの記号を、材料・熱処理・めっきの指示と合わせて1枚の図面で読む練習は[表面粗さ・材料・熱処理・めっきの指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-surface-material/)にある。
 
 ## 古い仕上げ記号（▽）との対応
 
@@ -115,4 +117,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「表面粗さRa・Rzとは：図面の記号、仕上げ記号（▽）との対応、加工法ごとの目安」https://ygms3208.github.io/machine-tools/guide/surface-roughness/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「表面粗さRa・Rzとは：図面の記号、仕上げ記号（▽）との対応、加工法ごとの目安」https://ygms3208.github.io/machine-tools/guide/surface-roughness/（更新 2026-12-05、CC BY-NC 4.0）

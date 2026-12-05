@@ -39,7 +39,7 @@ language: ja
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)
 - [穴あけ・タップの不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)
 - [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)
-- [鍛造の種類と選び方](https://ygms3208.github.io/machine-tools/guide/forging-types/)
+- [図面の問い合わせの仕方](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-mill-scale)
 

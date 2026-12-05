@@ -34,6 +34,7 @@ language: ja
 
 ## 限界ゲージが出てくるページ
 
+- [寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)マイクロメータ（読み 0.001mm）か、限界ゲージ（通り側・止まり側）。
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-limit-gauge)

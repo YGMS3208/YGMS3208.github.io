@@ -37,14 +37,14 @@ language: ja
 - [歯車の教科書](https://ygms3208.github.io/machine-elements/gear-guide/)
 - [センタレス研削盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/centerless-grinder/training/)どこから焼けたか分からず、前後のロットを全数検査したり、廃却したりすることになる。
 - [歯車研削盤とは](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
+- [図面のどこで加工の値段が決まるか](https://ygms3208.github.io/machine-tools/guide/drawing-cost/)公差の厳しい所の数、成績書、全数検査
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)バルクハウゼンノイズ検査：磁気で表面の状態を見る非破壊の方法で、全数検査にも使える。
 - [設備計画の基本](https://ygms3208.github.io/machine-tools/guide/line-planning/)初期流動：量産を始めた後の一定期間、全数検査や頻度を上げた検査で品質を監視する。
 - [フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)量産の全数検査から入り、効果が数字で見えやすい。
-- [ヘアピン巻線とは](https://ygms3208.github.io/methods/coil-winding/)電気的な全数検査：巻線抵抗、絶縁抵抗、耐電圧、インパルス試験（高電圧のパルスをかけ、巻線内部の短絡を見つける試験）で確認する。
+- [ヘアピン巻線とは](https://ygms3208.github.io/methods/coil-winding/)
 - [部品の検査方法](https://ygms3208.github.io/methods/inspection/)
 - [自動車の塗装工程](https://ygms3208.github.io/methods/painting/)
 - [自動車部品の製造工程](https://ygms3208.github.io/automotive/)
-- [歯車かみあい試験機とは](https://ygms3208.github.io/equipment/gear-rolling-tester/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-inline-inspection)
 

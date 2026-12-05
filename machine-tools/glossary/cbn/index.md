@@ -43,9 +43,9 @@ language: ja
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)
 - [研削の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)
+- [図面の表面粗さ・材料記号・熱処理・めっき指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-surface-material/)
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)
 - [研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)
-- [硬さの換算表（HRC・HV・HB）](https://ygms3208.github.io/machine-tools/guide/hardness-conversion/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-cbn)
 

@@ -260,6 +260,10 @@ language: ja
 
 [工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
 
+図面の読み方と加工の基本
+
+[図面の読み方の基本](https://ygms3208.github.io/machine-tools/guide/drawing-basics/)[寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)[表面粗さ・材料・熱処理・めっきの指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-surface-material/)[図面から加工工程を読む](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/)[図面のどこで値段が決まるか](https://ygms3208.github.io/machine-tools/guide/drawing-cost/)[図面の問い合わせの仕方](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/)
+
 切削と工具
 
 [切削条件の決め方と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)[切削工具の種類・材種と、傷み方の見分け方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)[ツールホルダの選び方](https://ygms3208.github.io/machine-tools/guide/tool-holders/)[主軸インタフェースの比較](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)[ツールプリセッタと工具データの管理](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)[工具管理](https://ygms3208.github.io/machine-tools/guide/tool-management/)[CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)[NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)[ねじの下穴径の早見表](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)

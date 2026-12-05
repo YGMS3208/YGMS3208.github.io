@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/fits-tolerances/
 description: "H7/g6はφ25ですきま7〜41μmのすきまばめ。はめあいの記号の読み方、公差等級IT5〜IT11の表、よく使うはめあい11種の数値と使う所、記号から寸法とすきま・しめしろを出す計算ツール。JIS B 0401（ISO 286）による。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -27,6 +27,8 @@ language: ja
 | 穴基準と軸基準 | 穴を H に固定して軸を変えるのが穴基準（ふつうはこちら。穴はリーマやゲージが決まった寸法なので）。軸を h に固定するのが軸基準（引抜き材の軸をそのまま使うときなど） |
 
 （図：穴を H7 に決め、軸の記号を変えるだけで、すきまばめからしまりばめまで選べる（穴基準はめあい）。軸が穴の箱より下ならいつもすきま、上ならいつもしめしろ、重なれば中間ばめ。値は JIS B 0401（ISO 286）の φ18〜30 の段。）
+
+図面の公差の書き方（±・上下の値・記号）と普通公差の表は、初心者向けの[寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)で、練習図面を使って説明している。
 
 ## 公差等級（IT）の表：寸法ごとの公差の幅
 
@@ -139,4 +141,4 @@ JIS B 0405（ISO 2768-1）の普通公差の等級（精級 f・中級 m・粗�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「はめあいと寸法公差：H7/g6とは、公差等級ITとすきま・しめしろの計算」https://ygms3208.github.io/machine-tools/guide/fits-tolerances/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「はめあいと寸法公差：H7/g6とは、公差等級ITとすきま・しめしろの計算」https://ygms3208.github.io/machine-tools/guide/fits-tolerances/（更新 2026-12-05、CC BY-NC 4.0）

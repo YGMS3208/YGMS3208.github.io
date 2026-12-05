@@ -43,9 +43,9 @@ language: ja
 - [CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)溝、難削材、長い刃のエンドミルを有効に使う
 - [汎用工作機械とは](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)立形と横形：立形は主軸が縦で、エンドミルや正面フライスで平面・溝・段を削る。
 - [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)
+- [図面のどこで加工の値段が決まるか](https://ygms3208.github.io/machine-tools/guide/drawing-cost/)
+- [寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)
 - [硬さの換算表（HRC・HV・HB）](https://ygms3208.github.io/machine-tools/guide/hardness-conversion/)
-- [旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)
-- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-end-mill)
 

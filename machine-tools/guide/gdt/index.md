@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/gdt/
 description: "幾何公差（GD&T、JIS B 0021／ISO 1101）を工作機械の現場向けに解説。形状・姿勢・位置・振れの公差の種類と意味、データムとデータム系（3-2-1）、最大実体公差方式（MMR）とボーナス公差、独立の原則と包絡の条件、加工での決め方と三次元測定機・3Dスキャナでの測り方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -37,6 +37,8 @@ language: ja
 - 第3データム（C）：1点で当てる（1つ）。
 
 図面のデータムと、加工の基準（治具の受け面）と、測定の基準をそろえることが、品質を安定させる近道である。そろっていないと、加工では合格、測定では不合格、ということが起きる。
+
+データムが書いていない図面で、どこを基準に削り、どこで測るかを確かめる方法は[寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)と[図面の問い合わせの仕方](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/)にまとめた。
 
 ## 最大実体公差方式（MMR）
 
@@ -79,4 +81,4 @@ ISO の考え方（独立の原則）では、寸法公差と幾何公差は別�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「幾何公差とデータム：図面の「形」と「位置」の決まり」https://ygms3208.github.io/machine-tools/guide/gdt/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「幾何公差とデータム：図面の「形」と「位置」の決まり」https://ygms3208.github.io/machine-tools/guide/gdt/（更新 2026-12-05、CC BY-NC 4.0）

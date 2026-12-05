@@ -34,14 +34,14 @@ language: ja
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)加工硬化しやすい。切込みと送りを小さくしすぎない。構成刃先に注意…
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)
 - [深絞り加工とは](https://ygms3208.github.io/machine-tools/guide/deep-drawing/)
+- [図面の表面粗さ・材料記号・熱処理・めっき指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-surface-material/)粘って削りにくい、加工硬化する。{A('material-sus304', 'SUS304')}…
 - [塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/)
 - [A5052とは](https://ygms3208.github.io/machine-tools/guide/material-a5052/)
 - [インコネル718とは](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)加工硬化が強い。刃先でこすらず、切込みは前の加工で硬くなった層より深くとる。…
-- [SUS303とは](https://ygms3208.github.io/machine-tools/guide/material-sus303/)加工硬化と熱の問題は SUS304 と同じ。
+- [SUS303とは](https://ygms3208.github.io/machine-tools/guide/material-sus303/)
 - [SUS316・SUS316Lとは](https://ygms3208.github.io/machine-tools/guide/material-sus316/)
 - [Ti-6Al-4Vとは](https://ygms3208.github.io/machine-tools/guide/material-ti64/)
 - [圧延・押出し・引抜き・転造とは](https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/)
-- [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-work-hardening)
 

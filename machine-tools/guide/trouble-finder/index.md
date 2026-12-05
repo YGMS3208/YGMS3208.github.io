@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/trouble-finder/
 description: "工作機械の現場の困りごとから、原因の候補と読むべきページを引ける逆引き一覧。びびり、面粗さ、寸法のばらつき、熱、穴の位置、研削焼け、工具の欠けと抜け、切りくず、送り軸のアラーム、主軸の異音、チャックの把握力、段取りの長さ、稼働の低さ、衝突、安全。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -76,6 +76,17 @@ language: ja
 | 長い工具・大径工具が入らない | 最大工具長さ・隣接工具なしの径、テーブル上面〜主軸端面 | [ATC の仕様](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/#m-atc) |
 | 据え付けたら精度が出ない | レベル、基礎、輸送金具、温度 | [レベル出しと再調整](https://ygms3208.github.io/machine-tools/guide/installation/#i-level) |
 
+## 図面と見積りの困りごと
+
+| 困りごと | まず見ること | 読むページ |
+|---|---|---|
+| 図面の問い合わせが何往復もかかる | 図面で答えられることはその場で。決められないことだけをまとめて1回で | [図面の問い合わせの仕方](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/#di-flow) |
+| 見積りの前に何を確かめればよいか分からない | 版・数量・材料・普通公差・基準・めっきの前後など20項目 | [確かめる20の項目](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/#di-20) |
+| 公差が書いていない寸法をどうするか | 表題欄の普通公差（JIS B 0405 の f・m・c・v） | [普通公差の表](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/#dd-general) |
+| キリ・ザグリ・深さの指示が読めない | 直径→種類→深さの順に読む | [穴の指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/#dd-holes) |
+| 加工の値段が高い・会社で倍ちがう | 公差・内側の角R・つかみ直しの回数・数量 | [値段を上げる10の指示](https://ygms3208.github.io/machine-tools/guide/drawing-cost/#dc-ten) |
+| 図面からどの機械でつくるか分からない | 形が機械を、公差が仕上げを、熱処理が順番を決める | [形と機械の対応](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/#dp-map) |
+
 ## ほかのガイド
 
 - [旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず DEFECTS: TURNING](https://ygms3208.github.io/machine-tools/guide/defects-turning/)
@@ -93,4 +104,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-05、CC BY-NC 4.0）

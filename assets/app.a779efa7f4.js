@@ -1946,3 +1946,28 @@ addEventListener("pagehide", function(){
 });
 /* print: the CSS folds only on screens, nothing to do */
 })();
+
+/* ---------- quiz (確かめ問題): <div class="quiz" data-a="2"><p class="qq">…</p><ol class="qo"><li>…</li></ol><p class="qe">…</p></div>
+   The choices become buttons; one tap shows right or wrong and the reason. Without the script the answer is simply printed. */
+(function(){
+"use strict";
+var d = document;
+d.querySelectorAll(".quiz[data-a]").forEach(function(q){
+  var ans = +q.getAttribute("data-a"), lis = q.querySelectorAll(".qo > li"), qe = q.querySelector(".qe");
+  if(!lis.length || !qe) return;
+  qe.setAttribute("aria-live", "polite");
+  lis.forEach(function(li, i){
+    var b = d.createElement("button"); b.type = "button";
+    var k = d.createElement("span"); k.className = "k"; k.textContent = (i + 1) + "．";
+    var t = d.createElement("span"); while(li.firstChild) t.appendChild(li.firstChild);
+    b.appendChild(k); b.appendChild(t); li.appendChild(b);
+    b.addEventListener("click", function(){
+      if(q.classList.contains("done")) return;
+      lis[ans - 1].classList.add("ok"); if(i !== ans - 1) li.classList.add("ng");
+      q.classList.add("done");
+      lis.forEach(function(x){ x.querySelector("button").disabled = true; });
+    });
+  });
+  q.classList.add("on");
+});
+})();

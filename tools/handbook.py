@@ -6,7 +6,7 @@ import difflib, glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, S)
 from gxstyle import CSS
 from handbook_lib import G
-import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q
+import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q, handbook_r
 
 # helpers from products.py (same loader as guides.py)
 _src = open(os.path.join(S, "products.py"), encoding="utf-8").read()
@@ -19,16 +19,16 @@ exec(_helpers, _g)
 e, write, read, page, crumbs_html = _g["e"], _g["write"], _g["read"], _g["page"], _g["crumbs_html"]
 
 PAGES = {}
-for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q): PAGES.update(m.PAGES)
+for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q, handbook_r): PAGES.update(m.PAGES)
 # explanatory figures for sections that were text only (figs_*.py): each goes right after the first paragraph or list of its section
-import figs_a, figs_b, figs_c
+import figs_a, figs_b, figs_c, figs_d
 def _put_fig(slug, sec, html):
     b = PAGES[slug]["body"]; i = b.find(f'<h2 id="{sec}">')
     assert i >= 0, f"figure: section {slug}#{sec} not found"
     m = re.compile(r"</p>|</ul>|</ol>|</table></div>").search(b, i)
     j = m.end() if m and (b.find("<h2", i + 4) < 0 or m.start() < b.find("<h2", i + 4)) else (b.find("<h2", i + 4) if b.find("<h2", i + 4) >= 0 else len(b))
     PAGES[slug]["body"] = b[:j] + "\n" + html + "\n" + b[j:]
-for _m in (figs_a, figs_b, figs_c):
+for _m in (figs_a, figs_b, figs_c, figs_d):
     for (_slug, _sec), _f in _m.FIGS.items(): _put_fig(_slug, _sec, _f())
 def pub(s): return PAGES[s].get("pub", (PUB, PUB_J))
 # display order
@@ -39,7 +39,7 @@ ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming
          "3d-scanner", "scan-to-cad", "gdt", "workholding", "setup-reduction", "coolant-mql",
          "sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation",
          "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines"]
-ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J + handbook_l.ORDER_L + handbook_l.ORDER_L_FA + handbook_m.ORDER_M + handbook_n.ORDER_N + handbook_o.ORDER_O + handbook_p.ORDER_P + handbook_q.ORDER_Q
+ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J + handbook_l.ORDER_L + handbook_l.ORDER_L_FA + handbook_m.ORDER_M + handbook_n.ORDER_N + handbook_o.ORDER_O + handbook_p.ORDER_P + handbook_q.ORDER_Q + handbook_r.ORDER_R
 assert set(ORDER) == set(PAGES), set(ORDER) ^ set(PAGES)
 
 # ---- the learning path: each step names pages to read; handbook pages show "previous / next" along it ----
@@ -55,7 +55,7 @@ STEPS = [
  ("自動化と設備計画", "ローダ・ロボット、タクトと台数、投資回収。", [("/machine-tools/automation/", "自動化・周辺機器"), (G + "automation-planning/", "工作機械の自動化の進め方"), (G + "industrial-robots/", "産業用ロボットの種類"), (G + "line-planning/", "設備計画の基本"), (G + "spindle-torque-chart/", "主軸のトルク線図の見方")]),
  ("保全と安全", "止めないための点検と、事故を起こさないための決まり。", [(G + "maintenance-basics/", "工作機械の保全"), (G + "safety/", "工作機械の安全"), ("/machine-tools/troubles/", "トラブル事例集")]),
 ]
-ADV = [(G + "trouble-finder/", "困りごとから探す"), (G + "defects-turning/", "加工不良の原因と対策"), (G + "machine-tool-makers/", "工作機械メーカー一覧"), (G + "rigidity-thermal/", "剛性・びびり・熱変位を数字で見る"), (G + "maintenance-standards/", "設備規格と完成立会いの指摘事項"), ("/machine-tools/physical-ai/", "フィジカルAIと工作機械"), ("/machine-tools/glossary/", "用語辞典")]
+ADV = [(G + "drawing-basics/", "図面の読み方（全6回）"), (G + "trouble-finder/", "困りごとから探す"), (G + "defects-turning/", "加工不良の原因と対策"), (G + "machine-tool-makers/", "工作機械メーカー一覧"), (G + "rigidity-thermal/", "剛性・びびり・熱変位を数字で見る"), (G + "maintenance-standards/", "設備規格と完成立会いの指摘事項"), ("/machine-tools/physical-ai/", "フィジカルAIと工作機械"), ("/machine-tools/glossary/", "用語辞典")]
 
 def learning_body():
     li = []
@@ -90,6 +90,7 @@ LP_CSS = (".lp>li h3{margin:0 0 4px}.lp-links{display:flex;flex-wrap:wrap;gap:8p
 
 ALL_GUIDES = None
 GROUPS = [["learning-path", "machine-selection", "history-industry", "conventional-machines", "other-machine-tools", "machine-tool-makers", "market-trends", "careers"],
+          handbook_r.ORDER_R,
           ["cutting-conditions", "cutting-tools", "tool-holders", "spindle-interfaces", "tool-presetter", "tool-management", "cam-toolpaths", "nc-programming", "threads-tap-drill"],
           ["accuracy-testing", "fits-tolerances", "surface-roughness", "rigidity-thermal", "unattended-accuracy", "gdt", "3d-scanner", "scan-to-cad", "ultra-precision"],
           ["grinding-conditions", "grinding-coolant", "coolant-mql"],
@@ -153,7 +154,7 @@ for s in ORDER: build(s)
 # ---------------------------------------------------------------------
 # links
 # ---------------------------------------------------------------------
-GROUP_NAMES = ["入門・全体", "切削と工具", "精度と測定", "研削とクーラント", "生産技術・段取り", "ロボット・自動化・フィジカルAI", "保全・安全", "材料と削り方", "塑性加工（プレス・鍛造・板金）", "加工不良の原因と対策", "仕様書と商談"]
+GROUP_NAMES = ["入門・全体", "図面の読み方と加工の基本", "切削と工具", "精度と測定", "研削とクーラント", "生産技術・段取り", "ロボット・自動化・フィジカルAI", "保全・安全", "材料と削り方", "塑性加工（プレス・鍛造・板金）", "加工不良の原因と対策", "仕様書と商談"]
 def grouped():
     rows = []
     for name, grp in zip(GROUP_NAMES, GROUPS):

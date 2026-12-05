@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/sales-qa/
 description: "工作機械の商談・仕様打ち合わせでよく聞かれる細かい質問と答えの目安。テーパの旋回角（1/20、7/24、モールステーパ、5度は全角か半角か）、旋盤の振り・バー能力・X軸の直径指定・主軸端、研削盤の砥石の周速・旋回範囲・内研軸、マシニングセンタの積載質量・隣接工具・Tool to Tool・プルスタッド・定格出力・位置決め精度、電源容量・エア・基礎・輸送金具・輸出の規格。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -114,6 +114,8 @@ language: ja
 
 目安として、油性の研削液を使う研削盤は20年前後（オーバーホールでさらに使う例も）、水溶性クーラントのマシニングセンタは15年前後。使い方と保守、NC 装置の部品の供給期限で変わる。→ [寿命の目安](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/#r-life)
 
+図面について聞かれたときに、その場で答えられること・設計者に聞くことの分け方は[図面の問い合わせの仕方](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/)に、図面の読み方は[図面の読み方（全6回）](https://ygms3208.github.io/machine-tools/guide/drawing-basics/)にまとめた。
+
 ## マシニングセンタ
 
 **Q. テーブル積載質量は治具込みか**
@@ -185,4 +187,4 @@ CE マーキングが要る。機械指令は EU の機械規則（2023/1230）�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「商談でよく聞かれる細かい質問：答えの目安と確かめ方」https://ygms3208.github.io/machine-tools/guide/sales-qa/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「商談でよく聞かれる細かい質問：答えの目安と確かめ方」https://ygms3208.github.io/machine-tools/guide/sales-qa/（更新 2026-12-05、CC BY-NC 4.0）

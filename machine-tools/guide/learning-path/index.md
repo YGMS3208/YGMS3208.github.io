@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/learning-path/
 description: "工作機械をはじめて学ぶ人のための10ステップの学習順路。工作機械とは、切削の基本と切削条件、NC旋盤とマシニングセンタ、切削工具、NCプログラム（Gコード）、精度と測定、研削、自動化と設備計画、保全と安全まで、読む順番と各ステップで身に付けることをまとめた。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -49,7 +49,7 @@ Gコード、座標系、工具補正、プログラム例。
 
 現場の判断に踏み込む人には、次のページもある。
 
-[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)[加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)[フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)
+[図面の読み方（全6回）](https://ygms3208.github.io/machine-tools/guide/drawing-basics/)[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)[加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)[フィジカルAIと工作機械](https://ygms3208.github.io/machine-tools/physical-ai/)[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)
 
 わからない言葉は、本文の点線の下線をクリックすると[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)で引ける。
 
@@ -68,4 +68,4 @@ Gコード、座標系、工具補正、プログラム例。
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の学び方：はじめての10ステップ」https://ygms3208.github.io/machine-tools/guide/learning-path/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の学び方：はじめての10ステップ」https://ygms3208.github.io/machine-tools/guide/learning-path/（更新 2026-12-05、CC BY-NC 4.0）

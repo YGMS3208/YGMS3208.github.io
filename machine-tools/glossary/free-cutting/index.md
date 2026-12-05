@@ -32,6 +32,7 @@ language: ja
 
 ## 快削鋼が出てくるページ
 
+- [図面の表面粗さ・材料記号・熱処理・めっき指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-surface-material/)
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)C2700 は鉛の少ない黄銅で、快削黄銅（C3604）より切りくずが長くつながる
 - [C3604とは](https://ygms3208.github.io/machine-tools/guide/material-c3604/)
 - [SUS304とは](https://ygms3208.github.io/machine-tools/guide/material-sus304/)硫黄を入れた快削ステンレス。削りやすいが、さびにくさと溶接性は劣る…

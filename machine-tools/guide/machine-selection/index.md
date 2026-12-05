@@ -39,6 +39,8 @@ language: ja
 | 歯車 | NC旋盤（素材）→ [ホブ盤](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/) | 内歯車・段のすぐ近くの歯は[スカイビング盤](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)、焼入れ後の精度は[歯車研削盤](https://ygms3208.github.io/machine-tools/gear-grinding-machine/) |
 | 板金 | [レーザ加工機](https://ygms3208.github.io/machine-tools/laser-machine/) | 曲げは[プレスブレーキ](https://ygms3208.github.io/machine-tools/guide/bending/)、量産の打抜きは[プレス](https://ygms3208.github.io/machine-tools/guide/press-machines/) |
 
+図面の形・公差・熱処理から、機械と工程の順番を読む考え方は[図面から加工工程を読む](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/)で、1つの部品を通しで説明している。
+
 ## 大きさで決まる仕様の目安
 
 機械の大きさは、ワークの寸法に「工具・治具・つかむ部分」の余裕を足して決める。次の表は打ち合わせの最初に使う目安で、実際は干渉図と仕様書で確かめる。

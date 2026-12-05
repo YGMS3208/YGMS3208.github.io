@@ -34,12 +34,12 @@ language: ja
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)切削タップの下穴径は「呼び径−ピッチ」（M10×1.5なら8.5mm）。
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)下穴の位置は直せない。リーマは寸法と面、ボーリングは位置も直せる…
 - [穴あけ・タップの不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)
-- [SCM435とは](https://ygms3208.github.io/machine-tools/guide/material-scm435/)タップは下穴をきちんとあけ、同期タップで送りを合わせる。
+- [寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)ドリルの後にリーマかボーリング（下穴は少し小さく）
+- [図面の問い合わせの仕方](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/). めねじの深さと下穴の深さ、ねじの等級
+- [SCM435とは](https://ygms3208.github.io/machine-tools/guide/material-scm435/)
 - [ねじの下穴径の早見表（M3〜M30）](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 - [専用機・トランスファーマシンの段取り・操作手順](https://ygms3208.github.io/machine-tools/transfer-machine/training/)
-- [立形マシニングセンタとは](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
-- [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pilot-hole)
 

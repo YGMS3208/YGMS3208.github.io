@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/careers/
 description: "工作機械にかかわる仕事と資格のまとめ。メーカーの設計・組立・サービス・アプリケーション・営業、商社の技術営業、部品メーカーの生産技術・保全・オペレータ・品質の仕事内容と身につける力、技能検定（機械加工・機械保全・仕上げ・機械製図）と学び方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,6 +51,8 @@ language: ja
 5. [加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)・[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)で、現場の判断を身につける。
 6. [商談でよく聞かれる質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)・[打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)で、仕様と商談の言葉を覚える。
 
+営業・購買・作業者のどの仕事でも、最初に要るのは図面を読む力。[図面の読み方（全6回）](https://ygms3208.github.io/machine-tools/guide/drawing-basics/)は、1枚の練習図面を6回で読み、確かめ問題で覚えられるようにした。
+
 ## 仕事と資格のよくある質問
 
 **Q. 文系でも工作機械の仕事はできる？**
@@ -84,4 +86,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定」https://ygms3208.github.io/machine-tools/guide/careers/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定」https://ygms3208.github.io/machine-tools/guide/careers/（更新 2026-12-05、CC BY-NC 4.0）

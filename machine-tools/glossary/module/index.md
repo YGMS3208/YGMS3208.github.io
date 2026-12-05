@@ -40,9 +40,9 @@ language: ja
 - [ホブ盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/training/)
 - [ギヤスカイビング盤とは](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)
 - [ギヤスカイビング盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-skiving-machine/training/)
+- [図面から加工工程を読む](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/)
 - [歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)
 - [取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
-- [歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-module)
 

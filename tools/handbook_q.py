@@ -191,6 +191,7 @@ PAGES["machine-selection"] = dict(
  ["曲面・斜めの面と穴", M("5-axis-machining-center", "5軸マシニングセンタ"), "量産で面の向きが決まっているなら横形MC＋治具"],
  ["歯車", "NC旋盤（素材）→ " + M("gear-hobbing-machine", "ホブ盤"), "内歯車・段のすぐ近くの歯は" + M("gear-skiving-machine", "スカイビング盤") + "、焼入れ後の精度は" + M("gear-grinding-machine", "歯車研削盤")],
  ["板金", M("laser-machine", "レーザ加工機"), "曲げは" + A("bending", "プレスブレーキ") + "、量産の打抜きは" + A("press-machines", "プレス")]])}
+<p>図面の形・公差・熱処理から、機械と工程の順番を読む考え方は<a href="/machine-tools/guide/drawing-to-process/">図面から加工工程を読む</a>で、1つの部品を通しで説明している。</p>
 <h2 id="sn-size">大きさで決まる仕様の目安</h2>
 <p>機械の大きさは、ワークの寸法に「工具・治具・つかむ部分」の余裕を足して決める。次の表は打ち合わせの最初に使う目安で、実際は干渉図と仕様書で確かめる。</p>
 {T(["機種", "見る仕様", "ワークからの目安"], [

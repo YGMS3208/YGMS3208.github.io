@@ -36,6 +36,9 @@ language: ja
 ## データムが出てくるページ
 
 - [3Dスキャナの方式と選び方](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)穴の位置・径、幾何公差、データムに基づく判定
+- [図面の読み方の基本](https://ygms3208.github.io/machine-tools/guide/drawing-basics/)データム（A、B などの記号）があればそれが基準。
+- [寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)データム：図面に「A」「B」の三角の記号があれば、それが基準。
+- [図面の問い合わせの仕方](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/)
 - [点群とCADの比較・リバースエンジニアリング](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)データム合わせ（3-2-1、RPS）
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 - [ワーク保持と治具の基本](https://ygms3208.github.io/machine-tools/guide/workholding/)位置決めの面は図面のデータムとそろえる（データムとは）。

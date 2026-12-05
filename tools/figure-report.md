@@ -2,11 +2,11 @@
 
 `python3 tools/fig_audit.py` がガイドの各ページの h2 の節を調べ、図・表・計算ツール・3D がなく、本文が長い節を並べる。上ほど、しくみ・形・動きを説明している（図にすると分かりやすい）。図は `gx2d.py` の部品で `figs_*.py` に描き、`handbook.py` が節の最初の段落の後に入れる。
 
-- 対象の節：318（うち、しくみ・形・動きの説明が多いもの：51）
+- 対象の節：329（うち、しくみ・形・動きの説明が多いもの：53）
 
 | 優先度 | ページ | 節 | 見出し | 文字数 |
 |---:|---|---|---|---:|
-| 23 | sales-qa | q-meeting | 打ち合わせの言葉 | 1002 |
+| 23 | sales-qa | q-meeting | 打ち合わせの言葉 | 1083 |
 | 20 | defects-milling | m-size | 寸法・形が出ない | 697 |
 | 19 | defects-grinding | g-shape | 形・寸法・面粗さ | 613 |
 | 18 | defects-turning | t-size | 寸法が出ない・ばらつく | 665 |
@@ -45,6 +45,8 @@
 | 7 | ultra-precision | p-measure | 測り方 | 212 |
 | 7 | vertical-vs-horizontal-mc |  | 切りくずと精度への影響 | 307 |
 | 6 | 3-axis-vs-5-axis |  | 5軸のメリット | 418 |
+| 6 | drawing-to-process | dp-order | 工程の順番を決める4つの決まり | 237 |
+| 6 | drawing-to-process | dp-count | 工程の数と、つかみ直しの回数 | 219 |
 | 6 | installation | i-floor | 床と基礎 | 317 |
 | 6 | lathe-vs-machining-center |  | 自動車部品での使い分け | 321 |
 | 6 | material-s45c | m-parts | S45C（またはその仲間）でつくる部品 | 651 |
@@ -75,7 +77,7 @@
 | 5 | vertical-vs-horizontal-mc |  | 自動化との相性 | 283 |
 | 5 | vertical-vs-horizontal-mc |  | 選び分けの目安 | 253 |
 | 4 | automation-planning | p-steps | 進め方（SIer と一緒に） | 308 |
-| 4 | careers | cr-learn | 学び方の順番 | 204 |
+| 4 | careers | cr-learn | 学び方の順番 | 282 |
 | 4 | conventional-machines | v-safe | 汎用機の安全 | 461 |
 | 4 | cutting-conditions | c-order | 条件を決める順番 | 365 |
 | 4 | deep-drawing |  | ほかのガイド | 375 |
@@ -111,6 +113,7 @@
 | 3 | defects-milling |  | ほかのガイド | 395 |
 | 3 | defects-turning | t-special | 薄肉・ねじ | 439 |
 | 3 | defects-turning |  | ほかのガイド | 400 |
+| 3 | drawing-basics | d-steps | 図面を読む5つの手順 | 235 |
 | 3 | fits-tolerances |  | ほかのガイド | 330 |
 | 3 | hydraulics | y-pressure | チャックの圧力と把握力 | 195 |
 | 3 | material-c3604 | m-parts | C3604（またはその仲間）でつくる部品 | 448 |
@@ -144,6 +147,10 @@
 | 2 | defects-drilling | dr-break | ドリル・タップが折れる | 487 |
 | 2 | defects-drilling | dr-finish | 面・バリ | 361 |
 | 2 | defects-drilling |  | ほかのガイド | 386 |
+| 2 | drawing-cost |  | ほかのガイド | 351 |
+| 2 | drawing-dimensions |  | ほかのガイド | 351 |
+| 2 | drawing-inquiry |  | ほかのガイド | 347 |
+| 2 | drawing-surface-material |  | ほかのガイド | 359 |
 | 2 | five-axis-utilization |  | ほかのガイド | 318 |
 | 2 | forging-types |  | ほかのガイド | 368 |
 | 2 | gdt | g-indep | 独立の原則と包絡の条件 | 228 |
@@ -185,6 +192,8 @@
 | 1 | defects-grinding |  | ほかのガイド | 402 |
 | 1 | defects-measurement | me-temp | 温度による違い | 289 |
 | 1 | defects-turning | t-surface | 面粗さが出ない・面がむしれる | 553 |
+| 1 | drawing-basics |  | ほかのガイド | 354 |
+| 1 | drawing-to-process |  | ほかのガイド | 354 |
 | 1 | fa-components |  | ほかのガイド | 418 |
 | 1 | forming-basics | f-equipment | 主な設備 | 167 |
 | 1 | gdt |  | ほかのガイド | 355 |
@@ -247,6 +256,8 @@
 | 0 | defects-coolant | c-rot | 腐敗・におい・泡 | 275 |
 | 0 | defects-coolant | c-rust | さび・手荒れ | 224 |
 | 0 | defects-measurement | me-tool | 測定器と測り方 | 602 |
+| 0 | drawing-cost | dc-va | 商社・営業の価値が出る所 | 198 |
+| 0 | drawing-inquiry | di-why | なぜ「商社を通すと遅い」と言われるのか | 247 |
 | 0 | fa-components | fa-safety | 安全：どう止めるか | 161 |
 | 0 | fa-components | fa-maint | 止めないための保全 | 157 |
 | 0 | fits-tolerances | ft-shop | 加工と測定で気を付けること | 323 |
@@ -260,7 +271,7 @@
 | 0 | hydraulics |  | ほかのガイド | 251 |
 | 0 | industrial-robots | r-stats | 数字で見るロボット | 254 |
 | 0 | installation | i-level | レベル出しと再調整 | 176 |
-| 0 | learning-path | lp-next | その先へ | 154 |
+| 0 | learning-path | lp-next | その先へ | 166 |
 | 0 | learning-path |  | ほかのガイド | 314 |
 | 0 | line-planning | l-launch | 量産立上げの日程 | 278 |
 | 0 | line-planning | l-energy | 消費電力も仕様に入れる | 190 |

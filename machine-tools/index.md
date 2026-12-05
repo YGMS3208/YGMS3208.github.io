@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/
 description: "工作機械とは、金属などを刃物・砥石・放電・光で削って、部品を決まった形と寸法に仕上げる機械。旋盤・マシニングセンタ・研削盤・歯車加工機など18機種の種類と違い、仕組み、価格の目安、選び方を図と3Dで解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -48,6 +48,10 @@ language: ja
 入門・全体
 
 [工作機械の学び方](https://ygms3208.github.io/machine-tools/guide/learning-path/)[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)[工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)[工作機械メーカー一覧](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格](https://ygms3208.github.io/machine-tools/guide/careers/)
+
+図面の読み方と加工の基本
+
+[図面の読み方の基本](https://ygms3208.github.io/machine-tools/guide/drawing-basics/)[寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)[表面粗さ・材料・熱処理・めっきの指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-surface-material/)[図面から加工工程を読む](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/)[図面のどこで値段が決まるか](https://ygms3208.github.io/machine-tools/guide/drawing-cost/)[図面の問い合わせの仕方](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/)
 
 切削と工具
 
@@ -365,4 +369,4 @@ NC化と合わせて、加工以外の作業の自動化も進んだ。マシニ
 [工作機械の学び方（10のステップ）](https://ygms3208.github.io/machine-tools/guide/learning-path/)から読むのがおすすめです。用語は[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)、数字は[実務ハンドブック](https://ygms3208.github.io/machine-tools/guide/)の計算ツールで確かめられます。
 
 ---
-出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-05、CC BY-NC 4.0）

@@ -35,10 +35,12 @@ Si を含むアルミ（ADC12）、銅、樹脂、カーボン（CFRP）など�
 - [アルミホイールの製造工程](https://ygms3208.github.io/parts/aluminum-wheel/)ハブ穴・PCDハブへの取付穴とボルト穴の配置
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)鋭い刃と大きなすくい角。溶着を防ぐ。高Siの鋳造アルミの量産はPCD…
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)
+- [寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)
+- [図面から加工工程を読む](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/)-φ9キリ φ14ザグリ深さ9、PCD60
 - [A6061とは](https://ygms3208.github.io/machine-tools/guide/material-a6061/)
 - [つかみ代とは](https://ygms3208.github.io/machine-tools/guide/stock-grip/)パレット側とバイス側の穴の円（PCD）・ねじの大きさ。
 - [被削材とは](https://ygms3208.github.io/machine-tools/guide/work-materials/)PCD・ダイヤモンドコート、硬い材種
-- [切削加工とは](https://ygms3208.github.io/methods/machining/)アルミ合金は刃先の鋭い無被覆またはDLC被覆の超硬工具が主流で、シリコンの多い鋳造アルミを量産で削る場合にダイヤモンド焼結体（PCD）の工具を使う。
+- [切削加工とは](https://ygms3208.github.io/methods/machining/)
 - [アルミホイール OP60 穴加工](https://ygms3208.github.io/parts/aluminum-wheel/op60/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pcd-tool)
