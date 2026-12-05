@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-grinding/
 description: "円筒研削・内面研削・平面研削の不良を症状から原因と対策へ。研削焼け、びびり模様、真円度が出ない、テーパになる、寸法がばらつく、面粗さが出ない、目づまり、スクラッチ（傷）、研削割れ。数字の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ
-
-研削の不良は、砥石の状態（目づまり・目つぶれ・振れ）、熱、工作物の支え方の3つが大半。焼けるなら砥石の目つぶれと切込み、びびり模様なら砥石のアンバランスと主軸、真円度ならセンタと支え、テーパなら旋回とテーブルの位置、面粗さならドレスを最初に疑う。
 
 **答え：**研削の不良は、砥石の状態（目づまり・目つぶれ・振れ）、熱、工作物の支え方の3つが大半。焼けるなら砥石の目つぶれと切込み、びびり模様なら砥石のアンバランスと主軸、真円度ならセンタと支え、テーパなら旋回とテーブルの位置、面粗さならドレスを最初に疑う。
 
@@ -175,4 +173,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ」https://ygms3208.github.io/machine-tools/guide/defects-grinding/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ」https://ygms3208.github.io/machine-tools/guide/defects-grinding/（更新 2026-12-05、CC BY-NC 4.0）

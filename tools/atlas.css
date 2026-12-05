@@ -480,15 +480,20 @@ main .lab label input,main .lab label select,main .lab textarea{width:100%;min-w
   main .lab .read span{font-size:12px}
   main .calc-pos textarea{white-space:pre;overflow-x:auto;font-size:13px}
 }
-/* tables: every table stacks into cards on phones (labels come from the header row) */
+/* tables: tables of 3 columns or more stack into cards on phones (labels come from the header row).
+   Two-column tables already fit and stay tables. Short column names sit beside the value (atlas.js marks them .lbs). */
 @media (max-width:760px){
-  main .tw{overflow:visible}
-  main .tw table{min-width:0!important;width:100%}
-  main .tw thead{display:none}
-  main .tw tr{display:block;padding:12px 0;border-bottom:1px solid var(--hair)}
-  main .tw td,main .tw th[scope=row]{display:block;border:0;padding:3px 0;white-space:normal;text-align:left}
-  main .tw td:first-child{font-size:15.5px;font-weight:600;padding-bottom:4px;white-space:normal}
-  main .tw td[data-l]+td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;letter-spacing:.08em;color:var(--muted);margin-top:4px;font-weight:400}
+  main .tw:has(tr>:nth-child(3)){overflow:visible}
+  main .tw:has(tr>:nth-child(3)) table{min-width:0!important;width:100%}
+  main .tw:has(tr>:nth-child(3)) thead{display:none}
+  main .tw:has(tr>:nth-child(3)) tr{display:block;padding:12px 0;border-bottom:1px solid var(--hair)}
+  main .tw:has(tr>:nth-child(3)) td,main .tw:has(tr>:nth-child(3)) th[scope=row]{display:block;border:0;padding:3px 0;white-space:normal;text-align:left}
+  main .tw:has(tr>:nth-child(3)) td:first-child{font-size:15.5px;font-weight:600;padding-bottom:4px;white-space:normal}
+  main .tw:has(tr>:nth-child(3)) td[data-l]+td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;letter-spacing:.08em;color:var(--muted);margin-top:4px;font-weight:400}
+  main .tw:has(tr>:nth-child(3)) table.lbs td[data-l]+td[data-l]{position:relative;padding-left:104px;min-height:26px}
+  main .tw:has(tr>:nth-child(3)) table.lbs td[data-l]+td[data-l]::before{position:absolute;left:0;top:5px;width:96px;margin:0;letter-spacing:.02em;line-height:1.5}
+  main .tw:not(:has(tr>:nth-child(3))) table{min-width:0!important;width:100%}
+  main .tw:not(:has(tr>:nth-child(3))) td,main .tw:not(:has(tr>:nth-child(3))) th{white-space:normal}
 }
 .ncplay table{min-width:0!important}.ncplay .tw{overflow:visible}.ncplay table.prog code{white-space:normal;word-break:break-all}
 /* focus that can be seen on the dark header */
@@ -830,3 +835,58 @@ main .selnav .sn-form{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 .lp-try p,.lp-two p{margin:0 0 14px}
 @media (max-width:760px){.lp-faq .qb{padding-left:0}.lp-faq .qa1{margin-left:0}}
 @media (prefers-reduced-motion:reduce){.lp-faq .qa summary::after{transition:none}}
+
+/* ---------- phones: less scrolling (2026-12 review) ---------- */
+@media (max-width:760px){
+  /* sections: a little less air between them (not below 56px) */
+  .sec{padding-block:60px}
+  .sec.tight{padding-block:56px}
+  .stmt{padding-block:72px}
+  /* card lists: two columns, the drawing stays recognisable; the text is the name and three lines */
+  main .grid-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .home #industries .grid-cards{grid-template-columns:1fr}
+  main .grid-cards:not(#industries *) .card .tx{padding:12px 12px 14px;gap:4px}
+  main .grid-cards:not(#industries *) .card .tx .eyebrow,main .grid-cards:not(#industries *) .card .ft{display:none}
+  main .grid-cards:not(#industries *) .card h3{font-size:15px;line-height:1.45}
+  main .grid-cards:not(#industries *) .card .tx p:not(.eyebrow){font-size:12.5px;line-height:1.6;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+  /* footer: the notes behind one line that says the point; the links wrap in rows */
+  .foot{padding-top:40px}
+  .foot .cols{grid-template-columns:1fr;gap:14px;margin-top:16px}
+  .foot .cols>div{display:flex;flex-wrap:wrap;gap:0 18px}
+  .foot .cols>div>p{flex-basis:100%}
+  .foot .cols a{display:inline-flex;align-items:center;min-height:36px;padding:0}
+}
+.home .pill{height:auto;min-height:44px}
+
+/* ---------- long lists fold on phones (html.lf is set by the loader in <head>; atlas.js adds the buttons and opens on links) ---------- */
+.gtb,.fold-m,.foot-nb{display:none}
+/* a phone turned sideways (wider than 760px): the group names read as plain titles again */
+.hbg-b{display:inline;padding:0;background:none;font:inherit;color:inherit;letter-spacing:inherit;text-align:left;pointer-events:none}.hbg-b small{display:none}
+@media screen and (max-width:760px){
+  html.lf .fold-m,html.lf .gtb{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;margin:10px 0 4px;border-radius:10px;box-shadow:0 0 0 1px var(--hair);font-size:13.5px;color:var(--accent);background:transparent}
+  html.lf .gtb{justify-content:flex-start;width:auto;padding:0 14px;margin:10px 0 0;font-size:13px}
+  html.lf .gtb::after,html.lf .hbg-b::after,html.lf .foot-nb::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);transition:transform .3s var(--out)}
+  html.lf .gtb[aria-expanded=true]::after,html.lf .hbg-b[aria-expanded=true]::after,html.lf .foot-nb[aria-expanded=true]::after{transform:translateY(1px) rotate(-135deg)}
+  /* glossary: each term shows its name, reading and one line; the drawing and the long text open per term */
+  html.lf .gt:not(.open) .bd>:not(.gs):not(.gtb){display:none}
+  html.lf .gt{padding:22px 0}
+  html.lf .gbody:not(.q) .gcat:not(.open)>.gt:nth-of-type(n+9){display:none}
+  html.lf .gbody.q .fold-m{display:none}
+  /* lists of uses (method and equipment pages): three per group */
+  html.lf .usys:not(.open):has(>a.use:nth-of-type(5))>a.use:nth-of-type(n+4){display:none}
+  /* "pages where the term appears": five */
+  html.lf .tocc:not(.open):has(>li:nth-child(7))>li:nth-child(n+6){display:none}
+  /* guide groups: the name and the count; the list opens */
+  html.lf .hbg:not(.open)>.hbg-l{display:none}
+  html.lf .hbg{padding:0 16px}
+  html.lf .hbg-t{display:flex;align-items:center;min-height:52px;margin:0;font-size:15px;letter-spacing:.04em;color:var(--ink)}
+  html.lf .hbg-b{pointer-events:auto;display:flex;align-items:center;gap:10px;width:100%;min-height:52px;font:inherit;letter-spacing:inherit;color:inherit;text-align:left;background:none}
+  html.lf .hbg-b small{display:inline;margin-left:auto;font:400 12px var(--f-en);letter-spacing:.04em;color:var(--muted)}
+  html.lf .hbg.open{padding-bottom:12px}
+  html.lf .hbgroups{gap:8px}
+  /* footer notes */
+  html.lf .foot-nb{display:flex;align-items:center;gap:10px;min-height:44px;margin-top:4px;color:#D2D2D7;font-size:12.5px;text-align:left;background:none}
+  html.lf .foot-n:not(.open)>p{display:none}
+}
+@media (prefers-reduced-motion:reduce){.gtb::after,.hbg-b::after,.foot-nb::after{transition:none}}
+@media print{.gtb,.fold-m,.foot-nb{display:none!important}}

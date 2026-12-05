@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/ball-bearing/
 description: "転がり軸受（深溝玉軸受）は鍛造→熱処理→研削の流れでつくられる。全7工程の内容と、使う工作機械・検査機、取り代などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-11-25
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 熱間鍛造やリングローリングで素材をつくり、旋削する。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)、[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：取り代
 
 ### OP20 熱処理（熱処理）
@@ -59,7 +58,6 @@ language: ja
 焼入れ焼戻しする。
 
 - **設備**：[連続焼入れ炉](https://ygms3208.github.io/equipment/continuous-hardening-furnace/)
-- **検査**：—
 - **管理ポイント**：硬さ、ひずみ
 
 ### OP30 研削（研削）
@@ -67,7 +65,6 @@ language: ja
 幅面、外径、軌道面、内径を研削する。
 
 - **設備**：[両頭平面研削盤](https://ygms3208.github.io/equipment/double-disc-grinder/)、[センタレス研削盤](https://ygms3208.github.io/equipment/centerless-grinder/)、[内面研削盤](https://ygms3208.github.io/equipment/internal-grinder/)
-- **検査**：—
 - **管理ポイント**：寸法、真円度
 
 ### OP40 超仕上げ（研削）
@@ -75,7 +72,6 @@ language: ja
 軌道面を超仕上げする。
 
 - **設備**：[超仕上げ盤](https://ygms3208.github.io/equipment/superfinishing-machine/)
-- **検査**：—
 - **管理ポイント**：粗さ、うねり
 
 ### OP50 鋼球（研削）
@@ -83,7 +79,6 @@ language: ja
 冷間圧造→フラッシング→熱処理→研削→ラッピングでつくる。
 
 - **設備**：[パーツフォーマ（冷間圧造機）](https://ygms3208.github.io/equipment/cold-former/)、[ボール研削盤](https://ygms3208.github.io/equipment/steel-ball-grinder/)
-- **検査**：—
 - **管理ポイント**：真球度、等級
 
 ### OP60 組立・グリース・シール（組立）
@@ -91,7 +86,6 @@ language: ja
 内外輪・鋼球・保持器を組み、グリースとシールを入れる。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：すき間、グリース量
 
 ### OP70 検査（検査）
@@ -137,4 +131,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[センタレス研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/centerless-grinder/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)
 
 ---
-出典：製造工程図鑑「転がり軸受（深溝玉軸受）の製造工程」https://ygms3208.github.io/parts/ball-bearing/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「転がり軸受（深溝玉軸受）の製造工程」https://ygms3208.github.io/parts/ball-bearing/（更新 2026-12-05、CC BY-NC 4.0）

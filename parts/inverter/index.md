@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/inverter/
 description: "インバータ（組立）は実装→切削→成形の流れでつくられる。全5工程の内容と、使う工作機械・検査機、はんだ接合などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -52,7 +52,6 @@ language: ja
 パワーモジュール、コンデンサ、バスバーを組み付け、接続部をレーザ溶接する。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)、[レーザ溶接機](https://ygms3208.github.io/equipment/laser-welding-machine/)
-- **検査**：—
 - **管理ポイント**：接続抵抗、締付け
 
 ### OP40 ポッティング・シール（成形）
@@ -60,7 +59,6 @@ language: ja
 絶縁と防水のため樹脂で充填し、ケースをシールする。
 
 - **設備**：[ディスペンサ（コーティング・ポッティング）](https://ygms3208.github.io/equipment/resin-dispensing-system/)
-- **検査**：—
 - **管理ポイント**：充填量、気泡
 
 ### OP50 EOL試験（検査）
@@ -102,4 +100,4 @@ language: ja
 [電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「インバータ（組立）の製造工程」https://ygms3208.github.io/parts/inverter/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「インバータ（組立）の製造工程」https://ygms3208.github.io/parts/inverter/（更新 2026-12-05、CC BY-NC 4.0）

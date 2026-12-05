@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/landing-gear/
 description: "着陸の衝撃と機体の重さを受ける主脚の構造部品。引張強さ 1,900MPa 級の超高強度鋼を鍛造し、焼入れ・焼戻し後に削り、ショットピーニング・めっき・溶射で疲労と腐食から守る。1本ごとに番号で記録を残す。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 外形と内径を、焼入れ後の仕上げ代を残して削る。内径は長く深いため、深穴加工機で穴あけ・中ぐりを行う。
 
 - **設備**：[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)、[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：仕上げ代、穴の曲がり
 
 ### OP30 焼入れ・焼戻し（熱処理）
@@ -159,4 +158,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「ランディングギアの製造工程」https://ygms3208.github.io/parts/landing-gear/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「ランディングギアの製造工程」https://ygms3208.github.io/parts/landing-gear/（更新 2026-12-05、CC BY-NC 4.0）

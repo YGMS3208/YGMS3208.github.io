@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/data-center-low-voltage-switchgear/
 description: "データセンター用低圧配電盤（発電機盤・閉鎖形）はプレス→接合→塗装→表面処理の流れでつくられる。全11工程の内容と、使う工作機械・検査機、穴位置（機器の取付ピッチ）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 鋼板をタレットパンチやレーザで切り抜き、遮断器・計器・換気口・ケーブル引込みの穴をあける。
 
 - **設備**：[タレットパンチプレス](https://ygms3208.github.io/equipment/turret-punch-press/)、[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)
-- **検査**：—
 - **管理ポイント**：穴位置（機器の取付ピッチ）、バリ、板厚
 
 ### OP20 曲げ（プレス）
@@ -44,7 +43,6 @@ language: ja
 側板・扉・天板・取付板をプレスブレーキで曲げる。扉は反りを抑えるため縁を折り返す。
 
 - **設備**：[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)
-- **検査**：—
 - **管理ポイント**：曲げ寸法・角度、扉の反り
 
 ### OP30 筐体の溶接・組立（接合）
@@ -52,7 +50,6 @@ language: ja
 骨組みと側板・天板を溶接またはボルトで組み立て、ナットやスタッドボルトを溶接で植える。
 
 - **設備**：[抵抗溶接機（プロジェクション・シーム）](https://ygms3208.github.io/equipment/resistance-welding-machine/)、[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)
-- **検査**：—
 - **管理ポイント**：対角寸法・直角度、扉のすき間・面合わせ、溶接ひずみ
 
 ### OP40 前処理・塗装（塗装）
@@ -68,7 +65,6 @@ language: ja
 銅の帯板を切断・穴あけ・曲げし、角の面取りとバリ取りをする。
 
 - **設備**：[ブスバー加工機](https://ygms3208.github.io/equipment/busbar-processing-machine/)
-- **検査**：—
 - **管理ポイント**：穴位置、曲げ角度・寸法、エッジのバリ・面取り
 
 ### OP60 ブスバーのめっき・絶縁（表面処理）
@@ -76,7 +72,6 @@ language: ja
 接続部に錫や銀のめっきをして接触抵抗を安定させ、必要な所は絶縁被覆や絶縁チューブで覆う。
 
 - **設備**：[めっき設備](https://ygms3208.github.io/equipment/plating-line/)、[粉体塗装設備](https://ygms3208.github.io/equipment/powder-coating-line/)
-- **検査**：—
 - **管理ポイント**：めっき厚、接触面の平滑さ、絶縁被覆の厚さ・ピンホール
 
 ### OP70 機器の取付け（組立）
@@ -84,7 +79,6 @@ language: ja
 気中遮断器（ACB）、配線用遮断器、変流器、計器、保護継電器を取り付ける。主要な遮断器は保守しやすい引出し形が多い。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：取付け位置、引出し機構の動き、機器の型式・定格の照合
 
 ### OP80 ブスバー組立・締付け（組立）
@@ -100,7 +94,6 @@ language: ja
 電線を測長・切断・圧着して線番を印字し、配線ダクトに沿って機器の間をつなぐ。
 
 - **設備**：[電線切断圧着機](https://ygms3208.github.io/equipment/wire-cutting-crimping-machine/)
-- **検査**：—
 - **管理ポイント**：端子の圧着高さ、線番と図面の照合、電線の曲げ半径
 
 ### OP100 配線チェック・シーケンス試験（検査）
@@ -160,4 +153,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「データセンター用低圧配電盤（発電機盤・閉鎖形）の製造工程」https://ygms3208.github.io/parts/data-center-low-voltage-switchgear/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「データセンター用低圧配電盤（発電機盤・閉鎖形）の製造工程」https://ygms3208.github.io/parts/data-center-low-voltage-switchgear/（更新 2026-12-05、CC BY-NC 4.0）

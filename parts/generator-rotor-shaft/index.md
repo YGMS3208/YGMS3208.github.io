@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/generator-rotor-shaft/
 description: "同期発電機回転子軸は鍛造→熱処理→切削→研削の流れでつくられる。全7工程の内容と、使う工作機械・検査機、鍛造温度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 鋼片を加熱し、自由鍛造プレスで延ばして段付きの軸形状に近づける。小さめの軸は丸棒から削り出すこともある。
 
 - **設備**：[自由鍛造プレス（大型）](https://ygms3208.github.io/equipment/open-die-forging-press/)
-- **検査**：—
 - **管理ポイント**：鍛造温度、鍛錬比（鍛えの量）、内部欠陥
 
 ### OP20 熱処理（熱処理）
@@ -60,7 +59,6 @@ language: ja
 鉄心の嵌合部、軸受部、カップリング取付部、励磁機の取付部を仕上げる。各部の同軸度をそろえるため、同じセンタ基準で続けて削る。
 
 - **設備**：[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)
-- **検査**：—
 - **管理ポイント**：嵌合部の径（締め代）、各部の振れ・同軸度、表面粗さ
 
 ### OP50 軸受部の研削（研削）
@@ -68,7 +66,6 @@ language: ja
 転がり軸受がはまる部分やシール面を研削で仕上げる。旋削仕上げのままとすることも多い。
 
 - **設備**：[円筒研削盤](https://ygms3208.github.io/equipment/cylindrical-grinder/)
-- **検査**：—
 - **管理ポイント**：軸受部の径・真円度、表面粗さ、振れ
 
 ### OP60 キー溝・穴加工（切削）
@@ -76,7 +73,6 @@ language: ja
 鉄心の回り止めのキー溝、カップリングハブ取付面のボルト穴、軸端のタップを加工する。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：キー溝の幅・位置・平行度、穴の位置
 
 ### OP70 最終検査（検査）
@@ -120,4 +116,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「同期発電機 回転子軸の製造工程」https://ygms3208.github.io/parts/generator-rotor-shaft/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「同期発電機 回転子軸の製造工程」https://ygms3208.github.io/parts/generator-rotor-shaft/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/data-center-main-fuel-tank/
 description: "データセンター用主燃料タンク・移送ポンプユニットはプレス→接合→表面処理→塗装の流れでつくられる。全12工程の内容と、使う工作機械・検査機、切断寸法などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 胴板をベンディングロールで直径2〜3m級の円筒に巻く。
 
 - **設備**：[ベンディングロール（板曲げロール）](https://ygms3208.github.io/equipment/plate-bending-roll/)
-- **検査**：—
 - **管理ポイント**：真円度、継ぎ目の目違い
 
 ### OP30 胴・鏡板の溶接（接合）
@@ -52,7 +51,6 @@ language: ja
 円筒の長手継手と、円筒どうし・鏡板との周継手を溶接する。円筒をターニングロールで回しながら、サブマージアーク溶接で連続して溶接する。鏡板はプレスで成形したものを購入することが多い。
 
 - **設備**：[サブマージアーク溶接機](https://ygms3208.github.io/equipment/submerged-arc-welding/)
-- **検査**：—
 - **管理ポイント**：溶込み、余盛りの高さ、溶接ひずみ
 
 ### OP40 ノズル・マンホールの取付け（接合）
@@ -60,7 +58,6 @@ language: ja
 給油口、送油口、戻り油口、通気管、液面計、点検用のマンホールの座を溶接する。
 
 - **設備**：[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)
-- **検査**：—
 - **管理ポイント**：ノズルの位置・向き、溶込み、フランジ面の倒れ
 
 ### OP50 溶接部検査（検査）
@@ -84,7 +81,6 @@ language: ja
 鋼製タンクの外面をブラストし、漏れを検知するためのすき間（検知層）をとって、ガラス繊維強化プラスチックの外殻を積層する。
 
 - **設備**：[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)、[コーティング装置](https://ygms3208.github.io/equipment/coating-machine/)
-- **検査**：—
 - **管理ポイント**：検知層の連続性、外殻の厚さ・ピンホール、樹脂の硬化
 
 ### OP80 漏えい検知の試験（検査）
@@ -100,7 +96,6 @@ language: ja
 共通台に2台のポンプ（交互運転・予備）、ストレーナ、逆止弁、電動機、制御盤を載せ、配管でつなぐ。
 
 - **設備**：[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：配管の芯（ポンプに無理な力をかけない）、フランジの締付け、電動機との芯出し
 
 ### OP100 配管の加圧試験（検査）
@@ -172,4 +167,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)
 
 ---
-出典：製造工程図鑑「データセンター用主燃料タンク・移送ポンプユニットの製造工程」https://ygms3208.github.io/parts/data-center-main-fuel-tank/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「データセンター用主燃料タンク・移送ポンプユニットの製造工程」https://ygms3208.github.io/parts/data-center-main-fuel-tank/（更新 2026-12-05、CC BY-NC 4.0）

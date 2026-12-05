@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/body-shop/
 description: "車体溶接工場（ボデー）は接合の流れでつくられる。全6工程の内容と、使う工作機械・検査機、溶接電流・加圧力・通電時間などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -52,7 +52,6 @@ language: ja
 左右ボディサイド、ルーフ、アンダーボディを総組治具で一度に拘束し、仮付け溶接する。車体精度の大半がここで決まる。
 
 - **設備**：[ボデー総組治具（フレーミングシステム）](https://ygms3208.github.io/equipment/body-framing-system/)、[スポット溶接ロボット](https://ygms3208.github.io/equipment/spot-welding-robot/)、[レーザ溶接機](https://ygms3208.github.io/equipment/laser-welding-machine/)
-- **検査**：—
 - **管理ポイント**：基準穴位置（±0.5〜1.0mm）、クランプ順序、治具の熱変形、打点抜け
 
 ### OP40 増打ち（リスポット）（接合）
@@ -122,4 +121,4 @@ language: ja
 [溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「車体溶接工場（ボデー）の製造工程」https://ygms3208.github.io/parts/body-shop/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「車体溶接工場（ボデー）の製造工程」https://ygms3208.github.io/parts/body-shop/（更新 2026-12-05、CC BY-NC 4.0）

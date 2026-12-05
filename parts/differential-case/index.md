@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/differential-case/
 description: "デフケースは鋳造→切削の流れでつくられる。全6工程の内容と、使う工作機械・検査機、成分などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -55,7 +55,6 @@ language: ja
 生型に中子を組み、注湯する。
 
 - **設備**：[生型造型機（砂型造型ライン）](https://ygms3208.github.io/equipment/green-sand-molding-line/)、[中子造型機](https://ygms3208.github.io/equipment/core-shooter/)
-- **検査**：—
 - **管理ポイント**：砂の性状、鋳造欠陥
 
 ### OP30 砂落とし・仕上げ（鋳造）
@@ -63,7 +62,6 @@ language: ja
 砂を落とし、ショットとグラインダで仕上げる。
 
 - **設備**：[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：湯口残り
 
 ### OP40 材質検査（検査）
@@ -79,7 +77,6 @@ language: ja
 外形・フランジ・軸受部を旋削する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：軸受部径・振れ
 
 ### OP60 穴・内球面加工（切削）
@@ -125,4 +122,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[専用機・トランスファーマシンの構造と仕組み](https://ygms3208.github.io/machine-tools/transfer-machine/)
 
 ---
-出典：製造工程図鑑「デフケースの製造工程」https://ygms3208.github.io/parts/differential-case/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「デフケースの製造工程」https://ygms3208.github.io/parts/differential-case/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-milling/
 description: "マシニングセンタのエンドミル・正面フライス加工の不良を症状から原因と対策へ。面のびびり模様、段差とつなぎ目、壁の倒れ、平面度、穴位置のずれ、工具の折損、バリ、朝と昼で寸法が違う。数字の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損
-
-フライス・エンドミル加工の不良は、工具のたわみ（突出しと径）、びびり、熱、ワークの固定の4つが大半。壁が倒れる・寸法が足りないなら工具のたわみ、模様が出るならびびり、平面度が出ないならクランプのひずみと熱、工具が折れるなら切りくずの噛み込みと負荷の急変を最初に疑う。
 
 **答え：**フライス・エンドミル加工の不良は、工具のたわみ（突出しと径）、びびり、熱、ワークの固定の4つが大半。壁が倒れる・寸法が足りないなら工具のたわみ、模様が出るならびびり、平面度が出ないならクランプのひずみと熱、工具が折れるなら切りくずの噛み込みと負荷の急変を最初に疑う。
 
@@ -176,4 +174,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損」https://ygms3208.github.io/machine-tools/guide/defects-milling/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損」https://ygms3208.github.io/machine-tools/guide/defects-milling/（更新 2026-12-05、CC BY-NC 4.0）

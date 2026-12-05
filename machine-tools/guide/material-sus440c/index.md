@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-sus440c/
 description: "SUS440C（マルテンサイト系ステンレス鋼）の特徴と削り方。さびにくさと硬さが要る軸受・バルブ部品・刃物・ノズルに使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SUS440C：特徴と削り方（切削条件の目安・トラブル対策）
-
-SUS440C は炭素約1%・クロム約17%のマルテンサイト系ステンレスで、焼入れで HRC 58 以上になる。さびにくさと硬さが要る軸受・バルブ部品・刃物・ノズルに使う。焼なまし材を削り、焼入れ後は研削で仕上げる。炭化物が多く、焼なまし材でも削りにくい。
 
 **答え：**SUS440C は炭素約1%・クロム約17%のマルテンサイト系ステンレスで、焼入れで HRC 58 以上になる。さびにくさと硬さが要る軸受・バルブ部品・刃物・ノズルに使う。焼なまし材を削り、焼入れ後は研削で仕上げる。炭化物が多く、焼なまし材でも削りにくい。
 
@@ -118,4 +116,4 @@ SUS420J2 は炭素が少なく（0.26〜0.40%）、焼入れ硬さは HRC 50 前
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SUS440C：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus440c/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SUS440C：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus440c/（更新 2026-12-05、CC BY-NC 4.0）

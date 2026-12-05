@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/low-speed-engine-cylinder-frame/
 description: "シリンダフレーム（掃気室一体）は鋳造→熱処理→切削の流れでつくられる。全9工程の内容と、使う工作機械・検査機、鋳型の強度・寸法などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 木型や発泡模型と、掃気室・ライナ穴をつくる大きな砂中子を用意し、フラン砂などの自硬性砂で大型の鋳型をつくる。
 
 - **設備**：[自硬性砂型造型設備（大型鋳物）](https://ygms3208.github.io/equipment/no-bake-sand-molding/)
-- **検査**：—
 - **管理ポイント**：鋳型の強度・寸法、中子の位置決めとガス抜き、塗型
 
 ### OP20 溶解・注湯（鋳造）
@@ -52,7 +51,6 @@ language: ja
 鋳型の中で時間をかけて冷やした後（大物は数日）、砂を落として湯口・押湯を切断し、ブラストで表面を清掃する。
 
 - **設備**：[砂落とし・湯口切断機](https://ygms3208.github.io/equipment/shakeout-degating-machine/)、[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：冷却時間（残留応力・割れ）、砂かみ、鋳肌
 
 ### OP40 焼鈍・鋳物検査（熱処理）
@@ -68,7 +66,6 @@ language: ja
 架構と合わせる下面、シリンダカバーを受ける上面を加工する。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)
-- **検査**：—
 - **管理ポイント**：上下面の平行度、平面度、高さ寸法
 
 ### OP60 ライナ穴の加工（切削）
@@ -76,7 +73,6 @@ language: ja
 ライナを収める段付きの大径穴を、気筒ピッチを守って中ぐりする。フレームを寝かせて床上形横中ぐりで削るか、門形の立て主軸で削る。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)、[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)
-- **検査**：—
 - **管理ポイント**：穴径と上下の段の同軸度、気筒間ピッチ、穴と上面の直角度
 
 ### OP70 スタッド穴・開口部の加工（切削）
@@ -84,7 +80,6 @@ language: ja
 シリンダカバーを締めるスタッドのねじ穴、掃気室の開口部、点検口や配管の穴を加工する。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：ねじ穴の位置・深さ、合わせ面の平面度、開口部の寸法
 
 ### OP80 気密・水圧試験（検査）
@@ -144,4 +139,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「シリンダフレーム（掃気室一体）の製造工程」https://ygms3208.github.io/parts/low-speed-engine-cylinder-frame/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「シリンダフレーム（掃気室一体）の製造工程」https://ygms3208.github.io/parts/low-speed-engine-cylinder-frame/（更新 2026-12-05、CC BY-NC 4.0）

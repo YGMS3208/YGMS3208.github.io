@@ -9,8 +9,8 @@ title: "製造工程図鑑｜自動車・航空機・建機・鉄道・医療機
 url: https://ygms3208.github.io/
 description: "自動車・航空機・建設機械・鉄道車両・医療機器・ロボット・半導体製造装置・舶用エンジン・発電設備・機械要素の部品が、どんな工程と工作機械・検査機でつくられるかを図解で解説。183部品・1421工程・283設備と、EV・ハイブリッド・エンジン車の違いまで。"
 author: Machine Tool Scout（製造工程図鑑）
-published: 2026-12-04
-updated: 2026-12-04
+published: 2026-12-05
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -352,7 +352,7 @@ language: ja
 
 加工法の基本と、工作機械の違い・選び方をまとめた解説です。
 
-[工作機械の学び方：はじめての10ステップ](https://ygms3208.github.io/machine-tools/guide/learning-path/)[切削条件の決め方と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)[切削工具の種類・材種と、傷み方の見分け方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)[NCプログラムの基本：Gコード・座標系・工具補正](https://ygms3208.github.io/machine-tools/guide/nc-programming/)[精度検査の読み方：位置決め精度・ボールバー・熱変位・不確かさ](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)[研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)[剛性・びびり・熱変位を数字で見る](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)[設備計画の基本：タクト・必要台数・OEE・投資回収](https://ygms3208.github.io/machine-tools/guide/line-planning/)[工作機械の保全：点検表・状態監視・故障の診断](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)[工作機械の安全：運転モード・インターロック・法令と規格](https://ygms3208.github.io/machine-tools/guide/safety/)[工作機械の歴史と業界：年表・分類・統計・トレンド](https://ygms3208.github.io/machine-tools/guide/history-industry/)[汎用工作機械：汎用旋盤・フライス盤・ボール盤](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)[油圧・空圧ユニット：工作機械を支える力の源](https://ygms3208.github.io/machine-tools/guide/hydraulics/)[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)[超精密加工機：ナノメートルの面をつくる](https://ygms3208.github.io/machine-tools/guide/ultra-precision/)[AM複合加工機：盛ってから削る](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)[困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)[ツールホルダの選び方：コレット・ミーリングチャック・油圧・焼ばめ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)[主軸インタフェースの比較：BT・二面拘束・HSK・ポリゴン](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)[ツールプリセッタと工具データの管理](https://ygms3208.github.io/machine-tools/guide/tool-presetter/)[工具管理：寿命・予備工具・工具室・データ](https://ygms3208.github.io/machine-tools/guide/tool-management/)[CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)[3Dスキャナの方式と選び方：精度・範囲・CMMとの使い分け](https://ygms3208.github.io/machine-tools/guide/3d-scanner/)[点群からCAD比較・リバースエンジニアリングまで](https://ygms3208.github.io/machine-tools/guide/scan-to-cad/)[幾何公差とデータム：図面の「形」と「位置」の決まり](https://ygms3208.github.io/machine-tools/guide/gdt/)[ワーク保持と治具の基本：3-2-1・バイス・ゼロポイント](https://ygms3208.github.io/machine-tools/guide/workholding/)[段取り替えの短縮：内段取りを外段取りに](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)[クーラント・MQL・ドライ加工の選び方と管理](https://ygms3208.github.io/machine-tools/guide/coolant-mql/)[商談でよく聞かれる細かい質問：答えの目安と確かめ方](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[テーパの呼び方と旋回角：「1/20」「5度」は何度振るか](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方：振り・心間・主軸端・旋回角](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方：テーブル・主軸・ATC・送り](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ：電源・エア・基礎・搬入の決めごと](https://ygms3208.github.io/machine-tools/guide/installation/)[取付・加工可否の確認：図面を受け取ってから○×を返すまで](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く：心間・センタ穴・肩研削・定寸・重量物](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く：モジュール・歯数・段付き・逃げ・精度等級](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[工作機械メーカー一覧：機種別の代表的なメーカーと選び方](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)[工作機械の市場とトレンド：受注額・外需比率・EV・自動化・AI](https://ygms3208.github.io/machine-tools/guide/market-trends/)[工作機械の仕事と資格：メーカー・商社・ユーザーの職種と技能検定](https://ygms3208.github.io/machine-tools/guide/careers/)[被削材の選び方と削りやすさ比較：鋼・ステンレス・アルミ・チタン・樹脂](https://ygms3208.github.io/machine-tools/guide/work-materials/)[S45C：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-s45c/)[SS400：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-ss400/)[SCM435：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-scm435/)[SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-scm415/)[SUJ2：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-suj2/)[SKD11：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-skd11/)[SKD61：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-skd61/)[SUS304：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus304/)[SUS303：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus303/)[SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus316/)[SUS440C：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-sus440c/)[鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)[A5052：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a5052/)[A6061：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a6061/)[A7075：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-a7075/)[ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-adc12/)[C3604（快削黄銅）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-c3604/)[Ti-6Al-4V（64チタン）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-ti64/)[インコネル718（Ni基耐熱合金）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)[エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）](https://ygms3208.github.io/machine-tools/guide/material-plastics/)[旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず](https://ygms3208.github.io/machine-tools/guide/defects-turning/)[フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損](https://ygms3208.github.io/machine-tools/guide/defects-milling/)[穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ](https://ygms3208.github.io/machine-tools/guide/defects-drilling/)[研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ](https://ygms3208.github.io/machine-tools/guide/defects-grinding/)[寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)[クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり](https://ygms3208.github.io/machine-tools/guide/defects-coolant/)[塑性加工とは：種類・冷間と熱間・切削との違いと選び方](https://ygms3208.github.io/machine-tools/guide/forming-basics/)[せん断・打抜き：クリアランス・切り口・抜き力の計算とファインブランキング](https://ygms3208.github.io/machine-tools/guide/shearing/)[曲げ加工：プレスブレーキの V 幅・曲げ力・スプリングバック・展開長](https://ygms3208.github.io/machine-tools/guide/bending/)[深絞り：絞り比・ブランク径・しわと割れ・再絞りとしごき](https://ygms3208.github.io/machine-tools/guide/deep-drawing/)[プレス機械と金型：機械式・サーボ・油圧の違い、能力・ダイハイト・SPM、順送とトランスファ](https://ygms3208.github.io/machine-tools/guide/press-machines/)[板金加工の流れ：展開・切断（レーザ・タレパン）・曲げ・溶接と精度の目安](https://ygms3208.github.io/machine-tools/guide/sheet-metal/)[鍛造の種類と選び方：熱間・温間・冷間、型鍛造と自由鍛造、精度と削り代](https://ygms3208.github.io/machine-tools/guide/forging-types/)[圧延・押出し・引抜き・転造：素材と形材をつくる塑性加工](https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/)[そのほかの塑性加工：へら絞り・ロール成形・パイプ曲げ・ハイドロフォーミング・ヘミング](https://ygms3208.github.io/machine-tools/guide/other-forming/)[FA部品の基礎：センサ・アクチュエータ・空圧・伝動・軸受・制御・安全](https://ygms3208.github.io/machine-tools/guide/fa-components/)[設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[産業用ロボットの種類と選び方：垂直多関節・スカラ・パラレル・直交・協働・AMR](https://ygms3208.github.io/machine-tools/guide/industrial-robots/)[工作機械の自動化の進め方：段階・無人運転の条件・費用と回収・SIer との進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)[ロボットの安全：80Wの規定と協働ロボット、柵とセンサ、ISO 10218 と特別教育](https://ygms3208.github.io/machine-tools/guide/robot-safety/)[工作機械のデータ活用：稼働監視・MTConnect・OPC UA・予知保全と AI](https://ygms3208.github.io/machine-tools/guide/machine-data/)[フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方](https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/)[5軸で稼ぐ使い方：多数個取り・夜間の無人運転・素材と治具の共通化](https://ygms3208.github.io/machine-tools/guide/five-axis-utilization/)[つかみ代と素材費：5軸バイス・アリ溝・下から引くクランプで素材を減らす](https://ygms3208.github.io/machine-tools/guide/stock-grip/)[長時間の無人運転の保全：切粉・クーラント・エアで機械を止めない](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)[無人運転の寸法精度：誤差の5つの要因と、室温・機内計測での抑え方](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)[はめあいと寸法公差：H7/g6とは、公差等級ITとすきま・しめしろの計算](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)[ねじの下穴径の早見表：M3〜M30の並目・細目、ひっかかり率と盛上げタップ](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)[表面粗さRa・Rzとは：図面の記号、仕上げ記号（▽）との対応、加工法ごとの目安](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)[硬さの換算表：HRC・HV・HBの対応と、引張強さ・削りやすさの目安](https://ygms3208.github.io/machine-tools/guide/hardness-conversion/)[中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)[工作機械の選び方：加工の条件から機種と仕様を決める選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)[素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鋳造とは](https://ygms3208.github.io/methods/casting/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[モータの巻線（ヘアピン巻線）とは](https://ygms3208.github.io/methods/coil-winding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車部品の検査](https://ygms3208.github.io/methods/inspection/)[旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)[立形と横形マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/vertical-vs-horizontal-mc/)[3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)[汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)[工作機械の精度の見方](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)[EVとエンジン車の製造工程の違い](https://ygms3208.github.io/powertrain/)[工作機械のトラブル事例と対策](https://ygms3208.github.io/machine-tools/troubles/)[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)[工作機械の選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)[歯車の教科書（種類・モジュール・精度・加工法）](https://ygms3208.github.io/machine-elements/gear-guide/)[工作機械 用語辞典（149語）](https://ygms3208.github.io/machine-tools/glossary/)
+[素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鋳造とは](https://ygms3208.github.io/methods/casting/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[モータの巻線（ヘアピン巻線）とは](https://ygms3208.github.io/methods/coil-winding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車部品の検査](https://ygms3208.github.io/methods/inspection/)[旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)[立形と横形マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/vertical-vs-horizontal-mc/)[3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)[汎用工作機械とNC工作機械の違い](https://ygms3208.github.io/machine-tools/guide/nc-vs-conventional/)[工作機械の精度の見方](https://ygms3208.github.io/machine-tools/guide/machine-accuracy/)[EVとエンジン車の製造工程の違い](https://ygms3208.github.io/powertrain/)[工作機械のトラブル事例と対策](https://ygms3208.github.io/machine-tools/troubles/)[工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/)[工作機械の選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)[歯車の教科書（種類・モジュール・精度・加工法）](https://ygms3208.github.io/machine-elements/gear-guide/)[工作機械 用語辞典](https://ygms3208.github.io/machine-tools/glossary/)
 
 部品の数だけ、 工程がある。
 
@@ -361,7 +361,7 @@ language: ja
 Manufacturing Process Atlas183 Parts · 1421 Operations · 283 Equipment
 
 ---
-出典：製造工程図鑑「製造工程図鑑：部品の製造工程と工作機械を図解」https://ygms3208.github.io/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「製造工程図鑑：部品の製造工程と工作機械を図解」https://ygms3208.github.io/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -1785,13 +1785,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-coolant/
 description: "水溶性クーラントと切りくずのトラブルを原因と対策へ。腐敗とにおい、泡立ち、さび、手荒れ、濃度の管理、潤滑油の混入、フィルタの詰まり、切りくずの詰まりとコンベヤ、ミスト。濃度・pH の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり
-
-水溶性クーラントのトラブルの多くは、濃度の管理（低すぎるとさび・腐敗、高すぎると泡・手荒れ）と、混入する油・切りくずから来る。においが出たら腐敗、泡が出たら濃度と水質、さびが出たら濃度不足、切りくずが詰まるならコンベヤと流量を最初に疑う。
 
 **答え：**水溶性クーラントのトラブルの多くは、濃度の管理（低すぎるとさび・腐敗、高すぎると泡・手荒れ）と、混入する油・切りくずから来る。においが出たら腐敗、泡が出たら濃度と水質、さびが出たら濃度不足、切りくずが詰まるならコンベヤと流量を最初に疑う。
 
@@ -1924,7 +1922,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり」https://ygms3208.github.io/machine-tools/guide/defects-coolant/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり」https://ygms3208.github.io/machine-tools/guide/defects-coolant/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -1934,13 +1932,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-drilling/
 description: "ドリル・タップ・リーマ加工の不良を症状から原因と対策へ。穴径が大きい、穴が曲がる、位置がずれる、ドリルが折れる、切りくずが詰まる、タップが折れる、ねじゲージが通らない、リーマ穴の面が荒れる、出口のバリ、深穴。数字の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ
-
-穴あけの不良は、食い付き（センタリング）、切りくずの排出、工具の振れの3つが大半。穴が大きい・曲がるなら振れと食い付き、位置がずれるならセンタドリルと入り口の面、ドリルが折れるなら切りくずの詰まり、タップが折れるなら下穴と同期のずれを最初に疑う。
 
 **答え：**穴あけの不良は、食い付き（センタリング）、切りくずの排出、工具の振れの3つが大半。穴が大きい・曲がるなら振れと食い付き、位置がずれるならセンタドリルと入り口の面、ドリルが折れるなら切りくずの詰まり、タップが折れるなら下穴と同期のずれを最初に疑う。
 
@@ -2103,7 +2099,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ」https://ygms3208.github.io/machine-tools/guide/defects-drilling/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ」https://ygms3208.github.io/machine-tools/guide/defects-drilling/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -2113,13 +2109,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-grinding/
 description: "円筒研削・内面研削・平面研削の不良を症状から原因と対策へ。研削焼け、びびり模様、真円度が出ない、テーパになる、寸法がばらつく、面粗さが出ない、目づまり、スクラッチ（傷）、研削割れ。数字の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ
-
-研削の不良は、砥石の状態（目づまり・目つぶれ・振れ）、熱、工作物の支え方の3つが大半。焼けるなら砥石の目つぶれと切込み、びびり模様なら砥石のアンバランスと主軸、真円度ならセンタと支え、テーパなら旋回とテーブルの位置、面粗さならドレスを最初に疑う。
 
 **答え：**研削の不良は、砥石の状態（目づまり・目つぶれ・振れ）、熱、工作物の支え方の3つが大半。焼けるなら砥石の目つぶれと切込み、びびり模様なら砥石のアンバランスと主軸、真円度ならセンタと支え、テーパなら旋回とテーブルの位置、面粗さならドレスを最初に疑う。
 
@@ -2284,7 +2278,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ」https://ygms3208.github.io/machine-tools/guide/defects-grinding/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「研削の不良と対策：研削焼け・びびり模様・真円度・テーパ・面粗さ」https://ygms3208.github.io/machine-tools/guide/defects-grinding/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -2294,13 +2288,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-measurement/
 description: "寸法と測定のトラブルを原因と対策へ。測るたびに値が違う、機上計測と測定室の差、朝と昼で寸法が違う、マイクロメータと三次元測定機の差、熱い部品を測る、真円度の測り方、校正の考え方。熱膨張の数字の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差
-
-測るたびに値が違うなら、温度・測り方・測定器のどれかが原因。μm 単位の寸法は、工作物と測定器の温度を 20℃にそろえ、同じ場所を同じ力で測る。機上と測定室で違うなら温度差、測定器の間で違うなら校正と測り方、朝と昼で違うなら機械の熱変位を最初に疑う。
 
 **答え：**測るたびに値が違うなら、温度・測り方・測定器のどれかが原因。μm 単位の寸法は、工作物と測定器の温度を 20℃にそろえ、同じ場所を同じ力で測る。機上と測定室で違うなら温度差、測定器の間で違うなら校正と測り方、朝と昼で違うなら機械の熱変位を最初に疑う。
 
@@ -2416,7 +2408,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差」https://ygms3208.github.io/machine-tools/guide/defects-measurement/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差」https://ygms3208.github.io/machine-tools/guide/defects-measurement/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -2426,13 +2418,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-milling/
 description: "マシニングセンタのエンドミル・正面フライス加工の不良を症状から原因と対策へ。面のびびり模様、段差とつなぎ目、壁の倒れ、平面度、穴位置のずれ、工具の折損、バリ、朝と昼で寸法が違う。数字の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損
-
-フライス・エンドミル加工の不良は、工具のたわみ（突出しと径）、びびり、熱、ワークの固定の4つが大半。壁が倒れる・寸法が足りないなら工具のたわみ、模様が出るならびびり、平面度が出ないならクランプのひずみと熱、工具が折れるなら切りくずの噛み込みと負荷の急変を最初に疑う。
 
 **答え：**フライス・エンドミル加工の不良は、工具のたわみ（突出しと径）、びびり、熱、ワークの固定の4つが大半。壁が倒れる・寸法が足りないなら工具のたわみ、模様が出るならびびり、平面度が出ないならクランプのひずみと熱、工具が折れるなら切りくずの噛み込みと負荷の急変を最初に疑う。
 
@@ -2598,7 +2588,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損」https://ygms3208.github.io/machine-tools/guide/defects-milling/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「フライス・エンドミル加工の不良と対策：びびり・段差・壁の倒れ・平面度・工具折損」https://ygms3208.github.io/machine-tools/guide/defects-milling/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -2608,13 +2598,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-turning/
 description: "NC旋盤の加工不良を症状から原因と対策へ。寸法が少しずつ動く、テーパになる、真円度が出ない、面粗さが出ない、びびる、切りくずが絡む、工具がすぐ欠ける、端面の中心にへそ、薄肉が変形する、ねじが合わない。数字の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず
-
-旋削の不良の多くは、工具の摩耗、工作物のたわみ（突出しと支え方）、熱、切りくずの4つから来る。寸法が少しずつ動くなら摩耗と熱、テーパになるなら工作物のたわみか心押しの芯ずれ、面が荒れるなら送りとノーズ半径と構成刃先、びびるなら突出しと回転数を最初に疑う。
 
 **答え：**旋削の不良の多くは、工具の摩耗、工作物のたわみ（突出しと支え方）、熱、切りくずの4つから来る。寸法が少しずつ動くなら摩耗と熱、テーパになるなら工作物のたわみか心押しの芯ずれ、面が荒れるなら送りとノーズ半径と構成刃先、びびるなら突出しと回転数を最初に疑う。
 
@@ -2831,7 +2819,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず」https://ygms3208.github.io/machine-tools/guide/defects-turning/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず」https://ygms3208.github.io/machine-tools/guide/defects-turning/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -5787,13 +5775,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-a5052/
 description: "A5052（Al-Mg 系アルミニウム合金（非熱処理形））の特徴と削り方。板材としてもっとも多く使われ、カバー・パネル・ブラケット・装置の部品に使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # A5052：特徴と削り方（切削条件の目安・トラブル対策）
-
-A5052 は Mg 約2.5%を含むアルミ合金で、強さが中くらい、さびにくく、溶接・曲げがしやすい。板材としてもっとも多く使われ、カバー・パネル・ブラケット・装置の部品に使う。熱処理では強くならず、圧延の加工硬化（H32・H34 など）で強さを決める。やわらかく粘るので、切りくずの溶着とバリに気を付ける。
 
 **答え：**A5052 は Mg 約2.5%を含むアルミ合金で、強さが中くらい、さびにくく、溶接・曲げがしやすい。板材としてもっとも多く使われ、カバー・パネル・ブラケット・装置の部品に使う。熱処理では強くならず、圧延の加工硬化（H32・H34 など）で強さを決める。やわらかく粘るので、切りくずの溶着とバリに気を付ける。
 
@@ -5907,7 +5893,7 @@ A5052 は Mg 約2.5%を含むアルミ合金で、強さが中くらい、さび
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「A5052：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-a5052/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「A5052：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-a5052/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -5917,13 +5903,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-a6061/
 description: "A6061（Al-Mg-Si 系アルミニウム合金（熱処理形））の特徴と削り方。強さ・さびにくさ・削りやすさのバランスがよく、装置の部品・治具・自動車や半導体装置の部品など、アルミの削り出しでもっとも。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # A6061：特徴と削り方（切削条件の目安・トラブル対策）
-
-A6061 は Mg と Si を含む熱処理形のアルミ合金で、T6（溶体化・人工時効）で引張強さ 260 MPa 以上になる。強さ・さびにくさ・削りやすさのバランスがよく、装置の部品・治具・自動車や半導体装置の部品など、アルミの削り出しでもっとも多く使われる。
 
 **答え：**A6061 は Mg と Si を含む熱処理形のアルミ合金で、T6（溶体化・人工時効）で引張強さ 260 MPa 以上になる。強さ・さびにくさ・削りやすさのバランスがよく、装置の部品・治具・自動車や半導体装置の部品など、アルミの削り出しでもっとも多く使われる。
 
@@ -6035,7 +6019,7 @@ A6063 は押出しに向き、サッシや形材に使う。強さは A6061 よ�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「A6061：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-a6061/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「A6061：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-a6061/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -6045,13 +6029,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-a7075/
 description: "A7075（Al-Zn-Mg-Cu 系アルミニウム合金（超々ジュラルミン））の特徴と削り方。航空機の構造部品、スポーツ用品、強さが要る治具・金型（試作型）に使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # A7075：特徴と削り方（切削条件の目安・トラブル対策）
-
-A7075 は亜鉛・マグネシウム・銅を含む超々ジュラルミンで、T6 で引張強さ 500 MPa を超え、アルミ合金でもっとも強い部類。航空機の構造部品、スポーツ用品、強さが要る治具・金型（試作型）に使う。削りやすいが、さびやすく、溶接には向かない。
 
 **答え：**A7075 は亜鉛・マグネシウム・銅を含む超々ジュラルミンで、T6 で引張強さ 500 MPa を超え、アルミ合金でもっとも強い部類。航空機の構造部品、スポーツ用品、強さが要る治具・金型（試作型）に使う。削りやすいが、さびやすく、溶接には向かない。
 
@@ -6158,7 +6140,7 @@ A2017 は銅を主に含むジュラルミンで、T4 で 350 MPa 前後。A7075
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「A7075：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-a7075/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「A7075：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-a7075/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -6168,13 +6150,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-adc12/
 description: "ADC12（ダイカスト用アルミニウム合金）の特徴と削り方。トランスミッションケース・エンジン部品・モータケース・家電の筐体など、ダイカスト品の大半がこの材料。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）
-
-ADC12 は Si 約11%・Cu 約2.5%を含むダイカスト用のアルミ合金で、湯流れがよく、薄く複雑な形を高速で鋳造できる。トランスミッションケース・エンジン部品・モータケース・家電の筐体など、ダイカスト品の大半がこの材料。硬い Si 粒子が工具を摩耗させるので、量産では PCD（ダイヤモンド焼結体）工具を使う。
 
 **答え：**ADC12 は Si 約11%・Cu 約2.5%を含むダイカスト用のアルミ合金で、湯流れがよく、薄く複雑な形を高速で鋳造できる。トランスミッションケース・エンジン部品・モータケース・家電の筐体など、ダイカスト品の大半がこの材料。硬い Si 粒子が工具を摩耗させるので、量産では PCD（ダイヤモンド焼結体）工具を使う。
 
@@ -6280,7 +6260,7 @@ ADC12 は基本的に熱処理しない（鋳巣が膨れるため）。強さ�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-adc12/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-adc12/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -6290,13 +6270,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-c3604/
 description: "C3604（快削黄銅（真ちゅう））の特徴と削り方。切りくずが細かく切れ、工具の摩耗も少ないので、自動旋盤で継手・バルブ部品・ねじ・電子部品のピンを大量に削る。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # C3604（快削黄銅）：特徴と削り方（切削条件の目安・トラブル対策）
-
-C3604 は銅約60%・亜鉛約37%に鉛を加えた快削黄銅で、金属の中でもっとも削りやすい材料のひとつ。切りくずが細かく切れ、工具の摩耗も少ないので、自動旋盤で継手・バルブ部品・ねじ・電子部品のピンを大量に削る。鉛の規制（RoHS など）に合わせて、鉛を減らした材料に替える動きがある。
 
 **答え：**C3604 は銅約60%・亜鉛約37%に鉛を加えた快削黄銅で、金属の中でもっとも削りやすい材料のひとつ。切りくずが細かく切れ、工具の摩耗も少ないので、自動旋盤で継手・バルブ部品・ねじ・電子部品のピンを大量に削る。鉛の規制（RoHS など）に合わせて、鉛を減らした材料に替える動きがある。
 
@@ -6397,7 +6375,7 @@ C3604 は銅約60%・亜鉛約37%に鉛を加えた快削黄銅で、金属の�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「C3604（快削黄銅）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-c3604/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「C3604（快削黄銅）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-c3604/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -6407,13 +6385,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-cast-iron/
 description: "鋳鉄（ねずみ鋳鉄（FC）・球状黒鉛鋳鉄（FCD））の特徴と削り方。エンジンブロック・ブレーキ部品・工作機械のベッドやコラムに使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）
-
-鋳鉄は炭素を 2%以上含む鉄の鋳物で、ねずみ鋳鉄（FC）は黒鉛が片状、球状黒鉛鋳鉄（FCD、ダクタイル鋳鉄）は球状になっている。エンジンブロック・ブレーキ部品・工作機械のベッドやコラムに使う。FC は切りくずが粉状に細かく切れて削りやすく、振動を吸収する。FCD は強く粘りがあるぶん、FC より削りにくい。
 
 **答え：**鋳鉄は炭素を 2%以上含む鉄の鋳物で、ねずみ鋳鉄（FC）は黒鉛が片状、球状黒鉛鋳鉄（FCD、ダクタイル鋳鉄）は球状になっている。エンジンブロック・ブレーキ部品・工作機械のベッドやコラムに使う。FC は切りくずが粉状に細かく切れて削りやすく、振動を吸収する。FCD は強く粘りがあるぶん、FC より削りにくい。
 
@@ -6528,7 +6504,7 @@ FC は乾式が多いが、粉じんと熱変位の対策でミストや水溶�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-cast-iron/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-cast-iron/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -6538,13 +6514,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-inconel718/
 description: "インコネル718（析出強化形のニッケル基耐熱合金）の特徴と削り方。ジェットエンジンのディスク・ケース・シャフト、ガスタービン、ロケットの部品に使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # インコネル718（Ni基耐熱合金）：特徴と削り方（切削条件の目安・トラブル対策）
-
-インコネル718 はニッケル約52%・クロム約19%に、ニオブ・モリブデンなどを加えたニッケル基の耐熱合金で、650℃前後まで強さを保つ。ジェットエンジンのディスク・ケース・シャフト、ガスタービン、ロケットの部品に使う。高温でも強いことがそのまま削りにくさになり、切削速度は鋼の 1/5 前後。もっとも削りにくい材料のひとつ。
 
 **答え：**インコネル718 はニッケル約52%・クロム約19%に、ニオブ・モリブデンなどを加えたニッケル基の耐熱合金で、650℃前後まで強さを保つ。ジェットエンジンのディスク・ケース・シャフト、ガスタービン、ロケットの部品に使う。高温でも強いことがそのまま削りにくさになり、切削速度は鋼の 1/5 前後。もっとも削りにくい材料のひとつ。
 
@@ -6657,7 +6631,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「インコネル718（Ni基耐熱合金）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-inconel718/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「インコネル718（Ni基耐熱合金）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-inconel718/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -6667,13 +6641,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-plastics/
 description: "エンジニアリングプラスチック（切削加工に使う樹脂）の特徴と削り方。軽く、すべりがよく、絶縁する。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）
-
-POM（ポリアセタール）・PEEK・MCナイロンは、削り出しでよく使う樹脂（エンジニアリングプラスチック）。軽く、すべりがよく、絶縁する。POM は寸法が安定して削りやすく、歯車・すべり部品に。PEEK は 250℃前後まで使え、半導体装置・医療に。MCナイロンは丈夫で大きな部品に。金属と違い、熱でやわらかくなり、温度や水分で寸法が変わる。
 
 **答え：**POM（ポリアセタール）・PEEK・MCナイロンは、削り出しでよく使う樹脂（エンジニアリングプラスチック）。軽く、すべりがよく、絶縁する。POM は寸法が安定して削りやすく、歯車・すべり部品に。PEEK は 250℃前後まで使え、半導体装置・医療に。MCナイロンは丈夫で大きな部品に。金属と違い、熱でやわらかくなり、温度や水分で寸法が変わる。
 
@@ -6778,7 +6750,7 @@ POM（ポリアセタール）・PEEK・MCナイロンは、削り出しでよ�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-plastics/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-plastics/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -6788,13 +6760,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-s45c/
 description: "S45C（機械構造用炭素鋼）の特徴と削り方。焼ならしのままでも、焼入れ・焼戻し（調質）や高周波焼入れで強くしても使える。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # S45C：特徴と削り方（切削条件の目安・トラブル対策）
-
-S45C は炭素を約0.45%含む機械構造用の炭素鋼で、軸・歯車・ピン・型の部品など、もっとも多く削られる鋼のひとつ。焼ならしのままでも、焼入れ・焼戻し（調質）や高周波焼入れで強くしても使える。削りやすさは鋼の中では標準で、切削条件の基準にされることが多い。
 
 **答え：**S45C は炭素を約0.45%含む機械構造用の炭素鋼で、軸・歯車・ピン・型の部品など、もっとも多く削られる鋼のひとつ。焼ならしのままでも、焼入れ・焼戻し（調質）や高周波焼入れで強くしても使える。削りやすさは鋼の中では標準で、切削条件の基準にされることが多い。
 
@@ -6917,7 +6887,7 @@ S45C は炭素を約0.45%含む機械構造用の炭素鋼で、軸・歯車・�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「S45C：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-s45c/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「S45C：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-s45c/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -6927,13 +6897,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-scm415/
 description: "SCM415・SCM420（浸炭用の機械構造用合金鋼（肌焼鋼））の特徴と削り方。変速機の歯車・シャフト・等速ジョイントなど、自動車の駆動系の多くがこの材料。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）
-
-SCM415・SCM420 は炭素を 0.2%前後に抑えた浸炭用の合金鋼（肌焼鋼）で、表面に炭素をしみ込ませて焼入れすると、表面は HRC 58〜62、中は粘い状態になる。変速機の歯車・シャフト・等速ジョイントなど、自動車の駆動系の多くがこの材料。浸炭前のやわらかい状態で削り、浸炭後は研削や焼入れ鋼旋削で仕上げる。
 
 **答え：**SCM415・SCM420 は炭素を 0.2%前後に抑えた浸炭用の合金鋼（肌焼鋼）で、表面に炭素をしみ込ませて焼入れすると、表面は HRC 58〜62、中は粘い状態になる。変速機の歯車・シャフト・等速ジョイントなど、自動車の駆動系の多くがこの材料。浸炭前のやわらかい状態で削り、浸炭後は研削や焼入れ鋼旋削で仕上げる。
 
@@ -7049,7 +7017,7 @@ SCM415・SCM420 は炭素を 0.2%前後に抑えた浸炭用の合金鋼（肌�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-scm415/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-scm415/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -7059,13 +7027,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-scm435/
 description: "SCM435（クロムモリブデン鋼（機械構造用合金鋼））の特徴と削り方。高強度ボルト・軸・歯車・コネクティングロッドなどに使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SCM435：特徴と削り方（切削条件の目安・トラブル対策）
-
-SCM435 は Cr と Mo を加えた機械構造用合金鋼（クロモリ）で、焼入れ・焼戻し（調質）で 900 MPa 級の強さと粘りを両立する。高強度ボルト・軸・歯車・コネクティングロッドなどに使う。調質後に削ることが多く、硬いぶん S45C より切削速度を下げる。
 
 **答え：**SCM435 は Cr と Mo を加えた機械構造用合金鋼（クロモリ）で、焼入れ・焼戻し（調質）で 900 MPa 級の強さと粘りを両立する。高強度ボルト・軸・歯車・コネクティングロッドなどに使う。調質後に削ることが多く、硬いぶん S45C より切削速度を下げる。
 
@@ -7177,7 +7143,7 @@ SCM435 は Cr と Mo を加えた機械構造用合金鋼（クロモリ）で�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SCM435：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-scm435/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SCM435：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-scm435/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -7187,13 +7153,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-skd11/
 description: "SKD11（冷間金型用の合金工具鋼）の特徴と削り方。プレス型のパンチ・ダイ、せん断刃、ゲージに使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SKD11：特徴と削り方（切削条件の目安・トラブル対策）
-
-SKD11 は C 約1.5%・Cr 約12%の冷間金型用ダイス鋼で、焼入れ・焼戻しで HRC 58〜62 になり、摩耗に強い。プレス型のパンチ・ダイ、せん断刃、ゲージに使う。硬い炭化物を多く含むので削りにくく、焼なまし材を荒加工し、焼入れ後は研削・放電加工・高硬度用のエンドミルで仕上げる。
 
 **答え：**SKD11 は C 約1.5%・Cr 約12%の冷間金型用ダイス鋼で、焼入れ・焼戻しで HRC 58〜62 になり、摩耗に強い。プレス型のパンチ・ダイ、せん断刃、ゲージに使う。硬い炭化物を多く含むので削りにくく、焼なまし材を荒加工し、焼入れ後は研削・放電加工・高硬度用のエンドミルで仕上げる。
 
@@ -7297,7 +7261,7 @@ SKD11 は C 約1.5%・Cr 約12%の冷間金型用ダイス鋼で、焼入れ・�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SKD11：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-skd11/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SKD11：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-skd11/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -7307,13 +7271,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-skd61/
 description: "SKD61（熱間金型用の合金工具鋼）の特徴と削り方。ダイカスト型・熱間鍛造型・押出し型に使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SKD61：特徴と削り方（切削条件の目安・トラブル対策）
-
-SKD61 は Cr 約5%・Mo・V を含む熱間金型用ダイス鋼で、高温でも強さが落ちにくく、熱割れ（ヒートチェック）に強い。ダイカスト型・熱間鍛造型・押出し型に使う。焼入れ・焼戻しで HRC 45〜52 にして使い、荒加工は焼なまし材、仕上げは焼入れ後に行うことが多い。
 
 **答え：**SKD61 は Cr 約5%・Mo・V を含む熱間金型用ダイス鋼で、高温でも強さが落ちにくく、熱割れ（ヒートチェック）に強い。ダイカスト型・熱間鍛造型・押出し型に使う。焼入れ・焼戻しで HRC 45〜52 にして使い、荒加工は焼なまし材、仕上げは焼入れ後に行うことが多い。
 
@@ -7406,7 +7368,7 @@ HRC 44〜48 前後が目安。高くすると摩耗に強いが割れやすく�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SKD61：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-skd61/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SKD61：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-skd61/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -7416,13 +7378,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-ss400/
 description: "SS400（一般構造用圧延鋼材）の特徴と削り方。成分ではなく強さで規定される材料なので、焼入れで強くする部品には使わない。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SS400：特徴と削り方（切削条件の目安・トラブル対策）
-
-SS400 は引張強さ 400〜510 MPa を保証する一般構造用の圧延鋼材で、鋼板・形鋼・平鋼として、架台・フレーム・ブラケット・溶接構造物にもっとも多く使われる。成分ではなく強さで規定される材料なので、焼入れで強くする部品には使わない。
 
 **答え：**SS400 は引張強さ 400〜510 MPa を保証する一般構造用の圧延鋼材で、鋼板・形鋼・平鋼として、架台・フレーム・ブラケット・溶接構造物にもっとも多く使われる。成分ではなく強さで規定される材料なので、焼入れで強くする部品には使わない。
 
@@ -7529,7 +7489,7 @@ SS41 が旧称。海外では ASTM A36 などが近い用途で使われるが�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SS400：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-ss400/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SS400：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-ss400/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -7539,13 +7499,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-suj2/
 description: "SUJ2（高炭素クロム軸受鋼）の特徴と削り方。軸受の内輪・外輪・玉・ころのほか、リニアガイドのレール、ゲージ、ピンにも使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SUJ2：特徴と削り方（切削条件の目安・トラブル対策）
-
-SUJ2 は炭素約1%・クロム約1.5%の軸受鋼で、焼入れ・焼戻しで HRC 58〜64 になり、転がり疲れに強い。軸受の内輪・外輪・玉・ころのほか、リニアガイドのレール、ゲージ、ピンにも使う。焼なまし（球状化）した状態で削り、焼入れ後は研削・超仕上げで仕上げる。
 
 **答え：**SUJ2 は炭素約1%・クロム約1.5%の軸受鋼で、焼入れ・焼戻しで HRC 58〜64 になり、転がり疲れに強い。軸受の内輪・外輪・玉・ころのほか、リニアガイドのレール、ゲージ、ピンにも使う。焼なまし（球状化）した状態で削り、焼入れ後は研削・超仕上げで仕上げる。
 
@@ -7654,7 +7612,7 @@ CBN で焼入れ鋼旋削すれば削れる。ドリルやタップは難しい�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SUJ2：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-suj2/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SUJ2：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-suj2/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -7664,13 +7622,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-sus303/
 description: "SUS303（快削ステンレス鋼（オーステナイト系））の特徴と削り方。主軸移動形自動旋盤で削るねじ・シャフト・継手など、大量に削る小物に使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SUS303：特徴と削り方（切削条件の目安・トラブル対策）
-
-SUS303 は SUS304 に硫黄（0.15%以上）などを加えて削りやすくした快削ステンレスで、硫化物が切りくずを分断し、構成刃先を減らす。主軸移動形自動旋盤で削るねじ・シャフト・継手など、大量に削る小物に使う。その代わり、さびにくさ・溶接性・冷間加工性は SUS304 より劣る。
 
 **答え：**SUS303 は SUS304 に硫黄（0.15%以上）などを加えて削りやすくした快削ステンレスで、硫化物が切りくずを分断し、構成刃先を減らす。主軸移動形自動旋盤で削るねじ・シャフト・継手など、大量に削る小物に使う。その代わり、さびにくさ・溶接性・冷間加工性は SUS304 より劣る。
 
@@ -7783,7 +7739,7 @@ SUS303 は SUS304 に硫黄（0.15%以上）などを加えて削りやすくし
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SUS303：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus303/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SUS303：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus303/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -7793,13 +7749,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-sus304/
 description: "SUS304（オーステナイト系ステンレス鋼）の特徴と削り方。粘りが強く、削った所が硬くなる（加工硬化）うえに熱が逃げにくいので、炭素鋼より削りにくい。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SUS304：特徴と削り方（切削条件の目安・トラブル対策）
-
-SUS304 は Cr 18%・Ni 8% を含むオーステナイト系ステンレス鋼（18-8ステンレス）で、さびにくく、溶接しやすく、もっとも多く使われるステンレス。粘りが強く、削った所が硬くなる（加工硬化）うえに熱が逃げにくいので、炭素鋼より削りにくい。送りを小さくしすぎず、鋭い刃先で一気に削るのがこつ。
 
 **答え：**SUS304 は Cr 18%・Ni 8% を含むオーステナイト系ステンレス鋼（18-8ステンレス）で、さびにくく、溶接しやすく、もっとも多く使われるステンレス。粘りが強く、削った所が硬くなる（加工硬化）うえに熱が逃げにくいので、炭素鋼より削りにくい。送りを小さくしすぎず、鋭い刃先で一気に削るのがこつ。
 
@@ -7924,7 +7878,7 @@ SUS304 は Cr 18%・Ni 8% を含むオーステナイト系ステンレス鋼（
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SUS304：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus304/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SUS304：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus304/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -7934,13 +7888,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-sus316/
 description: "SUS316・SUS316L（オーステナイト系ステンレス鋼（Mo入り））の特徴と削り方。SUS316L は炭素を 0.03%以下に抑え、溶接しても耐食性が落ちにくい。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）
-
-SUS316 は SUS304 にモリブデン（2〜3%）とニッケルを増やしたステンレスで、塩分・塩素・薬品による孔食に強い。SUS316L は炭素を 0.03%以下に抑え、溶接しても耐食性が落ちにくい。医療器具・食品・半導体の配管や真空部品、船の部品に使う。削りにくさは SUS304 と同じか、少し悪い。
 
 **答え：**SUS316 は SUS304 にモリブデン（2〜3%）とニッケルを増やしたステンレスで、塩分・塩素・薬品による孔食に強い。SUS316L は炭素を 0.03%以下に抑え、溶接しても耐食性が落ちにくい。医療器具・食品・半導体の配管や真空部品、船の部品に使う。削りにくさは SUS304 と同じか、少し悪い。
 
@@ -8047,7 +7999,7 @@ SUS316 は SUS304 にモリブデン（2〜3%）とニッケルを増やした�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus316/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus316/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -8057,13 +8009,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-sus440c/
 description: "SUS440C（マルテンサイト系ステンレス鋼）の特徴と削り方。さびにくさと硬さが要る軸受・バルブ部品・刃物・ノズルに使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SUS440C：特徴と削り方（切削条件の目安・トラブル対策）
-
-SUS440C は炭素約1%・クロム約17%のマルテンサイト系ステンレスで、焼入れで HRC 58 以上になる。さびにくさと硬さが要る軸受・バルブ部品・刃物・ノズルに使う。焼なまし材を削り、焼入れ後は研削で仕上げる。炭化物が多く、焼なまし材でも削りにくい。
 
 **答え：**SUS440C は炭素約1%・クロム約17%のマルテンサイト系ステンレスで、焼入れで HRC 58 以上になる。さびにくさと硬さが要る軸受・バルブ部品・刃物・ノズルに使う。焼なまし材を削り、焼入れ後は研削で仕上げる。炭化物が多く、焼なまし材でも削りにくい。
 
@@ -8171,7 +8121,7 @@ SUS420J2 は炭素が少なく（0.26〜0.40%）、焼入れ硬さは HRC 50 前
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SUS440C：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus440c/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SUS440C：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus440c/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -8181,13 +8131,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-ti64/
 description: "Ti-6Al-4V（α+β形チタン合金）の特徴と削り方。航空機エンジンのファン・圧縮機、機体の構造、人工関節・骨ねじ・歯科インプラントに使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # Ti-6Al-4V（64チタン）：特徴と削り方（切削条件の目安・トラブル対策）
-
-Ti-6Al-4V はアルミニウム6%・バナジウム4%を含むチタン合金で、鋼に近い強さ（約900 MPa 以上）を、鋼の約6割の重さで持ち、さびにくく体にもなじむ。航空機エンジンのファン・圧縮機、機体の構造、人工関節・骨ねじ・歯科インプラントに使う。熱が逃げず、刃先に熱が集まるため、低い切削速度と高圧クーラントで削る代表的な難削材。
 
 **答え：**Ti-6Al-4V はアルミニウム6%・バナジウム4%を含むチタン合金で、鋼に近い強さ（約900 MPa 以上）を、鋼の約6割の重さで持ち、さびにくく体にもなじむ。航空機エンジンのファン・圧縮機、機体の構造、人工関節・骨ねじ・歯科インプラントに使う。熱が逃げず、刃先に熱が集まるため、低い切削速度と高圧クーラントで削る代表的な難削材。
 
@@ -8302,7 +8250,7 @@ Ti-6Al-4V はアルミニウム6%・バナジウム4%を含むチタン合金で
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「Ti-6Al-4V（64チタン）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-ti64/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「Ti-6Al-4V（64チタン）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-ti64/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -9461,13 +9409,11 @@ url: https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/
 description: "フィジカルAIの最近の動きと工作機械の現場への入り方。ロボット基盤モデル（言葉と画像から動作を決める）、シミュレーションとデジタルツインでの学習、ヒューマノイドの試行、生成AIによるNC・CAMの支援、画像検査・補正・段取りへの使い方、導入の始め方と確認すること。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方
-
-フィジカルAIは、カメラやセンサで現実を認識し、ロボットや機械を動かして物に仕事をする AI。言葉と画像から動作を決めるロボットの基盤モデル、シミュレーション（デジタルツイン）での学習、人型ロボットの工場での試行、生成AIによるプログラム作成の支援が進んでいる。工作機械の現場では、検査・補正・段取り・技能の継承から入るのが現実的。
 
 **答え：**いま進んでいるのは、**①言葉と画像から動作を決めるロボットの基盤モデル、②シミュレーション（デジタルツイン）で学ばせてから実機に移す方法、③人型・双腕ロボットの工場での試行、④生成AIによるプログラムと作業の支援**。ただし工作機械の現場で効果が出やすいのは、今も**検査・補正・段取り・技能の継承**の順。現場のデータの裏付けは[フィジカルAIと工作機械（データで読む）](https://ygms3208.github.io/machine-tools/physical-ai/)にまとめた。
 
@@ -9534,7 +9480,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方」https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方」https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========

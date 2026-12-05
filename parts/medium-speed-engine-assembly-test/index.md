@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/medium-speed-engine-assembly-test/
 description: "中速機関組立・試運転は主軸受とクランク軸の組付け→歯車列・はずみ車の組付け→カム軸・ライナの組付けの流れでつくられる。全10工程の内容と、使う工作機械・検査機、軸受すき間（オイルクリアランス）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 主軸受メタルを入れてクランク軸を載せ、主軸受キャップの縦・横のスタッドを油圧で締める。吊り下げ式の主軸受では、ブロックを逆さにして組む方法や、下から専用台でクランク軸を持ち上げて入れる方法がある。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)、[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)
-- **検査**：—
 - **管理ポイント**：軸受すき間（オイルクリアランス）、スタッドの伸び（締付け力）、クランク軸の回転の軽さ、軸方向すき間
 
 ### OP20 歯車列・はずみ車の組付け（組立）
@@ -44,7 +43,6 @@ language: ja
 カム軸やポンプを駆動する歯車列、はずみ車、ねじり振動ダンパを取り付ける。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)、[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)
-- **検査**：—
 - **管理ポイント**：歯車のバックラッシ、合いマーク（タイミング）、はずみ車の振れ、ダンパの取付け
 
 ### OP30 カム軸・ライナの組付け（組立）
@@ -52,7 +50,6 @@ language: ja
 カム軸を側面から差し込んで弁と噴射の時期を合わせ、Oリングを付けたライナをブロックに入れる。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：カムの位相（弁・噴射の時期）、ライナ上面の突き出し量、Oリングのかみ込み
 
 ### OP40 ピストン・コンロッドの組付け（組立）
@@ -60,7 +57,6 @@ language: ja
 ピストンにリングを付けてコンロッドと組み、上からライナに挿入して大端をクランクピンにボルトで締結する。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)、[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)
-- **検査**：—
 - **管理ポイント**：リングの向きと合い口の位置、大端ボルトの伸び、大端の横すき間
 
 ### OP50 シリンダヘッドと動弁系の組付け（組立）
@@ -68,7 +64,6 @@ language: ja
 ガスケットを載せてシリンダヘッドを置き、数本のスタッドを油圧で同時に締め、ロッカーアームを付けて弁すき間を調整する。
 
 - **設備**：[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)
-- **検査**：—
 - **管理ポイント**：締付けの順序と伸び、弁すき間、動弁部品の組付け
 
 ### OP60 燃料噴射系・過給機・配管の組付け（組立）
@@ -76,7 +71,6 @@ language: ja
 燃料噴射ポンプ、燃料弁、二重管の高圧燃料管、過給機、給気冷却器、断熱材付きの排気管、潤滑油・冷却水のポンプと配管、制御装置を組み付ける。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：配管の清浄度、高圧燃料管の締付け、噴射時期の設定
 
 ### OP70 フラッシング・クランクデフレクション（検査）
@@ -108,7 +102,6 @@ language: ja
 試運転後に主軸受やピストンなど指定の部品を開けて当たりと傷を確かめ、防錆処理と塗装をして出荷する。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)、[塗装ブース](https://ygms3208.github.io/equipment/paint-booth/)
-- **検査**：—
 - **管理ポイント**：軸受の当たり、ライナ・ピストンの傷、防錆と梱包
 
 ## この部品で使う設備
@@ -142,4 +135,4 @@ language: ja
 [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「中速機関組立・試運転の製造工程」https://ygms3208.github.io/parts/medium-speed-engine-assembly-test/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「中速機関組立・試運転の製造工程」https://ygms3208.github.io/parts/medium-speed-engine-assembly-test/（更新 2026-12-05、CC BY-NC 4.0）

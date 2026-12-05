@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/plastic-fuel-tank/
 description: "樹脂燃料タンクは成形→接合の流れでつくられる。全3工程の内容と、使う工作機械・検査機、層厚分布（特にEVOHバリア層）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ HDPE＋EVOHバリア層の多層構造
 6層パリソンを押し出し、金型で挟んで空気を吹き込み成形する。
 
 - **設備**：[ブロー成形機](https://ygms3208.github.io/equipment/blow-molding-machine/)
-- **検査**：—
 - **管理ポイント**：層厚分布（特にEVOHバリア層）、肉厚、ピンチオフ部の強度
 
 ### OP20 部品溶着（接合）
@@ -44,7 +43,6 @@ HDPE＋EVOHバリア層の多層構造
 バルブ、ポンプフランジ、パイプを熱板溶着で付ける。
 
 - **設備**：[樹脂溶着機](https://ygms3208.github.io/equipment/plastic-welding-machine/)
-- **検査**：—
 - **管理ポイント**：溶着強度、漏れ
 
 ### OP30 リーク・透過検査（検査）
@@ -72,4 +70,4 @@ HDPE＋EVOHバリア層の多層構造
 [樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「樹脂燃料タンクの製造工程」https://ygms3208.github.io/parts/plastic-fuel-tank/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「樹脂燃料タンクの製造工程」https://ygms3208.github.io/parts/plastic-fuel-tank/（更新 2026-12-05、CC BY-NC 4.0）

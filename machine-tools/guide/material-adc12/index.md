@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-adc12/
 description: "ADC12（ダイカスト用アルミニウム合金）の特徴と削り方。トランスミッションケース・エンジン部品・モータケース・家電の筐体など、ダイカスト品の大半がこの材料。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）
-
-ADC12 は Si 約11%・Cu 約2.5%を含むダイカスト用のアルミ合金で、湯流れがよく、薄く複雑な形を高速で鋳造できる。トランスミッションケース・エンジン部品・モータケース・家電の筐体など、ダイカスト品の大半がこの材料。硬い Si 粒子が工具を摩耗させるので、量産では PCD（ダイヤモンド焼結体）工具を使う。
 
 **答え：**ADC12 は Si 約11%・Cu 約2.5%を含むダイカスト用のアルミ合金で、湯流れがよく、薄く複雑な形を高速で鋳造できる。トランスミッションケース・エンジン部品・モータケース・家電の筐体など、ダイカスト品の大半がこの材料。硬い Si 粒子が工具を摩耗させるので、量産では PCD（ダイヤモンド焼結体）工具を使う。
 
@@ -116,4 +114,4 @@ ADC12 は基本的に熱処理しない（鋳巣が膨れるため）。強さ�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-adc12/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「ADC12（アルミダイカスト）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-adc12/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/medium-speed-engine-block/
 description: "中速機関シリンダブロックは鋳造→熱処理→切削の流れでつくられる。全12工程の内容と、使う工作機械・検査機、縮み代（鋳物の収縮）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 木型・樹脂型や発泡スチロールの模型と、中子をつくる型（中子取り）を用意する。生産台数が少ないため、金型ではなく木型・樹脂型を使うのが一般的。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：縮み代（鋳物の収縮）、削り代、抜け勾配、模型の寸法と摩耗
 
 ### OP20 造型・中子組み（鋳造）
@@ -44,7 +43,6 @@ language: ja
 フラン樹脂などの自硬性砂を大型の鋳枠や床のピットに込めて外型をつくり、クランク室・水路・油路の中子を組み込んで型を合わせる。
 
 - **設備**：[自硬性砂型造型設備（大型鋳物）](https://ygms3208.github.io/equipment/no-bake-sand-molding/)、[中子造型機](https://ygms3208.github.io/equipment/core-shooter/)、[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：砂の強度と硬化時間、中子の位置ずれと浮き上がり、ガス抜き、型の乾燥
 
 ### OP30 溶解・球状化処理・注湯（鋳造）
@@ -60,7 +58,6 @@ language: ja
 肉の厚い大物は固まって冷えるまで型の中で数日置き、型をばらしてから押湯・湯口を切断し、ショットで焼き付いた砂を落とす。
 
 - **設備**：[砂落とし・湯口切断機](https://ygms3208.github.io/equipment/shakeout-degating-machine/)、[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：型内の冷却時間（残留応力・割れ）、押湯の切り残し、焼付き砂、中子砂の残り
 
 ### OP50 応力除去焼鈍（熱処理）
@@ -68,7 +65,6 @@ language: ja
 台車炉で500〜600℃前後に加熱してゆっくり冷やし、鋳造時の残留応力を除いて加工後のひずみを防ぐ（省く機種もある）。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)
-- **検査**：—
 - **管理ポイント**：加熱・冷却速度、保持温度、炉内の温度むら
 
 ### OP60 鋳物検査（検査）
@@ -84,7 +80,6 @@ language: ja
 上面・底面・側面の基準面、主軸受部、シリンダ穴を荒削りして黒皮と削り代の大半を落とす。荒加工の後に時間を置いたり応力除去をしたりして、ひずみを出し切ってから仕上げることが多い。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：削り代の配分（鋳物の寄り）、クランプによるひずみ、荒加工後のひずみ取り
 
 ### OP80 上面・シリンダ穴の加工（切削）
@@ -92,7 +87,6 @@ language: ja
 上面と、シリンダライナがはまる上下のはめあい穴、ライナのつば（カラー）が載る座面、シリンダヘッドのスタッド穴を加工する。V形機関では、アングルヘッドや傾けた治具でバンク角に合わせて削る。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：はめあい穴の径と真円度（0.02〜0.05mm級）、座面の平面度と穴との直角度、気筒間のピッチ
 
 ### OP90 主軸受穴・カム軸穴の加工（切削）
@@ -108,7 +102,6 @@ language: ja
 カム軸側・排気側の側面、前後の端面、燃料噴射ポンプやカバーの取付面を加工し、長い主油路（オイルギャラリ）と主軸受への給油穴を深穴加工する（油路を配管で設ける機種もある）。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)、[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：穴の位置と交差、深穴の曲がり、ねじ穴の加工漏れ
 
 ### OP110 水圧試験（検査）
@@ -180,4 +173,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「中速機関シリンダブロックの製造工程」https://ygms3208.github.io/parts/medium-speed-engine-block/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「中速機関シリンダブロックの製造工程」https://ygms3208.github.io/parts/medium-speed-engine-block/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/fuel-injector/
 description: "燃料噴射インジェクタ（直噴）は切削→熱処理→研削の流れでつくられる。全6工程の内容と、使う工作機械・検査機、同軸度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -49,7 +49,6 @@ language: ja
 小径の長物を主軸移動形自動旋盤で加工する。
 
 - **設備**：[自動旋盤（主軸移動形）](https://ygms3208.github.io/equipment/swiss-type-lathe/)
-- **検査**：—
 - **管理ポイント**：同軸度、寸法
 
 ### OP20 噴孔加工（切削）
@@ -65,7 +64,6 @@ language: ja
 真空焼入れ・浸炭で耐摩耗性を持たせる。
 
 - **設備**：[真空浸炭炉](https://ygms3208.github.io/equipment/vacuum-carburizing-furnace/)
-- **検査**：—
 - **管理ポイント**：硬さ、ひずみ
 
 ### OP40 シート・ニードル精密研削（研削）
@@ -81,7 +79,6 @@ language: ja
 ソレノイドまたはピエゾ素子を組み付け、レーザ溶接で封止する。
 
 - **設備**：[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)、[レーザ溶接機](https://ygms3208.github.io/equipment/laser-welding-machine/)
-- **検査**：—
 - **管理ポイント**：リフト量、溶接の気密
 
 ### OP60 流量・噴霧試験（検査）
@@ -127,4 +124,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[主軸移動形自動旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)[放電加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/edm/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「燃料噴射インジェクタ（直噴）の製造工程」https://ygms3208.github.io/parts/fuel-injector/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「燃料噴射インジェクタ（直噴）の製造工程」https://ygms3208.github.io/parts/fuel-injector/（更新 2026-12-05、CC BY-NC 4.0）

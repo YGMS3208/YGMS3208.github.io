@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/ecu/
 description: "ECU（電子制御ユニット）は実装→表面処理の流れでつくられる。全10工程の内容と、使う工作機械・検査機、読取品質などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ ECU（電子制御ユニット）
 基板にレーザで2次元コードを刻む。
 
 - **設備**：[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)
-- **検査**：—
 - **管理ポイント**：読取品質
 
 ### OP20 はんだ印刷（電子）
@@ -52,7 +51,6 @@ ECU（電子制御ユニット）
 チップマウンタで電子部品を高速に載せる。
 
 - **設備**：[チップマウンタ](https://ygms3208.github.io/equipment/pick-and-place-machine/)
-- **検査**：—
 - **管理ポイント**：実装位置・極性、欠品
 
 ### OP40 リフロー（電子）
@@ -60,7 +58,6 @@ ECU（電子制御ユニット）
 炉ではんだを溶かして接合する。
 
 - **設備**：[リフロー炉](https://ygms3208.github.io/equipment/reflow-oven/)
-- **検査**：—
 - **管理ポイント**：温度プロファイル、ボイド
 
 ### OP50 外観・X線検査（検査）
@@ -76,7 +73,6 @@ ECU（電子制御ユニット）
 大型部品を選択はんだで付け、コネクタをプレスフィットで圧入する。
 
 - **設備**：[選択はんだ付け装置](https://ygms3208.github.io/equipment/selective-soldering-machine/)、[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)
-- **検査**：—
 - **管理ポイント**：接合、圧入荷重
 
 ### OP70 コーティング（表面処理）
@@ -84,7 +80,6 @@ ECU（電子制御ユニット）
 防湿コーティングを塗布する。
 
 - **設備**：[ディスペンサ（コーティング・ポッティング）](https://ygms3208.github.io/equipment/resin-dispensing-system/)
-- **検査**：—
 - **管理ポイント**：塗布範囲、膜厚
 
 ### OP80 ICT・機能検査（検査）
@@ -152,4 +147,4 @@ ECU（電子制御ユニット）
 [電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「ECU（電子制御ユニット）の製造工程」https://ygms3208.github.io/parts/ecu/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ECU（電子制御ユニット）の製造工程」https://ygms3208.github.io/parts/ecu/（更新 2026-12-05、CC BY-NC 4.0）

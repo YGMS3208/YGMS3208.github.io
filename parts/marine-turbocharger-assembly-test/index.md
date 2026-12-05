@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/marine-turbocharger-assembly-test/
 description: "舶用過給機（ケーシング・組立・試験）は鋳造→切削の流れでつくられる。全8工程の内容と、使う工作機械・検査機、流路の肉厚などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 立形旋盤でフランジ面、はめあい部、羽根車に沿う内面の輪郭を加工し、横形マシニングセンタでボルト穴・油路・取付面を加工する。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)、[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：はめあい部の同軸度、羽根車とのすき間を決める輪郭寸法、フランジ面の平面度
 
 ### OP30 軸受ケーシングの加工（切削）
@@ -68,7 +67,6 @@ language: ja
 すべり軸受を軸受ケーシングに組み、コンプレッサ羽根車を軸にはめて締め付けてロータを組み込む。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)、[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)
-- **検査**：—
 - **管理ポイント**：軸受すき間、羽根車の締付け、軸方向すき間
 
 ### OP60 ロータのバランス確認（検査）
@@ -84,7 +82,6 @@ language: ja
 ケーシングを組み付け、羽根車先端とケーシング、ラビリンスシールのすき間を測って調整する。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：翼先端のすき間、シールのすき間、締付けトルク
 
 ### OP80 運転・性能試験（検査）
@@ -136,4 +133,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)
 
 ---
-出典：製造工程図鑑「舶用過給機（ケーシング・組立・試験）の製造工程」https://ygms3208.github.io/parts/marine-turbocharger-assembly-test/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「舶用過給機（ケーシング・組立・試験）の製造工程」https://ygms3208.github.io/parts/marine-turbocharger-assembly-test/（更新 2026-12-05、CC BY-NC 4.0）

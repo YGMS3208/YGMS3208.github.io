@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/marine-turbocharger-compressor-wheel/
 description: "舶用過給機コンプレッサ羽根車は鍛造→熱処理→切削の流れでつくられる。全8工程の内容と、使う工作機械・検査機、鍛造比などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 アルミ合金の鋳塊を加熱して据え込み・型鍛造し、羽根車の外形に近い円盤状の素材にする。
 
 - **設備**：[自由鍛造プレス（大型）](https://ygms3208.github.io/equipment/open-die-forging-press/)
-- **検査**：—
 - **管理ポイント**：鍛造比、内部欠陥、鍛流線
 
 ### OP20 熱処理（熱処理）
@@ -60,7 +59,6 @@ language: ja
 外形・ボス穴・背面を旋削し、5軸加工の基準をつくる。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：ボス穴の径と真円度、背面の振れ、5軸加工の基準面
 
 ### OP50 翼の5軸加工（切削）
@@ -68,7 +66,6 @@ language: ja
 主翼とスプリッタの間の流路を、ボールエンドミルやテーパボールエンドミルで同時5軸加工して削り出す。翼の先端は数mmと薄く、削る順序と工具の当て方でびびりと変形を抑える。1個に数十時間かかることもある。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：翼厚と翼形状、表面粗さ、びびり、加工時間
 
 ### OP60 ボス穴仕上げ・翼縁の仕上げ（切削）
@@ -76,7 +73,6 @@ language: ja
 軸がはまるボス穴と端面を仕上げ、翼の縁のバリを取って前縁の形を整える。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[バリ取り装置](https://ygms3208.github.io/equipment/deburring-machine/)
-- **検査**：—
 - **管理ポイント**：ボス穴の寸法、前縁の形、バリの残り
 
 ### OP70 翼形状の測定（検査）
@@ -132,4 +128,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)
 
 ---
-出典：製造工程図鑑「舶用過給機コンプレッサ羽根車の製造工程」https://ygms3208.github.io/parts/marine-turbocharger-compressor-wheel/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「舶用過給機コンプレッサ羽根車の製造工程」https://ygms3208.github.io/parts/marine-turbocharger-compressor-wheel/（更新 2026-12-05、CC BY-NC 4.0）

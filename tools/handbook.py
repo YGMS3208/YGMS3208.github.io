@@ -2,7 +2,7 @@
 """The practical handbook (added after the 2026-11 expert review): 11 guide pages with calculators,
 the learning path, and the links to them from the hub, the guide index, the machine pages, search, sitemap, feed and llms.txt.
 Runs after guides.py and before glossary.py (so the glossary links the new pages too)."""
-import glob, hashlib, html, json, os, re, sys
+import difflib, glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, S)
 from gxstyle import CSS
 from handbook_lib import G
@@ -118,6 +118,14 @@ def more_list_all(slug):
         seen.add(u); out.append((u, t, ey))
     return out
 
+def hero_lead(p):
+    """The lead under the title, unless the answer box at the top of the body already says the same (phones: one less screen)."""
+    m = re.search(r'<p class="lead-a"[^>]*>(.*?)</p>', p["body"][:1500], re.S)
+    if m:
+        a = re.sub(r"<[^>]+>", "", m.group(1)); a = re.sub(r"^答え[：:]", "", a)
+        if difflib.SequenceMatcher(None, p["lead"][:160], a[:160]).ratio() > 0.6: return ""
+    return f'<p class="sub lead" style="margin:20px auto 0">{e(p["lead"])}</p>'
+
 def build(slug):
     p = PAGES[slug]; path = f"{G}{slug}/"
     cr = [("トップ", "/"), ("工作機械図鑑", "/machine-tools/"), ("選び方・ガイド", G), (p["h1"], path)]
@@ -134,7 +142,7 @@ def build(slug):
     pd, pj = pub(slug)
     foot = f'<div class="wrap mfoot"><p>文・図：<a href="/about/">Machine Tool Scout</a>　公開 <time datetime="{pd}">{pj}</time>　更新 <time datetime="{pd}">{pj}</time></p></div>'
     main = ('<main id="main"><div class="page">' + crumbs_html(cr) +
-            f'<section class="phero wrap"><p class="eyebrow" lang="en">{p["eyebrow"]}</p><h1 class="d2">{e(p["h1"])}</h1><p class="sub lead" style="margin:20px auto 0">{e(p["lead"])}</p></section>'
+            f'<section class="phero wrap"><p class="eyebrow" lang="en">{p["eyebrow"]}</p><h1 class="d2">{e(p["h1"])}</h1>{hero_lead(p)}</section>'
             f'<section class="sec tight"><div class="wrap"><article class="prose gx">{p["body"]}{nav}</article></div></section>' + more + "</div>" + foot + "</main>")
     pg = page("machine-tools/guide/machine-accuracy/index.html", p["title"], p["desc"], path, cr, main).replace("</style>", CSS + LP_CSS + "</style>", 1)
     pg = re.sub(r'"datePublished":"[0-9-]+"', f'"datePublished":"{pd}"', pg)
@@ -281,7 +289,6 @@ hsec = ('<section class="sec paper"><div class="wrap"><div class="hd row" data-r
 i0 = home.index('class="tile full dk mtpromo"')
 i1 = home.index("</section>", i0) + len("</section>")
 home = home[:i1] + hsec + home[i1:]
-pills = "".join(f'<a class="pill" href="{G}{s}/">{e(PAGES[s]["h1"])}</a>' for s in ORDER)
-home = home.replace('<a class="pill" href="/methods/material-preparation/">', pills + '<a class="pill" href="/methods/material-preparation/">', 1)
+# (the guide pages are listed once, in the grouped list above; the GUIDES pills keep only the other pages)
 write("index.html", home)
 print("home: handbook section added")

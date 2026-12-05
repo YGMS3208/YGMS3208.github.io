@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/transmission-shaft/
 description: "変速機シャフトは鍛造→切削→歯切り→熱処理→…の流れでつくられる。全7工程の内容と、使う工作機械・検査機、寸法などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -49,7 +49,6 @@ language: ja
 段付き形状を冷間鍛造で押し出し、取り代を減らす。
 
 - **設備**：[冷間鍛造プレス](https://ygms3208.github.io/equipment/cold-forging-press/)
-- **検査**：—
 - **管理ポイント**：寸法、割れ、潤滑皮膜
 
 ### OP20 旋削・センタ穴（切削）
@@ -57,7 +56,6 @@ language: ja
 外径・端面・溝を旋削し、センタ穴を加工する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：同軸度、振れ
 
 ### OP30 スプライン転造（鍛造）
@@ -73,7 +71,6 @@ language: ja
 一体ギヤをホブ切りする。
 
 - **設備**：[ホブ盤](https://ygms3208.github.io/equipment/gear-hobbing-machine/)
-- **検査**：—
 - **管理ポイント**：歯形・歯すじ
 
 ### OP50 熱処理（熱処理）
@@ -137,4 +134,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[ホブ盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)[歯車研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
 
 ---
-出典：製造工程図鑑「変速機シャフトの製造工程」https://ygms3208.github.io/parts/transmission-shaft/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「変速機シャフトの製造工程」https://ygms3208.github.io/parts/transmission-shaft/（更新 2026-12-05、CC BY-NC 4.0）

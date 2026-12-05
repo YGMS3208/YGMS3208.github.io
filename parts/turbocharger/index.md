@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/turbocharger/
 description: "ターボチャージャーは鋳造→接合→切削の流れでつくられる。全7工程の内容と、使う工作機械・検査機、翼の湯回りなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -57,7 +57,6 @@ language: ja
 タービンホイールと鋼製シャフトを摩擦圧接または電子ビーム溶接で接合する。
 
 - **設備**：[摩擦圧接機](https://ygms3208.github.io/equipment/friction-welding-machine/)、[電子ビーム溶接機](https://ygms3208.github.io/equipment/electron-beam-welding-machine/)
-- **検査**：—
 - **管理ポイント**：接合強度、振れ
 
 ### OP30 コンプレッサホイール加工（切削）
@@ -73,7 +72,6 @@ language: ja
 タービンハウジングを砂型鋳造し、横形MCでフランジ・スクロール部を加工する。
 
 - **設備**：[生型造型機（砂型造型ライン）](https://ygms3208.github.io/equipment/green-sand-molding-line/)、[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：鋳造欠陥、耐熱割れ
 
 ### OP50 センタハウジング加工（切削）
@@ -81,7 +79,6 @@ language: ja
 軸受穴と油路を加工する。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)、[ホーニング盤](https://ygms3208.github.io/equipment/honing-machine/)
-- **検査**：—
 - **管理ポイント**：軸受穴の真円度・同軸度
 
 ### OP60 CHRA組立・高速バランス（検査）
@@ -89,7 +86,6 @@ language: ja
 回転体を組み立て、実回転域まで回してバランスを修正する（VSR）。
 
 - **設備**：[バランシングマシン](https://ygms3208.github.io/equipment/balancing-machine/)
-- **検査**：—
 - **管理ポイント**：高速域の振動、残留アンバランス
 
 ### OP70 最終組立・性能確認（検査）
@@ -137,4 +133,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「ターボチャージャーの製造工程」https://ygms3208.github.io/parts/turbocharger/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ターボチャージャーの製造工程」https://ygms3208.github.io/parts/turbocharger/（更新 2026-12-05、CC BY-NC 4.0）

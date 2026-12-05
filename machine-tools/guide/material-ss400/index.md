@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-ss400/
 description: "SS400（一般構造用圧延鋼材）の特徴と削り方。成分ではなく強さで規定される材料なので、焼入れで強くする部品には使わない。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SS400：特徴と削り方（切削条件の目安・トラブル対策）
-
-SS400 は引張強さ 400〜510 MPa を保証する一般構造用の圧延鋼材で、鋼板・形鋼・平鋼として、架台・フレーム・ブラケット・溶接構造物にもっとも多く使われる。成分ではなく強さで規定される材料なので、焼入れで強くする部品には使わない。
 
 **答え：**SS400 は引張強さ 400〜510 MPa を保証する一般構造用の圧延鋼材で、鋼板・形鋼・平鋼として、架台・フレーム・ブラケット・溶接構造物にもっとも多く使われる。成分ではなく強さで規定される材料なので、焼入れで強くする部品には使わない。
 
@@ -117,4 +115,4 @@ SS41 が旧称。海外では ASTM A36 などが近い用途で使われるが�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SS400：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-ss400/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SS400：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-ss400/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-sus303/
 description: "SUS303（快削ステンレス鋼（オーステナイト系））の特徴と削り方。主軸移動形自動旋盤で削るねじ・シャフト・継手など、大量に削る小物に使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SUS303：特徴と削り方（切削条件の目安・トラブル対策）
-
-SUS303 は SUS304 に硫黄（0.15%以上）などを加えて削りやすくした快削ステンレスで、硫化物が切りくずを分断し、構成刃先を減らす。主軸移動形自動旋盤で削るねじ・シャフト・継手など、大量に削る小物に使う。その代わり、さびにくさ・溶接性・冷間加工性は SUS304 より劣る。
 
 **答え：**SUS303 は SUS304 に硫黄（0.15%以上）などを加えて削りやすくした快削ステンレスで、硫化物が切りくずを分断し、構成刃先を減らす。主軸移動形自動旋盤で削るねじ・シャフト・継手など、大量に削る小物に使う。その代わり、さびにくさ・溶接性・冷間加工性は SUS304 より劣る。
 
@@ -123,4 +121,4 @@ SUS303 は SUS304 に硫黄（0.15%以上）などを加えて削りやすくし
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SUS303：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus303/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SUS303：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus303/（更新 2026-12-05、CC BY-NC 4.0）

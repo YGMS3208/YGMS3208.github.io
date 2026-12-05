@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/steering-knuckle/
 description: "ステアリングナックルは鋳造→切削の流れでつくられる。全5工程の内容と、使う工作機械・検査機、球状化率などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -49,7 +49,6 @@ language: ja
 球状化処理した溶湯を生型に注湯する。
 
 - **設備**：[溶解炉](https://ygms3208.github.io/equipment/melting-furnace/)、[生型造型機（砂型造型ライン）](https://ygms3208.github.io/equipment/green-sand-molding-line/)、[溶湯処理装置](https://ygms3208.github.io/equipment/melt-treatment-equipment/)
-- **検査**：—
 - **管理ポイント**：球状化率、引け巣
 
 ### OP20 砂落とし・ショット・仕上げ（鋳造）
@@ -57,7 +56,6 @@ language: ja
 砂を落とし、湯口を切り、ショットで仕上げる。
 
 - **設備**：[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：湯口残り
 
 ### OP30 材質・欠陥検査（検査）
@@ -115,4 +113,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「ステアリングナックルの製造工程」https://ygms3208.github.io/parts/steering-knuckle/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ステアリングナックルの製造工程」https://ygms3208.github.io/parts/steering-knuckle/（更新 2026-12-05、CC BY-NC 4.0）

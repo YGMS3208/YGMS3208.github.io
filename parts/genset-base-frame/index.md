@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/genset-base-frame/
 description: "発電機セット共通台床（ベースフレーム）は接合→熱処理→表面処理→切削→…の流れでつくられる。全10工程の内容と、使う工作機械・検査機、切断寸法などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -52,7 +52,6 @@ language: ja
 主桁と横桁、取付座を溶接する。長い直線の継手はサブマージアーク溶接や溶接ロボット、入り組んだ部分は半自動溶接で行う。
 
 - **設備**：[サブマージアーク溶接機](https://ygms3208.github.io/equipment/submerged-arc-welding/)、[アーク溶接ロボット](https://ygms3208.github.io/equipment/arc-welding-robot/)、[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)
-- **検査**：—
 - **管理ポイント**：溶接順序（ひずみの抑え込み）、予熱・パス間温度、脚長と溶込み
 
 ### OP40 溶接部検査（検査）
@@ -68,7 +67,6 @@ language: ja
 溶接で残った応力が、後の機械加工や運転中にひずみとして出ないよう、大型のものや精度の厳しいものは炉で600℃前後に加熱して応力を抜く。振動を加えて応力をならす方法をとる工場もある。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)
-- **検査**：—
 - **管理ポイント**：加熱温度・保持時間、昇温・冷却の速さ、炉内の温度分布
 
 ### OP60 ひずみ取り・ブラスト（表面処理）
@@ -76,7 +74,6 @@ language: ja
 溶接ひずみをガス加熱やプレスで直し、ショットブラストでスケールとスパッタを落として塗装の下地をつくる。
 
 - **設備**：[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：平面度・ねじれ、除錆の程度、表面粗さ（塗料の食いつき）
 
 ### OP70 取付座面の加工（切削）
@@ -84,7 +81,6 @@ language: ja
 機関・発電機・防振装置の取付座を同じ段取りで削って高さと平面度をそろえ、取付ボルト穴をあける。座面がそろうほど、芯出しのライナ調整が少なくて済む。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：座面の平面度・相対高さ（0.1mm級）、穴位置、ねじの品質
 
 ### OP80 タンク内蔵形の漏れ試験（検査）
@@ -158,4 +154,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「発電機セット共通台床（ベースフレーム）の製造工程」https://ygms3208.github.io/parts/genset-base-frame/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「発電機セット共通台床（ベースフレーム）の製造工程」https://ygms3208.github.io/parts/genset-base-frame/（更新 2026-12-05、CC BY-NC 4.0）

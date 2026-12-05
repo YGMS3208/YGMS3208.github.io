@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-sus316/
 description: "SUS316・SUS316L（オーステナイト系ステンレス鋼（Mo入り））の特徴と削り方。SUS316L は炭素を 0.03%以下に抑え、溶接しても耐食性が落ちにくい。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）
-
-SUS316 は SUS304 にモリブデン（2〜3%）とニッケルを増やしたステンレスで、塩分・塩素・薬品による孔食に強い。SUS316L は炭素を 0.03%以下に抑え、溶接しても耐食性が落ちにくい。医療器具・食品・半導体の配管や真空部品、船の部品に使う。削りにくさは SUS304 と同じか、少し悪い。
 
 **答え：**SUS316 は SUS304 にモリブデン（2〜3%）とニッケルを増やしたステンレスで、塩分・塩素・薬品による孔食に強い。SUS316L は炭素を 0.03%以下に抑え、溶接しても耐食性が落ちにくい。医療器具・食品・半導体の配管や真空部品、船の部品に使う。削りにくさは SUS304 と同じか、少し悪い。
 
@@ -117,4 +115,4 @@ SUS316 は SUS304 にモリブデン（2〜3%）とニッケルを増やした�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus316/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SUS316・SUS316L：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus316/（更新 2026-12-05、CC BY-NC 4.0）

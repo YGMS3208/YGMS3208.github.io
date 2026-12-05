@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/brake-caliper/
 description: "ブレーキキャリパは鋳造→切削→表面処理の流れでつくられる。全6工程の内容と、使う工作機械・検査機、鋳巣（シリンダ部）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -49,7 +49,6 @@ language: ja
 鋳鉄は生型、アルミは重力・低圧鋳造でつくる。
 
 - **設備**：[生型造型機（砂型造型ライン）](https://ygms3208.github.io/equipment/green-sand-molding-line/)、[重力金型鋳造機](https://ygms3208.github.io/equipment/gravity-die-casting-machine/)
-- **検査**：—
 - **管理ポイント**：鋳巣（シリンダ部）、組織
 
 ### OP20 機械加工（切削）
@@ -65,7 +64,6 @@ language: ja
 防錆のため亜鉛めっき等を施す。
 
 - **設備**：[めっき設備](https://ygms3208.github.io/equipment/plating-line/)
-- **検査**：—
 - **管理ポイント**：膜厚、シリンダ内への付着防止
 
 ### OP40 ピストン（切削）
@@ -73,7 +71,6 @@ language: ja
 鋼製（クロムめっき）またはフェノール樹脂製のピストンをつくる。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[センタレス研削盤](https://ygms3208.github.io/equipment/centerless-grinder/)、[めっき設備](https://ygms3208.github.io/equipment/plating-line/)
-- **検査**：—
 - **管理ポイント**：外径、表面粗さ
 
 ### OP50 組立（組立）
@@ -81,7 +78,6 @@ language: ja
 シール・ピストン・ブーツ・ブリーダを組み付ける。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：シールのねじれ、ピストン挿入
 
 ### OP60 気密・作動検査（検査）
@@ -123,4 +119,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[センタレス研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/centerless-grinder/)
 
 ---
-出典：製造工程図鑑「ブレーキキャリパの製造工程」https://ygms3208.github.io/parts/brake-caliper/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ブレーキキャリパの製造工程」https://ygms3208.github.io/parts/brake-caliper/（更新 2026-12-05、CC BY-NC 4.0）

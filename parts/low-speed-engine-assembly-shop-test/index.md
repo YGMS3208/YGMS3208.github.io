@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/low-speed-engine-assembly-shop-test/
 description: "低速主機の組立・陸上運転は台板の据付け・芯出し→主軸受・クランク軸の搭載→架構・シリンダフレームの搭載の流れでつくられる。全10工程の内容と、使う工作機械・検査機、台板のねじれ・たわみなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 主軸受の下メタルを入れ、クランク軸を吊り込んで載せ、軸受キャップを締める。ウェブの開き（デフレクション）を測って据付けの良否を確かめる。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)、[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)
-- **検査**：—
 - **管理ポイント**：軸受すき間、クランク軸のデフレクション（ウェブの開き量）、スラストすき間
 
 ### OP30 架構・シリンダフレームの搭載（組立）
@@ -60,7 +59,6 @@ language: ja
 台板からシリンダフレーム上面まで通した長いタイボルトを、油圧ジャッキで決められた力まで引っ張ってナットを締め、構造全体に圧縮をかける。
 
 - **設備**：[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)
-- **検査**：—
 - **管理ポイント**：締付けの順序と油圧、ボルトの伸び量、締付け前後のデフレクションの変化
 
 ### OP50 シリンダライナの挿入（組立）
@@ -68,7 +66,6 @@ language: ja
 Oリングを付けたライナをシリンダフレームに吊り込み、冷却水ジャケットやシリンダ油の注油管をつなぐ。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：Oリングのかみ込み、ライナの内径（挿入後の変形）、つば座面の当たり
 
 ### OP60 連接棒・クロスヘッド・ピストンの組込み（組立）
@@ -76,7 +73,6 @@ Oリングを付けたライナをシリンダフレームに吊り込み、冷�
 連接棒とクロスヘッドを入れてクランクピンにつなぎ（架構の上が開いているうちに入れる工場もある）、ピストン棒付きのピストンを上からライナに吊り込んでクロスヘッドに結合する。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)、[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)
-- **検査**：—
 - **管理ポイント**：軸受すき間、ピストンとライナのすき間、ガイドシューのすき間
 
 ### OP70 シリンダカバー・排気弁の取付け（組立）
@@ -84,7 +80,6 @@ Oリングを付けたライナをシリンダフレームに吊り込み、冷�
 シリンダカバーを載せてスタッドを油圧で締め、排気弁、燃料弁、始動弁を取り付ける。
 
 - **設備**：[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)、[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：スタッドの締付け力、ガスケットの当たり、弁の取付け
 
 ### OP80 補機・配管・制御系の取付け（組立）
@@ -138,4 +133,4 @@ Oリングを付けたライナをシリンダフレームに吊り込み、冷�
 [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「低速主機の組立・陸上運転の製造工程」https://ygms3208.github.io/parts/low-speed-engine-assembly-shop-test/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「低速主機の組立・陸上運転の製造工程」https://ygms3208.github.io/parts/low-speed-engine-assembly-shop-test/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/titanium-fastener/
 description: "機体の外板や桁を締結する、チタン合金の高強度ボルト。1機に数十万本使われる。頭部を熱間で圧造し、ねじは熱処理の後に転造してねじ底に圧縮の残留応力を残し、疲労強度を上げる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -43,7 +43,6 @@ language: ja
 チタンの線材を切り、誘導加熱して頭部を圧造する。チタンは冷間では割れやすいため、温度を管理して熱間で成形する。
 
 - **設備**：[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)、[パーツフォーマ（冷間圧造機）](https://ygms3208.github.io/equipment/cold-former/)
-- **検査**：—
 - **管理ポイント**：頭部の形、割れ
 
 ### OP20 溶体化・時効（熱処理）
@@ -129,4 +128,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[センタレス研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/centerless-grinder/)[主軸移動形自動旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)
 
 ---
-出典：製造工程図鑑「チタンファスナの製造工程」https://ygms3208.github.io/parts/titanium-fastener/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「チタンファスナの製造工程」https://ygms3208.github.io/parts/titanium-fastener/（更新 2026-12-05、CC BY-NC 4.0）

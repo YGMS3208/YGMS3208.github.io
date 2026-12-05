@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/low-speed-engine-cylinder-cover/
 description: "低速機関シリンダカバーは鍛造→熱処理→切削の流れでつくられる。全8工程の内容と、使う工作機械・検査機、鍛錬比などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 鋼塊を大型の自由鍛造プレスで据え込み・延ばして、厚い円盤にする。
 
 - **設備**：[自由鍛造プレス（大型）](https://ygms3208.github.io/equipment/open-die-forging-press/)、[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：鍛錬比、鍛造温度、内部欠陥
 
 ### OP20 熱処理（熱処理）
@@ -60,7 +59,6 @@ language: ja
 立形旋盤で外形、燃焼面、ライナとの合わせ面、中央の排気弁穴を削る。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：合わせ面の平面度、中央穴の径と同軸度、燃焼面の形
 
 ### OP50 放射状冷却穴の加工（切削）
@@ -68,7 +66,6 @@ language: ja
 外周から中心へ向けて、燃焼面のすぐ近くを通る冷却水の穴を放射状に多数あける。
 
 - **設備**：[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：穴の曲がり（燃焼面までの肉厚）、穴どうしの交差位置、穴内のバリ
 
 ### OP60 弁穴・スタッド穴の加工（切削）
@@ -76,7 +73,6 @@ language: ja
 斜めに入る燃料弁の穴、始動弁・安全弁・指圧器の穴、カバーを締めるスタッドの穴を加工する。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：斜め穴の位置と角度（燃料噴霧の向き）、弁シート面の当たりと粗さ、穴位置
 
 ### OP70 水圧試験（検査）
@@ -134,4 +130,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)
 
 ---
-出典：製造工程図鑑「低速機関シリンダカバーの製造工程」https://ygms3208.github.io/parts/low-speed-engine-cylinder-cover/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「低速機関シリンダカバーの製造工程」https://ygms3208.github.io/parts/low-speed-engine-cylinder-cover/（更新 2026-12-05、CC BY-NC 4.0）

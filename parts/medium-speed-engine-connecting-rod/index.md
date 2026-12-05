@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/medium-speed-engine-connecting-rod/
 description: "中速機関コンロッド（斜め割り・マリン形）は鍛造→熱処理→切削の流れでつくられる。全9工程の内容と、使う工作機械・検査機、鍛流線などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（鍛造・調質）
 加熱した鋼材を大型の型鍛造または自由鍛造で棒状にし、大端・小端部をふくらませた形に打つ。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)、[自由鍛造プレス（大型）](https://ygms3208.github.io/equipment/open-die-forging-press/)
-- **検査**：—
 - **管理ポイント**：鍛流線、欠肉、鍛造割れ
 
 ### OP20 調質・材料検査（熱処理）
@@ -52,7 +51,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（鍛造・調質）
 外形と両側面、大端・小端の穴を荒削りする。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：削り代の配分、加工ひずみ、大端・小端穴の位置
 
 ### OP40 油穴の深穴加工（切削）
@@ -60,7 +58,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（鍛造・調質）
 大端から小端へピストン冷却用の油を送る機種では、軸部の中心に長い油穴をガンドリルで通す。
 
 - **設備**：[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：穴の曲がり（壁へのはみ出し）、貫通位置、内面の清浄度
 
 ### OP50 大端の分割（切削）
@@ -68,7 +65,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（鍛造・調質）
 大端部を斜めに（マリン形では軸部との結合面と大端の水平面で）切り離す。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：切断位置と角度、切断面の削り代、切断によるひずみ
 
 ### OP60 セレーション・合わせ面の加工（切削）
@@ -144,4 +140,4 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（鍛造・調質）
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[平面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/surface-grinder/)
 
 ---
-出典：製造工程図鑑「中速機関コンロッド（斜め割り・マリン形）の製造工程」https://ygms3208.github.io/parts/medium-speed-engine-connecting-rod/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「中速機関コンロッド（斜め割り・マリン形）の製造工程」https://ygms3208.github.io/parts/medium-speed-engine-connecting-rod/（更新 2026-12-05、CC BY-NC 4.0）

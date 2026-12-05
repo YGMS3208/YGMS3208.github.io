@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/generator-form-wound-coil/
 description: "同期発電機高圧形巻コイルは巻線→成形の流れでつくられる。全7工程の内容と、使う工作機械・検査機、ターン数などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 素線絶縁の付いた平角線を数本並べ、長円形の巻型に決まったターン数だけ巻いてループにする。
 
 - **設備**：[巻線機](https://ygms3208.github.io/equipment/coil-winding-machine/)
-- **検査**：—
 - **管理ポイント**：ターン数、素線の並び・ねじれ、素線絶縁の傷
 
 ### OP20 直線部の加熱プレス（成形）
@@ -44,7 +43,6 @@ language: ja
 スロットに入る直線部を樹脂を含ませたテープでまとめて加熱プレスし、素線を固めて幅・高さをそろえる。成形との順番は工場によって異なる。
 
 - **設備**：[熱成形プレス](https://ygms3208.github.io/equipment/compression-molding-press/)
-- **検査**：—
 - **管理ポイント**：直線部の幅・高さ、加熱温度・時間、素線どうしの固着
 
 ### OP30 成形（スプレッド）（巻線）
@@ -52,7 +50,6 @@ language: ja
 ループの両端をつかんで引き広げ、亀甲形にする。スロットに入る2つの直線部の間隔（コイルピッチ）と、コイルエンドの角度・先端（ノーズ）の形を決める。
 
 - **設備**：[形巻コイル成形機](https://ygms3208.github.io/equipment/form-wound-coil-spreader/)
-- **検査**：—
 - **管理ポイント**：コイルピッチ、エンドの角度、ノーズの形、素線のずれ
 
 ### OP40 ターン間試験（検査）
@@ -68,7 +65,6 @@ language: ja
 直線部からコイルエンドまで、マイカテープを半分ずつ重ねて決まった層数だけ巻き、対地絶縁をつくる。張力と重ね幅をそろえ、しわやすき間をつくらない。
 
 - **設備**：[テーピング機](https://ygms3208.github.io/equipment/taping-machine/)
-- **検査**：—
 - **管理ポイント**：巻き層数（定格電圧で決まる）、重ね幅、張力、しわ・すき間（部分放電の原因）
 
 ### OP60 コロナ防止処理（巻線）
@@ -76,7 +72,6 @@ language: ja
 直線部に低抵抗の半導電性テープ（コロナ防止層）を、スロットの出口付近に電界をやわらげる電界緩和テープを巻く。6kV級以上で使うことが多い。
 
 - **設備**：[テーピング機](https://ygms3208.github.io/equipment/taping-machine/)
-- **検査**：—
 - **管理ポイント**：表面抵抗、テープの重なり長さ、表面での放電
 
 ### OP70 形状検査（検査）
@@ -110,4 +105,4 @@ language: ja
 [モータの巻線（ヘアピン巻線）とは](https://ygms3208.github.io/methods/coil-winding/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「同期発電機 高圧形巻コイルの製造工程」https://ygms3208.github.io/parts/generator-form-wound-coil/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「同期発電機 高圧形巻コイルの製造工程」https://ygms3208.github.io/parts/generator-form-wound-coil/（更新 2026-12-05、CC BY-NC 4.0）

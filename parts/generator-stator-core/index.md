@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/generator-stator-core/
 description: "同期発電機固定子鉄心はプレス→表面処理→接合の流れでつくられる。全8工程の内容と、使う工作機械・検査機、板厚のばらつきなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 外径が小さいものは全周を一度に抜く複合型を使い、大きいものは円板を回しながらスロットを1つずつ抜くノッチングを使う。コイル幅を超える大きな鉄心は扇形のセグメントに分けて抜く。
 
 - **設備**：[プレス金型](https://ygms3208.github.io/equipment/stamping-die/)、[高速プレス](https://ygms3208.github.io/equipment/high-speed-press/)、[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)
-- **検査**：—
 - **管理ポイント**：バリ高さ（数十μm以下）、スロットの寸法・ピッチ、型の摩耗（再研削の時期）
 
 ### OP30 バリ取り・絶縁補修（表面処理）
@@ -52,7 +51,6 @@ language: ja
 ブラシやロールでバリを押さえ、必要に応じて絶縁ワニスを追加で塗って焼き付ける。
 
 - **設備**：[バリ取り装置](https://ygms3208.github.io/equipment/deburring-machine/)、[乾燥・焼付炉](https://ygms3208.github.io/equipment/paint-curing-oven/)
-- **検査**：—
 - **管理ポイント**：バリ高さ、絶縁皮膜の厚さ、層間抵抗
 
 ### OP40 積層（組立）
@@ -60,7 +58,6 @@ language: ja
 スロットの位置を合わせる案内棒（スロットバー）とマンドレルを立てた治具に、締付け板から1枚ずつ積む。機種によっては数十mmごとにダクトピースを挟み、冷却風が抜ける通風ダクトをつくる。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：枚数・積厚（重量でも確認）、スロットの段差、通風ダクトの位置
 
 ### OP50 加圧（組立）
@@ -68,7 +65,6 @@ language: ja
 油圧で決まった面圧まで押し付けて積厚を測る。加圧と積み足しを数回くり返し、締まり具合を確かめる。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：加圧力、積厚、除荷後の戻り量
 
 ### OP60 外周溶接（コアパック化）（接合）
@@ -76,7 +72,6 @@ language: ja
 加圧したまま外周の溝にバー（キーバー）を当てて溶接するか外周を直接溶接し、締付け板と一体の鉄心（コアパック）にする。鉄心をフレームの中で直接積み、フレームのリブに溶接する方式もある。
 
 - **設備**：[アーク溶接ロボット](https://ygms3208.github.io/equipment/arc-welding-robot/)
-- **検査**：—
 - **管理ポイント**：溶接による鉄板どうしの短絡範囲、溶接ひずみ、内径の変化
 
 ### OP70 寸法・スロットの検査（検査）
@@ -128,4 +123,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「同期発電機 固定子鉄心の製造工程」https://ygms3208.github.io/parts/generator-stator-core/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「同期発電機 固定子鉄心の製造工程」https://ygms3208.github.io/parts/generator-stator-core/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-drilling/
 description: "ドリル・タップ・リーマ加工の不良を症状から原因と対策へ。穴径が大きい、穴が曲がる、位置がずれる、ドリルが折れる、切りくずが詰まる、タップが折れる、ねじゲージが通らない、リーマ穴の面が荒れる、出口のバリ、深穴。数字の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ
-
-穴あけの不良は、食い付き（センタリング）、切りくずの排出、工具の振れの3つが大半。穴が大きい・曲がるなら振れと食い付き、位置がずれるならセンタドリルと入り口の面、ドリルが折れるなら切りくずの詰まり、タップが折れるなら下穴と同期のずれを最初に疑う。
 
 **答え：**穴あけの不良は、食い付き（センタリング）、切りくずの排出、工具の振れの3つが大半。穴が大きい・曲がるなら振れと食い付き、位置がずれるならセンタドリルと入り口の面、ドリルが折れるなら切りくずの詰まり、タップが折れるなら下穴と同期のずれを最初に疑う。
 
@@ -173,4 +171,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ」https://ygms3208.github.io/machine-tools/guide/defects-drilling/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「穴あけ・タップの不良と対策：穴径・曲がり・位置ずれ・ドリル折損・タップ折れ」https://ygms3208.github.io/machine-tools/guide/defects-drilling/（更新 2026-12-05、CC BY-NC 4.0）

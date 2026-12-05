@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/electric-power-steering/
 description: "電動パワーステアリング（ラック＆ピニオン）は歯切り→研削→熱処理→切削の流れでつくられる。全8工程の内容と、使う工作機械・検査機、真直度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -47,7 +47,6 @@ language: ja
 棒鋼を切断し、曲がりを矯正する。
 
 - **設備**：[ビレットシャー・切断機](https://ygms3208.github.io/equipment/billet-cutting-machine/)、[矯正機](https://ygms3208.github.io/equipment/straightening-machine/)
-- **検査**：—
 - **管理ポイント**：真直度
 
 ### OP20 ラック歯加工（歯車）
@@ -55,7 +54,6 @@ language: ja
 ラック歯をブローチで加工する。可変ギヤ比（VGR）ラックは冷間鍛造で成形する。
 
 - **設備**：[ブローチ盤](https://ygms3208.github.io/equipment/broaching-machine/)、[冷間鍛造プレス](https://ygms3208.github.io/equipment/cold-forging-press/)
-- **検査**：—
 - **管理ポイント**：歯形・ピッチ、曲がり
 
 ### OP30 ボールねじ溝加工（研削）
@@ -71,7 +69,6 @@ language: ja
 ラック歯とねじ溝を高周波焼入れする。
 
 - **設備**：[高周波焼入れ装置](https://ygms3208.github.io/equipment/induction-hardening-machine/)
-- **検査**：—
 - **管理ポイント**：硬化層、曲がり
 
 ### OP50 矯正・外径研削（研削）
@@ -79,7 +76,6 @@ language: ja
 焼入れの曲がりを矯正し、外径を研削する。
 
 - **設備**：[矯正機](https://ygms3208.github.io/equipment/straightening-machine/)、[センタレス研削盤](https://ygms3208.github.io/equipment/centerless-grinder/)
-- **検査**：—
 - **管理ポイント**：真直度、外径
 
 ### OP60 ピニオン（歯車）
@@ -87,7 +83,6 @@ language: ja
 ピニオンをホブ切り→浸炭→研削でつくる。
 
 - **設備**：[ホブ盤](https://ygms3208.github.io/equipment/gear-hobbing-machine/)、[浸炭焼入れ炉](https://ygms3208.github.io/equipment/carburizing-furnace/)、[歯車研削盤](https://ygms3208.github.io/equipment/gear-grinding-machine/)
-- **検査**：—
 - **管理ポイント**：歯形・歯すじ
 
 ### OP70 ハウジング加工（切削）
@@ -95,7 +90,6 @@ language: ja
 アルミダイカストのハウジングを加工する。
 
 - **設備**：[ダイカストマシン](https://ygms3208.github.io/equipment/die-casting-machine/)、[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：同軸度
 
 ### OP80 組立・性能試験（検査）
@@ -149,4 +143,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[センタレス研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/centerless-grinder/)[ホブ盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)[歯車研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「電動パワーステアリング（ラック＆ピニオン）の製造工程」https://ygms3208.github.io/parts/electric-power-steering/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「電動パワーステアリング（ラック＆ピニオン）の製造工程」https://ygms3208.github.io/parts/electric-power-steering/（更新 2026-12-05、CC BY-NC 4.0）

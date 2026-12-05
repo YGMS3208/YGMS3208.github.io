@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/stamped-lower-control-arm/
 description: "ロアアーム（鋼板プレス）はプレス→接合→塗装の流れでつくられる。全5工程の内容と、使う工作機械・検査機、割れなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 熱延ハイテンを打ち抜き、トランスファプレスで成形する。
 
 - **設備**：[トランスファープレス](https://ygms3208.github.io/equipment/transfer-press/)
-- **検査**：—
 - **管理ポイント**：割れ、スプリングバック、板厚減少
 
 ### OP20 アーク溶接（接合）
@@ -52,7 +51,6 @@ language: ja
 防錆のためカチオン電着塗装する。
 
 - **設備**：[電着塗装設備](https://ygms3208.github.io/equipment/electrocoating-line/)、[乾燥・焼付炉](https://ygms3208.github.io/equipment/paint-curing-oven/)
-- **検査**：—
 - **管理ポイント**：膜厚、つきまわり
 
 ### OP40 ブッシュ圧入・ボールジョイント組付け（組立）
@@ -60,7 +58,6 @@ language: ja
 ゴムブッシュを圧入し、ボールジョイントをかしめる。
 
 - **設備**：[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)、[かしめ機](https://ygms3208.github.io/equipment/staking-machine/)
-- **検査**：—
 - **管理ポイント**：圧入荷重、抜け荷重
 
 ### OP50 寸法・強度検査（検査）
@@ -102,4 +99,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「ロアアーム（鋼板プレス）の製造工程」https://ygms3208.github.io/parts/stamped-lower-control-arm/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ロアアーム（鋼板プレス）の製造工程」https://ygms3208.github.io/parts/stamped-lower-control-arm/（更新 2026-12-05、CC BY-NC 4.0）

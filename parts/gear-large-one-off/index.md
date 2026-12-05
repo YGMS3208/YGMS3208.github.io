@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/gear-large-one-off/
 description: "製鉄の圧延機、セメントのミル、船舶の減速機、風力発電の増速機、大型の産業用減速機に使う、直径1〜4m級・モジュール10〜40級の大型歯車。注文ごとに1個〜数個を、数か月かけてつくる。素材・熱処理・研削のどこで失敗しても作り直しの損失が非常に大きいため、各工程で測り、確かめながら進める。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-06
-updated: 2026-11-25
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -69,7 +69,6 @@ language: ja
 歯切りの基準となる内径・端面・外径を仕上げる。研削で使う基準面の位置もここで決める。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：内径と端面の直角度、歯先円の振れ
 
 ### OP50 歯切り（歯車）
@@ -93,7 +92,6 @@ language: ja
 焼入れで動いた内径・端面を硬い状態のまま削り直し、歯面研削の基準を新しくつくる。軸ものは円筒研削で軸受部を仕上げる。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)、[円筒研削盤](https://ygms3208.github.io/equipment/cylindrical-grinder/)
-- **検査**：—
 - **管理ポイント**：歯面の取り代が均一になる芯の取り方、基準面の振れ
 
 ### OP80 歯面研削（成形研削）（歯車）
@@ -169,4 +167,4 @@ language: ja
 図をドラッグすると向きを変えられます。歯の形と、ピッチ円（点線）どうしがすべらずに転がる様子を、好きな角度から確かめてください。
 
 ---
-出典：製造工程図鑑「大型歯車（一品生産）の製造工程」https://ygms3208.github.io/parts/gear-large-one-off/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「大型歯車（一品生産）の製造工程」https://ygms3208.github.io/parts/gear-large-one-off/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/medium-speed-engine-cylinder-liner/
 description: "中速機関シリンダライナは鋳造→熱処理→切削→研削の流れでつくられる。全11工程の内容と、使う工作機械・検査機、成分（C・Si・P・合金元素）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 回転する金型に溶湯を注ぎ、遠心力で型の内面に押し付けて厚肉の円筒にする。軽い介在物は内側に集まり、後の加工で削り取られる。
 
 - **設備**：[遠心鋳造機](https://ygms3208.github.io/equipment/centrifugal-casting-machine/)
-- **検査**：—
 - **管理ポイント**：金型の回転数と温度、塗型の厚さ、組織（黒鉛形状・基地）
 
 ### OP30 応力除去焼鈍（熱処理）
@@ -52,7 +51,6 @@ language: ja
 鋳造時の残留応力を除き、加工中や使用中の変形を防ぐ。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)
-- **検査**：—
 - **管理ポイント**：加熱温度、冷却速度、硬さ
 
 ### OP40 材質検査（検査）
@@ -68,7 +66,6 @@ language: ja
 内外径とカラー部を荒削りする。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)、[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：削り代、偏肉（内外径の偏心）、加工ひずみ
 
 ### OP60 カラーの冷却穴加工（切削）
@@ -76,7 +73,6 @@ language: ja
 カラーの外側から斜めに冷却水の穴を多数あけ、燃焼面近くの温度を下げる（ボアクーリング）。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)、[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：穴の角度と位置、内面までの残り肉厚、穴の交差
 
 ### OP70 仕上げ旋削（切削）
@@ -84,7 +80,6 @@ language: ja
 外周のはめあい部、Oリング溝、カラーの座面、内径を仕上げ旋削する。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：はめあい径、座面の平面度と直角度、Oリング溝の寸法
 
 ### OP80 水圧試験（検査）
@@ -108,7 +103,6 @@ language: ja
 採用する機種では、ライナ上端に、ピストン頂部にたまったカーボンを削り落とすリングをはめ込む。カーボンが内面を磨いて油膜が切れる「ボアポリッシング」を防ぐ。
 
 - **設備**：[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)
-- **検査**：—
 - **管理ポイント**：リング内径（ボアよりわずかに小さい）、はめあい、組付けの向き
 
 ### OP110 最終検査（検査）
@@ -164,4 +158,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)
 
 ---
-出典：製造工程図鑑「中速機関シリンダライナの製造工程」https://ygms3208.github.io/parts/medium-speed-engine-cylinder-liner/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「中速機関シリンダライナの製造工程」https://ygms3208.github.io/parts/medium-speed-engine-cylinder-liner/（更新 2026-12-05、CC BY-NC 4.0）

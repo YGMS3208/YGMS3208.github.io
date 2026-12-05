@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/bone-drill/
 description: "手術で骨にスクリューの下穴をあける細長いドリル。先端の刃、切りくずを出すねじれ溝、深さの目盛、電動ハンドピースにつなぐ柄でできている。焼入れしたステンレスの溝を研削で削り出し、刃先を研いで、洗浄・滅菌に耐える表面に仕上げる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -43,7 +43,6 @@ language: ja
 棒材を切り、柄とハンドピースにつなぐ部分を旋削する。
 
 - **設備**：[自動旋盤（主軸移動形）](https://ygms3208.github.io/equipment/swiss-type-lathe/)
-- **検査**：—
 - **管理ポイント**：柄の寸法
 
 ### OP20 焼入れ・焼戻し（熱処理）
@@ -67,7 +66,6 @@ language: ja
 深さの目盛を刻み、表面を研磨して不働態化処理をする。
 
 - **設備**：[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)、[めっき設備](https://ygms3208.github.io/equipment/plating-line/)
-- **検査**：—
 - **管理ポイント**：目盛の読みやすさ、さびにくさ
 
 ### OP50 洗浄（表面処理）
@@ -117,4 +115,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[主軸移動形自動旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「骨用ドリルの製造工程」https://ygms3208.github.io/parts/bone-drill/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「骨用ドリルの製造工程」https://ygms3208.github.io/parts/bone-drill/（更新 2026-12-05、CC BY-NC 4.0）

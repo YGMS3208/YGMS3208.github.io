@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/airbag/
 description: "エアバッグは表面処理→接合の流れでつくられる。全7工程の内容と、使う工作機械・検査機、織密度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 高密度のナイロン66を織る。カーテンエアバッグは袋状に一体で織る（OPW）。
 
 - **設備**：[織機](https://ygms3208.github.io/equipment/weaving-machine/)
-- **検査**：—
 - **管理ポイント**：織密度、通気度
 
 ### OP20 コーティング（表面処理）
@@ -44,7 +43,6 @@ language: ja
 シリコーンでコーティングして気密性を持たせる。
 
 - **設備**：[コーティング装置](https://ygms3208.github.io/equipment/coating-machine/)
-- **検査**：—
 - **管理ポイント**：塗布量
 
 ### OP30 裁断（組立）
@@ -52,7 +50,6 @@ language: ja
 レーザで裁断する。
 
 - **設備**：[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)
-- **検査**：—
 - **管理ポイント**：裁断精度、端部の溶融
 
 ### OP40 縫製（組立）
@@ -60,7 +57,6 @@ language: ja
 自動縫製機で縫う。
 
 - **設備**：[工業用ミシン](https://ygms3208.github.io/equipment/industrial-sewing-machine/)
-- **検査**：—
 - **管理ポイント**：縫いピッチ、縫いずれ
 
 ### OP50 インフレータ製造（接合）
@@ -76,7 +72,6 @@ language: ja
 袋を決められた形に折り畳み、インフレータとケースに組む。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：折り形状（展開挙動）
 
 ### OP70 検査（検査）
@@ -122,4 +117,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「エアバッグの製造工程」https://ygms3208.github.io/parts/airbag/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「エアバッグの製造工程」https://ygms3208.github.io/parts/airbag/（更新 2026-12-05、CC BY-NC 4.0）

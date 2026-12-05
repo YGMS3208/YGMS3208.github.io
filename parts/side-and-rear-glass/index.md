@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/side-and-rear-glass/
 description: "サイド・リアガラス（強化ガラス）は切削→表面処理→成形の流れでつくられる。全4工程の内容と、使う工作機械・検査機、寸法などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 切断し、縁を研削する。
 
 - **設備**：[ガラス切断・研磨機](https://ygms3208.github.io/equipment/glass-cutting-edging-machine/)
-- **検査**：—
 - **管理ポイント**：寸法、欠け
 
 ### OP20 印刷（表面処理）
@@ -44,7 +43,6 @@ language: ja
 熱線・アンテナの銀ペーストと黒セラミックを印刷する。
 
 - **設備**：[スクリーン印刷機](https://ygms3208.github.io/equipment/screen-printer/)
-- **検査**：—
 - **管理ポイント**：抵抗値、印刷位置
 
 ### OP30 加熱・曲げ・急冷強化（成形）
@@ -52,7 +50,6 @@ language: ja
 加熱してプレスで曲げ、エアで急冷して強化する。
 
 - **設備**：[ガラス曲げ・強化炉](https://ygms3208.github.io/equipment/glass-bending-tempering-furnace/)
-- **検査**：—
 - **管理ポイント**：曲率、表面応力、破砕粒数
 
 ### OP40 検査（検査）
@@ -84,4 +81,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「サイド・リアガラス（強化ガラス）の製造工程」https://ygms3208.github.io/parts/side-and-rear-glass/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「サイド・リアガラス（強化ガラス）の製造工程」https://ygms3208.github.io/parts/side-and-rear-glass/（更新 2026-12-05、CC BY-NC 4.0）

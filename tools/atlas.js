@@ -75,7 +75,7 @@ var GL = "/machine-tools/glossary/", onGL = location.pathname.indexOf(GL) === 0,
 function ss(k, v){ try { if(v === undefined) return JSON.parse(sessionStorage.getItem(k) || "null"); if(v === null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, JSON.stringify(v)); } catch(e){ return null; } }
 /* returning from the glossary: put the reader back where they were */
 var rs = ss(RKEY);
-if(rs && rs.u === location.href.split("#")[0]){ ss(RKEY, null); (document.readyState === "complete" ? function(f){ setTimeout(f, 0); } : function(f){ window.addEventListener("load", f); })(function(){ window.scrollTo(0, rs.y); }); }
+if(rs && rs.u === location.href.split("#")[0]){ ss(RKEY, null); window.__glBack = 1; (document.readyState === "complete" ? function(f){ setTimeout(f, 0); } : function(f){ window.addEventListener("load", f); })(function(){ window.scrollTo(0, rs.y); }); }
 /* leaving for the glossary */
 if(!onGL) d.addEventListener("click", function(e){
   var a = e.target.closest && e.target.closest('a[href^="' + GL + '"]');
@@ -1167,6 +1167,8 @@ var d = document;
 d.querySelectorAll("main .tw table").forEach(function(t){
   var hs = [].map.call(t.querySelectorAll("thead th"), function(th){ return th.textContent.trim(); });
   if(!hs.length) return;
+  /* short column names sit beside the value when the table stacks (atlas.css: table.lbs) */
+  if(hs.slice(1).every(function(h){ return h.length <= 8; })) t.classList.add("lbs");
   t.querySelectorAll("tbody tr").forEach(function(tr){ [].forEach.call(tr.children, function(td, i){ if(!td.hasAttribute("data-l") && hs[i]) td.setAttribute("data-l", hs[i]); }); });
 });
 /* print: open the answers */
@@ -1686,4 +1688,87 @@ document.addEventListener("click", function(ev){
     try { var r = document.createRange(); r.selectNodeContents(src); var s = getSelection(); s.removeAllRanges(); s.addRange(r); } catch(e){}
     done("選択しました", false); });
 });
+})();
+
+/* ---------- long lists fold on phones (CLAUDE.md: 長い一覧の折りたたみ) ----------
+   html.lf is set in <head> before the first paint, so the folded lists never jump.
+   Everything stays in the HTML (search engines, the Markdown copies and print see all of it);
+   a link to anything inside a fold opens it. Only at 760px or less (the CSS rules are inside that width). */
+(function(){
+"use strict";
+var d = document, H = d.documentElement;
+if(!H.classList.contains("lf") || !(window.matchMedia && matchMedia("(max-width:760px)").matches)) return;
+var folds = [];
+function btn(cls, txt){ var b = d.createElement("button"); b.type = "button"; b.className = cls; b.setAttribute("aria-expanded", "false"); b.textContent = txt; return b; }
+function set(f, o){
+  f.box.classList.toggle("open", o); f.b.setAttribute("aria-expanded", o ? "true" : "false");
+  if(f.on) f.b.textContent = o ? f.on : f.off;
+}
+function reg(box, b, on){
+  var f = { box: box, b: b, on: on, off: b.textContent }; folds.push(f);
+  b.addEventListener("click", function(){
+    var y = b.getBoundingClientRect().top, o = !box.classList.contains("open");
+    set(f, o);
+    if(!o){ var dy = b.getBoundingClientRect().top - y; if(dy < 0) scrollBy({ top: dy }); }   /* closing: the button stays under the finger */
+  });
+  return f;
+}
+/* glossary: per term (drawing and long text), per field (after 8 terms) */
+d.querySelectorAll(".gt .gtb").forEach(function(b){ reg(b.closest(".gt"), b); });
+d.querySelectorAll(".gcat > .fold-m").forEach(function(b){ reg(b.parentNode, b, "たたむ"); });
+/* lists of uses: three per group */
+d.querySelectorAll(".usys").forEach(function(box){
+  var n = box.querySelectorAll(":scope > a.use").length; if(n < 5) return;
+  var b = btn("fold-m", "残り" + (n - 3) + "件を表示"); box.appendChild(b); reg(box, b, "たたむ");
+});
+/* pages where a term appears: five */
+d.querySelectorAll("ul.tocc").forEach(function(ul){
+  var n = ul.children.length; if(n < 7) return;
+  var b = btn("fold-m", "残り" + (n - 5) + "ページを表示"); ul.parentNode.insertBefore(b, ul.nextSibling); reg(ul, b, "たたむ");
+});
+/* guide groups: the name and the count, the list opens */
+d.querySelectorAll(".hbg").forEach(function(g){
+  var t = g.querySelector(":scope > .hbg-t"), l = g.querySelector(":scope > .hbg-l"); if(!t || !l) return;
+  var b = btn("hbg-b", t.textContent), s = d.createElement("small"); s.textContent = l.querySelectorAll("a").length + "ページ";
+  b.appendChild(s); t.textContent = ""; t.appendChild(b); reg(g, b);
+});
+/* footer: the notes behind one line that already says the point */
+d.querySelectorAll(".foot .in > div").forEach(function(div){
+  var p = div.querySelector(":scope > p:not(.lic)"); if(!p) return;
+  div.classList.add("foot-n");
+  var b = btn("foot-nb", "数値と図について（数値は目安・図は模式図）"); div.insertBefore(b, p); reg(div, b);
+});
+if(!folds.length) return;
+/* a link, the table of contents or the address bar pointing inside a fold opens it */
+function reveal(el){
+  var hid = !el.offsetParent && getComputedStyle(el).position !== "fixed", hit = false;
+  /* open the folds that hide it; a term that is linked to also shows its drawing. A field's own heading (the chips) opens nothing */
+  folds.forEach(function(f){ if(f.box.contains(el) && !f.box.classList.contains("open") && (hid || f.box === el && el.classList.contains("gt"))){ set(f, true); hit = true; } });
+  return hid && hit;
+}
+function fromHash(h, jump){
+  if(!h || h.length < 2) return;
+  var el; try { el = d.getElementById(decodeURIComponent(h.slice(1))); } catch(e){ return; }
+  if(el && reveal(el) && jump) el.scrollIntoView({ block: "start" });
+}
+d.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[href*="#"]'); if(!a) return;
+  if(a.pathname === location.pathname && a.host === location.host) fromHash(a.hash, false);
+}, true);
+addEventListener("hashchange", function(){ fromHash(location.hash, true); });
+fromHash(location.hash, true);
+/* the glossary filter shows everything that matches (atlas.css: .gbody.q) */
+var q = d.getElementById("gq"), gb = d.querySelector(".gbody");
+if(q && gb) d.addEventListener("input", function(e){ if(e.target === q) gb.classList.toggle("q", !!q.value.trim()); }, true);
+/* coming back to the page (the glossary's "back" link restores the scroll): open what was open */
+var K = "fo:" + location.pathname;
+var nav = (performance.getEntriesByType && performance.getEntriesByType("navigation")[0]) || {};
+if(nav.type === "back_forward" || window.__glBack){
+  try { var was = JSON.parse(sessionStorage.getItem(K) || "[]"); was.forEach(function(i){ if(folds[i]) set(folds[i], true); }); } catch(e){}
+}
+addEventListener("pagehide", function(){
+  var o = []; folds.forEach(function(f, i){ if(f.box.classList.contains("open")) o.push(i); });
+  try { if(o.length) sessionStorage.setItem(K, JSON.stringify(o)); else sessionStorage.removeItem(K); } catch(e){}
+});
+/* print: the CSS folds only on screens, nothing to do */
 })();

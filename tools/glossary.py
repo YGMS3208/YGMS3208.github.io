@@ -79,15 +79,19 @@ def entry(t):
     al = f'<span class="al">別名：{e("・".join(t["alias"]))}</span>' if t["alias"] else ""
     return (f'<article class="gt" id="t-{t["id"]}" data-s="{ea((t["term"] + t["yomi"] + t["en"] + "".join(t["alias"])).lower())}">'
             f'<header><h3><a href="{GURL}{t["id"]}/">{e(t["term"])}</a></h3><p class="yo"><span>{e(t["yomi"])}</span><span lang="en">{e(t["en"])}</span></p>{al}</header>'
-            f'<div class="bd"><p class="gs">{e(t["short"])}</p>{fig_lazy(t["id"])}<p class="gd"><span class="lb">詳しく</span>{e(t["detail"])}</p>'
+            f'<div class="bd"><p class="gs">{e(t["short"])}</p><button class="gtb" type="button" aria-expanded="false">{e(t["term"])}の図と説明</button>{fig_lazy(t["id"])}<p class="gd"><span class="lb">詳しく</span>{e(t["detail"])}</p>'
             f'<footer>{"<span class=rl><b>関連</b>" + rel + "</span>" if rel else ""}{more}</footer></div></article>')
 
+GKEEP = 8   # the same number is in atlas.css (.gcat > .gt:nth-of-type(n+9))
 secs, chips = [], []
 for cid, cname, cen in CATS:
     items = [t for t in T.values() if t["cat"] == cid]
     chips.append(f'<a href="#c-{cid}">{e(cname)}<small>{len(items)}</small></a>')
     secs.append(f'<section class="gcat" id="c-{cid}"><div class="gch"><p class="eyebrow" lang="en">{cen}</p><h2 class="d3">{e(cname)}</h2></div>'
-                + "".join(entry(t) for t in items) + "</section>")
+                + "".join(entry(t) for t in items)
+                # phones show the first terms of each field; the rest open with one button (shared fold, atlas.js)
+                + (f'<button class="fold-m" type="button" aria-expanded="false">残り{len(items) - GKEEP}語を表示</button>' if len(items) > GKEEP + 1 else "")
+                + "</section>")
 main = ('<main id="main"><div class="page"><nav class="wrap crumbs" aria-label="現在地"><a href="/">トップ</a><span class="sep">/</span>'
         '<a href="/machine-tools/">工作機械図鑑</a><span class="sep">/</span><span>用語辞典</span></nav>'
         '<section class="phero wrap"><p class="eyebrow" lang="en">GLOSSARY</p><h1 class="d2">工作機械 用語辞典</h1>'

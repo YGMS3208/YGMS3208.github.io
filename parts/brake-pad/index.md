@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/brake-pad/
 description: "ブレーキパッドはプレス→成形→熱処理→研削→…の流れでつくられる。全7工程の内容と、使う工作機械・検査機、平面度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 鋼板からバックプレートを打ち抜く。
 
 - **設備**：[順送プレス](https://ygms3208.github.io/equipment/progressive-die-press/)、[ファインブランキングプレス](https://ygms3208.github.io/equipment/fine-blanking-press/)
-- **検査**：—
 - **管理ポイント**：平面度、バリ
 
 ### OP20 原料計量・混合（素材）
@@ -44,7 +43,6 @@ language: ja
 繊維、摩擦調整材、結合材、充填材を計量し、均一に混ぜる。
 
 - **設備**：[粉体混合機](https://ygms3208.github.io/equipment/powder-mixer/)
-- **検査**：—
 - **管理ポイント**：配合比、混合の均一性
 
 ### OP30 予備成形・熱成形（成形）
@@ -52,7 +50,6 @@ language: ja
 混合材を予備成形し、バックプレートと合わせて150〜180℃で加圧成形する。
 
 - **設備**：[熱成形プレス](https://ygms3208.github.io/equipment/compression-molding-press/)
-- **検査**：—
 - **管理ポイント**：成形圧・温度、密度、はく離
 
 ### OP40 熱処理（ポストキュア）（熱処理）
@@ -60,7 +57,6 @@ language: ja
 樹脂の硬化を完了させる。
 
 - **設備**：[熱硬化炉](https://ygms3208.github.io/equipment/post-curing-oven/)
-- **検査**：—
 - **管理ポイント**：硬化度、寸法変化
 
 ### OP50 研磨・スリット加工（研削）
@@ -68,7 +64,6 @@ language: ja
 摩擦面を研磨し、スリットと面取りを加工する。
 
 - **設備**：[平面研削盤](https://ygms3208.github.io/equipment/surface-grinder/)
-- **検査**：—
 - **管理ポイント**：厚み、平行度
 
 ### OP60 塗装・シム貼り（塗装）
@@ -76,7 +71,6 @@ language: ja
 粉体塗装し、鳴き止めシムを貼る。
 
 - **設備**：[粉体塗装設備](https://ygms3208.github.io/equipment/powder-coating-line/)
-- **検査**：—
 - **管理ポイント**：塗膜、シム位置
 
 ### OP70 検査（検査）
@@ -118,4 +112,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[平面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/surface-grinder/)
 
 ---
-出典：製造工程図鑑「ブレーキパッドの製造工程」https://ygms3208.github.io/parts/brake-pad/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ブレーキパッドの製造工程」https://ygms3208.github.io/parts/brake-pad/（更新 2026-12-05、CC BY-NC 4.0）

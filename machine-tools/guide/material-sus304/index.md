@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-sus304/
 description: "SUS304（オーステナイト系ステンレス鋼）の特徴と削り方。粘りが強く、削った所が硬くなる（加工硬化）うえに熱が逃げにくいので、炭素鋼より削りにくい。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SUS304：特徴と削り方（切削条件の目安・トラブル対策）
-
-SUS304 は Cr 18%・Ni 8% を含むオーステナイト系ステンレス鋼（18-8ステンレス）で、さびにくく、溶接しやすく、もっとも多く使われるステンレス。粘りが強く、削った所が硬くなる（加工硬化）うえに熱が逃げにくいので、炭素鋼より削りにくい。送りを小さくしすぎず、鋭い刃先で一気に削るのがこつ。
 
 **答え：**SUS304 は Cr 18%・Ni 8% を含むオーステナイト系ステンレス鋼（18-8ステンレス）で、さびにくく、溶接しやすく、もっとも多く使われるステンレス。粘りが強く、削った所が硬くなる（加工硬化）うえに熱が逃げにくいので、炭素鋼より削りにくい。送りを小さくしすぎず、鋭い刃先で一気に削るのがこつ。
 
@@ -135,4 +133,4 @@ SUS304 は Cr 18%・Ni 8% を含むオーステナイト系ステンレス鋼（
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SUS304：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus304/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SUS304：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-sus304/（更新 2026-12-05、CC BY-NC 4.0）

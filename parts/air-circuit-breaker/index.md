@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/air-circuit-breaker/
 description: "データセンター用気中遮断器（ACB）は成形→接合→実装の流れでつくられる。全9工程の内容と、使う工作機械・検査機、寸法などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 本体の絶縁ケースや消弧室の枠を、ガラス繊維入りの熱硬化性樹脂で圧縮成形や射出成形する。
 
 - **設備**：[熱成形プレス](https://ygms3208.github.io/equipment/compression-molding-press/)、[射出成形機](https://ygms3208.github.io/equipment/injection-molding-machine/)
-- **検査**：—
 - **管理ポイント**：寸法、ふくれ・割れ、アークに対する耐性
 
 ### OP20 導体・接点の製作（接合）
@@ -52,7 +51,6 @@ language: ja
 鋼板を打ち抜いたV字の消弧板（グリッド）を、絶縁板の間に一定の間隔で並べてかしめる。アークはグリッドに吸い込まれて細かく分かれ、冷やされて消える。
 
 - **設備**：[順送プレス](https://ygms3208.github.io/equipment/progressive-die-press/)、[かしめ機](https://ygms3208.github.io/equipment/staking-machine/)
-- **検査**：—
 - **管理ポイント**：グリッドの間隔、かしめ強度、防錆めっき
 
 ### OP40 操作機構の組立（組立）
@@ -60,7 +58,6 @@ language: ja
 蓄勢ばね、ラッチ、投入・引外しコイル、ばねを電動で巻き上げる蓄勢装置を組み立てる。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：ばね荷重、ラッチのかかり代、引外しに要る力
 
 ### OP50 引外し装置の製作（電子）
@@ -76,7 +73,6 @@ language: ja
 導体・接点・消弧室・操作機構・引外し装置をケースに組み込み、主接点とアーク接点の当たりと押込み量（ワイプ）をそろえる。引出し用の枠（クレードル）と組み合わせる。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)、[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：接点の当たり、ワイプ量、締付けトルク
 
 ### OP70 開閉・引外し特性試験（検査）
@@ -140,4 +136,4 @@ language: ja
 [樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 
 ---
-出典：製造工程図鑑「データセンター用気中遮断器（ACB）の製造工程」https://ygms3208.github.io/parts/air-circuit-breaker/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「データセンター用気中遮断器（ACB）の製造工程」https://ygms3208.github.io/parts/air-circuit-breaker/（更新 2026-12-05、CC BY-NC 4.0）

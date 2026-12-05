@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-coolant/
 description: "水溶性クーラントと切りくずのトラブルを原因と対策へ。腐敗とにおい、泡立ち、さび、手荒れ、濃度の管理、潤滑油の混入、フィルタの詰まり、切りくずの詰まりとコンベヤ、ミスト。濃度・pH の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり
-
-水溶性クーラントのトラブルの多くは、濃度の管理（低すぎるとさび・腐敗、高すぎると泡・手荒れ）と、混入する油・切りくずから来る。においが出たら腐敗、泡が出たら濃度と水質、さびが出たら濃度不足、切りくずが詰まるならコンベヤと流量を最初に疑う。
 
 **答え：**水溶性クーラントのトラブルの多くは、濃度の管理（低すぎるとさび・腐敗、高すぎると泡・手荒れ）と、混入する油・切りくずから来る。においが出たら腐敗、泡が出たら濃度と水質、さびが出たら濃度不足、切りくずが詰まるならコンベヤと流量を最初に疑う。
 
@@ -143,4 +141,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり」https://ygms3208.github.io/machine-tools/guide/defects-coolant/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「クーラントと切りくずのトラブル：腐敗・泡・さび・手荒れ・切りくず詰まり」https://ygms3208.github.io/machine-tools/guide/defects-coolant/（更新 2026-12-05、CC BY-NC 4.0）

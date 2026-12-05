@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/showerhead/
 description: "成膜やエッチングの装置で、ウエハの上から反応ガスを均一に吹き出す円板。直径0.5mm前後の小さな穴が数千個あいていて、穴の大きさがそろっていないと、膜の厚さやエッチングの深さがウエハの中でばらつく。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -43,7 +43,6 @@ language: ja
 厚板やブロックから円板を切り出し、外形と段を旋削する。
 
 - **設備**：[ビレットシャー・切断機](https://ygms3208.github.io/equipment/billet-cutting-machine/)、[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：平面度
 
 ### OP20 小径の穴あけ（切削）
@@ -127,4 +126,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[放電加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/edm/)
 
 ---
-出典：製造工程図鑑「シャワーヘッドの製造工程」https://ygms3208.github.io/parts/showerhead/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「シャワーヘッドの製造工程」https://ygms3208.github.io/parts/showerhead/（更新 2026-12-05、CC BY-NC 4.0）

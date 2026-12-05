@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/excavator-boom/
 description: "油圧ショベルの腕の根元の部分。厚い鋼板を曲げて箱形に溶接し、両端と途中に、ピンが通るボス（太い筒）とシリンダの取付け座を溶接する。溶接の後に、大型の横中ぐり盤でボスの穴を一度に仕上げ、穴どうしの平行と間隔を出す。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -43,7 +43,6 @@ language: ja
 厚板を切断し、側板・上下板を曲げる。開先（溶接のための溝）を加工する。
 
 - **設備**：[プラズマ・ガス切断機](https://ygms3208.github.io/equipment/plasma-gas-cutting-machine/)、[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)
-- **検査**：—
 - **管理ポイント**：寸法、開先の形
 
 ### OP20 組立溶接・本溶接（組立）
@@ -59,7 +58,6 @@ language: ja
 溶接の残留応力を焼鈍で下げ、スケールをブラストで落とす。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)、[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：温度と時間
 
 ### OP40 ボス穴の中ぐり（切削）
@@ -127,4 +125,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)
 
 ---
-出典：製造工程図鑑「ブームの製造工程」https://ygms3208.github.io/parts/excavator-boom/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「ブームの製造工程」https://ygms3208.github.io/parts/excavator-boom/（更新 2026-12-05、CC BY-NC 4.0）

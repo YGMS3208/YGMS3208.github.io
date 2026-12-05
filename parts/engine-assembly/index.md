@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/engine-assembly/
 description: "エンジン組立・試験はブロックサブ組立→ヘッド組付け→動弁・タイミングチェーン組付けの流れでつくられる。全7工程の内容と、使う工作機械・検査機、締付け軸力などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 ガスケットを載せ、ヘッドボルトを締め付ける。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：締付け順序・軸力
 
 ### OP30 動弁・タイミングチェーン組付け（組立）
@@ -110,4 +109,4 @@ language: ja
 [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「エンジン組立・試験の製造工程」https://ygms3208.github.io/parts/engine-assembly/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「エンジン組立・試験の製造工程」https://ygms3208.github.io/parts/engine-assembly/（更新 2026-12-05、CC BY-NC 4.0）

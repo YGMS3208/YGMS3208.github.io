@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/piston/
 description: "ピストンは鋳造→熱処理→切削→表面処理の流れでつくられる。全8工程の内容と、使う工作機械・検査機、鋳巣などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -49,7 +49,6 @@ language: ja
 金型に注湯して鋳造する。ディーゼルや高負荷用はトップリング溝にニレジスト耐摩環を鋳ぐるむ。
 
 - **設備**：[溶解炉](https://ygms3208.github.io/equipment/melting-furnace/)、[重力金型鋳造機](https://ygms3208.github.io/equipment/gravity-die-casting-machine/)
-- **検査**：—
 - **管理ポイント**：鋳巣、耐摩環の接合、組織
 
 ### OP20 熱処理（T6・T7）（熱処理）
@@ -65,7 +64,6 @@ language: ja
 外径・冠面・内側を粗加工する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：取り代
 
 ### OP40 ピン穴仕上げ（切削）
@@ -89,7 +87,6 @@ language: ja
 ピストンリング溝を加工する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：溝幅・平行度・側面粗さ
 
 ### OP70 表面処理（表面処理）
@@ -97,7 +94,6 @@ language: ja
 スカートに固体潤滑樹脂をスクリーン印刷し、トップリング溝には硬質アルマイトを施す。
 
 - **設備**：[スクリーン印刷機](https://ygms3208.github.io/equipment/screen-printer/)、[めっき設備](https://ygms3208.github.io/equipment/plating-line/)
-- **検査**：—
 - **管理ポイント**：膜厚、密着
 
 ### OP80 検査・重量選別（検査）
@@ -143,4 +139,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)
 
 ---
-出典：製造工程図鑑「ピストンの製造工程」https://ygms3208.github.io/parts/piston/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ピストンの製造工程」https://ygms3208.github.io/parts/piston/（更新 2026-12-05、CC BY-NC 4.0）

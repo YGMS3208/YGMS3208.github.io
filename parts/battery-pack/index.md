@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/battery-pack/
 description: "電池モジュール・パックは接合の流れでつくられる。全8工程の内容と、使う工作機械・検査機、電圧ばらつきなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 セルを並べて接着し、エンドプレートで拘束する（モジュール）。セルを直接パックに入れるCTP構造もある。
 
 - **設備**：[ハンドリングロボット](https://ygms3208.github.io/equipment/material-handling-robot/)、[シーラー・接着剤塗布装置](https://ygms3208.github.io/equipment/sealer-adhesive-dispenser/)、[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：拘束荷重、位置
 
 ### OP30 バスバー溶接（接合）
@@ -60,7 +59,6 @@ language: ja
 電圧・温度を監視する基板と配線をつなぐ。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：誤配線
 
 ### OP50 パックケース製作（接合）
@@ -76,7 +74,6 @@ language: ja
 冷却水路を持つプレートをろう付けでつくる。
 
 - **設備**：[ろう付け炉](https://ygms3208.github.io/equipment/brazing-furnace/)
-- **検査**：—
 - **管理ポイント**：水路の漏れ
 
 ### OP70 パック組立（組立）
@@ -84,7 +81,6 @@ language: ja
 モジュール、冷却プレート、ジャンクションボックス、BMSを組み、蓋を締める。
 
 - **設備**：[シーラー・接着剤塗布装置](https://ygms3208.github.io/equipment/sealer-adhesive-dispenser/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：締付けトルク、放熱材の塗布量
 
 ### OP80 気密・EOL試験（検査）
@@ -132,4 +128,4 @@ language: ja
 [自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[ロボットによるワーク着脱の構造と仕組み](https://ygms3208.github.io/machine-tools/automation/robot-loading/)
 
 ---
-出典：製造工程図鑑「電池モジュール・パックの製造工程」https://ygms3208.github.io/parts/battery-pack/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「電池モジュール・パックの製造工程」https://ygms3208.github.io/parts/battery-pack/（更新 2026-12-05、CC BY-NC 4.0）

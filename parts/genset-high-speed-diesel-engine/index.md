@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/genset-high-speed-diesel-engine/
 description: "発電機セット用高速ディーゼル機関（組立・試運転）は実装→塗装の流れでつくられる。全12工程の内容と、使う工作機械・検査機、異物の最大粒径・重量などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 ブロックを逆さにして組立台に据え、主軸受メタルを入れてクランク軸を吊り込み、主軸受キャップを締め付ける。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：締付け軸力、軸受すき間、クランク軸の回転トルクとスラストすき間
 
 ### OP30 ピストン・コンロッド組付け（組立）
@@ -52,7 +51,6 @@ language: ja
 ピストンリングを組んだピストンとコンロッドを各シリンダに挿入し、コンロッドボルトを締め付ける。V形では左右バンクのコンロッドが同じクランクピンにつく。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：締付け軸力、ピストン突出し量、リング合口の向き
 
 ### OP40 歯車列・燃料噴射系組付け（組立）
@@ -60,7 +58,6 @@ language: ja
 クランク軸の歯車からカム軸・ポンプ類を回す歯車列を組んで位相を合わせ、電子制御の高圧燃料噴射系（コモンレールなど）を組み付ける。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：歯車のバックラッシ、バルブタイミング・噴射時期、高圧配管の締付け
 
 ### OP50 シリンダヘッド組付け（組立）
@@ -68,7 +65,6 @@ language: ja
 シリンダヘッド（1気筒ずつ独立した形が多い）を載せ、ヘッドボルトを決められた順序と軸力で締め付けてから、弁すき間を調整する。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：締付け順序・軸力、ガスケット面の清浄、弁すき間
 
 ### OP60 過給機・給気冷却器・補機組付け（組立）
@@ -76,7 +72,6 @@ language: ja
 複数の過給機、給気冷却器（インタークーラ）、排気マニホールド、潤滑油・冷却水ポンプ、フィルタ類を組み付ける。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)、[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：フランジ面の当たり、配管に無理な力をかけないこと、締付けトルク
 
 ### OP70 機関制御装置・センサ・配線（電子）
@@ -100,7 +95,6 @@ language: ja
 潤滑油と冷却水を張り、始動前に油ポンプで各軸受へ油を送り込んで（プライミング）、初回始動時の焼付きを防ぐ。
 
 - **設備**：[液体充填装置](https://ygms3208.github.io/equipment/fluid-filling-machine/)
-- **検査**：—
 - **管理ポイント**：充填量、油圧の立上り、空気抜き
 
 ### OP100 ならし運転（検査）
@@ -166,4 +160,4 @@ language: ja
 [自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)
 
 ---
-出典：製造工程図鑑「発電機セット用高速ディーゼル機関（組立・試運転）の製造工程」https://ygms3208.github.io/parts/genset-high-speed-diesel-engine/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「発電機セット用高速ディーゼル機関（組立・試運転）の製造工程」https://ygms3208.github.io/parts/genset-high-speed-diesel-engine/（更新 2026-12-05、CC BY-NC 4.0）

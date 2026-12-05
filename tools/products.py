@@ -151,7 +151,7 @@ for pi, p in enumerate(PARTS):
         return "、".join(f'<a href="/equipment/{sl}/">{e(eq_info(sl)["name"])}</a>' for sl, _ in lst) or '<span class="muted">—</span>'
     oplist = "".join(
         f'<article class="opx" id="op{op[0]}"><span class="no tn">{op[0]}</span><div class="bd"><div class="hrow"><h3>{e(op[1])}</h3><span class="kchip {op[3]}"><i></i>{e(op[2])}</span></div>'
-        f'<p>{e(op[4])}</p><dl><div><dt>設備</dt><dd>{eqlinks(op[5])}</dd></div><div><dt>検査</dt><dd>{eqlinks(op[6])}</dd></div>'
+        f'<p>{e(op[4])}</p><dl><div><dt>設備</dt><dd>{eqlinks(op[5])}</dd></div>{('<div><dt>検査</dt><dd>' + eqlinks(op[6]) + '</dd></div>') if op[6] else ''}'
         f'<div><dt>管理ポイント</dt><dd>{e("、".join(op[7]))}</dd></div></dl><a class="lnk sm" href="{base}op{op[0]}/">OP{op[0]}の工程図を見る</a></div></article>' for op in p["ops"])
     def lst(sls):
         cnt = {}
@@ -495,5 +495,5 @@ write("llms.txt", "\n".join(L))
 # ---------- home: guides ----------
 h = read("index.html")
 h = h.replace('<a class="pill" href="/machine-tools/guide/">工作機械の選び方</a></div>',
-              f'<a class="pill" href="/machine-tools/guide/">工作機械の選び方</a><a class="pill" href="{GUIDE_URL}">歯車の教科書（種類・モジュール・精度・加工法）</a><a class="pill" href="/machine-tools/glossary/">工作機械 用語辞典（149語）</a></div>', 1)
+              f'<a class="pill" href="/machine-tools/guide/">工作機械の選び方</a><a class="pill" href="{GUIDE_URL}">歯車の教科書（種類・モジュール・精度・加工法）</a><a class="pill" href="/machine-tools/glossary/">工作機械 用語辞典</a></div>', 1)
 write("index.html", h)

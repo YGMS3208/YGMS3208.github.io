@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/genset-acoustic-enclosure/
 description: "発電機セット防音パッケージ（エンクロージャ）はプレス→接合→表面処理→塗装の流れでつくられる。全11工程の内容と、使う工作機械・検査機、穴位置などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 鋼板をタレットパンチやレーザで切り抜き、ルーバ、点検口、配管・配線の穴をあける。
 
 - **設備**：[タレットパンチプレス](https://ygms3208.github.io/equipment/turret-punch-press/)、[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)
-- **検査**：—
 - **管理ポイント**：穴位置、バリ、ルーバの形
 
 ### OP20 曲げ（プレス）
@@ -44,7 +43,6 @@ language: ja
 パネルの縁、補強リブ、扉枠をプレスブレーキで曲げる。
 
 - **設備**：[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)
-- **検査**：—
 - **管理ポイント**：曲げ角度・寸法、パネルの反り
 
 ### OP30 骨組み溶接（接合）
@@ -60,7 +58,6 @@ language: ja
 屋根・側板を骨組みに溶接またはボルトで留め、継ぎ目を防水シールする。屋根には水が溜まらないよう勾配を付ける。
 
 - **設備**：[シーラー・接着剤塗布装置](https://ygms3208.github.io/equipment/sealer-adhesive-dispenser/)
-- **検査**：—
 - **管理ポイント**：雨仕舞い（水の逃げ道）、シール切れ、パネルのひずみ
 
 ### OP50 前処理（表面処理）
@@ -68,7 +65,6 @@ language: ja
 ショットブラストや脱脂・化成処理で、塗料が長く密着する下地をつくる。
 
 - **設備**：[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)、[化成処理設備（前処理）](https://ygms3208.github.io/equipment/conversion-coating-line/)
-- **検査**：—
 - **管理ポイント**：除錆の程度、表面粗さ、化成皮膜量
 
 ### OP60 塗装（塗装）
@@ -84,7 +80,6 @@ language: ja
 内面にグラスウールやロックウールを貼り、穴の多い多孔板（パンチングメタル）で押さえる。
 
 - **設備**：[タレットパンチプレス](https://ygms3208.github.io/equipment/turret-punch-press/)
-- **検査**：—
 - **管理ポイント**：吸音材の厚さ・密度、すき間、固定ピッチ
 
 ### OP80 吸排気消音器の製作（接合）
@@ -92,7 +87,6 @@ language: ja
 冷却風の入口と出口に、吸音材を詰めた仕切り板（スプリッタ）を並べた消音器をつくる。
 
 - **設備**：[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)、[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)
-- **検査**：—
 - **管理ポイント**：通風抵抗（圧力損失）、消音量、スプリッタの間隔
 
 ### OP90 扉・付属品の組付け（組立）
@@ -100,7 +94,6 @@ language: ja
 扉、パッキン、ヒンジ・錠、照明、換気ダンパ、点検通路、つり上げ用の補強を取り付ける。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：扉の閉まり具合・すき間、パッキンの当たり
 
 ### OP100 防水試験（検査）
@@ -162,4 +155,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「発電機セット防音パッケージ（エンクロージャ）の製造工程」https://ygms3208.github.io/parts/genset-acoustic-enclosure/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「発電機セット防音パッケージ（エンクロージャ）の製造工程」https://ygms3208.github.io/parts/genset-acoustic-enclosure/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/generator-paralleling-switchgear/
 description: "データセンター用発電機並列盤（同期・負荷分担）はプレス→実装の流れでつくられる。全11工程の内容と、使う工作機械・検査機、穴位置などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 低圧配電盤と同じく、板金の切断・曲げ・溶接・塗装で筐体をつくる。
 
 - **設備**：[タレットパンチプレス](https://ygms3208.github.io/equipment/turret-punch-press/)、[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)、[粉体塗装設備](https://ygms3208.github.io/equipment/powder-coating-line/)
-- **検査**：—
 - **管理ポイント**：穴位置、扉の反り、膜厚
 
 ### OP20 機器の取付け（組立）
@@ -44,7 +43,6 @@ language: ja
 取付板にPLC、保護継電器、自動同期装置、電源装置、リレー、端子台を取り付け、扉に操作スイッチと表示器を付ける。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：機器の配置（発熱とノイズの分離）、型式の照合
 
 ### OP30 制御配線（組立）
@@ -52,7 +50,6 @@ language: ja
 電線を加工して機器の間を配線する。変流器・計器用変圧器の回路と制御回路は分けて引き回す。
 
 - **設備**：[電線切断圧着機](https://ygms3208.github.io/equipment/wire-cutting-crimping-machine/)
-- **検査**：—
 - **管理ポイント**：端子の圧着、線番と図面の照合、信号線とノイズ源の離隔
 
 ### OP40 配線チェック（検査）
@@ -116,7 +113,6 @@ PLCに制御プログラムを書き込み、入力・出力を1点ずつ動か�
 仕様によっては、工場で発電機セットや試験用発電機と組み合わせ、実際に並列運転させて負荷分担と過渡時の安定を確かめる。
 
 - **設備**：[負荷試験装置（ロードバンク）](https://ygms3208.github.io/equipment/load-bank/)
-- **検査**：—
 - **管理ポイント**：実負荷での分担、負荷急変時の安定、警報
 
 ## この部品で使う設備
@@ -148,4 +144,4 @@ PLCに制御プログラムを書き込み、入力・出力を1点ずつ動か�
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)
 
 ---
-出典：製造工程図鑑「データセンター用発電機並列盤（同期・負荷分担）の製造工程」https://ygms3208.github.io/parts/generator-paralleling-switchgear/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「データセンター用発電機並列盤（同期・負荷分担）の製造工程」https://ygms3208.github.io/parts/generator-paralleling-switchgear/（更新 2026-12-05、CC BY-NC 4.0）

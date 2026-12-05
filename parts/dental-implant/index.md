@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/dental-implant/
 description: "あごの骨に埋めて人工の歯を支える、長さ10mm前後のねじ。主軸移動形自動旋盤で削り、ブラストと酸エッチングで骨とくっつきやすい細かな凹凸の表面をつくる。上部構造をつなぐ内側の穴の精度が、かみ合わせのがたつきを決める。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 バリを取り、加工油を洗い流す。
 
 - **設備**：[バリ取り装置](https://ygms3208.github.io/equipment/deburring-machine/)、[洗浄機](https://ygms3208.github.io/equipment/parts-washer/)
-- **検査**：—
 - **管理ポイント**：バリの有無
 
 ### OP30 ブラスト・酸エッチング（表面処理）
@@ -107,4 +106,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[主軸移動形自動旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)
 
 ---
-出典：製造工程図鑑「歯科インプラントの製造工程」https://ygms3208.github.io/parts/dental-implant/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「歯科インプラントの製造工程」https://ygms3208.github.io/parts/dental-implant/（更新 2026-12-05、CC BY-NC 4.0）

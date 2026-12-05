@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/precision-ball-screw/
 description: "工作機械や半導体製造装置の送り軸に使う、ねじ溝を研削で仕上げた精密ボールねじ。ねじ軸の溝を高周波焼入れで硬くした後、ねじ研削盤でリード（1回転で進む量）の誤差を数μm以内に仕上げる。ナットに鋼球を入れて予圧をかけ、ガタのない滑らかな動きをつくる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-06
-updated: 2026-11-25
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -43,7 +43,6 @@ language: ja
 棒鋼を必要な長さに切断し、曲がりを矯正する。長い軸ほど素材の真直度がその後の工程に効く。
 
 - **設備**：[ビレットシャー・切断機](https://ygms3208.github.io/equipment/billet-cutting-machine/)、[矯正機](https://ygms3208.github.io/equipment/straightening-machine/)
-- **検査**：—
 - **管理ポイント**：素材の真直度、材料の識別（ミルシート）
 
 ### OP20 旋削（軸端・センタ穴）（切削）
@@ -51,7 +50,6 @@ language: ja
 軸端の段・ねじ部を削り、両端に研削の基準となるセンタ穴をあける。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：センタ穴の品質、軸端の同軸度
 
 ### OP30 ねじ溝の荒加工（切削）
@@ -59,7 +57,6 @@ language: ja
 ねじ溝の形を荒く削る。旋削のほか、工具を回しながら軸の周りを回るワーリング加工を使う。転造ボールねじの場合は、ここで転造盤で溝をつくって仕上げとする。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[転造盤](https://ygms3208.github.io/equipment/form-rolling-machine/)
-- **検査**：—
 - **管理ポイント**：研削取り代の均一さ、溝の形
 
 ### OP40 高周波焼入れ・焼戻し（熱処理）
@@ -99,7 +96,6 @@ language: ja
 ナットは旋削で形をつくり、鋼球を循環させる穴や溝を加工し、浸炭焼入れの後に内側のねじ溝を研削する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[浸炭焼入れ炉](https://ygms3208.github.io/equipment/carburizing-furnace/)、[ねじ研削盤](https://ygms3208.github.io/equipment/thread-grinder/)
-- **検査**：—
 - **管理ポイント**：ねじ溝の形とリード、循環部品の取付け精度
 
 ### OP90 組立・予圧調整（組立）
@@ -161,4 +157,4 @@ language: ja
 ナットを透かしています。ねじ溝を転がったボールが、端まで来るとリターン経路を通って戻る様子を確かめられます。
 
 ---
-出典：製造工程図鑑「精密ボールねじの製造工程」https://ygms3208.github.io/parts/precision-ball-screw/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「精密ボールねじの製造工程」https://ygms3208.github.io/parts/precision-ball-screw/（更新 2026-12-05、CC BY-NC 4.0）

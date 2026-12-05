@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/transmission-case/
 description: "トランスミッションケースは鋳造→切削→表面処理の流れでつくられる。全7工程の内容と、使う工作機械・検査機、鋳巣などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -49,7 +49,6 @@ language: ja
 大型の薄肉ケースをダイカストで鋳造する。
 
 - **設備**：[ダイカストマシン](https://ygms3208.github.io/equipment/die-casting-machine/)
-- **検査**：—
 - **管理ポイント**：鋳巣、薄肉部の湯回り、反り
 
 ### OP20 トリミング・ショット（鋳造）
@@ -57,7 +56,6 @@ language: ja
 湯口・バリを除き、表面を整える。
 
 - **設備**：[トリミングプレス](https://ygms3208.github.io/equipment/trim-press/)、[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：変形、バリの残り
 
 ### OP30 X線検査（検査）
@@ -89,7 +87,6 @@ language: ja
 微細な鋳巣に樹脂を真空含浸して漏れを止める。
 
 - **設備**：[含浸装置](https://ygms3208.github.io/equipment/vacuum-impregnation-system/)
-- **検査**：—
 - **管理ポイント**：含浸後のリーク
 
 ### OP70 リークテスト・最終検査（検査）
@@ -131,4 +128,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「トランスミッションケースの製造工程」https://ygms3208.github.io/parts/transmission-case/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「トランスミッションケースの製造工程」https://ygms3208.github.io/parts/transmission-case/（更新 2026-12-05、CC BY-NC 4.0）

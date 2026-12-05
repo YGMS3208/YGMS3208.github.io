@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/fixed-pitch-propeller/
 description: "固定ピッチプロペラは鋳造→切削→研削の流れでつくられる。全10工程の内容と、使う工作機械・検査機、翼面の形と余肉などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -52,7 +52,6 @@ language: ja
 鋳型の中で数日かけて冷やし、砂を落として押湯・湯口を切断する。
 
 - **設備**：[砂落とし・湯口切断機](https://ygms3208.github.io/equipment/shakeout-degating-machine/)
-- **検査**：—
 - **管理ポイント**：冷却速度（組織・残留応力）、割れ、鋳肌
 
 ### OP40 形状測定・けがき（検査）
@@ -68,7 +67,6 @@ language: ja
 プロペラを寝かせて大型の立形旋盤や横中ぐりで、軸をはめるテーパ穴とボスの端面を削る。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：テーパの角度と軸との当たり、端面の直角度、ボス穴と翼の位置関係
 
 ### OP60 翼面の5軸加工（切削）
@@ -76,7 +74,6 @@ language: ja
 大型の5軸加工機で、翼の正面・背面・前縁・後縁を設計どおりの形に削る。1個の加工に数日かかることもある。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：翼厚・ピッチの公差（ISO 484の等級）、前縁・後縁の形、加工時間
 
 ### OP70 研削・研磨（研削）
@@ -100,7 +97,6 @@ language: ja
 軸を通して支え、どの位置でも回り出さないよう、重い側の翼の背面などを削って釣り合わせる。
 
 - **設備**：[バランシングマシン](https://ygms3208.github.io/equipment/balancing-machine/)
-- **検査**：—
 - **管理ポイント**：残留アンバランス（等級による）、修正位置と削り量
 
 ### OP100 浸透探傷・最終検査（検査）
@@ -150,4 +146,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)
 
 ---
-出典：製造工程図鑑「固定ピッチプロペラの製造工程」https://ygms3208.github.io/parts/fixed-pitch-propeller/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「固定ピッチプロペラの製造工程」https://ygms3208.github.io/parts/fixed-pitch-propeller/（更新 2026-12-05、CC BY-NC 4.0）

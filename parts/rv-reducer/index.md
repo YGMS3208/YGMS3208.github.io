@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/rv-reducer/
 description: "ロボットの関節で、モータの回転を百分の一前後に落として大きなトルクにする減速機。曲線（トロコイド）の歯形を持つ歯車が、ケースの内側のピンとかみ合って回る。歯形の研削、偏心したクランク軸の研削、すきまをそろえる選択組立で、がた（ロストモーション）を1分以下にする。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 歯車の素材を旋削し、クランク軸の穴と歯形を荒く削る。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)
-- **検査**：—
 - **管理ポイント**：穴の位置
 
 ### OP30 熱処理（熱処理）
@@ -137,4 +136,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「精密減速機の製造工程」https://ygms3208.github.io/parts/rv-reducer/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「精密減速機の製造工程」https://ygms3208.github.io/parts/rv-reducer/（更新 2026-12-05、CC BY-NC 4.0）

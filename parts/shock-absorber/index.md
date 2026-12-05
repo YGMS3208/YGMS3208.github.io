@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/shock-absorber/
 description: "ショックアブソーバは鍛造→研削→成形→接合→…の流れでつくられる。全7工程の内容と、使う工作機械・検査機、内径精度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 電縫管を引き抜いて、内外径を仕上げる。
 
 - **設備**：[引抜き・造管機](https://ygms3208.github.io/equipment/tube-drawing-machine/)
-- **検査**：—
 - **管理ポイント**：内径精度、真円度
 
 ### OP20 ピストンロッド（研削）
@@ -52,7 +51,6 @@ language: ja
 ピストンやバルブシートを粉末冶金（焼結）でつくる。
 
 - **設備**：[粉末成形プレス](https://ygms3208.github.io/equipment/powder-compacting-press/)、[焼結炉](https://ygms3208.github.io/equipment/sintering-furnace/)
-- **検査**：—
 - **管理ポイント**：寸法、密度
 
 ### OP40 シェル溶接（接合）
@@ -60,7 +58,6 @@ language: ja
 ブラケットやスプリングシートを溶接する。
 
 - **設備**：[アーク溶接ロボット](https://ygms3208.github.io/equipment/arc-welding-robot/)、[抵抗溶接機（プロジェクション・シーム）](https://ygms3208.github.io/equipment/resistance-welding-machine/)
-- **検査**：—
 - **管理ポイント**：溶込み、真直度
 
 ### OP50 組立・油封入（組立）
@@ -68,7 +65,6 @@ language: ja
 作動油を定量充填し、窒素ガスを封入して口元をかしめて封じる。
 
 - **設備**：[液体充填装置](https://ygms3208.github.io/equipment/fluid-filling-machine/)、[かしめ機](https://ygms3208.github.io/equipment/staking-machine/)
-- **検査**：—
 - **管理ポイント**：油量、ガス圧、シール
 
 ### OP60 減衰力検査（検査）
@@ -126,4 +122,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[センタレス研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/centerless-grinder/)
 
 ---
-出典：製造工程図鑑「ショックアブソーバの製造工程」https://ygms3208.github.io/parts/shock-absorber/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ショックアブソーバの製造工程」https://ygms3208.github.io/parts/shock-absorber/（更新 2026-12-05、CC BY-NC 4.0）

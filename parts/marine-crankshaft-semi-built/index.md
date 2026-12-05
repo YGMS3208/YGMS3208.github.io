@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/marine-crankshaft-semi-built/
 description: "舶用クランク軸（組立式）は鍛造→熱処理→切削→研削の流れでつくられる。全11工程の内容と、使う工作機械・検査機、水素量（白点の防止）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 加熱した鋼塊を大型の自由鍛造プレスで鍛える。厚板状に鍛えて外形を切り出す方法、鍛流線（ファイバ）がピンとウェブに沿うよう型の中で曲げ・据え込む方法、鋳鋼でつくる方法がある。
 
 - **設備**：[自由鍛造プレス（大型）](https://ygms3208.github.io/equipment/open-die-forging-press/)、[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：鍛錬比、鍛流線の連続性、鍛造温度、内部欠陥
 
 ### OP30 熱処理（熱処理）
@@ -68,7 +67,6 @@ language: ja
 スローの外形を荒削りした後、ピンの中心で回るよう偏心させてつかみ、釣合いおもりを付けて大型旋盤でピンを旋削する。工具側がピンの周りを回る専用機を使う工場もある。
 
 - **設備**：[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)、[クランクシャフトミラー](https://ygms3208.github.io/equipment/crankshaft-milling-machine/)
-- **検査**：—
 - **管理ポイント**：ピン径・真円度、ピンとウェブ穴の平行度、フィレットの形状
 
 ### OP60 ウェブ穴（焼ばめ穴）の加工（切削）
@@ -76,7 +74,6 @@ language: ja
 主軸を差し込むウェブの穴を、締め代を見込んだ寸法に精密に中ぐりする。ピンとの距離（ストロークの半分）もここで決まる。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：穴径と締め代（軸径の1/600前後が目安）、穴の真円度・円筒度、ピンとの中心距離
 
 ### OP70 主軸の加工（切削）
@@ -84,7 +81,6 @@ language: ja
 鍛造した主軸を大型旋盤で荒・中仕上げし、焼ばめ部の外径をウェブ穴に合わせて仕上げる。後端の主軸はスラストカラーを一体で持つものが多い。
 
 - **設備**：[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)
-- **検査**：—
 - **管理ポイント**：焼ばめ部の外径（締め代の確保）、表面粗さ、スラストカラーの振れ
 
 ### OP80 焼ばめ組立（組立）
@@ -100,7 +96,6 @@ language: ja
 組み上がった軸全体を大型旋盤で回し、主軸の外径を仕上げ削りして一直線にそろえる。
 
 - **設備**：[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)
-- **検査**：—
 - **管理ポイント**：主軸の同軸度・振れ、径寸法、焼ばめ部への影響
 
 ### OP100 主軸・ピンの研磨（研削）
@@ -164,4 +159,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)
 
 ---
-出典：製造工程図鑑「舶用クランク軸（組立式）の製造工程」https://ygms3208.github.io/parts/marine-crankshaft-semi-built/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「舶用クランク軸（組立式）の製造工程」https://ygms3208.github.io/parts/marine-crankshaft-semi-built/（更新 2026-12-05、CC BY-NC 4.0）

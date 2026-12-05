@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-s45c/
 description: "S45C（機械構造用炭素鋼）の特徴と削り方。焼ならしのままでも、焼入れ・焼戻し（調質）や高周波焼入れで強くしても使える。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # S45C：特徴と削り方（切削条件の目安・トラブル対策）
-
-S45C は炭素を約0.45%含む機械構造用の炭素鋼で、軸・歯車・ピン・型の部品など、もっとも多く削られる鋼のひとつ。焼ならしのままでも、焼入れ・焼戻し（調質）や高周波焼入れで強くしても使える。削りやすさは鋼の中では標準で、切削条件の基準にされることが多い。
 
 **答え：**S45C は炭素を約0.45%含む機械構造用の炭素鋼で、軸・歯車・ピン・型の部品など、もっとも多く削られる鋼のひとつ。焼ならしのままでも、焼入れ・焼戻し（調質）や高周波焼入れで強くしても使える。削りやすさは鋼の中では標準で、切削条件の基準にされることが多い。
 
@@ -133,4 +131,4 @@ S45C は炭素を約0.45%含む機械構造用の炭素鋼で、軸・歯車・�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「S45C：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-s45c/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「S45C：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-s45c/（更新 2026-12-05、CC BY-NC 4.0）

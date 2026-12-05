@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/paint-shop/
 description: "塗装工場は表面処理→塗装の流れでつくられる。全8工程の内容と、使う工作機械・検査機、油分除去（水切れ性）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 プレス油と溶接スパッタ、鉄粉を浸漬とスプレーで除去する。
 
 - **設備**：[化成処理設備（前処理）](https://ygms3208.github.io/equipment/conversion-coating-line/)
-- **検査**：—
 - **管理ポイント**：油分除去（水切れ性）、液温・濃度、鉄粉の持ち込み
 
 ### OP20 化成処理（表面処理）
@@ -68,7 +67,6 @@ language: ja
 耐チッピング性と下地の平滑化を担う層。近年は中塗りを省く、またはウェットオンウェットで焼付回数を減らす工法が主流。
 
 - **設備**：[塗装ロボット](https://ygms3208.github.io/equipment/painting-robot/)、[塗装ブース](https://ygms3208.github.io/equipment/paint-booth/)、[乾燥・焼付炉](https://ygms3208.github.io/equipment/paint-curing-oven/)
-- **検査**：—
 - **管理ポイント**：膜厚、耐チッピング性、ブツ・タレ、ブースの温湿度
 
 ### OP60 ベース・クリア塗装（塗装）
@@ -92,7 +90,6 @@ language: ja
 ドアやサイドシルの袋部にワックスを注入・噴霧し、内側からの錆を防ぐ。
 
 - **設備**：[シーラー・接着剤塗布装置](https://ygms3208.github.io/equipment/sealer-adhesive-dispenser/)
-- **検査**：—
 - **管理ポイント**：注入量、袋部への到達、垂れ
 
 ## この部品で使う設備
@@ -128,4 +125,4 @@ language: ja
 [表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「塗装工場の製造工程」https://ygms3208.github.io/parts/paint-shop/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「塗装工場の製造工程」https://ygms3208.github.io/parts/paint-shop/（更新 2026-12-05、CC BY-NC 4.0）

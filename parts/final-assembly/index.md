@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/final-assembly/
 description: "組立工場はドア取り外し・ドアサブ組立→トリムライン→ガラス装着の流れでつくられる。全7工程の内容と、使う工作機械・検査機、同一車体への戻し（塗装色の一致）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 作業性のために塗装後すぐドアを外し、別ラインでウインドウレギュレータ・スピーカ・トリムを組み付ける。最後に同じ車体へ戻す。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)、[組立コンベヤ](https://ygms3208.github.io/equipment/assembly-conveyor/)
-- **検査**：—
 - **管理ポイント**：同一車体への戻し（塗装色の一致）、ドアの傷
 
 ### OP20 トリムライン（組立）
@@ -60,7 +59,6 @@ language: ja
 エンジン（またはe-Axle・電池パック）、サスペンション、燃料タンクを台車に載せて車体の下から一度に搭載し、多軸で締結する。
 
 - **設備**：[AGV・搬送装置](https://ygms3208.github.io/equipment/agv-material-handling/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：締付けトルク・角度のトレーサビリティ、搭載位置、干渉
 
 ### OP50 配管・排気・タイヤ取付（組立）
@@ -68,7 +66,6 @@ language: ja
 ブレーキ配管、排気系、プロペラシャフト、タイヤを取り付ける。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)、[ハンドリングロボット](https://ygms3208.github.io/equipment/material-handling-robot/)
-- **検査**：—
 - **管理ポイント**：ハブナットのトルク、配管の接続・干渉
 
 ### OP60 ファイナルライン：シート・液類充填（組立）
@@ -116,4 +113,4 @@ language: ja
 [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[ロボットによるワーク着脱の構造と仕組み](https://ygms3208.github.io/machine-tools/automation/robot-loading/)
 
 ---
-出典：製造工程図鑑「組立工場の製造工程」https://ygms3208.github.io/parts/final-assembly/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「組立工場の製造工程」https://ygms3208.github.io/parts/final-assembly/（更新 2026-12-05、CC BY-NC 4.0）

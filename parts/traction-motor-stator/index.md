@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/traction-motor-stator/
 description: "駆動モータステータはプレス→巻線→接合→表面処理の流れでつくられる。全7工程の内容と、使う工作機械・検査機、バリ高さ（鉄損に影響）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 スロットに絶縁紙を差し込む。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：挿入位置、破れ
 
 ### OP30 ヘアピン成形（巻線）
@@ -52,7 +51,6 @@ language: ja
 平角線を切断し、端部の被膜をレーザで剥いで、U字に成形する。
 
 - **設備**：[ヘアピン巻線設備](https://ygms3208.github.io/equipment/hairpin-winding-line/)、[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)
-- **検査**：—
 - **管理ポイント**：被膜の傷、形状
 
 ### OP40 挿入・ツイスト（巻線）
@@ -60,7 +58,6 @@ language: ja
 ヘアピンをまとめてスロットに挿入し、端部をねじって隣の線と合わせる。丸線の場合は巻線機で巻く。
 
 - **設備**：[ヘアピン巻線設備](https://ygms3208.github.io/equipment/hairpin-winding-line/)、[巻線機](https://ygms3208.github.io/equipment/coil-winding-machine/)
-- **検査**：—
 - **管理ポイント**：被膜の損傷、位置
 
 ### OP50 端末溶接（接合）
@@ -76,7 +73,6 @@ language: ja
 樹脂を含浸・硬化させ、巻線を固定・絶縁する。
 
 - **設備**：[含浸装置](https://ygms3208.github.io/equipment/vacuum-impregnation-system/)
-- **検査**：—
 - **管理ポイント**：含浸率、硬化
 
 ### OP70 電気検査（検査）
@@ -118,4 +114,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[モータの巻線（ヘアピン巻線）とは](https://ygms3208.github.io/methods/coil-winding/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「駆動モータ ステータの製造工程」https://ygms3208.github.io/parts/traction-motor-stator/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「駆動モータ ステータの製造工程」https://ygms3208.github.io/parts/traction-motor-stator/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/tire/
 description: "タイヤは成形の流れでつくられる。全7工程の内容と、使う工作機械・検査機、配合などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 ゴムと配合剤を密閉式混練機で練る。部位ごとに配合が違う。
 
 - **設備**：[密閉式混練機（バンバリー）](https://ygms3208.github.io/equipment/internal-mixer/)
-- **検査**：—
 - **管理ポイント**：配合、分散、ムーニー粘度
 
 ### OP20 押出（成形）
@@ -44,7 +43,6 @@ language: ja
 トレッドやサイドウォールを押し出す。
 
 - **設備**：[押出成形機](https://ygms3208.github.io/equipment/extruder/)
-- **検査**：—
 - **管理ポイント**：断面形状、重量
 
 ### OP30 カレンダー（成形）
@@ -52,7 +50,6 @@ language: ja
 スチールコードや有機繊維コードにゴムを被覆してシートにする。
 
 - **設備**：[カレンダー装置](https://ygms3208.github.io/equipment/rubber-calender/)
-- **検査**：—
 - **管理ポイント**：ゴム厚、コード間隔
 
 ### OP40 裁断・ビード成形（成形）
@@ -60,7 +57,6 @@ language: ja
 コード入りシートを角度を付けて裁断し、ビードワイヤをゴムで包んでリング状にする。
 
 - **設備**：[自動裁断機](https://ygms3208.github.io/equipment/automatic-cutting-machine/)、[ビード成形機](https://ygms3208.github.io/equipment/bead-winding-machine/)
-- **検査**：—
 - **管理ポイント**：裁断角度、継ぎ目
 
 ### OP50 成形（グリーンタイヤ）（成形）
@@ -68,7 +64,6 @@ language: ja
 ドラムの上で部材を貼り合わせ、加硫前のタイヤ（グリーンタイヤ）にする。
 
 - **設備**：[タイヤ成形機](https://ygms3208.github.io/equipment/tire-building-machine/)
-- **検査**：—
 - **管理ポイント**：部材の位置・継ぎ目、エア残り
 
 ### OP60 加硫（成形）
@@ -76,7 +71,6 @@ language: ja
 金型に入れ、内側からブラダで加圧しながら170℃前後で加熱して、トレッドパターンを刻み加硫する。
 
 - **設備**：[タイヤ加硫機](https://ygms3208.github.io/equipment/tire-curing-press/)
-- **検査**：—
 - **管理ポイント**：加硫温度・時間、ベア（欠け）
 
 ### OP70 検査（検査）
@@ -118,4 +112,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「タイヤの製造工程」https://ygms3208.github.io/parts/tire/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「タイヤの製造工程」https://ygms3208.github.io/parts/tire/（更新 2026-12-05、CC BY-NC 4.0）

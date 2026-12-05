@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/gas-turbine-disk/
 description: "ガスタービンタービンディスクは鍛造→熱処理→切削→表面処理の流れでつくられる。全10工程の内容と、使う工作機械・検査機、化学成分などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ Ni基超合金（718合金相当など）／耐熱低合金鋼（CrMoV・NiCrMoV
 Ni基合金は真空誘導溶解（VIM）でつくった電極を、エレクトロスラグ再溶解（ESR）や真空アーク再溶解（VAR）でもう一度溶かし、介在物と偏析の少ない鋼塊にする。鋼のディスクも、真空脱ガスや再溶解で清浄度を高める。
 
 - **設備**：[溶解炉](https://ygms3208.github.io/equipment/melting-furnace/)
-- **検査**：—
 - **管理ポイント**：化学成分、介在物、偏析
 
 ### OP20 ビレット鍛造（鍛造）
@@ -52,7 +51,6 @@ Ni基合金は真空誘導溶解（VIM）でつくった電極を、エレクト
 ビレットを切断して据え込み、大型の型鍛造プレスで円板の形にする。温度の範囲が狭いNi基合金では、型を加熱して温度を保つ恒温鍛造を使うこともある。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：鍛造温度・ひずみ速度、結晶粒度、取り代
 
 ### OP40 熱処理（熱処理）
@@ -76,7 +74,6 @@ Ni基合金は溶体化・時効処理、鋼は焼入れ焼戻しで強さと粘
 立形旋盤でボス・ウェブ・リムの形と、隣のディスクと合わさる面を削る。Ni基合金は削りにくく、セラミックや超硬の工具で、表面に傷んだ層を残さない条件で削る。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：寸法（数十μm級）、表面の加工変質層・残留応力、工具摩耗
 
 ### OP70 結合部・穴の加工（切削）
@@ -84,7 +81,6 @@ Ni基合金は溶体化・時効処理、鋼は焼入れ焼戻しで強さと粘
 隣のディスクと結合する歯（カービックカップリング）や、タイボルト穴・冷却空気の穴を加工する。結合の方式は機種によって異なる。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)、[歯車研削盤](https://ygms3208.github.io/equipment/gear-grinding-machine/)
-- **検査**：—
 - **管理ポイント**：穴の位置、カップリング歯の分割精度・当たり
 
 ### OP80 ファーツリー溝のブローチ加工（切削）
@@ -92,7 +88,6 @@ Ni基合金は溶体化・時効処理、鋼は焼入れ焼戻しで強さと粘
 外周に動翼の根元がはまるファーツリー形の溝を、荒から仕上げまでの刃を並べたブローチで1本ずつ引き抜いて加工する。割出し台で回して数十本の溝を順に加工する。
 
 - **設備**：[ブローチ盤](https://ygms3208.github.io/equipment/broaching-machine/)
-- **検査**：—
 - **管理ポイント**：溝の形状（十数μm級）、溝の割出し、表面の加工変質層、ブローチの摩耗
 
 ### OP90 ショットピーニング（表面処理）
@@ -100,7 +95,6 @@ Ni基合金は溶体化・時効処理、鋼は焼入れ焼戻しで強さと粘
 溝や穴の表面に圧縮残留応力を与えて、疲労き裂を出にくくする。
 
 - **設備**：[ショットピーニング機](https://ygms3208.github.io/equipment/shot-peening-machine/)
-- **検査**：—
 - **管理ポイント**：アークハイト、カバレージ
 
 ### OP100 最終検査（検査）
@@ -154,4 +148,4 @@ Ni基合金は溶体化・時効処理、鋼は焼入れ焼戻しで強さと粘
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)[歯車研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
 
 ---
-出典：製造工程図鑑「ガスタービン タービンディスクの製造工程」https://ygms3208.github.io/parts/gas-turbine-disk/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ガスタービン タービンディスクの製造工程」https://ygms3208.github.io/parts/gas-turbine-disk/（更新 2026-12-05、CC BY-NC 4.0）

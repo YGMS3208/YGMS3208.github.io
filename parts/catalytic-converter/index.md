@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/catalytic-converter/
 description: "排気系・触媒コンバータは成形→熱処理→表面処理→接合の流れでつくられる。全6工程の内容と、使う工作機械・検査機、セルの形状などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 セラミックの坏土をハニカム形状（1平方インチあたり600セル級）に押し出す。
 
 - **設備**：[押出成形機](https://ygms3208.github.io/equipment/extruder/)
-- **検査**：—
 - **管理ポイント**：セルの形状、壁の厚さ
 
 ### OP20 焼成・目封じ（熱処理）
@@ -44,7 +43,6 @@ language: ja
 乾燥・焼成して担体にする。ディーゼル用DPFはセルの入口と出口を交互に目封じする。
 
 - **設備**：[セラミック焼成炉](https://ygms3208.github.io/equipment/ceramic-firing-kiln/)
-- **検査**：—
 - **管理ポイント**：寸法、割れ、熱膨張係数
 
 ### OP30 触媒コーティング（表面処理）
@@ -60,7 +58,6 @@ language: ja
 担体に保持マットを巻き、ステンレスの外筒に押し込んで縮径する。
 
 - **設備**：[キャニング装置](https://ygms3208.github.io/equipment/catalyst-canning-machine/)
-- **検査**：—
 - **管理ポイント**：保持面圧、担体の割れ
 
 ### OP50 パイプ曲げ・溶接（接合）
@@ -68,7 +65,6 @@ language: ja
 パイプを曲げ、フランジ・触媒・マフラをアーク溶接でつなぐ。
 
 - **設備**：[パイプベンダー](https://ygms3208.github.io/equipment/tube-bender/)、[アーク溶接ロボット](https://ygms3208.github.io/equipment/arc-welding-robot/)
-- **検査**：—
 - **管理ポイント**：曲げ形状、溶接の溶込み
 
 ### OP60 気密試験（検査）
@@ -106,4 +102,4 @@ language: ja
 [樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「排気系・触媒コンバータの製造工程」https://ygms3208.github.io/parts/catalytic-converter/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「排気系・触媒コンバータの製造工程」https://ygms3208.github.io/parts/catalytic-converter/（更新 2026-12-05、CC BY-NC 4.0）

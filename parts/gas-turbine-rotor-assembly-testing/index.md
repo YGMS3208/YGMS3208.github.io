@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/gas-turbine-rotor-assembly-testing/
 description: "ガスタービンロータ組立・試運転は研削の流れでつくられる。全9工程の内容と、使う工作機械・検査機、計算上の残留アンバランスなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 決めた順番でディスクの溝に動翼を差し込み、ロックプレートやピンで抜け止めする。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：根元のガタ、ロック部品の取付け、翼端の高さ
 
 ### OP30 段ごとのバランス（検査）
@@ -52,7 +51,6 @@ language: ja
 動翼を付けたディスクを1段ずつ回して、バランスを修正する。
 
 - **設備**：[バランシングマシン](https://ygms3208.github.io/equipment/balancing-machine/)
-- **検査**：—
 - **管理ポイント**：残留アンバランス
 
 ### OP40 積み重ね・タイボルト締付け（組立）
@@ -68,7 +66,6 @@ language: ja
 ロータを回しながら動翼の先端を研削し、ケーシングとのすき間（翼端すき間）を決まった値にそろえる。
 
 - **設備**：[円筒研削盤](https://ygms3208.github.io/equipment/cylindrical-grinder/)
-- **検査**：—
 - **管理ポイント**：翼端の直径、すき間のばらつき
 
 ### OP60 高速バランス（検査）
@@ -142,4 +139,4 @@ language: ja
 [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「ガスタービン ロータ組立・試運転の製造工程」https://ygms3208.github.io/parts/gas-turbine-rotor-assembly-testing/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ガスタービン ロータ組立・試運転の製造工程」https://ygms3208.github.io/parts/gas-turbine-rotor-assembly-testing/（更新 2026-12-05、CC BY-NC 4.0）

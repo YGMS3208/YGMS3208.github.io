@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/diesel-common-rail/
 description: "コモンレール・高圧燃料ポンプ（ディーゼル）は鍛造→切削→研削→表面処理の流れでつくられる。全8工程の内容と、使う工作機械・検査機、鍛造欠陥などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 丸棒を熱間鍛造し、インジェクタ接続部のボスを成形する。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：鍛造欠陥、形状
 
 ### OP20 主穴の深穴加工（切削）
@@ -44,7 +43,6 @@ language: ja
 長いレール本体に燃料の通路となる主穴をガンドリルで加工する。
 
 - **設備**：[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：穴の曲がり、内面粗さ
 
 ### OP30 分岐穴・ねじ加工（切削）
@@ -52,7 +50,6 @@ language: ja
 主穴に交差する分岐穴と、配管の接続ねじを加工する。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：穴位置、交差部の形状
 
 ### OP40 交差穴のバリ取り（研削）
@@ -68,7 +65,6 @@ language: ja
 使用圧力より高い圧力を内部にかけて内面を塑性変形させ、圧縮残留応力で疲労強度を上げる。
 
 - **設備**：[高圧自緊処理装置（オートフレッテージ）](https://ygms3208.github.io/equipment/autofrettage-machine/)
-- **検査**：—
 - **管理ポイント**：処理圧力、保持時間
 
 ### OP60 ポンプ部品の精密研削（研削）
@@ -132,4 +128,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[センタレス研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/centerless-grinder/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)
 
 ---
-出典：製造工程図鑑「コモンレール・高圧燃料ポンプ（ディーゼル）の製造工程」https://ygms3208.github.io/parts/diesel-common-rail/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「コモンレール・高圧燃料ポンプ（ディーゼル）の製造工程」https://ygms3208.github.io/parts/diesel-common-rail/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/valve-body/
 description: "バルブボディ（AT油圧制御）は鋳造→切削→表面処理の流れでつくられる。全7工程の内容と、使う工作機械・検査機、油路間の鋳巣などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -47,7 +47,6 @@ ATの変速を油圧で制御する迷路状の油路ブロック。スプール
 薄肉で複雑な油路を持つブロックを鋳造する。
 
 - **設備**：[ダイカストマシン](https://ygms3208.github.io/equipment/die-casting-machine/)
-- **検査**：—
 - **管理ポイント**：油路間の鋳巣、薄肉部
 
 ### OP20 合わせ面加工（切削）
@@ -55,7 +54,6 @@ ATの変速を油圧で制御する迷路状の油路ブロック。スプール
 セパレートプレートと合わせる面を平らに仕上げる。
 
 - **設備**：[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)
-- **検査**：—
 - **管理ポイント**：平面度（0.02〜0.05mm）
 
 ### OP30 スプール穴加工（切削）
@@ -71,7 +69,6 @@ ATの変速を油圧で制御する迷路状の油路ブロック。スプール
 交差穴のバリを高圧水や熱エネルギー法で除く。バリはスプールの固着の原因になる。
 
 - **設備**：[バリ取り装置](https://ygms3208.github.io/equipment/deburring-machine/)
-- **検査**：—
 - **管理ポイント**：交差部のバリの残り
 
 ### OP50 洗浄・清浄度（表面処理）
@@ -87,7 +84,6 @@ ATの変速を油圧で制御する迷路状の油路ブロック。スプール
 穴径ランクに合わせて選択したスプールとリニアソレノイドを組み付ける。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)、[センタレス研削盤](https://ygms3208.github.io/equipment/centerless-grinder/)
-- **検査**：—
 - **管理ポイント**：すき間（数μm）、組付け向き
 
 ### OP70 油圧機能試験（検査）
@@ -131,4 +127,4 @@ ATの変速を油圧で制御する迷路状の油路ブロック。スプール
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[専用機・トランスファーマシンの構造と仕組み](https://ygms3208.github.io/machine-tools/transfer-machine/)[センタレス研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/centerless-grinder/)
 
 ---
-出典：製造工程図鑑「バルブボディ（AT油圧制御）の製造工程」https://ygms3208.github.io/parts/valve-body/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「バルブボディ（AT油圧制御）の製造工程」https://ygms3208.github.io/parts/valve-body/（更新 2026-12-05、CC BY-NC 4.0）

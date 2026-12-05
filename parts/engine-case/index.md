@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/engine-case/
 description: "ジェットエンジンの燃焼器やタービンを包む、直径1m前後の薄い円筒。両端のフランジでほかのケースとボルトで結合し、外側のボス（取付け座）に配管や計測器がつく。リングローリングした耐熱合金を立形旋盤で薄く削り、ボスと穴を5軸で加工する。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 立形旋盤で内外径と端面を、仕上げ代を残して削る。削るほど応力が解放されて形が変わるため、表裏を交互に削って均等に材料を取る。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：仕上げ代の均一さ、工具摩耗
 
 ### OP30 応力除去・仕上げ旋削（切削）
@@ -119,4 +118,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[放電加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/edm/)
 
 ---
-出典：製造工程図鑑「エンジンケースの製造工程」https://ygms3208.github.io/parts/engine-case/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「エンジンケースの製造工程」https://ygms3208.github.io/parts/engine-case/（更新 2026-12-05、CC BY-NC 4.0）

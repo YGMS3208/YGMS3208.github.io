@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-skd11/
 description: "SKD11（冷間金型用の合金工具鋼）の特徴と削り方。プレス型のパンチ・ダイ、せん断刃、ゲージに使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SKD11：特徴と削り方（切削条件の目安・トラブル対策）
-
-SKD11 は C 約1.5%・Cr 約12%の冷間金型用ダイス鋼で、焼入れ・焼戻しで HRC 58〜62 になり、摩耗に強い。プレス型のパンチ・ダイ、せん断刃、ゲージに使う。硬い炭化物を多く含むので削りにくく、焼なまし材を荒加工し、焼入れ後は研削・放電加工・高硬度用のエンドミルで仕上げる。
 
 **答え：**SKD11 は C 約1.5%・Cr 約12%の冷間金型用ダイス鋼で、焼入れ・焼戻しで HRC 58〜62 になり、摩耗に強い。プレス型のパンチ・ダイ、せん断刃、ゲージに使う。硬い炭化物を多く含むので削りにくく、焼なまし材を荒加工し、焼入れ後は研削・放電加工・高硬度用のエンドミルで仕上げる。
 
@@ -114,4 +112,4 @@ SKD11 は C 約1.5%・Cr 約12%の冷間金型用ダイス鋼で、焼入れ・�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SKD11：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-skd11/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SKD11：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-skd11/（更新 2026-12-05、CC BY-NC 4.0）

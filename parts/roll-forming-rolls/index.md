@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/roll-forming-rolls/
 description: "ロール成形機で、帯鋼を何段ものロールに通して少しずつ曲げ、建材・自動車の骨格部材・ガードレール・溶接管などの長い製品をつくるための成形ロール。製品の断面ごとに、上下・左右のロールを10〜30段程度の1セットとして設計・製作する。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-06
-updated: 2026-11-08
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -43,7 +43,6 @@ language: ja
 製品の断面から、各段の曲げ角度（フラワー）を決め、上下・左右のロールの形を設計する。板のねじれ・反り・端部の伸びを解析で確かめる。
 
 - **設備**：—
-- **検査**：—
 - **管理ポイント**：段数、端部の伸び（波打ち）、スプリングバックの見込み
 
 ### OP20 材料切断（素材）
@@ -51,7 +50,6 @@ language: ja
 丸棒を、ロールの幅に研削の取り代を加えた長さに切断する。
 
 - **設備**：[ビレットシャー・切断機](https://ygms3208.github.io/equipment/billet-cutting-machine/)
-- **検査**：—
 - **管理ポイント**：材料の識別
 
 ### OP30 荒旋削・キー溝加工（切削）
@@ -59,7 +57,6 @@ language: ja
 外形と内径を荒く削り、シャフトに固定するキー溝を加工する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[ブローチ盤](https://ygms3208.github.io/equipment/broaching-machine/)
-- **検査**：—
 - **管理ポイント**：取り代の均一さ
 
 ### OP40 焼入れ・焼戻し（熱処理）
@@ -75,7 +72,6 @@ language: ja
 シャフトにはまる内径と、隣のロールと当たる側面を研削する。ロールを並べたときの位置の基準になる。
 
 - **設備**：[内面研削盤](https://ygms3208.github.io/equipment/internal-grinder/)、[平面研削盤](https://ygms3208.github.io/equipment/surface-grinder/)
-- **検査**：—
 - **管理ポイント**：内径と側面の直角度、幅寸法
 
 ### OP60 外形の仕上げ（ハードターニング・成形研削）（研削）
@@ -83,7 +79,6 @@ language: ja
 焼入れした状態のロール外形を、NC旋盤のハードターニングや成形研削で製品の断面どおりに仕上げる。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[成形研削盤](https://ygms3208.github.io/equipment/profile-grinder/)
-- **検査**：—
 - **管理ポイント**：外形の輪郭精度、面粗さ（製品の表面の傷に影響）
 
 ### OP70 表面処理（表面処理）
@@ -91,7 +86,6 @@ language: ja
 摩耗を減らし、製品への傷や付着を防ぐため、硬質クロムめっきや窒化・PVDコーティングを施す。
 
 - **設備**：[めっき設備](https://ygms3208.github.io/equipment/plating-line/)、[ハードコート装置](https://ygms3208.github.io/equipment/hard-coating-system/)
-- **検査**：—
 - **管理ポイント**：膜厚、密着性
 
 ### OP80 形状測定（検査）
@@ -147,4 +141,4 @@ language: ja
 [熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[平面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/surface-grinder/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)
 
 ---
-出典：製造工程図鑑「フォーミングロールの製造工程」https://ygms3208.github.io/parts/roll-forming-rolls/（更新 2026-11-08、CC BY-NC 4.0）
+出典：製造工程図鑑「フォーミングロールの製造工程」https://ygms3208.github.io/parts/roll-forming-rolls/（更新 2026-12-05、CC BY-NC 4.0）

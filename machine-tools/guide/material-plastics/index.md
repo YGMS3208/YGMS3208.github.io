@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-plastics/
 description: "エンジニアリングプラスチック（切削加工に使う樹脂）の特徴と削り方。軽く、すべりがよく、絶縁する。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）
-
-POM（ポリアセタール）・PEEK・MCナイロンは、削り出しでよく使う樹脂（エンジニアリングプラスチック）。軽く、すべりがよく、絶縁する。POM は寸法が安定して削りやすく、歯車・すべり部品に。PEEK は 250℃前後まで使え、半導体装置・医療に。MCナイロンは丈夫で大きな部品に。金属と違い、熱でやわらかくなり、温度や水分で寸法が変わる。
 
 **答え：**POM（ポリアセタール）・PEEK・MCナイロンは、削り出しでよく使う樹脂（エンジニアリングプラスチック）。軽く、すべりがよく、絶縁する。POM は寸法が安定して削りやすく、歯車・すべり部品に。PEEK は 250℃前後まで使え、半導体装置・医療に。MCナイロンは丈夫で大きな部品に。金属と違い、熱でやわらかくなり、温度や水分で寸法が変わる。
 
@@ -115,4 +113,4 @@ POM（ポリアセタール）・PEEK・MCナイロンは、削り出しでよ�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-plastics/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「エンジニアリングプラスチック（POM・PEEK・MCナイロン）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-plastics/（更新 2026-12-05、CC BY-NC 4.0）

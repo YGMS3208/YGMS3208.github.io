@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/press-shop/
 description: "プレス工場はプレスの流れでつくられる。全8工程の内容と、使う工作機械・検査機、板厚公差などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -60,7 +60,6 @@ language: ja
 第2〜3工程。余肉を切り落とし、穴を抜く。斜め方向の穴はカム機構付き金型で加工する。
 
 - **設備**：[タンデムプレスライン](https://ygms3208.github.io/equipment/tandem-press-line/)
-- **検査**：—
 - **管理ポイント**：バリ、穴位置精度、カス上がり（打痕の原因）、刃物の摩耗
 
 ### OP50 フランジ・リストライク（プレス）
@@ -68,7 +67,6 @@ language: ja
 最終工程。縁を曲げてフランジを立て、形状を修正（リストライク）して寸法を出す。スプリングバックを金型で見込む。
 
 - **設備**：[タンデムプレスライン](https://ygms3208.github.io/equipment/tandem-press-line/)
-- **検査**：—
 - **管理ポイント**：スプリングバック見込み、寸法精度（±0.5mm級）、フランジ角度
 
 ### OP60 パネル検査（検査）
@@ -84,7 +82,6 @@ language: ja
 ラインエンドでパネルを専用パレットに積み付け、溶接工場へ搬送する。
 
 - **設備**：[ハンドリングロボット](https://ygms3208.github.io/equipment/material-handling-robot/)、[AGV・搬送装置](https://ygms3208.github.io/equipment/agv-material-handling/)
-- **検査**：—
 - **管理ポイント**：積付け時の打痕・キズ、在庫と段取り替え計画
 
 ### OP80 金型保全・トライ（保全）
@@ -138,4 +135,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)[ロボットによるワーク着脱の構造と仕組み](https://ygms3208.github.io/machine-tools/automation/robot-loading/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「プレス工場の製造工程」https://ygms3208.github.io/parts/press-shop/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「プレス工場の製造工程」https://ygms3208.github.io/parts/press-shop/（更新 2026-12-05、CC BY-NC 4.0）

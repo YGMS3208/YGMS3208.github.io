@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/crankshaft/
 description: "クランクシャフトは鍛造→熱処理→切削→研削→…の流れでつくられる。全16工程の内容と、使う工作機械・検査機、加熱温度（スケール・脱炭）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -53,7 +53,6 @@ language: ja
 棒鋼を定寸に切断し、誘導加熱で1,200〜1,250℃に加熱する。
 
 - **設備**：[ビレットシャー・切断機](https://ygms3208.github.io/equipment/billet-cutting-machine/)、[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)
-- **検査**：—
 - **管理ポイント**：加熱温度（スケール・脱炭）、重量ばらつき
 
 ### OP20 熱間鍛造（鍛造）
@@ -61,7 +60,6 @@ language: ja
 前成形→荒打ち→仕上げ打ちでクランク形状をつくる。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：欠肉・かぶり（しわ）、型寿命、型温度・潤滑
 
 ### OP30 バリ抜き・ひねり・コイニング（鍛造）
@@ -69,7 +67,6 @@ language: ja
 余分なバリを抜き、必要に応じてひねりで位相を付け、寸法を整える。
 
 - **設備**：[トリミングプレス](https://ygms3208.github.io/equipment/trim-press/)
-- **検査**：—
 - **管理ポイント**：バリの残り、曲がり
 
 ### OP40 制御冷却・ショット（熱処理）
@@ -77,7 +74,6 @@ language: ja
 非調質鋼は鍛造後の冷却速度で強度を出す。冷却後にスケールをショットで落とす。
 
 - **設備**：[制御冷却装置](https://ygms3208.github.io/equipment/controlled-cooling-system/)、[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：冷却速度（硬さ・組織）、スケール
 
 ### OP50 探傷・硬さ検査（検査）
@@ -93,7 +89,6 @@ language: ja
 質量中心を測ってセンタ穴を加工し、後のバランス修正量を最小にする。
 
 - **設備**：[マスセンタリングマシン](https://ygms3208.github.io/equipment/mass-centering-machine/)
-- **検査**：—
 - **管理ポイント**：初期アンバランス量
 
 ### OP70 端面・フランジ旋削（切削）
@@ -101,7 +96,6 @@ language: ja
 フランジ、前端、ジャーナル端面を旋削する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：全長、フランジの振れ
 
 ### OP80 ピン・ジャーナル荒加工（切削）
@@ -109,7 +103,6 @@ language: ja
 内刃式／外刃式ミーリングまたはターンブローチで、ピンとジャーナルを荒加工する。
 
 - **設備**：[クランクシャフトミラー](https://ygms3208.github.io/equipment/crankshaft-milling-machine/)、[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：取り代、カウンタウェイトの形状
 
 ### OP90 油穴加工（切削）
@@ -117,7 +110,6 @@ language: ja
 ジャーナルからピンへ通じる斜め油穴をガンドリルで加工する。
 
 - **設備**：[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：穴位置、貫通、交差部のバリ
 
 ### OP100 高周波焼入れ（熱処理）
@@ -133,7 +125,6 @@ language: ja
 焼入れで生じた曲がりをプレスで矯正する。
 
 - **設備**：[矯正機](https://ygms3208.github.io/equipment/straightening-machine/)
-- **検査**：—
 - **管理ポイント**：振れ量、矯正による割れ
 
 ### OP120 ピン・ジャーナル研削（研削）
@@ -149,7 +140,6 @@ CBN砥石でジャーナルとピンを研削する。ジャーナルを回転�
 フィレット部をローラで押し固めて圧縮残留応力を与え、疲労強度を上げる（焼入れの代わりに使うこともある）。
 
 - **設備**：[フィレットロール機](https://ygms3208.github.io/equipment/fillet-rolling-machine/)
-- **検査**：—
 - **管理ポイント**：ロール荷重、疲労強度
 
 ### OP140 ラッピング（マイクロフィニッシュ）（研削）
@@ -165,7 +155,6 @@ CBN砥石でジャーナルとピンを研削する。ジャーナルを回転�
 回転アンバランスを測り、カウンタウェイトに穴をあけて修正する。
 
 - **設備**：[バランシングマシン](https://ygms3208.github.io/equipment/balancing-machine/)
-- **検査**：—
 - **管理ポイント**：残留アンバランス量
 
 ### OP160 洗浄・最終検査（検査）
@@ -233,4 +222,4 @@ CBN砥石でジャーナルとピンを研削する。ジャーナルを回転�
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)
 
 ---
-出典：製造工程図鑑「クランクシャフトの製造工程」https://ygms3208.github.io/parts/crankshaft/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「クランクシャフトの製造工程」https://ygms3208.github.io/parts/crankshaft/（更新 2026-12-05、CC BY-NC 4.0）

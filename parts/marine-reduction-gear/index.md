@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/marine-reduction-gear/
 description: "舶用減速機歯車は鍛造→熱処理→切削→歯切り→…の流れでつくられる。全9工程の内容と、使う工作機械・検査機、鍛錬比などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 ピニオン軸は鋼塊から自由鍛造し、大歯車のリム（歯を切る外周部）はリング圧延などで素材をつくる。
 
 - **設備**：[自由鍛造プレス（大型）](https://ygms3208.github.io/equipment/open-die-forging-press/)、[リングローリングミル](https://ygms3208.github.io/equipment/ring-rolling-mill/)
-- **検査**：—
 - **管理ポイント**：鍛錬比、内部欠陥、偏析（浸炭の品質に影響）
 
 ### OP20 予備熱処理・探傷（熱処理）
@@ -52,7 +51,6 @@ language: ja
 大歯車は大型立形旋盤、ピニオン軸は大型旋盤で外形・基準面を削る。リムを溶接構造の本体やボスと組み合わせる大歯車もある。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)、[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)
-- **検査**：—
 - **管理ポイント**：取り代（浸炭ひずみの見込み）、基準面の振れ、外径
 
 ### OP40 歯切り（歯車）
@@ -60,7 +58,6 @@ language: ja
 大型ホブ盤で歯を創成する。大きなモジュールでは総形カッタでのミーリングを使うこともある。
 
 - **設備**：[ホブ盤](https://ygms3208.github.io/equipment/gear-hobbing-machine/)、[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：歯形・歯すじ（研削取り代の均一）、ピッチ、ねじれ角
 
 ### OP50 浸炭焼入れ・焼戻し（熱処理）
@@ -150,4 +147,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[ホブ盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)[歯車研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
 
 ---
-出典：製造工程図鑑「舶用減速機歯車の製造工程」https://ygms3208.github.io/parts/marine-reduction-gear/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「舶用減速機歯車の製造工程」https://ygms3208.github.io/parts/marine-reduction-gear/（更新 2026-12-05、CC BY-NC 4.0）

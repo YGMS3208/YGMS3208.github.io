@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/final-drive/
 description: "ショベルの履帯を回す減速機。油圧モータの回転を2段の遊星歯車で数十分の1に落とし、大きなトルクで履帯を動かす。歯車は歯切り・浸炭焼入れ・歯車研削、ハウジングは鋳物を横形マシニングセンタで削ってつくる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -59,7 +59,6 @@ language: ja
 鍛造したブランクを旋削し、歯切りの基準をつくる。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)、[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：内径と端面の直角度
 
 ### OP40 歯切り（歯車）
@@ -139,4 +138,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[ホブ盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)[ギヤスカイビング盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)[歯車研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
 
 ---
-出典：製造工程図鑑「走行減速機の製造工程」https://ygms3208.github.io/parts/final-drive/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「走行減速機の製造工程」https://ygms3208.github.io/parts/final-drive/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/hub-bearing/
 description: "ハブベアリング（第3世代）は鍛造→切削→熱処理→研削の流れでつくられる。全7工程の内容と、使う工作機械・検査機、欠肉などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-11-25
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -55,7 +55,6 @@ language: ja
 外輪（フランジ付き）とハブ輪を熱間鍛造する。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：欠肉、寸法
 
 ### OP20 旋削（切削）
@@ -63,7 +62,6 @@ language: ja
 旋削で形状をつくる。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：取り代、振れ
 
 ### OP30 高周波焼入れ（熱処理）
@@ -71,7 +69,6 @@ language: ja
 軌道面とシール部を高周波焼入れする。
 
 - **設備**：[高周波焼入れ装置](https://ygms3208.github.io/equipment/induction-hardening-machine/)
-- **検査**：—
 - **管理ポイント**：硬化層、焼割れ
 
 ### OP40 軌道面研削（研削）
@@ -95,7 +92,6 @@ language: ja
 ボールと内輪を組み込み、ハブ輪の端をかしめて固定し、予圧を与える。
 
 - **設備**：[かしめ機](https://ygms3208.github.io/equipment/staking-machine/)、[液体充填装置](https://ygms3208.github.io/equipment/fluid-filling-machine/)
-- **検査**：—
 - **管理ポイント**：予圧、かしめ形状
 
 ### OP70 機能検査（検査）
@@ -141,4 +137,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「ハブベアリング（第3世代）の製造工程」https://ygms3208.github.io/parts/hub-bearing/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「ハブベアリング（第3世代）の製造工程」https://ygms3208.github.io/parts/hub-bearing/（更新 2026-12-05、CC BY-NC 4.0）

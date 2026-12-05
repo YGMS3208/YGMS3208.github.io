@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/connector/
 description: "コネクタ（端子・ハウジング）はプレス→表面処理→成形の流れでつくられる。全4工程の内容と、使う工作機械・検査機、寸法などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -52,7 +52,6 @@ language: ja
 樹脂ハウジングを射出成形する。
 
 - **設備**：[射出成形機](https://ygms3208.github.io/equipment/injection-molding-machine/)
-- **検査**：—
 - **管理ポイント**：寸法、ショート
 
 ### OP40 組立・検査（組立）
@@ -88,4 +87,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)
 
 ---
-出典：製造工程図鑑「コネクタ（端子・ハウジング）の製造工程」https://ygms3208.github.io/parts/connector/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「コネクタ（端子・ハウジング）の製造工程」https://ygms3208.github.io/parts/connector/（更新 2026-12-05、CC BY-NC 4.0）

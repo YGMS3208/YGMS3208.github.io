@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/cold-stamped-uhss-parts/
 description: "超ハイテン骨格部品（冷間プレス）はプレス→接合の流れでつくられる。全4工程の内容と、使う工作機械・検査機、せん断面品質（伸びフランジ割れの起点）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 コイルからブランクを打ち抜く。
 
 - **設備**：[ブランキングライン](https://ygms3208.github.io/equipment/blanking-line/)
-- **検査**：—
 - **管理ポイント**：せん断面品質（伸びフランジ割れの起点）、バリ
 
 ### OP20 トランスファ成形（プレス）
@@ -44,7 +43,6 @@ language: ja
 絞り・曲げ・トリム・ピアス・リストライクを1台のプレスで連続成形する。
 
 - **設備**：[トランスファープレス](https://ygms3208.github.io/equipment/transfer-press/)、[サーボプレス](https://ygms3208.github.io/equipment/servo-press/)
-- **検査**：—
 - **管理ポイント**：スプリングバック、割れ、金型の摩耗・かじり（表面処理：PVD・CVD）
 
 ### OP30 ナット・ブラケット溶接（接合）
@@ -90,4 +88,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「超ハイテン骨格部品（冷間プレス）の製造工程」https://ygms3208.github.io/parts/cold-stamped-uhss-parts/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「超ハイテン骨格部品（冷間プレス）の製造工程」https://ygms3208.github.io/parts/cold-stamped-uhss-parts/（更新 2026-12-05、CC BY-NC 4.0）

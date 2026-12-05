@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/cylinder-head/
 description: "シリンダーヘッドは鋳造→熱処理→切削の流れでつくられる。全11工程の内容と、使う工作機械・検査機、中子強度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -53,7 +53,6 @@ language: ja
 ウォータジャケット、吸排気ポート、油路の形を砂中子でつくる。
 
 - **設備**：[中子造型機](https://ygms3208.github.io/equipment/core-shooter/)
-- **検査**：—
 - **管理ポイント**：中子強度、ガス発生量、寸法、組中子の位置
 
 ### OP20 鋳造（低圧・重力）（鋳造）
@@ -61,7 +60,6 @@ language: ja
 金型に砂中子を組み込み、低圧または重力で注湯する。燃焼室側を急冷して組織を細かくする。
 
 - **設備**：[低圧鋳造機](https://ygms3208.github.io/equipment/low-pressure-casting-machine/)、[重力金型鋳造機](https://ygms3208.github.io/equipment/gravity-die-casting-machine/)
-- **検査**：—
 - **管理ポイント**：燃焼室まわりの組織（DAS）、ガス欠陥、湯回り不良
 
 ### OP30 砂落とし・湯口切断（鋳造）
@@ -69,7 +67,6 @@ language: ja
 中子砂を振動・加熱で落とし、湯口を切断する。
 
 - **設備**：[砂落とし・湯口切断機](https://ygms3208.github.io/equipment/shakeout-degating-machine/)、[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：砂の残り（エンジン内の異物になる）
 
 ### OP40 熱処理（T6）（熱処理）
@@ -93,7 +90,6 @@ language: ja
 デッキ面、カバー面、ボルト穴、インジェクタ・プラグ穴を加工する。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：デッキ面の平面度、穴位置
 
 ### OP70 バルブシート・ガイド圧入（組立）
@@ -101,7 +97,6 @@ language: ja
 焼結合金のバルブシートとガイドを圧入または冷やしばめする。バルブシートをレーザで直接肉盛りする方式もある。
 
 - **設備**：[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)、[レーザクラッド装置](https://ygms3208.github.io/equipment/laser-cladding-system/)
-- **検査**：—
 - **管理ポイント**：圧入荷重、脱落防止、シートの密着
 
 ### OP80 シート・ガイド仕上げ（切削）
@@ -117,7 +112,6 @@ language: ja
 カムキャップと共加工でカムジャーナル穴を一直線に仕上げる。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：同軸度、真円度
 
 ### OP100 洗浄・リーク検査（検査）
@@ -181,4 +175,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「シリンダーヘッドの製造工程」https://ygms3208.github.io/parts/cylinder-head/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「シリンダーヘッドの製造工程」https://ygms3208.github.io/parts/cylinder-head/（更新 2026-12-05、CC BY-NC 4.0）

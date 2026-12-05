@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/aluminum-closure-panels/
 description: "アルミ外板（フード・ドア）はプレス→接合の流れでつくられる。全4工程の内容と、使う工作機械・検査機、アルミ粉・異物などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 アルミコイルからブランクを打ち抜き、洗浄する。アルミ粉は打痕の原因になるため管理が厳しい。
 
 - **設備**：[ブランキングライン](https://ygms3208.github.io/equipment/blanking-line/)、[洗浄機](https://ygms3208.github.io/equipment/parts-washer/)
-- **検査**：—
 - **管理ポイント**：アルミ粉・異物、キズ
 
 ### OP20 プレス成形（アウター・インナー）（プレス）
@@ -44,7 +43,6 @@ language: ja
 タンデムラインでアウターとインナーを成形する。
 
 - **設備**：[タンデムプレスライン](https://ygms3208.github.io/equipment/tandem-press-line/)
-- **検査**：—
 - **管理ポイント**：割れ（伸びが小さい）、面ひずみ、スプリングバック
 
 ### OP30 ヘミング・接着（接合）
@@ -52,7 +50,6 @@ language: ja
 インナーに接着剤を塗り、アウターの縁を折り返して挟み込む。
 
 - **設備**：[シーラー・接着剤塗布装置](https://ygms3208.github.io/equipment/sealer-adhesive-dispenser/)、[ヘミング装置](https://ygms3208.github.io/equipment/hemming-machine/)
-- **検査**：—
 - **管理ポイント**：ヘム部の割れ、接着剤のはみ出し、寸法
 
 ### OP40 検査（検査）
@@ -88,4 +85,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「アルミ外板（フード・ドア）の製造工程」https://ygms3208.github.io/parts/aluminum-closure-panels/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「アルミ外板（フード・ドア）の製造工程」https://ygms3208.github.io/parts/aluminum-closure-panels/（更新 2026-12-05、CC BY-NC 4.0）

@@ -24,7 +24,8 @@ cache = {p: read(p) for p in files}
 changed = set()
 
 # ---- 4. speed and markup ----
-LOADER = ('<script>(function(){function go(){var s=document.createElement("script");s.src="__SRC__";document.head.appendChild(s)}'
+# "lf": long lists may fold on phones (atlas.css). Set before the first paint so nothing jumps; removed again if the script cannot load.
+LOADER = ('<script>(function(){var h=document.documentElement;h.classList.add("lf");function go(){var s=document.createElement("script");s.src="__SRC__";s.onerror=function(){h.classList.remove("lf")};document.head.appendChild(s)}'
           'function later(){requestAnimationFrame(function(){setTimeout(go,0)})}'
           'if(document.readyState==="loading")addEventListener("DOMContentLoaded",later);else later()})()</script>')
 # (a preload of the heading font was tried and removed: it took bandwidth from the CSS and made the first paint later)

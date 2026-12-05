@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/blisk/
 description: "ジェットエンジンの圧縮機やファンで、ディスクと翼を一体にした回転部品。翼を差し込む構造より軽く、空気の漏れも少ない。チタン合金などの鍛造品から、5軸加工で厚さ1mm前後の翼を削り出し、全数の回転試験と非破壊検査で確かめる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -59,7 +59,6 @@ language: ja
 翼と翼の間の材料を、5軸のプランジ加工やトロコイド加工で取り除く。工具の突出しが長くなるため、たわみとびびりを避ける経路にする。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：工具寿命、残し代の均一さ
 
 ### OP40 翼の仕上げ（切削）
@@ -131,4 +130,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)
 
 ---
-出典：製造工程図鑑「ブリスクの製造工程」https://ygms3208.github.io/parts/blisk/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「ブリスクの製造工程」https://ygms3208.github.io/parts/blisk/（更新 2026-12-05、CC BY-NC 4.0）

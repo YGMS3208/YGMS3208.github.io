@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/e-axle-reduction-gear/
 description: "e-Axle減速機ギヤは鍛造→切削→歯切り→熱処理→…の流れでつくられる。全7工程の内容と、使う工作機械・検査機、組織の均一性などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-11-25
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -53,7 +53,6 @@ e-Axle減速機ギヤ
 熱間鍛造し、等温焼鈍で組織を整える。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)、[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)
-- **検査**：—
 - **管理ポイント**：組織の均一性
 
 ### OP20 旋削（切削）
@@ -61,7 +60,6 @@ e-Axle減速機ギヤ
 ブランクを旋削する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：端面振れ
 
 ### OP30 歯切り（歯車）
@@ -69,7 +67,6 @@ e-Axle減速機ギヤ
 ホブ切りする。
 
 - **設備**：[ホブ盤](https://ygms3208.github.io/equipment/gear-hobbing-machine/)
-- **検査**：—
 - **管理ポイント**：歯形・歯すじ
 
 ### OP40 浸炭焼入れ（熱処理）
@@ -77,7 +74,6 @@ e-Axle減速機ギヤ
 低ひずみのため真空浸炭が選ばれることが多い。
 
 - **設備**：[真空浸炭炉](https://ygms3208.github.io/equipment/vacuum-carburizing-furnace/)
-- **検査**：—
 - **管理ポイント**：ひずみ、硬化層
 
 ### OP50 内径・端面研削（研削）
@@ -85,7 +81,6 @@ e-Axle減速機ギヤ
 基準部を研削する。
 
 - **設備**：[内面研削盤](https://ygms3208.github.io/equipment/internal-grinder/)
-- **検査**：—
 - **管理ポイント**：同軸度
 
 ### OP60 歯面研削（歯車）
@@ -133,4 +128,4 @@ e-Axle減速機ギヤ
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[ホブ盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)[歯車研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
 
 ---
-出典：製造工程図鑑「e-Axle減速機ギヤの製造工程」https://ygms3208.github.io/parts/e-axle-reduction-gear/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「e-Axle減速機ギヤの製造工程」https://ygms3208.github.io/parts/e-axle-reduction-gear/（更新 2026-12-05、CC BY-NC 4.0）

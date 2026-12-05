@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/low-speed-engine-bedplate/
 description: "主機台板（溶接構造）は鋳造→接合→熱処理→切削の流れでつくられる。全10工程の内容と、使う工作機械・検査機、船級承認材との照合などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -52,7 +52,6 @@ language: ja
 縦通桁（ロンジガーダ）と横桁、軸受台を定盤上で組み、予熱しながら多層盛りで溶接する。長い直線継手はサブマージアーク溶接、入り組んだ部分は炭酸ガス・MAG溶接で行う。
 
 - **設備**：[サブマージアーク溶接機](https://ygms3208.github.io/equipment/submerged-arc-welding/)、[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)、[アーク溶接ロボット](https://ygms3208.github.io/equipment/arc-welding-robot/)、[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：予熱・パス間温度、溶接順序（ひずみ）、溶込み不良・割れ、溶接施工法と溶接士の承認
 
 ### OP40 溶接部の非破壊検査（検査）
@@ -68,7 +67,6 @@ language: ja
 溶接で残った応力を除き、後の加工で形が狂わないよう、大型の台車炉で全体を600℃前後に加熱して徐冷することが多い。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)
-- **検査**：—
 - **管理ポイント**：加熱・保持温度と時間、昇温・冷却速度、炉内の温度むら、焼鈍後の変形量
 
 ### OP60 墨出し・取り代の確認（検査）
@@ -84,7 +82,6 @@ language: ja
 船体の機関台に据える下面、架構を載せる上面、分割部の合わせ面を、長尺のまま門形の大型機でフライス加工する。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：上面の平面度、上下面の平行度、合わせ面の直角度、段取り替えの回数
 
 ### OP80 主軸受穴のラインボーリング（切削）
@@ -100,7 +97,6 @@ language: ja
 後端のスラスト軸受（プロペラの推力を船体へ伝える）の受け面と、上の構造と締め付けるタイボルトのねじ穴・座面を加工する。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：スラスト受け面と主軸受穴の直角度、タイボルト穴の位置、ねじ精度
 
 ### OP100 最終検査・清掃・防錆（検査）
@@ -152,4 +148,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鋳造とは](https://ygms3208.github.io/methods/casting/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「主機台板（溶接構造）の製造工程」https://ygms3208.github.io/parts/low-speed-engine-bedplate/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「主機台板（溶接構造）の製造工程」https://ygms3208.github.io/parts/low-speed-engine-bedplate/（更新 2026-12-05、CC BY-NC 4.0）

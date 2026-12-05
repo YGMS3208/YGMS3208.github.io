@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/aluminum-wheel/
 description: "アルミホイールは鋳造→熱処理→切削→塗装の流れでつくられる。全9工程の内容と、使う工作機械・検査機、水素量などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -47,7 +47,6 @@ language: ja
 アルミを溶かし、脱ガスする。
 
 - **設備**：[溶解炉](https://ygms3208.github.io/equipment/melting-furnace/)、[溶湯処理装置](https://ygms3208.github.io/equipment/melt-treatment-equipment/)
-- **検査**：—
 - **管理ポイント**：水素量、介在物
 
 ### OP20 低圧鋳造（鋳造）
@@ -55,7 +54,6 @@ language: ja
 下から溶湯を押し上げて金型に充填する。
 
 - **設備**：[低圧鋳造機](https://ygms3208.github.io/equipment/low-pressure-casting-machine/)
-- **検査**：—
 - **管理ポイント**：引け巣（スポーク根元）、金型温度
 
 ### OP30 X線検査（検査）
@@ -79,7 +77,6 @@ language: ja
 表・裏の2工程で旋削する。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：リム形状、振れ
 
 ### OP60 穴加工（切削）
@@ -87,7 +84,6 @@ language: ja
 ハブ穴、ボルト穴（PCD）、バルブ穴を加工する。
 
 - **設備**：[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)
-- **検査**：—
 - **管理ポイント**：PCD、穴位置
 
 ### OP70 リークテスト（検査）
@@ -103,7 +99,6 @@ language: ja
 粉体・液体塗装し、意匠面をダイヤモンドバイトで削り出して光らせる。
 
 - **設備**：[粉体塗装設備](https://ygms3208.github.io/equipment/powder-coating-line/)、[塗装ロボット](https://ygms3208.github.io/equipment/painting-robot/)、[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：塗膜、切削面の光沢
 
 ### OP90 最終検査（検査）
@@ -155,4 +150,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)
 
 ---
-出典：製造工程図鑑「アルミホイールの製造工程」https://ygms3208.github.io/parts/aluminum-wheel/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「アルミホイールの製造工程」https://ygms3208.github.io/parts/aluminum-wheel/（更新 2026-12-05、CC BY-NC 4.0）

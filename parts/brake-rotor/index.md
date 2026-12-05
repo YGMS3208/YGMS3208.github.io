@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/brake-rotor/
 description: "ブレーキディスクロータは鋳造→切削の流れでつくられる。全6工程の内容と、使う工作機械・検査機、引け巣などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -47,7 +47,6 @@ language: ja
 生型にベンチ（通風）穴用の中子を組み、注湯する。
 
 - **設備**：[溶解炉](https://ygms3208.github.io/equipment/melting-furnace/)、[生型造型機（砂型造型ライン）](https://ygms3208.github.io/equipment/green-sand-molding-line/)、[中子造型機](https://ygms3208.github.io/equipment/core-shooter/)
-- **検査**：—
 - **管理ポイント**：引け巣、中子ずれ（ベンチ厚）、黒鉛組織
 
 ### OP20 砂落とし・ショット（鋳造）
@@ -55,7 +54,6 @@ language: ja
 砂を落とし、表面を整える。
 
 - **設備**：[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：中子砂の残り
 
 ### OP30 旋削（切削）
@@ -71,7 +69,6 @@ language: ja
 ハブボルト穴・センタ穴を加工する。
 
 - **設備**：[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)
-- **検査**：—
 - **管理ポイント**：穴位置
 
 ### OP50 バランス修正（検査）
@@ -79,7 +76,6 @@ language: ja
 アンバランスを測り、外周を削って修正する。
 
 - **設備**：[バランシングマシン](https://ygms3208.github.io/equipment/balancing-machine/)
-- **検査**：—
 - **管理ポイント**：残留アンバランス
 
 ### OP60 防錆・最終検査（検査）
@@ -119,4 +115,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 
 ---
-出典：製造工程図鑑「ブレーキディスクロータの製造工程」https://ygms3208.github.io/parts/brake-rotor/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ブレーキディスクロータの製造工程」https://ygms3208.github.io/parts/brake-rotor/（更新 2026-12-05、CC BY-NC 4.0）

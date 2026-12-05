@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/medium-speed-engine-main-bearing/
 description: "中速機関主軸受メタルは接合→プレス→切削→表面処理の流れでつくられる。全7工程の内容と、使う工作機械・検査機、板厚などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -52,7 +52,6 @@ language: ja
 帯板を所定の長さに切り、型で半円形に曲げる。
 
 - **設備**：[サーボプレス](https://ygms3208.github.io/equipment/servo-press/)
-- **検査**：—
 - **管理ポイント**：切断長さ（周長）、曲げの真円度、自由状態での開き（フリースプレッド）
 
 ### OP40 合わせ面・爪の加工（切削）
@@ -60,7 +59,6 @@ language: ja
 半割りの合わせ面を削ってはめ込んだときの締めしろ（クラッシュハイト）を決め、回り止めの爪と油穴・油溝を加工する。
 
 - **設備**：[ブローチ盤](https://ygms3208.github.io/equipment/broaching-machine/)、[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)
-- **検査**：—
 - **管理ポイント**：クラッシュハイト、合わせ面の平行度、爪の位置
 
 ### OP50 内面の精密中ぐり（切削）
@@ -126,4 +124,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 
 ---
-出典：製造工程図鑑「中速機関主軸受メタルの製造工程」https://ygms3208.github.io/parts/medium-speed-engine-main-bearing/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「中速機関主軸受メタルの製造工程」https://ygms3208.github.io/parts/medium-speed-engine-main-bearing/（更新 2026-12-05、CC BY-NC 4.0）

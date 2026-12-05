@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/wire-harness/
 description: "ワイヤハーネスは接合の流れでつくられる。全6工程の内容と、使う工作機械・検査機、クリンプハイト（±0.03mm程度）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 複数の電線を超音波溶接でまとめる。
 
 - **設備**：[超音波溶接機](https://ygms3208.github.io/equipment/ultrasonic-welding-machine/)、[抵抗溶接機（プロジェクション・シーム）](https://ygms3208.github.io/equipment/resistance-welding-machine/)
-- **検査**：—
 - **管理ポイント**：接合強度、絶縁テープ処理
 
 ### OP30 サブ組立（組立）
@@ -52,7 +51,6 @@ language: ja
 電線をコネクタに挿入し、小さな回路にまとめる。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：挿入位置の間違い、端子の半挿入
 
 ### OP40 図板組立・テーピング（組立）
@@ -60,7 +58,6 @@ language: ja
 実物大の図板上で回路を配索し、テープやチューブで束ねる。
 
 - **設備**：[組立図板](https://ygms3208.github.io/equipment/harness-assembly-board/)、[テーピング機](https://ygms3208.github.io/equipment/taping-machine/)
-- **検査**：—
 - **管理ポイント**：分岐位置・寸法、外装部品の位置
 
 ### OP50 導通・嵌合検査（検査）
@@ -110,4 +107,4 @@ language: ja
 [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「ワイヤハーネスの製造工程」https://ygms3208.github.io/parts/wire-harness/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ワイヤハーネスの製造工程」https://ygms3208.github.io/parts/wire-harness/（更新 2026-12-05、CC BY-NC 4.0）

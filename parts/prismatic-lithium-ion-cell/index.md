@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/prismatic-lithium-ion-cell/
 description: "リチウムイオン電池セル（角形）は電極加工→接合の流れでつくられる。全11工程の内容と、使う工作機械・検査機、分散状態などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -68,7 +68,6 @@ language: ja
 電極中の水分をppmレベルまで除く。
 
 - **設備**：[真空乾燥炉](https://ygms3208.github.io/equipment/vacuum-drying-oven/)
-- **検査**：—
 - **管理ポイント**：水分量
 
 ### OP60 巻回・積層（組立）
@@ -84,7 +83,6 @@ language: ja
 多層の電極箔の束を超音波溶接でまとめ、端子に溶接して缶に入れる。
 
 - **設備**：[超音波溶接機](https://ygms3208.github.io/equipment/ultrasonic-welding-machine/)、[レーザ溶接機](https://ygms3208.github.io/equipment/laser-welding-machine/)
-- **検査**：—
 - **管理ポイント**：溶接強度、箔の破れ、スパッタ
 
 ### OP80 封口溶接（接合）
@@ -100,7 +98,6 @@ language: ja
 露点−40℃以下のドライルームで、真空・加圧を繰り返して電解液を電極に染み込ませる。
 
 - **設備**：[注液装置](https://ygms3208.github.io/equipment/electrolyte-filling-machine/)、[ドライルーム](https://ygms3208.github.io/equipment/dry-room/)
-- **検査**：—
 - **管理ポイント**：注液量、含浸時間、水分
 
 ### OP100 化成・エージング（化学）
@@ -108,7 +105,6 @@ language: ja
 初回充電で負極表面に保護膜（SEI）をつくり、高温で寝かせて安定させる。数日〜数週間かかる。
 
 - **設備**：[充放電装置](https://ygms3208.github.io/equipment/battery-formation-system/)
-- **検査**：—
 - **管理ポイント**：充電条件、エージング温度・時間
 
 ### OP110 封止・検査・グレーディング（検査）
@@ -168,4 +164,4 @@ language: ja
 [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「リチウムイオン電池セル（角形）の製造工程」https://ygms3208.github.io/parts/prismatic-lithium-ion-cell/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「リチウムイオン電池セル（角形）の製造工程」https://ygms3208.github.io/parts/prismatic-lithium-ion-cell/（更新 2026-12-05、CC BY-NC 4.0）

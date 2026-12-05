@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/propeller-shaft-intermediate-shaft/
 description: "プロペラ軸・中間軸は鍛造→熱処理→切削→表面処理の流れでつくられる。全10工程の内容と、使う工作機械・検査機、鍛錬比などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 大型鋼塊を加熱し、自由鍛造プレスで延ばしてフランジ付きの長い軸にする。
 
 - **設備**：[自由鍛造プレス（大型）](https://ygms3208.github.io/equipment/open-die-forging-press/)、[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：鍛錬比、フランジ部の成形、内部欠陥
 
 ### OP20 熱処理（熱処理）
@@ -60,7 +59,6 @@ language: ja
 大型旋盤で全長を荒削りし、曲がりと取り代を確かめる。
 
 - **設備**：[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)
-- **検査**：—
 - **管理ポイント**：取り代、曲がり、旋削中の熱変形
 
 ### OP50 中心穴の深穴加工（切削）
@@ -68,7 +66,6 @@ language: ja
 可変ピッチプロペラ用の軸は、油管を通す中心の深穴をBTA方式で全長にわたってあける。
 
 - **設備**：[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：穴の曲がり・偏心、表面粗さ、切りくずの排出
 
 ### OP60 仕上げ旋削（切削）
@@ -76,7 +73,6 @@ language: ja
 軸受部、フランジ、プロペラをはめるテーパ部を仕上げ削りする。
 
 - **設備**：[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)
-- **検査**：—
 - **管理ポイント**：軸受部の径・真円度、フランジ面の振れ、テーパ角度
 
 ### OP70 テーパ部の測定・当たり確認（検査）
@@ -92,7 +88,6 @@ language: ja
 軸どうしを結合するフランジのボルト穴を、相手のフランジと合わせた状態で中ぐり・リーマ仕上げする。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：穴の位置とはめあい、フランジ面の振れ、合いマーク
 
 ### OP90 シールライナ・防食（表面処理）
@@ -100,7 +95,6 @@ language: ja
 シール部に耐食性のライナ（スリーブ）を焼ばめやボルト締めで取り付け、海水に触れる部分を防食被覆する（方式は軸受の潤滑方式や設計による）。
 
 - **設備**：[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)、[塗装ブース](https://ygms3208.github.io/equipment/paint-booth/)
-- **検査**：—
 - **管理ポイント**：ライナのはめあい・振れ、被覆の健全性、ライナ表面の粗さ
 
 ### OP100 最終検査（検査）
@@ -150,4 +144,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)
 
 ---
-出典：製造工程図鑑「プロペラ軸・中間軸の製造工程」https://ygms3208.github.io/parts/propeller-shaft-intermediate-shaft/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「プロペラ軸・中間軸の製造工程」https://ygms3208.github.io/parts/propeller-shaft-intermediate-shaft/（更新 2026-12-05、CC BY-NC 4.0）

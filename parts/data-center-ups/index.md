@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/data-center-ups/
 description: "データセンター用大容量UPS（インバータ盤・蓄電池盤）は巻線→実装→プレスの流れでつくられる。全12工程の内容と、使う工作機械・検査機、巻数などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 入出力のフィルタ用リアクトル（必要なら絶縁変圧器）の鉄心を積み、コイルを巻いて組み立て、ワニスを含浸する。
 
 - **設備**：[巻線機](https://ygms3208.github.io/equipment/coil-winding-machine/)、[含浸装置](https://ygms3208.github.io/equipment/vacuum-impregnation-system/)
-- **検査**：—
 - **管理ポイント**：巻数、インダクタンス、絶縁、うなり音
 
 ### OP20 制御基板の製作（電子）
@@ -52,7 +51,6 @@ language: ja
 IGBTモジュールを冷却器に熱伝導グリースを薄く均一に塗って取り付け、フィルムコンデンサ、積層バスバー、ゲート駆動基板を組み付ける。保守で抜き差しできるユニットにすることが多い。
 
 - **設備**：[ディスペンサ（コーティング・ポッティング）](https://ygms3208.github.io/equipment/resin-dispensing-system/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：グリースの厚さと均一さ、締付けトルク、バスバー間の絶縁
 
 ### OP40 パワーユニット単体試験（検査）
@@ -68,7 +66,6 @@ IGBTモジュールを冷却器に熱伝導グリースを薄く均一に塗っ�
 低圧配電盤と同じく、板金の切断・曲げ・溶接・塗装で筐体をつくる。冷却風の通り道とフィルタを組み込む。
 
 - **設備**：[タレットパンチプレス](https://ygms3208.github.io/equipment/turret-punch-press/)、[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)、[粉体塗装設備](https://ygms3208.github.io/equipment/powder-coating-line/)
-- **検査**：—
 - **管理ポイント**：穴位置、膜厚、通風路のすき間
 
 ### OP60 盤内組立・配線（組立）
@@ -116,7 +113,6 @@ IGBTモジュールを冷却器に熱伝導グリースを薄く均一に塗っ�
 リチウムイオン電池モジュールや鉛蓄電池をラックに積んで直列につなぎ、電池管理装置（BMS）、遮断器、ヒューズを組み込む。直流数百Vになるため、絶縁工具と決められた手順で作業する。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：端子の締付けトルク、極性と直列数、絶縁距離
 
 ### OP120 蓄電池盤の試験（検査）
@@ -174,4 +170,4 @@ IGBTモジュールを冷却器に熱伝導グリースを薄く均一に塗っ�
 [モータの巻線（ヘアピン巻線）とは](https://ygms3208.github.io/methods/coil-winding/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)
 
 ---
-出典：製造工程図鑑「データセンター用大容量UPS（インバータ盤・蓄電池盤）の製造工程」https://ygms3208.github.io/parts/data-center-ups/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「データセンター用大容量UPS（インバータ盤・蓄電池盤）の製造工程」https://ygms3208.github.io/parts/data-center-ups/（更新 2026-12-05、CC BY-NC 4.0）

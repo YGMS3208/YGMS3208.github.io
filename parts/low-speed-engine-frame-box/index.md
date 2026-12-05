@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/low-speed-engine-frame-box/
 description: "架構（フレームボックス）は接合→熱処理→切削の流れでつくられる。全9工程の内容と、使う工作機械・検査機、材料の照合などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 隔壁やガイド面を受ける部材など、小さなブロックを先に溶接して検査する。
 
 - **設備**：[アーク溶接ロボット](https://ygms3208.github.io/equipment/arc-welding-robot/)
-- **検査**：—
 - **管理ポイント**：予熱、溶接ひずみ、溶込み
 
 ### OP30 大組溶接（接合）
@@ -52,7 +51,6 @@ language: ja
 小組ブロックと側板を箱形に組み上げ、長い継手をサブマージアーク溶接、残りを炭酸ガス・MAG溶接で仕上げる。
 
 - **設備**：[サブマージアーク溶接機](https://ygms3208.github.io/equipment/submerged-arc-welding/)、[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)、[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：溶接順序とひずみ、ガイド面部材の位置、溶接欠陥
 
 ### OP40 溶接部の検査（検査）
@@ -68,7 +66,6 @@ language: ja
 溶接の残留応力を除き、ガイド面の加工後に形が変わらないようにする。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)
-- **検査**：—
 - **管理ポイント**：温度・保持時間、冷却速度、焼鈍後の変形
 
 ### OP60 上下面の加工（切削）
@@ -84,7 +81,6 @@ language: ja
 気筒ごとに、クロスヘッドのガイドシューが滑る案内面（ガイド面）を、平行・直角に仕上げる。長いラムやアングルヘッドを箱の内側まで差し込んで削る。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：ガイド面の平行度・真直度、ガイド面と下面の直角度、気筒間ピッチ、表面粗さ
 
 ### OP80 タイボルト通し部・取付け面の加工（切削）
@@ -92,7 +88,6 @@ language: ja
 タイボルトが通る部分の座面、点検口や逃がし弁の取付け面、配管の取付け穴を加工する。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：タイボルト通し部の位置、取付け面の平面度、ねじ精度
 
 ### OP90 寸法検査・清掃・塗装（検査）
@@ -140,4 +135,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「架構（フレームボックス）の製造工程」https://ygms3208.github.io/parts/low-speed-engine-frame-box/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「架構（フレームボックス）の製造工程」https://ygms3208.github.io/parts/low-speed-engine-frame-box/（更新 2026-12-05、CC BY-NC 4.0）

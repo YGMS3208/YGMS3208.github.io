@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/power-module/
 description: "パワーモジュール（SiC・IGBT）は実装→成形→接合の流れでつくられる。全6工程の内容と、使う工作機械・検査機、チッピングなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ SiC・Siパワー半導体チップ・セラミック絶縁基板・銅ベース
 ウェハをチップに切り分ける。
 
 - **設備**：[ダイシングソー](https://ygms3208.github.io/equipment/dicing-saw/)
-- **検査**：—
 - **管理ポイント**：チッピング
 
 ### OP20 ダイボンド（電子）
@@ -52,7 +51,6 @@ SiC・Siパワー半導体チップ・セラミック絶縁基板・銅ベース
 アルミ太線や銅ワイヤ、銅クリップで電極をつなぐ。
 
 - **設備**：[ワイヤボンダ](https://ygms3208.github.io/equipment/wire-bonder/)
-- **検査**：—
 - **管理ポイント**：接合強度、ワイヤ形状
 
 ### OP40 封止（成形）
@@ -60,7 +58,6 @@ SiC・Siパワー半導体チップ・セラミック絶縁基板・銅ベース
 トランスファモールドまたはゲルで封止する。
 
 - **設備**：[トランスファ成形機](https://ygms3208.github.io/equipment/transfer-molding-machine/)
-- **検査**：—
 - **管理ポイント**：充填不良、ボイド、反り
 
 ### OP50 冷却器接合（接合）
@@ -68,7 +65,6 @@ SiC・Siパワー半導体チップ・セラミック絶縁基板・銅ベース
 冷却器（ピンフィン）に接合する。
 
 - **設備**：[ろう付け炉](https://ygms3208.github.io/equipment/brazing-furnace/)
-- **検査**：—
 - **管理ポイント**：熱抵抗
 
 ### OP60 電気特性試験（検査）
@@ -108,4 +104,4 @@ SiC・Siパワー半導体チップ・セラミック絶縁基板・銅ベース
 [電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「パワーモジュール（SiC・IGBT）の製造工程」https://ygms3208.github.io/parts/power-module/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「パワーモジュール（SiC・IGBT）の製造工程」https://ygms3208.github.io/parts/power-module/（更新 2026-12-05、CC BY-NC 4.0）

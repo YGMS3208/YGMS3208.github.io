@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/medium-speed-engine-cylinder-head/
 description: "中速機関シリンダヘッドは鋳造→切削の流れでつくられる。全11工程の内容と、使う工作機械・検査機、中子の位置ずれ（肉厚の偏り）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 吸排気ポート、冷却水路、燃料弁穴まわりを形づくる多数の中子を組み合わせ、自硬性砂などの砂型に組み込む。
 
 - **設備**：[中子造型機](https://ygms3208.github.io/equipment/core-shooter/)、[自硬性砂型造型設備（大型鋳物）](https://ygms3208.github.io/equipment/no-bake-sand-molding/)
-- **検査**：—
 - **管理ポイント**：中子の位置ずれ（肉厚の偏り）、中子からのガス、砂の強度
 
 ### OP20 溶解・注湯（鋳造）
@@ -68,7 +67,6 @@ language: ja
 燃焼面（火炎面）と上面・側面の基準を加工し、スタッド穴と吸排気管の取付面を加工する。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：燃焼面の平面度と粗さ、スタッド穴の位置、取付面の直角度
 
 ### OP60 弁座・弁ガイド穴・燃料弁穴の加工（切削）
@@ -84,7 +82,6 @@ language: ja
 燃焼面のすぐ裏を冷やすため、外側から斜めに多数の冷却穴をあける機種がある。
 
 - **設備**：[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：穴の位置と角度、燃焼面までの残り肉厚、穴の貫通と交差、切粉の残り
 
 ### OP80 水圧試験（検査）
@@ -100,7 +97,6 @@ language: ja
 耐熱鋼に硬い合金を盛った弁座リングを液体窒素で冷やして縮め、締めしろをもって穴にはめ込む（冷やしばめ）。弁ガイドも圧入する。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)、[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)
-- **検査**：—
 - **管理ポイント**：締めしろ、冷却温度、座の浮き
 
 ### OP100 弁座の仕上げ（切削）
@@ -168,4 +164,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「中速機関シリンダヘッドの製造工程」https://ygms3208.github.io/parts/medium-speed-engine-cylinder-head/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「中速機関シリンダヘッドの製造工程」https://ygms3208.github.io/parts/medium-speed-engine-cylinder-head/（更新 2026-12-05、CC BY-NC 4.0）

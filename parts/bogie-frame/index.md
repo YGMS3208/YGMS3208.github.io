@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/bogie-frame/
 description: "輪軸・ばね・ブレーキ・モータを取り付け、車体を支える台車の骨組み。鋼板を切って曲げ、溶接して井桁の形にし、応力除去の焼鈍のあと、取付け座や穴を大型のマシニングセンタで加工する。溶接部の品質が疲労の寿命を決める。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 側はりなどの部材を曲げて形をつくる。
 
 - **設備**：[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)
-- **検査**：—
 - **管理ポイント**：曲げ角度
 
 ### OP30 溶接（組立）
@@ -67,7 +66,6 @@ language: ja
 炉で全体を加熱し、溶接の残留応力を下げる。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)
-- **検査**：—
 - **管理ポイント**：温度と保持時間
 
 ### OP50 機械加工（切削）
@@ -127,4 +125,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「台車枠の製造工程」https://ygms3208.github.io/parts/bogie-frame/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「台車枠の製造工程」https://ygms3208.github.io/parts/bogie-frame/（更新 2026-12-05、CC BY-NC 4.0）

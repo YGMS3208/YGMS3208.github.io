@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/weatherstrip/
 description: "ウェザーストリップは成形→表面処理の流れでつくられる。全6工程の内容と、使う工作機械・検査機、配合などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ EPDMゴム・TPV・金属芯金
 EPDMにカーボン・オイル・加硫剤を混ぜる。
 
 - **設備**：[密閉式混練機（バンバリー）](https://ygms3208.github.io/equipment/internal-mixer/)
-- **検査**：—
 - **管理ポイント**：配合、分散、ムーニー粘度
 
 ### OP20 押出（成形）
@@ -44,7 +43,6 @@ EPDMにカーボン・オイル・加硫剤を混ぜる。
 複数の押出機で異なるゴムを1つの断面に押し出し、芯金を挿入する。
 
 - **設備**：[押出成形機](https://ygms3208.github.io/equipment/extruder/)
-- **検査**：—
 - **管理ポイント**：断面形状、寸法
 
 ### OP30 連続加硫（成形）
@@ -52,7 +50,6 @@ EPDMにカーボン・オイル・加硫剤を混ぜる。
 マイクロ波と熱風で連続的に加硫する。
 
 - **設備**：[加硫装置](https://ygms3208.github.io/equipment/vulcanizing-equipment/)
-- **検査**：—
 - **管理ポイント**：加硫度、発泡倍率（スポンジ部）
 
 ### OP40 表面処理・切断（表面処理）
@@ -60,7 +57,6 @@ EPDMにカーボン・オイル・加硫剤を混ぜる。
 植毛やウレタンコートを施し、定寸で切る。
 
 - **設備**：[コーティング装置](https://ygms3208.github.io/equipment/coating-machine/)
-- **検査**：—
 - **管理ポイント**：摺動性、長さ
 
 ### OP50 コーナー型成形（成形）
@@ -68,7 +64,6 @@ EPDMにカーボン・オイル・加硫剤を混ぜる。
 角部をゴムやTPVの射出成形でつなぐ。
 
 - **設備**：[射出成形機](https://ygms3208.github.io/equipment/injection-molding-machine/)
-- **検査**：—
 - **管理ポイント**：接合部の外観、寸法
 
 ### OP60 検査（検査）
@@ -102,4 +97,4 @@ EPDMにカーボン・オイル・加硫剤を混ぜる。
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「ウェザーストリップの製造工程」https://ygms3208.github.io/parts/weatherstrip/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ウェザーストリップの製造工程」https://ygms3208.github.io/parts/weatherstrip/（更新 2026-12-05、CC BY-NC 4.0）

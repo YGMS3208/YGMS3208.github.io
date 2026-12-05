@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/sintered-parts/
 description: "焼結部品は成形→熱処理→プレス→切削の流れでつくられる。全6工程の内容と、使う工作機械・検査機、混合の均一性などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 鉄粉に合金粉と潤滑剤を混ぜる。
 
 - **設備**：[粉体混合機](https://ygms3208.github.io/equipment/powder-mixer/)
-- **検査**：—
 - **管理ポイント**：混合の均一性
 
 ### OP20 圧粉成形（成形）
@@ -44,7 +43,6 @@ language: ja
 金型で粉を圧縮して形をつくる。
 
 - **設備**：[粉末成形プレス](https://ygms3208.github.io/equipment/powder-compacting-press/)
-- **検査**：—
 - **管理ポイント**：成形密度（6.8〜7.2g/cm³）、重量
 
 ### OP30 焼結（熱処理）
@@ -52,7 +50,6 @@ language: ja
 1,120〜1,250℃で焼結する。
 
 - **設備**：[焼結炉](https://ygms3208.github.io/equipment/sintering-furnace/)
-- **検査**：—
 - **管理ポイント**：焼結温度、雰囲気、寸法変化
 
 ### OP40 サイジング（プレス）
@@ -60,7 +57,6 @@ language: ja
 再圧縮して寸法を整える。
 
 - **設備**：[粉末成形プレス](https://ygms3208.github.io/equipment/powder-compacting-press/)
-- **検査**：—
 - **管理ポイント**：寸法精度
 
 ### OP50 機械加工・熱処理（切削）
@@ -68,7 +64,6 @@ language: ja
 必要に応じて加工・焼入れする。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[浸炭焼入れ炉](https://ygms3208.github.io/equipment/carburizing-furnace/)
-- **検査**：—
 - **管理ポイント**：寸法、硬さ
 
 ### OP60 検査（検査）
@@ -104,4 +99,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)
 
 ---
-出典：製造工程図鑑「焼結部品の製造工程」https://ygms3208.github.io/parts/sintered-parts/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「焼結部品の製造工程」https://ygms3208.github.io/parts/sintered-parts/（更新 2026-12-05、CC BY-NC 4.0）

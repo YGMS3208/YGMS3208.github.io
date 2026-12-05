@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/precision-jig/
 description: "部品を決まった位置に正確に固定して、加工や検査をするための道具。位置決めピンやブッシュの穴の位置を、焼入れした鋼にジグ研削でμm単位に仕上げる。1台ごとの受注生産で、治具の精度がそのまま部品の精度になる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-06
-updated: 2026-11-08
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -43,7 +43,6 @@ language: ja
 板材・ブロック材を必要な大きさに切断する。後の熱処理と研削の取り代を見込んで寸法を決める。
 
 - **設備**：[ビレットシャー・切断機](https://ygms3208.github.io/equipment/billet-cutting-machine/)
-- **検査**：—
 - **管理ポイント**：取り代の見込み
 
 ### OP20 荒加工（切削）
@@ -51,7 +50,6 @@ language: ja
 マシニングセンタで外形・ポケット・下穴を荒く削る。熱処理でひずむため、仕上げの取り代を残す。
 
 - **設備**：[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)
-- **検査**：—
 - **管理ポイント**：取り代の均一さ、削り残しによる応力の偏り
 
 ### OP30 熱処理（焼入れ焼戻し・応力除去）（熱処理）
@@ -67,7 +65,6 @@ language: ja
 上下面と側面を研削し、直角と平行を出す。ここで仕上げた面が、すべての位置の基準になる。
 
 - **設備**：[平面研削盤](https://ygms3208.github.io/equipment/surface-grinder/)
-- **検査**：—
 - **管理ポイント**：平面度・平行度・直角度
 
 ### OP50 仕上げ加工・穴加工（切削）
@@ -75,7 +72,6 @@ language: ja
 マシニングセンタで、ねじ穴・逃げ溝・クランプの取付け部などを仕上げる。精密な穴はジグ研削の取り代を残す。
 
 - **設備**：[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)、[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：ジグ研削の取り代
 
 ### OP60 ジグ研削（位置決め穴）（研削）
@@ -91,7 +87,6 @@ language: ja
 焼入れ鋼の切り欠きや、複雑な形の当たり面を、ワイヤ放電で切り抜く。
 
 - **設備**：[放電加工機](https://ygms3208.github.io/equipment/electrical-discharge-machine/)
-- **検査**：—
 - **管理ポイント**：加工面の変質層、切り抜き後の変形
 
 ### OP80 組立・調整（組立）
@@ -99,7 +94,6 @@ language: ja
 位置決めピン・ブッシュを圧入し、クランプやストッパを取り付ける。実際の部品を載せて、当たりとクランプの動きを確かめながら調整する。
 
 - **設備**：[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)
-- **検査**：—
 - **管理ポイント**：ピンの圧入による穴の変形、クランプの押さえ位置と力
 
 ### OP90 精度測定・検査成績書（検査）
@@ -145,4 +139,4 @@ language: ja
 [熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[平面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/surface-grinder/)[放電加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/edm/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 
 ---
-出典：製造工程図鑑「高精度治具の製造工程」https://ygms3208.github.io/parts/precision-jig/（更新 2026-11-08、CC BY-NC 4.0）
+出典：製造工程図鑑「高精度治具の製造工程」https://ygms3208.github.io/parts/precision-jig/（更新 2026-12-05、CC BY-NC 4.0）

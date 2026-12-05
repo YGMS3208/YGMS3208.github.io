@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/gigacast-underbody/
 description: "一体鋳造アンダーボディ（ギガキャスト）は鋳造→切削の流れでつくられる。全6工程の内容と、使う工作機械・検査機、水素量などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 型締力6,000〜12,000t級のマシンで、1ショットで車体の大物骨格を鋳造する。真空ダイカストで巻き込みガスを減らす。
 
 - **設備**：[ダイカストマシン](https://ygms3208.github.io/equipment/die-casting-machine/)、[ハンドリングロボット](https://ygms3208.github.io/equipment/material-handling-robot/)
-- **検査**：—
 - **管理ポイント**：鋳巣・湯境、金型温度分布、射出速度、離型剤
 
 ### OP30 トリミング（鋳造）
@@ -52,7 +51,6 @@ language: ja
 湯口・オーバーフローを切断する。
 
 - **設備**：[トリミングプレス](https://ygms3208.github.io/equipment/trim-press/)
-- **検査**：—
 - **管理ポイント**：切断面のバリ、変形
 
 ### OP40 X線CT検査（検査）
@@ -68,7 +66,6 @@ language: ja
 サスペンション取付面や基準穴を加工する。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)、[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：取付面の位置度、基準穴
 
 ### OP60 形状検査・車体接合（検査）
@@ -114,4 +111,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[ロボットによるワーク着脱の構造と仕組み](https://ygms3208.github.io/machine-tools/automation/robot-loading/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)
 
 ---
-出典：製造工程図鑑「一体鋳造アンダーボディ（ギガキャスト）の製造工程」https://ygms3208.github.io/parts/gigacast-underbody/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「一体鋳造アンダーボディ（ギガキャスト）の製造工程」https://ygms3208.github.io/parts/gigacast-underbody/（更新 2026-12-05、CC BY-NC 4.0）

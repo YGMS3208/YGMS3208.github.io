@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/windshield/
 description: "フロントウインドシールド（合わせガラス）は切削→研削→表面処理→成形→…の流れでつくられる。全7工程の内容と、使う工作機械・検査機、外形寸法などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 フロートガラスに切筋を入れて割る。
 
 - **設備**：[ガラス切断・研磨機](https://ygms3208.github.io/equipment/glass-cutting-edging-machine/)
-- **検査**：—
 - **管理ポイント**：外形寸法、欠け
 
 ### OP20 エッジ研削（研削）
@@ -44,7 +43,6 @@ language: ja
 ダイヤモンドホイールで縁を研削する。
 
 - **設備**：[ガラス切断・研磨機](https://ygms3208.github.io/equipment/glass-cutting-edging-machine/)
-- **検査**：—
 - **管理ポイント**：面取り形状、欠け
 
 ### OP30 黒セラミック印刷（表面処理）
@@ -52,7 +50,6 @@ language: ja
 周辺に黒いセラミックを印刷する（接着剤の紫外線劣化防止と見栄え）。
 
 - **設備**：[スクリーン印刷機](https://ygms3208.github.io/equipment/screen-printer/)
-- **検査**：—
 - **管理ポイント**：印刷位置、ピンホール
 
 ### OP40 曲げ（ペア曲げ）（成形）
@@ -60,7 +57,6 @@ language: ja
 2枚を重ねて600℃以上に加熱し、自重とプレスで曲げる。
 
 - **設備**：[ガラス曲げ・強化炉](https://ygms3208.github.io/equipment/glass-bending-tempering-furnace/)
-- **検査**：—
 - **管理ポイント**：曲率、透視歪み
 
 ### OP50 中間膜合わせ（組立）
@@ -68,7 +64,6 @@ language: ja
 クリーンルームでPVB中間膜を挟む。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：異物、中間膜のずれ
 
 ### OP60 予備圧着・オートクレーブ（接合）
@@ -76,7 +71,6 @@ language: ja
 ロールや真空バッグで脱気し、オートクレーブで加熱・加圧して一体化する。
 
 - **設備**：[オートクレーブ](https://ygms3208.github.io/equipment/autoclave/)
-- **検査**：—
 - **管理ポイント**：気泡、接着
 
 ### OP70 検査・部品付け（検査）
@@ -114,4 +108,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「フロントウインドシールド（合わせガラス）の製造工程」https://ygms3208.github.io/parts/windshield/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「フロントウインドシールド（合わせガラス）の製造工程」https://ygms3208.github.io/parts/windshield/（更新 2026-12-05、CC BY-NC 4.0）

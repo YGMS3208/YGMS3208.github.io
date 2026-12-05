@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/axle-box/
 description: "車軸の両端で軸受を収め、車体の重さを車軸に伝える箱。上や横にばねや支持装置の取付け座があり、前のふたで軸受を押さえる。鋳物を削り、軸受の入る穴の真円度と、取付け座との位置を精度よく仕上げる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 取付け座と基準面を削る。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：平面度
 
 ### OP30 軸受穴の中ぐり（切削）
@@ -67,7 +66,6 @@ language: ja
 外面を塗装し、軸受の入る内側を洗浄して清浄にする。
 
 - **設備**：[塗装ブース](https://ygms3208.github.io/equipment/paint-booth/)、[洗浄機](https://ygms3208.github.io/equipment/parts-washer/)
-- **検査**：—
 - **管理ポイント**：軸受部の清浄
 
 ### OP50 軸受の組込み（組立）
@@ -75,7 +73,6 @@ language: ja
 軸受を加熱して車軸にはめ、軸箱をかぶせて前ふたで押さえる。グリースの量を管理する。
 
 - **設備**：[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)、[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：グリースの量、締付けトルク
 
 ### OP60 回転試験（検査）
@@ -121,4 +118,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「軸箱の製造工程」https://ygms3208.github.io/parts/axle-box/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「軸箱の製造工程」https://ygms3208.github.io/parts/axle-box/（更新 2026-12-05、CC BY-NC 4.0）

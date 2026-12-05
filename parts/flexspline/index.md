@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/flexspline/
 description: "ロボットの手首や小形の関節で使う減速機の中心部品。薄いコップ形で、開いた側の外周に細かい歯があり、中のだ円のカムで少したわませて、外の歯車と2か所でかみ合わせる。歯数の差が2枚だけなので、1段で1/50〜1/160の大きな減速になる。壁厚は0.5mm前後で、たわみを何億回も繰り返す。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -75,7 +75,6 @@ language: ja
 だ円のカム（ウェーブジェネレータ）と外の歯車（サーキュラスプライン）を組み、グリースを入れる。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：グリースの量
 
 ### OP60 角度伝達・寿命の試験（検査）
@@ -125,4 +124,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[ホブ盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)
 
 ---
-出典：製造工程図鑑「フレクスプラインの製造工程」https://ygms3208.github.io/parts/flexspline/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「フレクスプラインの製造工程」https://ygms3208.github.io/parts/flexspline/（更新 2026-12-05、CC BY-NC 4.0）

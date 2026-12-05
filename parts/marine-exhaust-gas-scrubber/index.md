@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/marine-exhaust-gas-scrubber/
 description: "舶用排ガススクラバ（SOx洗浄塔）はプレス→接合→表面処理の流れでつくられる。全8工程の内容と、使う工作機械・検査機、材料の取り違えなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 板を切断し、ベンディングロールで円筒や円すいに曲げる。
 
 - **設備**：[プラズマ・ガス切断機](https://ygms3208.github.io/equipment/plasma-gas-cutting-machine/)、[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)、[ベンディングロール（板曲げロール）](https://ygms3208.github.io/equipment/plate-bending-roll/)
-- **検査**：—
 - **管理ポイント**：真円度、端部の曲げ残り、表面の傷
 
 ### OP30 胴の溶接（接合）
@@ -52,7 +51,6 @@ language: ja
 曲げた板を縦・周方向に溶接して塔の胴をつくる。溶接の熱で耐食性が落ちないよう入熱を管理し、裏側をガスで覆って酸化を防ぐ。
 
 - **設備**：[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)、[サブマージアーク溶接機](https://ygms3208.github.io/equipment/submerged-arc-welding/)
-- **検査**：—
 - **管理ポイント**：入熱とパス間温度、裏側の酸化（バックシールド）、ひずみ
 
 ### OP40 内部品の製作・取付け（接合）
@@ -60,7 +58,6 @@ language: ja
 洗浄水を霧にするノズルの配管、水を受ける棚や充てん材（機種による）、霧を除くデミスタ（液滴除去器）、排ガス入口部の耐熱・耐食部品を取り付ける。
 
 - **設備**：[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)、[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)
-- **検査**：—
 - **管理ポイント**：ノズルの位置と向き、内部品の固定、溶接部の耐食性
 
 ### OP50 溶接部の検査・酸洗い（表面処理）
@@ -134,4 +131,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「舶用排ガススクラバ（SOx洗浄塔）の製造工程」https://ygms3208.github.io/parts/marine-exhaust-gas-scrubber/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「舶用排ガススクラバ（SOx洗浄塔）の製造工程」https://ygms3208.github.io/parts/marine-exhaust-gas-scrubber/（更新 2026-12-05、CC BY-NC 4.0）

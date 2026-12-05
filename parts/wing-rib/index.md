@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/wing-rib/
 description: "主翼の断面形を保ち、外板と桁をつなぐ骨組みの部品。厚さ100mm以上のアルミ合金の厚板から、薄い壁とポケットを残して材料の9割前後を削り取る。大型の5軸機・門形機で、高速の荒加工と、びびりを抑えた薄肉の仕上げを行う。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 高速の主軸と大径の工具で、表側のポケットを残し代を付けて一気に削る。1分あたり数リットルの切りくずが出るため、切りくずの排出と工具の寿命の管理が要になる。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)、[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：除去量と加工時間、工具摩耗の管理
 
 ### OP30 応力の解放・反転（切削）
@@ -131,4 +130,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)
 
 ---
-出典：製造工程図鑑「主翼リブの製造工程」https://ygms3208.github.io/parts/wing-rib/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「主翼リブの製造工程」https://ygms3208.github.io/parts/wing-rib/（更新 2026-12-05、CC BY-NC 4.0）

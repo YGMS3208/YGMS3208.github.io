@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/cvt-pulley/
 description: "CVTプーリは鍛造→切削→熱処理→研削の流れでつくられる。全7工程の内容と、使う工作機械・検査機、欠肉などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -45,7 +45,6 @@ CVTで金属ベルトを挟む円すい面（シーブ）を持つ。シーブ�
 軸と一体のシーブを熱間鍛造する。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：欠肉、メタルフロー
 
 ### OP20 旋削（切削）
@@ -53,7 +52,6 @@ CVTで金属ベルトを挟む円すい面（シーブ）を持つ。シーブ�
 シーブ面・軸部を旋削する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：取り代、振れ
 
 ### OP30 ボールスプライン溝加工（切削）
@@ -61,7 +59,6 @@ CVTで金属ベルトを挟む円すい面（シーブ）を持つ。シーブ�
 可動シーブが軸上を滑るためのボールスプライン溝を加工する。
 
 - **設備**：[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)
-- **検査**：—
 - **管理ポイント**：溝位置・形状
 
 ### OP40 浸炭焼入れ（熱処理）
@@ -69,7 +66,6 @@ CVTで金属ベルトを挟む円すい面（シーブ）を持つ。シーブ�
 表面を硬化させる。
 
 - **設備**：[浸炭焼入れ炉](https://ygms3208.github.io/equipment/carburizing-furnace/)
-- **検査**：—
 - **管理ポイント**：ひずみ、硬さ
 
 ### OP50 シーブ面・軸研削（研削）
@@ -127,4 +123,4 @@ CVTで金属ベルトを挟む円すい面（シーブ）を持つ。シーブ�
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「CVTプーリの製造工程」https://ygms3208.github.io/parts/cvt-pulley/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「CVTプーリの製造工程」https://ygms3208.github.io/parts/cvt-pulley/（更新 2026-12-05、CC BY-NC 4.0）

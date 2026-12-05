@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/marine-gearbox-assembly/
 description: "舶用減速機（ケース・組立試験）は接合→熱処理→切削→鋳造の流れでつくられる。全8工程の内容と、使う工作機械・検査機、溶接ひずみなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 切断した厚板を組み、上下2つ割りのケースに溶接する。小・中型では鋳鉄のケースもある。
 
 - **設備**：[サブマージアーク溶接機](https://ygms3208.github.io/equipment/submerged-arc-welding/)、[アーク溶接ロボット](https://ygms3208.github.io/equipment/arc-welding-robot/)
-- **検査**：—
 - **管理ポイント**：溶接ひずみ、溶接欠陥、予熱、軸受ボス部の溶接品質
 
 ### OP20 応力除去焼鈍（熱処理）
@@ -44,7 +43,6 @@ language: ja
 溶接の残留応力を除き、軸受穴の加工後に形が変わらないようにする。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)
-- **検査**：—
 - **管理ポイント**：温度と保持時間、冷却速度、変形量
 
 ### OP30 合わせ面・取付け面の加工（切削）
@@ -52,7 +50,6 @@ language: ja
 上下ケースの合わせ面と船体への取付け面を、門形機で平らに削る。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)
-- **検査**：—
 - **管理ポイント**：合わせ面の平面度（油漏れ）、取付け面の平行度
 
 ### OP40 軸受穴の中ぐり（切削）
@@ -84,7 +81,6 @@ language: ja
 歯車を組み込み、歯面に塗った当たり確認用の塗料の付き方を見て、歯幅全体で均一に当たるよう調整する。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：歯当たり（歯幅方向の均一）、バックラッシ、軸受すき間
 
 ### OP80 運転試験・開放点検（検査）
@@ -134,4 +130,4 @@ language: ja
 [溶接・接合とは](https://ygms3208.github.io/methods/joining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[鋳造とは](https://ygms3208.github.io/methods/casting/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)
 
 ---
-出典：製造工程図鑑「舶用減速機（ケース・組立試験）の製造工程」https://ygms3208.github.io/parts/marine-gearbox-assembly/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「舶用減速機（ケース・組立試験）の製造工程」https://ygms3208.github.io/parts/marine-gearbox-assembly/（更新 2026-12-05、CC BY-NC 4.0）

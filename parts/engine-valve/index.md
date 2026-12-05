@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/engine-valve/
 description: "吸排気バルブは接合→鍛造→熱処理→切削→…の流れでつくられる。全8工程の内容と、使う工作機械・検査機、接合強度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -59,7 +59,6 @@ language: ja
 軸端を通電加熱して玉状に据え込み、型鍛造で傘部をつくる。
 
 - **設備**：[アプセッタ（電気アプセット）](https://ygms3208.github.io/equipment/electric-upsetter/)、[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：欠肉、メタルフロー
 
 ### OP30 熱処理（熱処理）
@@ -67,7 +66,6 @@ language: ja
 材料に応じて溶体化・時効や焼入れ焼戻しを行う。
 
 - **設備**：[溶体化・時効炉](https://ygms3208.github.io/equipment/solution-aging-furnace/)
-- **検査**：—
 - **管理ポイント**：硬さ
 
 ### OP40 フェース肉盛り（接合）
@@ -75,7 +73,6 @@ language: ja
 排気バルブのシート面にステライトなどの耐摩耗合金をプラズマ粉体肉盛りする。
 
 - **設備**：[PTA肉盛り溶接機](https://ygms3208.github.io/equipment/pta-hardfacing-machine/)
-- **検査**：—
 - **管理ポイント**：肉盛り厚、希釈率、割れ
 
 ### OP50 旋削（切削）
@@ -83,7 +80,6 @@ language: ja
 傘部と軸部を旋削する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：寸法
 
 ### OP60 軸部・シート面研削（研削）
@@ -91,7 +87,6 @@ language: ja
 軸部をセンタレス研削し、シート面（45°）をアンギュラ研削する。軸端は焼き入れる。
 
 - **設備**：[センタレス研削盤](https://ygms3208.github.io/equipment/centerless-grinder/)、[円筒研削盤](https://ygms3208.github.io/equipment/cylindrical-grinder/)、[高周波焼入れ装置](https://ygms3208.github.io/equipment/induction-hardening-machine/)
-- **検査**：—
 - **管理ポイント**：軸径（数μm）、シート面の振れ
 
 ### OP70 表面処理（表面処理）
@@ -99,7 +94,6 @@ language: ja
 軸部に窒化や硬質クロムめっきを施して耐摩耗性を上げる。
 
 - **設備**：[窒化・軟窒化炉](https://ygms3208.github.io/equipment/nitriding-furnace/)、[めっき設備](https://ygms3208.github.io/equipment/plating-line/)
-- **検査**：—
 - **管理ポイント**：窒化層深さ、めっき膜厚
 
 ### OP80 検査（検査）
@@ -149,4 +143,4 @@ language: ja
 [溶接・接合とは](https://ygms3208.github.io/methods/joining/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[センタレス研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/centerless-grinder/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「吸排気バルブの製造工程」https://ygms3208.github.io/parts/engine-valve/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「吸排気バルブの製造工程」https://ygms3208.github.io/parts/engine-valve/（更新 2026-12-05、CC BY-NC 4.0）

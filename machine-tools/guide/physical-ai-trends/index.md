@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/
 description: "フィジカルAIの最近の動きと工作機械の現場への入り方。ロボット基盤モデル（言葉と画像から動作を決める）、シミュレーションとデジタルツインでの学習、ヒューマノイドの試行、生成AIによるNC・CAMの支援、画像検査・補正・段取りへの使い方、導入の始め方と確認すること。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方
-
-フィジカルAIは、カメラやセンサで現実を認識し、ロボットや機械を動かして物に仕事をする AI。言葉と画像から動作を決めるロボットの基盤モデル、シミュレーション（デジタルツイン）での学習、人型ロボットの工場での試行、生成AIによるプログラム作成の支援が進んでいる。工作機械の現場では、検査・補正・段取り・技能の継承から入るのが現実的。
 
 **答え：**いま進んでいるのは、**①言葉と画像から動作を決めるロボットの基盤モデル、②シミュレーション（デジタルツイン）で学ばせてから実機に移す方法、③人型・双腕ロボットの工場での試行、④生成AIによるプログラムと作業の支援**。ただし工作機械の現場で効果が出やすいのは、今も**検査・補正・段取り・技能の継承**の順。現場のデータの裏付けは[フィジカルAIと工作機械（データで読む）](https://ygms3208.github.io/machine-tools/physical-ai/)にまとめた。
 
@@ -77,4 +75,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方」https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「フィジカルAIの動き：ロボット基盤モデル・デジタルツイン・生成AIと工作機械、導入の始め方」https://ygms3208.github.io/machine-tools/guide/physical-ai-trends/（更新 2026-12-05、CC BY-NC 4.0）

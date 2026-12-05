@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/hydraulic-cylinder/
 description: "ショベルのブーム・アーム・バケットを動かす油圧シリンダ。チューブの内面をスカイビング・ローラバニシングやホーニングで鏡面に仕上げ、ロッドは高周波焼入れ・研削・硬質クロムめっきで傷と錆に強くする。組み立てたら耐圧と漏れを全数試験する。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -91,7 +91,6 @@ language: ja
 ピストン・パッキン・ロッドを組み込み、ヘッドを締める。パッキンを傷つけない治具と、締付けトルクの管理が要る。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：締付けトルク、パッキンの傷
 
 ### OP80 耐圧・作動試験・塗装（検査）
@@ -157,4 +156,4 @@ language: ja
 [研削加工とは](https://ygms3208.github.io/methods/grinding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[センタレス研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/centerless-grinder/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「油圧シリンダの製造工程」https://ygms3208.github.io/parts/hydraulic-cylinder/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「油圧シリンダの製造工程」https://ygms3208.github.io/parts/hydraulic-cylinder/（更新 2026-12-05、CC BY-NC 4.0）

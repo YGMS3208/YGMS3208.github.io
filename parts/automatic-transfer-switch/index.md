@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/automatic-transfer-switch/
 description: "データセンター用自動切替開閉器（ATS）は成形→接合→実装の流れでつくられる。全9工程の内容と、使う工作機械・検査機、寸法などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 接点部を支える絶縁ベースや消弧室の枠を、ガラス繊維入りの熱硬化性樹脂で成形する。
 
 - **設備**：[熱成形プレス](https://ygms3208.github.io/equipment/compression-molding-press/)、[射出成形機](https://ygms3208.github.io/equipment/injection-molding-machine/)
-- **検査**：—
 - **管理ポイント**：寸法、ふくれ・割れ、アークに対する耐性
 
 ### OP20 導体・接点の製作（接合）
@@ -44,7 +43,6 @@ language: ja
 銅の導体を切断・穴あけ・曲げし、銀系の接点をろう付けする。
 
 - **設備**：[ブスバー加工機](https://ygms3208.github.io/equipment/busbar-processing-machine/)、[抵抗溶接機（プロジェクション・シーム）](https://ygms3208.github.io/equipment/resistance-welding-machine/)
-- **検査**：—
 - **管理ポイント**：ろう付けの接合率、接点の位置、導体の寸法
 
 ### OP30 切替機構の組立（組立）
@@ -52,7 +50,6 @@ language: ja
 1つの操作機構で、商用側と発電機側の2組の接点を交互に開閉する双投形の機構（電動機やソレノイドで駆動）を組み、両方が同時に入らない機械的インタロックを付ける。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：インタロックの確実さ、中立（両方切れ）位置、操作に要る力
 
 ### OP40 消弧室の組付け（組立）
@@ -60,7 +57,6 @@ language: ja
 打ち抜いた消弧グリッドを絶縁板に並べてかしめ、各極の接点部に組み付ける。
 
 - **設備**：[順送プレス](https://ygms3208.github.io/equipment/progressive-die-press/)、[かしめ機](https://ygms3208.github.io/equipment/staking-machine/)
-- **検査**：—
 - **管理ポイント**：グリッドの間隔、かしめ強度、取付け位置
 
 ### OP50 制御器の製作（電子）
@@ -76,7 +72,6 @@ language: ja
 導体・接点・消弧室・切替機構・制御器をフレームに組み、制御回路を配線する。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)、[電線切断圧着機](https://ygms3208.github.io/equipment/wire-cutting-crimping-machine/)
-- **検査**：—
 - **管理ポイント**：締付けトルク、配線の照合、絶縁距離
 
 ### OP70 切替動作試験（検査）
@@ -142,4 +137,4 @@ language: ja
 [樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「データセンター用自動切替開閉器（ATS）の製造工程」https://ygms3208.github.io/parts/automatic-transfer-switch/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「データセンター用自動切替開閉器（ATS）の製造工程」https://ygms3208.github.io/parts/automatic-transfer-switch/（更新 2026-12-05、CC BY-NC 4.0）

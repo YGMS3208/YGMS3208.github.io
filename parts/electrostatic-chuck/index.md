@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/electrostatic-chuck/
 description: "エッチングや成膜の装置で、ウエハを電気の力で吸い付けて保持し、温度をそろえる台。セラミックの円板の中に電極を埋め込み、表面には小さな突起（エンボス）と、ウエハの裏に熱を伝えるガスを流す溝がある。下のアルミの冷却板とは、接着でつなぐ。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -75,7 +75,6 @@ language: ja
 アルミの冷却板（溝を削り、溶接で流路にふたをしたもの）と接着する。
 
 - **設備**：[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)、[摩擦攪拌接合機（FSW）](https://ygms3208.github.io/equipment/friction-stir-welding-machine/)、[ディスペンサ（コーティング・ポッティング）](https://ygms3208.github.io/equipment/resin-dispensing-system/)
-- **検査**：—
 - **管理ポイント**：接着の厚さ、流路の漏れ
 
 ### OP60 洗浄・特性の試験（検査）
@@ -131,4 +130,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[平面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/surface-grinder/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 
 ---
-出典：製造工程図鑑「静電チャックの製造工程」https://ygms3208.github.io/parts/electrostatic-chuck/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「静電チャックの製造工程」https://ygms3208.github.io/parts/electrostatic-chuck/（更新 2026-12-05、CC BY-NC 4.0）

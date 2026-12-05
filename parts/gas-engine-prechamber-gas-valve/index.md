@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/gas-engine-prechamber-gas-valve/
 description: "ガスエンジン副室・ガス供給弁は鍛造→切削→研削→巻線の流れでつくられる。全8工程の内容と、使う工作機械・検査機、鍛造欠陥などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 耐熱鋼の棒材を型鍛造するか、丸棒から削り出す。精密鋳造でつくるものもある。
 
 - **設備**：[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)、[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：鍛造欠陥、硬さ、材料の成分
 
 ### OP20 副室の旋削（切削）
@@ -44,7 +43,6 @@ language: ja
 外形、シリンダヘッドへの取付ねじ、ガスを止めるシール面、内部の空間、点火プラグの取付穴を旋削する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：シール面の粗さ・振れ、内部の形状、プラグ穴のねじ
 
 ### OP30 噴孔の加工（切削）
@@ -52,7 +50,6 @@ language: ja
 副室の先端に、主燃焼室へ火炎を噴き出す数個〜十個前後の噴孔を、決まった角度で放射状にあける。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)、[放電加工機](https://ygms3208.github.io/equipment/electrical-discharge-machine/)
-- **検査**：—
 - **管理ポイント**：噴孔の径・角度・位置、穴の出口のバリ
 
 ### OP40 副室の検査（検査）
@@ -68,7 +65,6 @@ language: ja
 ステンレスの弁本体と弁座、可動部の案内穴を加工する。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)、[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：案内穴の径、弁座の位置、穴の清浄度
 
 ### OP60 弁座・弁板の研削・ラップ（研削）
@@ -76,7 +72,6 @@ language: ja
 ガスを止める弁座と弁板（ディスク）の当たり面を平面研削とラッピングで仕上げ、漏れを防ぐ。
 
 - **設備**：[平面研削盤](https://ygms3208.github.io/equipment/surface-grinder/)、[ラップ盤](https://ygms3208.github.io/equipment/lapping-machine/)
-- **検査**：—
 - **管理ポイント**：平面度、表面粗さ、当たり面の硬さ
 
 ### OP70 電磁コイルの巻線・封止（巻線）
@@ -84,7 +79,6 @@ language: ja
 弁を動かすソレノイドのコイルを巻き、湿気と振動に耐えるよう樹脂で封止する。
 
 - **設備**：[巻線機](https://ygms3208.github.io/equipment/coil-winding-machine/)、[ディスペンサ（コーティング・ポッティング）](https://ygms3208.github.io/equipment/resin-dispensing-system/)
-- **検査**：—
 - **管理ポイント**：巻線抵抗、絶縁抵抗、封止の空洞
 
 ### OP80 ガス供給弁の組立・作動試験（検査）
@@ -132,4 +126,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[モータの巻線（ヘアピン巻線）とは](https://ygms3208.github.io/methods/coil-winding/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)[放電加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/edm/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[平面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/surface-grinder/)
 
 ---
-出典：製造工程図鑑「ガスエンジン 副室・ガス供給弁の製造工程」https://ygms3208.github.io/parts/gas-engine-prechamber-gas-valve/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ガスエンジン 副室・ガス供給弁の製造工程」https://ygms3208.github.io/parts/gas-engine-prechamber-gas-valve/（更新 2026-12-05、CC BY-NC 4.0）

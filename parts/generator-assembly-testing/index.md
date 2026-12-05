@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/generator-assembly-testing/
 description: "同期発電機組立・試験は切削→塗装の流れでつくられる。全8工程の内容と、使う工作機械・検査機、インローと軸受穴の同軸度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 軸受を収める端の蓋（エンドブラケット）を、フレームにはまるインローと軸受穴の同軸度が出るよう、同じ段取りで加工する。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)、[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：インローと軸受穴の同軸度、軸受穴の径
 
 ### OP20 回転子の挿入（組立）
@@ -44,7 +43,6 @@ language: ja
 回転子を、巻線や鉄心に当てないよう吊り治具で水平に保ち、固定子の中へ通す。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：巻線・鉄心との接触、挿入時の傷
 
 ### OP30 軸受・ブラケットの組付け（組立）
@@ -52,7 +50,6 @@ language: ja
 転がり軸受を加熱してはめ込み（大きめの機種は滑り軸受を組み）、ブラケットをフレームに取り付ける。単軸受形では機関側にアダプタとカップリング円板を付ける。
 
 - **設備**：[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)
-- **検査**：—
 - **管理ポイント**：軸受のはめあい、グリース量、エアギャップの均一さ（周方向の数か所で測る）、軸方向の遊び
 
 ### OP40 端子箱・付属品の取付け（組立）
@@ -92,7 +89,6 @@ language: ja
 外面を下塗り・上塗りし、輸送中に回転子が動かないよう固定して防錆梱包する。
 
 - **設備**：[塗装ブース](https://ygms3208.github.io/equipment/paint-booth/)
-- **検査**：—
 - **管理ポイント**：膜厚、回転子の固定（単軸受形）、防錆
 
 ## この部品で使う設備
@@ -128,4 +124,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「同期発電機 組立・試験の製造工程」https://ygms3208.github.io/parts/generator-assembly-testing/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「同期発電機 組立・試験の製造工程」https://ygms3208.github.io/parts/generator-assembly-testing/（更新 2026-12-05、CC BY-NC 4.0）

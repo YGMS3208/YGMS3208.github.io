@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-measurement/
 description: "寸法と測定のトラブルを原因と対策へ。測るたびに値が違う、機上計測と測定室の差、朝と昼で寸法が違う、マイクロメータと三次元測定機の差、熱い部品を測る、真円度の測り方、校正の考え方。熱膨張の数字の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差
-
-測るたびに値が違うなら、温度・測り方・測定器のどれかが原因。μm 単位の寸法は、工作物と測定器の温度を 20℃にそろえ、同じ場所を同じ力で測る。機上と測定室で違うなら温度差、測定器の間で違うなら校正と測り方、朝と昼で違うなら機械の熱変位を最初に疑う。
 
 **答え：**測るたびに値が違うなら、温度・測り方・測定器のどれかが原因。μm 単位の寸法は、工作物と測定器の温度を 20℃にそろえ、同じ場所を同じ力で測る。機上と測定室で違うなら温度差、測定器の間で違うなら校正と測り方、朝と昼で違うなら機械の熱変位を最初に疑う。
 
@@ -126,4 +124,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差」https://ygms3208.github.io/machine-tools/guide/defects-measurement/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「寸法と測定のトラブル：測るたびに違う・機上と測定室の差・朝と昼の差」https://ygms3208.github.io/machine-tools/guide/defects-measurement/（更新 2026-12-05、CC BY-NC 4.0）

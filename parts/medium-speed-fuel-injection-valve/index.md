@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/medium-speed-fuel-injection-valve/
 description: "中速機関燃料弁（ノズル・電子制御噴射弁）は切削→熱処理→研削の流れでつくられる。全9工程の内容と、使う工作機械・検査機、同軸度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 棒材からノズル本体とニードルの外形・内径を旋削する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[自動旋盤（主軸移動形）](https://ygms3208.github.io/equipment/swiss-type-lathe/)
-- **検査**：—
 - **管理ポイント**：同軸度、外径・内径の寸法、端面の直角度
 
 ### OP20 燃料通路の深穴加工（切削）
@@ -44,7 +43,6 @@ language: ja
 本体の長さ方向に燃料の通る細い深穴をあける。
 
 - **設備**：[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：穴の曲がり、交差部のバリ、穴の内面粗さ
 
 ### OP30 熱処理（熱処理）
@@ -68,7 +66,6 @@ language: ja
 細い電極で、ノズル先端の丸い部分に噴孔を放電加工であける（小径のドリルであけることもある）。噴孔の数・径・角度が燃焼と排ガスの質を左右する。
 
 - **設備**：[放電加工機](https://ygms3208.github.io/equipment/electrical-discharge-machine/)
-- **検査**：—
 - **管理ポイント**：噴孔の径と角度、入口の形、加工変質層
 
 ### OP60 噴孔の流体研磨（研削）
@@ -142,4 +139,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[主軸移動形自動旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)[放電加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/edm/)
 
 ---
-出典：製造工程図鑑「中速機関燃料弁（ノズル・電子制御噴射弁）の製造工程」https://ygms3208.github.io/parts/medium-speed-fuel-injection-valve/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「中速機関燃料弁（ノズル・電子制御噴射弁）の製造工程」https://ygms3208.github.io/parts/medium-speed-fuel-injection-valve/（更新 2026-12-05、CC BY-NC 4.0）

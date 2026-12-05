@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/genset-fuel-day-tank/
 description: "発電機セット燃料デイタンク（小出槽）はプレス→接合→表面処理→塗装の流れでつくられる。全8工程の内容と、使う工作機械・検査機、寸法などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 鋼板をレーザやシャーで切断し、ノズル穴をあける。
 
 - **設備**：[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)
-- **検査**：—
 - **管理ポイント**：寸法、穴位置、切断面の酸化
 
 ### OP20 曲げ（プレス）
@@ -44,7 +43,6 @@ language: ja
 胴板をプレスブレーキで曲げて箱形にする。円筒形のタンクはベンディングロールで巻く。
 
 - **設備**：[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)、[ベンディングロール（板曲げロール）](https://ygms3208.github.io/equipment/plate-bending-roll/)
-- **検査**：—
 - **管理ポイント**：曲げ寸法、継ぎ目の合い
 
 ### OP30 溶接組立（接合）
@@ -52,7 +50,6 @@ language: ja
 胴・鏡板・仕切り板（バッフル）を溶接し、給油口・送油口・戻り油口・ドレン・通気管のノズルを付ける。
 
 - **設備**：[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)、[アーク溶接ロボット](https://ygms3208.github.io/equipment/arc-welding-robot/)
-- **検査**：—
 - **管理ポイント**：溶込み、溶接ひずみ、ノズルの向き
 
 ### OP40 漏れ試験（検査）
@@ -68,7 +65,6 @@ language: ja
 内面のスパッタやスケールを取り除いて洗浄し、燃料に溶け出さない防錆処置をする。
 
 - **設備**：[洗浄機](https://ygms3208.github.io/equipment/parts-washer/)
-- **検査**：—
 - **管理ポイント**：内面の清浄度（異物）、乾燥、防錆
 
 ### OP60 外面塗装（塗装）
@@ -84,7 +80,6 @@ language: ja
 防油堤（受け皿）に載せ、液面計、フロートスイッチ、引火防止網付きの通気管、移送ポンプ、手動切替弁を組み付ける。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：防油堤の容量、ねじ込み部の漏れ、通気管の引火防止網
 
 ### OP80 液面制御の機能試験（検査）
@@ -130,4 +125,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「発電機セット燃料デイタンク（小出槽）の製造工程」https://ygms3208.github.io/parts/genset-fuel-day-tank/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「発電機セット燃料デイタンク（小出槽）の製造工程」https://ygms3208.github.io/parts/genset-fuel-day-tank/（更新 2026-12-05、CC BY-NC 4.0）

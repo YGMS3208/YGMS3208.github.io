@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/cvt-steel-belt/
 description: "CVTスチールベルトはプレス→熱処理→鍛造の流れでつくられる。全5工程の内容と、使う工作機械・検査機、せん断面率などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ CVTスチールベルト
 焼入れ焼戻しの後、バレル研磨でエッジを整える。
 
 - **設備**：[連続焼入れ炉](https://ygms3208.github.io/equipment/continuous-hardening-furnace/)、[バリ取り装置](https://ygms3208.github.io/equipment/deburring-machine/)
-- **検査**：—
 - **管理ポイント**：硬さ、エッジ形状
 
 ### OP30 リング製造（鍛造）
@@ -52,7 +51,6 @@ CVTスチールベルト
 薄板を溶接でリングにし、圧延で薄く延ばして周長を調整、溶体化・時効・窒化で強化する。
 
 - **設備**：[レーザ溶接機](https://ygms3208.github.io/equipment/laser-welding-machine/)、[リング圧延機（薄帯）](https://ygms3208.github.io/equipment/thin-ring-rolling-mill/)、[窒化・軟窒化炉](https://ygms3208.github.io/equipment/nitriding-furnace/)
-- **検査**：—
 - **管理ポイント**：周長精度、板厚、窒化層
 
 ### OP40 リング積層（組立）
@@ -100,4 +98,4 @@ CVTスチールベルト
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)
 
 ---
-出典：製造工程図鑑「CVTスチールベルトの製造工程」https://ygms3208.github.io/parts/cvt-steel-belt/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「CVTスチールベルトの製造工程」https://ygms3208.github.io/parts/cvt-steel-belt/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/headlamp/
 description: "ヘッドランプは成形→表面処理→実装の流れでつくられる。全7工程の内容と、使う工作機械・検査機、異物などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -52,7 +52,6 @@ language: ja
 内部部品を射出成形する。
 
 - **設備**：[射出成形機](https://ygms3208.github.io/equipment/injection-molding-machine/)
-- **検査**：—
 - **管理ポイント**：寸法、反り
 
 ### OP40 アルミ蒸着（表面処理）
@@ -60,7 +59,6 @@ language: ja
 リフレクタやエクステンションにアルミを蒸着して鏡面にする。
 
 - **設備**：[真空蒸着装置](https://ygms3208.github.io/equipment/vacuum-metallizing-system/)
-- **検査**：—
 - **管理ポイント**：反射率、膜の密着
 
 ### OP50 LEDモジュール実装（電子）
@@ -68,7 +66,6 @@ language: ja
 LEDを基板に実装する。
 
 - **設備**：[チップマウンタ](https://ygms3208.github.io/equipment/pick-and-place-machine/)、[リフロー炉](https://ygms3208.github.io/equipment/reflow-oven/)
-- **検査**：—
 - **管理ポイント**：LEDの位置精度（配光に影響）
 
 ### OP60 組付け・シール（組立）
@@ -76,7 +73,6 @@ LEDを基板に実装する。
 内部を組み付け、レンズとハウジングを溶着またはシール材で接合する。
 
 - **設備**：[樹脂溶着機](https://ygms3208.github.io/equipment/plastic-welding-machine/)、[シーラー・接着剤塗布装置](https://ygms3208.github.io/equipment/sealer-adhesive-dispenser/)
-- **検査**：—
 - **管理ポイント**：気密、レンズ内のゴミ
 
 ### OP70 光軸・配光検査（検査）
@@ -120,4 +116,4 @@ LEDを基板に実装する。
 [樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「ヘッドランプの製造工程」https://ygms3208.github.io/parts/headlamp/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ヘッドランプの製造工程」https://ygms3208.github.io/parts/headlamp/（更新 2026-12-05、CC BY-NC 4.0）

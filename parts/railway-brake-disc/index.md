@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/railway-brake-disc/
 description: "車輪や車軸に取り付け、ライニングを押し当てて止める円板。中に放射状のフィン（冷却の羽根）があり、回るときに空気を流して冷やす。高速から止めるときは数百℃まで熱くなるため、熱による割れに強い材料と、そりの少ない仕上げが要る。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -59,7 +59,6 @@ language: ja
 両側の摩擦面と内径、取付け面を旋削する。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：厚さ、平行
 
 ### OP40 取付け穴の加工・両面の研削（研削）
@@ -127,4 +126,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 
 ---
-出典：製造工程図鑑「ブレーキディスクの製造工程」https://ygms3208.github.io/parts/railway-brake-disc/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「ブレーキディスクの製造工程」https://ygms3208.github.io/parts/railway-brake-disc/（更新 2026-12-05、CC BY-NC 4.0）

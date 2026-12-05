@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/vacuum-circuit-breaker/
 description: "データセンター用真空遮断器（VCB）は切削→表面処理→接合→成形の流れでつくられる。全14工程の内容と、使う工作機械・検査機、組成などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 銅とクロムの粉末を混ぜて真空中で焼結するなどして、アークに強く溶着しにくい銅クロム接点材をつくる。
 
 - **設備**：[焼結炉](https://ygms3208.github.io/equipment/sintering-furnace/)
-- **検査**：—
 - **管理ポイント**：組成、密度（空隙）、ガスの含有量
 
 ### OP20 電極・シールドの加工（切削）
@@ -44,7 +43,6 @@ language: ja
 無酸素銅の電極棒、接点、アークの金属蒸気を受け止めるシールド、端板を旋削する。接点には電流で磁界をつくってアークを動かす・広げるためのスリットや溝を入れる。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)
-- **検査**：—
 - **管理ポイント**：寸法、面粗さ（放電の起点になる傷・バリをなくす）、同軸度
 
 ### OP30 絶縁筒のメタライズ（表面処理）
@@ -52,7 +50,6 @@ language: ja
 アルミナ磁器の絶縁筒の端面にモリブデン・マンガンのメタライズ層を焼き付け、ニッケルめっきをして金属とろう付けできるようにする（処理済みを購入することも多い）。
 
 - **設備**：[セラミック焼成炉](https://ygms3208.github.io/equipment/ceramic-firing-kiln/)、[めっき設備](https://ygms3208.github.io/equipment/plating-line/)
-- **検査**：—
 - **管理ポイント**：メタライズ層の厚さ・密着強度、端面の平面度
 
 ### OP40 部品洗浄・脱ガス（表面処理）
@@ -60,7 +57,6 @@ language: ja
 部品を超音波洗浄し、水素炉や真空炉で加熱して表面と内部のガスを抜く。
 
 - **設備**：[洗浄機](https://ygms3208.github.io/equipment/parts-washer/)、[ろう付け炉](https://ygms3208.github.io/equipment/brazing-furnace/)
-- **検査**：—
 - **管理ポイント**：清浄度（指紋・油の付着なし）、脱ガス温度、保管環境
 
 ### OP50 バルブ組立（組立）
@@ -68,7 +64,6 @@ language: ja
 クリーンルームで、絶縁筒、端板、ベローズ、可動電極、シールド、ろう材を積み重ねて組み立てる。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：異物、同軸度、ろう材の置き方
 
 ### OP60 真空ろう付け（炉内一括封止）（接合）
@@ -76,7 +71,6 @@ language: ja
 組み立てたバルブを高真空の炉に入れて800℃前後に加熱し、ろう材を溶かしてすべての継ぎ目を接合すると同時に、炉内の真空をそのまま容器に閉じ込める。
 
 - **設備**：[ろう付け炉](https://ygms3208.github.io/equipment/brazing-furnace/)
-- **検査**：—
 - **管理ポイント**：炉の到達真空度、温度分布、ろう付け部の気密
 
 ### OP70 気密・真空度検査（検査）
@@ -100,7 +94,6 @@ language: ja
 ばね操作機構のカム、ラッチ、リンク、軸を加工し、摩耗する面を焼き入れる。
 
 - **設備**：[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)、[高周波焼入れ装置](https://ygms3208.github.io/equipment/induction-hardening-machine/)
-- **検査**：—
 - **管理ポイント**：カムの形状、ラッチのかかり代、硬さ
 
 ### OP100 極柱の注形（成形）
@@ -116,7 +109,6 @@ language: ja
 3相の極柱と操作機構をフレームに組み、可動接点の動く距離（開極距離）と、閉じたときの押付け量（ワイプ）を調整する。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：開極距離（定格電圧により数mm〜十数mm）、ワイプ量、3相のそろい
 
 ### OP120 開閉特性・耐久試験（検査）
@@ -188,4 +180,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 
 ---
-出典：製造工程図鑑「データセンター用真空遮断器（VCB）の製造工程」https://ygms3208.github.io/parts/vacuum-circuit-breaker/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「データセンター用真空遮断器（VCB）の製造工程」https://ygms3208.github.io/parts/vacuum-circuit-breaker/（更新 2026-12-05、CC BY-NC 4.0）

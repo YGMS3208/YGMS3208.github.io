@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/transmission-gear/
 description: "変速機ギヤは鍛造→熱処理→切削→歯切り→…の流れでつくられる。全12工程の内容と、使う工作機械・検査機、欠肉などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-11-25
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -53,7 +53,6 @@ AT・DCT・MT・HEV用トランスアクスルのギヤ。浸炭焼入れで表�
 棒鋼を加熱し、ギヤブランクに鍛造する。小径品は冷間・温間鍛造も使う。
 
 - **設備**：[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)、[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：欠肉、重量ばらつき、スケール
 
 ### OP20 等温焼鈍（熱処理）
@@ -85,7 +84,6 @@ AT・DCT・MT・HEV用トランスアクスルのギヤ。浸炭焼入れで表�
 歯端のエッジを面取りし、バリを除く。浸炭時の角の過剰浸炭や打痕を防ぐ。
 
 - **設備**：[歯車面取り・バリ取り機](https://ygms3208.github.io/equipment/gear-chamfering-machine/)
-- **検査**：—
 - **管理ポイント**：面取り量、2次バリ
 
 ### OP60 シェービング（歯車）
@@ -101,7 +99,6 @@ AT・DCT・MT・HEV用トランスアクスルのギヤ。浸炭焼入れで表�
 内径スプラインをブローチで加工する。
 
 - **設備**：[ブローチ盤](https://ygms3208.github.io/equipment/broaching-machine/)
-- **検査**：—
 - **管理ポイント**：オーバーピン寸法、ねじれ
 
 ### OP80 浸炭焼入れ・焼戻し（熱処理）
@@ -205,4 +202,4 @@ AT・DCT・MT・HEV用トランスアクスルのギヤ。浸炭焼入れで表�
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[ホブ盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)[ギヤスカイビング盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)[歯車研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
 
 ---
-出典：製造工程図鑑「変速機ギヤの製造工程」https://ygms3208.github.io/parts/transmission-gear/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「変速機ギヤの製造工程」https://ygms3208.github.io/parts/transmission-gear/（更新 2026-12-05、CC BY-NC 4.0）

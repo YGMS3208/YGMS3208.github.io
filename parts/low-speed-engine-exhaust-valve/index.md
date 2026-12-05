@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/low-speed-engine-exhaust-valve/
 description: "低速機関排気弁（油圧駆動）は鍛造→熱処理→表面処理→切削→…の流れでつくられる。全10工程の内容と、使う工作機械・検査機、鍛造温度の範囲（Ni基合金は狭い）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 Ni基耐熱合金または耐熱鋼の棒材を加熱し、傘部を据込み鍛造する。電気アプセットで端部をふくらませてから型で鍛造する方法もある。
 
 - **設備**：[アプセッタ（電気アプセット）](https://ygms3208.github.io/equipment/electric-upsetter/)、[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：鍛造温度の範囲（Ni基合金は狭い）、結晶粒の大きさ、割れ
 
 ### OP20 溶体化・時効処理（熱処理）
@@ -60,7 +59,6 @@ Ni基合金は溶体化処理の後に時効処理を行い、高温での強度
 長さ1〜2m級の大型NC旋盤で、傘部、弁棒、回転用の羽根（設計による）を削る。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：傘部の形、弁棒の径と真直度、研削取り代
 
 ### OP50 弁棒の表面処理（表面処理）
@@ -68,7 +66,6 @@ Ni基合金は溶体化処理の後に時効処理を行い、高温での強度
 弁棒がガイドと滑る部分に、溶射やめっきなどで硬い皮膜を付ける（方法は設計による）。
 
 - **設備**：[溶射装置](https://ygms3208.github.io/equipment/thermal-spray-system/)、[めっき設備](https://ygms3208.github.io/equipment/plating-line/)
-- **検査**：—
 - **管理ポイント**：皮膜の厚さ・密着、硬さ、気孔
 
 ### OP60 弁座面・弁棒の研削（研削）
@@ -84,7 +81,6 @@ Ni基合金は溶体化処理の後に時効処理を行い、高温での強度
 冷却水路を持つ鋼の弁座リングを立形旋盤で加工し、弁座面を肉盛りや焼入れで硬くしてから研削する。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)、[PTA肉盛り溶接機](https://ygms3208.github.io/equipment/pta-hardfacing-machine/)
-- **検査**：—
 - **管理ポイント**：弁座の硬さ・肉盛り品質、冷却水路の水圧試験、合わせ面の平面度
 
 ### OP80 弁箱の加工（切削）
@@ -92,7 +88,6 @@ Ni基合金は溶体化処理の後に時効処理を行い、高温での強度
 排気の通路と冷却水路を持つ鋳物の弁箱を加工し、弁棒ガイドの穴を仕上げる。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)、[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：ガイド穴と弁座はめあい部の同軸度、冷却水路の水圧試験、鋳造欠陥
 
 ### OP90 油圧駆動部・空気ばねの加工（切削）
@@ -100,7 +95,6 @@ Ni基合金は溶体化処理の後に時効処理を行い、高温での強度
 弁を押し開ける油圧シリンダとピストン、弁を閉じる空気ばねのシリンダを加工し、内面を仕上げる。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[ホーニング盤](https://ygms3208.github.io/equipment/honing-machine/)
-- **検査**：—
 - **管理ポイント**：内径の精度と粗さ（漏れ）、ピストンとのすき間、シール溝の寸法
 
 ### OP100 組立・作動試験（組立）
@@ -158,4 +152,4 @@ Ni基合金は溶体化処理の後に時効処理を行い、高温での強度
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)
 
 ---
-出典：製造工程図鑑「低速機関排気弁（油圧駆動）の製造工程」https://ygms3208.github.io/parts/low-speed-engine-exhaust-valve/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「低速機関排気弁（油圧駆動）の製造工程」https://ygms3208.github.io/parts/low-speed-engine-exhaust-valve/（更新 2026-12-05、CC BY-NC 4.0）

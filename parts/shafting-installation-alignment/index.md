@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/shafting-installation-alignment/
 description: "軸系の据付け・アライメントは切削の流れでつくられる。全8工程の内容と、使う工作機械・検査機、船体の温度による変形などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 船尾骨材（スタンフレーム）の穴を、両端に軸受台を据えた可搬式の中ぐり機で、軸心線に合わせて中ぐりする。
 
 - **設備**：[可搬式中ぐり機（現地加工）](https://ygms3208.github.io/equipment/portable-line-boring-machine/)
-- **検査**：—
 - **管理ポイント**：穴の同軸度と径、加工中の変形、軸心線との一致
 
 ### OP30 船尾管・軸受の据付け（組立）
@@ -60,7 +59,6 @@ language: ja
 プロペラ軸を船尾側（または船内側）から船尾管に通し、シールを組む。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：軸受・シールの損傷防止、軸の向き、すき間
 
 ### OP50 プロペラの嵌合（油圧押込み）（組立）
@@ -68,7 +66,6 @@ language: ja
 テーパ部に高圧の油を入れてボス穴をわずかに広げながら、油圧ナットでプロペラを決められた距離だけ押し込む（キーを使わない方式）。
 
 - **設備**：[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)
-- **検査**：—
 - **管理ポイント**：押込み量（温度による補正）、押込み荷重、接触面の当たり
 
 ### OP60 中間軸・中間軸受の据付け（組立）
@@ -122,4 +119,4 @@ language: ja
 [自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)
 
 ---
-出典：製造工程図鑑「軸系の据付け・アライメントの製造工程」https://ygms3208.github.io/parts/shafting-installation-alignment/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「軸系の据付け・アライメントの製造工程」https://ygms3208.github.io/parts/shafting-installation-alignment/（更新 2026-12-05、CC BY-NC 4.0）

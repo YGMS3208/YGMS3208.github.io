@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/data-center-medium-voltage-switchgear/
 description: "データセンター用高圧配電盤（メタルクラッド形）はプレス→接合→塗装→成形の流れでつくられる。全11工程の内容と、使う工作機械・検査機、板厚などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 隔壁、扉、放圧板を含む多数の板金部品を切断・曲げする。
 
 - **設備**：[タレットパンチプレス](https://ygms3208.github.io/equipment/turret-punch-press/)、[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)
-- **検査**：—
 - **管理ポイント**：板厚、穴位置、隔壁のすき間
 
 ### OP20 筐体組立（接合）
@@ -44,7 +43,6 @@ language: ja
 区画ごとの隔壁を組み、内部アークで出る高温のガスを決まった方向へ逃がす放圧ダクトと放圧板を組み込む。
 
 - **設備**：[抵抗溶接機（プロジェクション・シーム）](https://ygms3208.github.io/equipment/resistance-welding-machine/)、[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)
-- **検査**：—
 - **管理ポイント**：区画の仕切り（ガスの逃げ道）、扉の強度とロック、直角度
 
 ### OP30 塗装（塗装）
@@ -60,7 +58,6 @@ language: ja
 銅ブスバーを切断・穴あけ・曲げし、角を丸めてから、エポキシ粉体の流動浸漬などで絶縁被覆する。
 
 - **設備**：[ブスバー加工機](https://ygms3208.github.io/equipment/busbar-processing-machine/)、[粉体塗装設備](https://ygms3208.github.io/equipment/powder-coating-line/)
-- **検査**：—
 - **管理ポイント**：被覆の厚さ・ピンホール、角の丸み（電界の集中を避ける）、穴位置
 
 ### OP50 注形絶縁物の製作・組込み（成形）
@@ -76,7 +73,6 @@ language: ja
 真空遮断器を載せる引出し台車とレール、断路用の接触子とシャッタ、インタロックを組み付けて調整する。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：接触子の差込み深さ・接触圧、シャッタの開閉、インタロック（投入中は引き出せないこと）
 
 ### OP70 主回路組立（組立）
@@ -160,4 +156,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「データセンター用高圧配電盤（メタルクラッド形）の製造工程」https://ygms3208.github.io/parts/data-center-medium-voltage-switchgear/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「データセンター用高圧配電盤（メタルクラッド形）の製造工程」https://ygms3208.github.io/parts/data-center-medium-voltage-switchgear/（更新 2026-12-05、CC BY-NC 4.0）

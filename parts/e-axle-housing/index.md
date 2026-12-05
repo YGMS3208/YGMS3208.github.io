@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/e-axle-housing/
 description: "モータ・e-Axleハウジングは鋳造→切削の流れでつくられる。全5工程の内容と、使う工作機械・検査機、鋳巣（水路周り）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -47,7 +47,6 @@ language: ja
 大型ケースをダイカストで鋳造する。
 
 - **設備**：[ダイカストマシン](https://ygms3208.github.io/equipment/die-casting-machine/)
-- **検査**：—
 - **管理ポイント**：鋳巣（水路周り）
 
 ### OP20 X線検査（検査）
@@ -79,7 +78,6 @@ language: ja
 ケースを加熱して膨らませ、ステータを挿入する。
 
 - **設備**：[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)
-- **検査**：—
 - **管理ポイント**：しめしろ、位置
 
 ## この部品で使う設備
@@ -109,4 +107,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)
 
 ---
-出典：製造工程図鑑「モータ・e-Axleハウジングの製造工程」https://ygms3208.github.io/parts/e-axle-housing/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「モータ・e-Axleハウジングの製造工程」https://ygms3208.github.io/parts/e-axle-housing/（更新 2026-12-05、CC BY-NC 4.0）

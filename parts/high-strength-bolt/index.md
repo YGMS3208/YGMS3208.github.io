@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/high-strength-bolt/
 description: "高強度ボルトは鍛造→熱処理→表面処理の流れでつくられる。全6工程の内容と、使う工作機械・検査機、硬さなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -47,7 +47,6 @@ language: ja
 線材を焼鈍して柔らかくし、所定の径に引き抜く。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)、[伸線機](https://ygms3208.github.io/equipment/wire-drawing-machine/)
-- **検査**：—
 - **管理ポイント**：硬さ、線径
 
 ### OP20 冷間圧造（鍛造）
@@ -55,7 +54,6 @@ language: ja
 パーツフォーマで頭部とフランジを多段に圧造する。
 
 - **設備**：[パーツフォーマ（冷間圧造機）](https://ygms3208.github.io/equipment/cold-former/)
-- **検査**：—
 - **管理ポイント**：寸法、割れ、型寿命
 
 ### OP30 ねじ転造（鍛造）
@@ -63,7 +61,6 @@ language: ja
 平ダイスでねじを転造する。
 
 - **設備**：[転造盤](https://ygms3208.github.io/equipment/form-rolling-machine/)
-- **検査**：—
 - **管理ポイント**：ねじ精度、転造割れ
 
 ### OP40 熱処理（熱処理）
@@ -79,7 +76,6 @@ language: ja
 亜鉛フレーク塗装などで防錆する。
 
 - **設備**：[ディップスピン塗装装置](https://ygms3208.github.io/equipment/dip-spin-coater/)
-- **検査**：—
 - **管理ポイント**：膜厚、摩擦係数
 
 ### OP60 全数選別（検査）
@@ -117,4 +113,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「高強度ボルトの製造工程」https://ygms3208.github.io/parts/high-strength-bolt/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「高強度ボルトの製造工程」https://ygms3208.github.io/parts/high-strength-bolt/（更新 2026-12-05、CC BY-NC 4.0）

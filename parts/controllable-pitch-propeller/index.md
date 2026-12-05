@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/controllable-pitch-propeller/
 description: "可変ピッチプロペラ（ハブ・翼・油圧機構）は鋳造→熱処理→切削の流れでつくられる。全9工程の内容と、使う工作機械・検査機、鋳造欠陥などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 ハブ本体と翼を別々に鋳造する。翼は根元にハブへボルトで留めるフランジを持つ。
 
 - **設備**：[自硬性砂型造型設備（大型鋳物）](https://ygms3208.github.io/equipment/no-bake-sand-molding/)、[溶解炉](https://ygms3208.github.io/equipment/melting-furnace/)
-- **検査**：—
 - **管理ポイント**：鋳造欠陥、化学成分、フランジ部の健全性
 
 ### OP20 熱処理・鋳物検査（熱処理）
@@ -52,7 +51,6 @@ language: ja
 立形旋盤でハブの外形、端面、内部の油圧シリンダ部を削る。
 
 - **設備**：[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：内径と端面の直角度、シリンダ部の径、肉厚
 
 ### OP40 翼取付け座の加工（切削）
@@ -68,7 +66,6 @@ language: ja
 翼面を5軸機で削り、根元のフランジ面とボルト穴を仕上げる。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：翼面形状・ピッチ、フランジ面とボルト穴の位置、翼ごとの重量差
 
 ### OP60 内部機構部品の加工（切削）
@@ -76,7 +73,6 @@ language: ja
 サーボピストン、翼を回すクランクリングやヨーク、案内部品を加工し、油圧シリンダの内面を仕上げる。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)、[ホーニング盤](https://ygms3208.github.io/equipment/honing-machine/)
-- **検査**：—
 - **管理ポイント**：油圧部の精度（漏れ）、すき間、作動部の硬さ
 
 ### OP70 組立（組立）
@@ -84,7 +80,6 @@ language: ja
 内部機構と翼をハブに組み込み、翼ボルトを決められた力で締める。
 
 - **設備**：[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)、[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：翼ボルトの締付け力、シールの組込み、機構の動き
 
 ### OP80 圧力・作動試験（検査）
@@ -150,4 +145,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「可変ピッチプロペラ（ハブ・翼・油圧機構）の製造工程」https://ygms3208.github.io/parts/controllable-pitch-propeller/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「可変ピッチプロペラ（ハブ・翼・油圧機構）の製造工程」https://ygms3208.github.io/parts/controllable-pitch-propeller/（更新 2026-12-05、CC BY-NC 4.0）

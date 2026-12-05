@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/gear-mass-production/
 description: "自動車の変速機・減速機、建設機械、産業用減速機、ロボットの減速機などに使う中小形の歯車を、専用のラインで月に数千〜数万個つくる。鍛造から歯切り・浸炭焼入れ・歯面研削までを流れ作業でつなぎ、工程ごとの寸法の管理と全数のかみあい検査で品質を保証する。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-06
-updated: 2026-11-25
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -45,7 +45,6 @@ language: ja
 棒鋼を切断・加熱し、プレスで歯車の形に近いブランクに鍛造する。材料の無駄を減らし、繊維状の組織（鍛流線）を歯に沿わせて強くする。
 
 - **設備**：[ビレットシャー・切断機](https://ygms3208.github.io/equipment/billet-cutting-machine/)、[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)、[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：重量のばらつき、欠肉・スケール
 
 ### OP20 等温焼鈍（焼ならし）（熱処理）
@@ -77,7 +76,6 @@ language: ja
 歯の端に残ったバリを取り、角を面取りする。バリが残ると、焼入れで硬くなって欠けたり、かみあいで傷を付けたりする。
 
 - **設備**：[歯車面取り・バリ取り機](https://ygms3208.github.io/equipment/gear-chamfering-machine/)
-- **検査**：—
 - **管理ポイント**：面取りの大きさ、二次バリ
 
 ### OP60 シェービング（歯車）
@@ -195,4 +193,4 @@ language: ja
 図をドラッグすると向きを変えられます。歯の形と、ピッチ円（点線）どうしがすべらずに転がる様子を、好きな角度から確かめてください。
 
 ---
-出典：製造工程図鑑「量産歯車の製造工程」https://ygms3208.github.io/parts/gear-mass-production/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「量産歯車の製造工程」https://ygms3208.github.io/parts/gear-mass-production/（更新 2026-12-05、CC BY-NC 4.0）

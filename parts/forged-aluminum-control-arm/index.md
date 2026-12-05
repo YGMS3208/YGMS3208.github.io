@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/forged-aluminum-control-arm/
 description: "アルミ鍛造アームは鍛造→熱処理→切削の流れでつくられる。全6工程の内容と、使う工作機械・検査機、加熱温度（温度域が狭い）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -47,7 +47,6 @@ language: ja
 押出材や鋳造ビレットを切断し、加熱する。
 
 - **設備**：[ビレットシャー・切断機](https://ygms3208.github.io/equipment/billet-cutting-machine/)、[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)
-- **検査**：—
 - **管理ポイント**：加熱温度（温度域が狭い）
 
 ### OP20 熱間鍛造（鍛造）
@@ -55,7 +54,6 @@ language: ja
 前成形（ロール・ベンダ）後に型鍛造する。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：欠肉・かぶり、温度管理
 
 ### OP30 トリミング（鍛造）
@@ -63,7 +61,6 @@ language: ja
 バリを抜く。
 
 - **設備**：[トリミングプレス](https://ygms3208.github.io/equipment/trim-press/)
-- **検査**：—
 - **管理ポイント**：変形
 
 ### OP40 熱処理（T6）（熱処理）
@@ -79,7 +76,6 @@ language: ja
 ブッシュ穴・ボールジョイント穴を加工する。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：穴位置・径
 
 ### OP60 探傷・検査（検査）
@@ -119,4 +115,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「アルミ鍛造アームの製造工程」https://ygms3208.github.io/parts/forged-aluminum-control-arm/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「アルミ鍛造アームの製造工程」https://ygms3208.github.io/parts/forged-aluminum-control-arm/（更新 2026-12-05、CC BY-NC 4.0）

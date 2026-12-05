@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-cast-iron/
 description: "鋳鉄（ねずみ鋳鉄（FC）・球状黒鉛鋳鉄（FCD））の特徴と削り方。エンジンブロック・ブレーキ部品・工作機械のベッドやコラムに使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）
-
-鋳鉄は炭素を 2%以上含む鉄の鋳物で、ねずみ鋳鉄（FC）は黒鉛が片状、球状黒鉛鋳鉄（FCD、ダクタイル鋳鉄）は球状になっている。エンジンブロック・ブレーキ部品・工作機械のベッドやコラムに使う。FC は切りくずが粉状に細かく切れて削りやすく、振動を吸収する。FCD は強く粘りがあるぶん、FC より削りにくい。
 
 **答え：**鋳鉄は炭素を 2%以上含む鉄の鋳物で、ねずみ鋳鉄（FC）は黒鉛が片状、球状黒鉛鋳鉄（FCD、ダクタイル鋳鉄）は球状になっている。エンジンブロック・ブレーキ部品・工作機械のベッドやコラムに使う。FC は切りくずが粉状に細かく切れて削りやすく、振動を吸収する。FCD は強く粘りがあるぶん、FC より削りにくい。
 
@@ -125,4 +123,4 @@ FC は乾式が多いが、粉じんと熱変位の対策でミストや水溶�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-cast-iron/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「鋳鉄（FC・FCD）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-cast-iron/（更新 2026-12-05、CC BY-NC 4.0）

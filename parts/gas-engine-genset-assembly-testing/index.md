@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/gas-engine-genset-assembly-testing/
 description: "ガスエンジン発電設備組立・試験は実装の流れでつくられる。全7工程の内容と、使う工作機械・検査機、ボルト軸力などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 ブロックにクランク軸・ピストン・シリンダヘッドを組む。工程はディーゼル機関とほぼ同じで、シリンダヘッドには点火プラグ用のスリーブを組み込む。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)、[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)、[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：ボルト軸力、プラグ穴のシール、締付けの順序
 
 ### OP20 副室・ガス供給弁の取付け（組立）
@@ -122,4 +121,4 @@ language: ja
 [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[電子部品の実装（基板実装・SMT・はんだ付け）とは](https://ygms3208.github.io/methods/electronics-assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「ガスエンジン発電設備 組立・試験の製造工程」https://ygms3208.github.io/parts/gas-engine-genset-assembly-testing/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ガスエンジン発電設備 組立・試験の製造工程」https://ygms3208.github.io/parts/gas-engine-genset-assembly-testing/（更新 2026-12-05、CC BY-NC 4.0）

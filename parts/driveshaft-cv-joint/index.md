@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/driveshaft-cv-joint/
 description: "ドライブシャフト（等速ジョイント）は鍛造→切削→熱処理→研削の流れでつくられる。全8工程の内容と、使う工作機械・検査機、溝形状などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -49,7 +49,6 @@ language: ja
 熱間鍛造後、冷間しごきでボール溝をほぼ最終形状まで成形する。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)、[冷間鍛造プレス](https://ygms3208.github.io/equipment/cold-forging-press/)
-- **検査**：—
 - **管理ポイント**：溝形状、寸法
 
 ### OP20 外輪旋削・スプライン転造（切削）
@@ -57,7 +56,6 @@ language: ja
 外輪の軸部を旋削し、スプラインを転造する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[転造盤](https://ygms3208.github.io/equipment/form-rolling-machine/)
-- **検査**：—
 - **管理ポイント**：振れ、オーバーピン寸法
 
 ### OP30 高周波焼入れ（熱処理）
@@ -65,7 +63,6 @@ language: ja
 ボール溝と軸部を高周波焼入れする。
 
 - **設備**：[高周波焼入れ装置](https://ygms3208.github.io/equipment/induction-hardening-machine/)
-- **検査**：—
 - **管理ポイント**：硬化層深さ、焼割れ
 
 ### OP40 ボール溝仕上げ（研削）
@@ -81,7 +78,6 @@ language: ja
 内輪は鍛造→旋削→焼入れ→研削、ケージは鋼管→窓抜き→熱処理→研削でつくる。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[順送プレス](https://ygms3208.github.io/equipment/progressive-die-press/)、[円筒研削盤](https://ygms3208.github.io/equipment/cylindrical-grinder/)
-- **検査**：—
 - **管理ポイント**：球面形状、窓寸法
 
 ### OP60 ボール製造（研削）
@@ -89,7 +85,6 @@ language: ja
 線材を冷間圧造で球にし、熱処理後に研削・ラッピングで真球にする。
 
 - **設備**：[パーツフォーマ（冷間圧造機）](https://ygms3208.github.io/equipment/cold-former/)、[ボール研削盤](https://ygms3208.github.io/equipment/steel-ball-grinder/)
-- **検査**：—
 - **管理ポイント**：真球度、径のばらつき
 
 ### OP70 組立（組立）
@@ -97,7 +92,6 @@ language: ja
 ボールを組み込み、グリースを定量封入し、ブーツをバンドで締める。
 
 - **設備**：[液体充填装置](https://ygms3208.github.io/equipment/fluid-filling-machine/)、[かしめ機](https://ygms3208.github.io/equipment/staking-machine/)
-- **検査**：—
 - **管理ポイント**：グリース量、バンド締付け
 
 ### OP80 検査（検査）
@@ -147,4 +141,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「ドライブシャフト（等速ジョイント）の製造工程」https://ygms3208.github.io/parts/driveshaft-cv-joint/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ドライブシャフト（等速ジョイント）の製造工程」https://ygms3208.github.io/parts/driveshaft-cv-joint/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/defects-turning/
 description: "NC旋盤の加工不良を症状から原因と対策へ。寸法が少しずつ動く、テーパになる、真円度が出ない、面粗さが出ない、びびる、切りくずが絡む、工具がすぐ欠ける、端面の中心にへそ、薄肉が変形する、ねじが合わない。数字の目安付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず
-
-旋削の不良の多くは、工具の摩耗、工作物のたわみ（突出しと支え方）、熱、切りくずの4つから来る。寸法が少しずつ動くなら摩耗と熱、テーパになるなら工作物のたわみか心押しの芯ずれ、面が荒れるなら送りとノーズ半径と構成刃先、びびるなら突出しと回転数を最初に疑う。
 
 **答え：**旋削の不良の多くは、工具の摩耗、工作物のたわみ（突出しと支え方）、熱、切りくずの4つから来る。寸法が少しずつ動くなら摩耗と熱、テーパになるなら工作物のたわみか心押しの芯ずれ、面が荒れるなら送りとノーズ半径と構成刃先、びびるなら突出しと回転数を最初に疑う。
 
@@ -227,4 +225,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず」https://ygms3208.github.io/machine-tools/guide/defects-turning/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「旋削の加工不良と対策：寸法ばらつき・テーパ・面粗さ・びびり・切りくず」https://ygms3208.github.io/machine-tools/guide/defects-turning/（更新 2026-12-05、CC BY-NC 4.0）

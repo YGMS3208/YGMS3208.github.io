@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/connecting-rod/
 description: "コネクティングロッドは鍛造→研削→切削→接合の流れでつくられる。全7工程の内容と、使う工作機械・検査機、欠肉などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -49,7 +49,6 @@ language: ja
 棒鋼を加熱し、ロッド形状に鍛造する。
 
 - **設備**：[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)、[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：欠肉、重量ばらつき
 
 ### OP20 バリ抜き・ショット・探傷（鍛造）
@@ -65,7 +64,6 @@ language: ja
 大端・小端の両面を同時研削し、厚さと平行度を出す。
 
 - **設備**：[両頭平面研削盤](https://ygms3208.github.io/equipment/double-disc-grinder/)
-- **検査**：—
 - **管理ポイント**：厚さ、平行度
 
 ### OP40 大端・小端穴、ボルト穴加工（切削）
@@ -73,7 +71,6 @@ language: ja
 大端・小端穴を荒加工し、ボルト穴とねじを加工する。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)、[トランスファーマシン・専用機](https://ygms3208.github.io/equipment/transfer-machine/)
-- **検査**：—
 - **管理ポイント**：中心間距離、ねじ精度
 
 ### OP50 破断分割（クラッキング）（接合）
@@ -81,7 +78,6 @@ language: ja
 大端部の内側にレーザでノッチを入れ、くさびで引張って破断させ、キャップと本体に分ける。破断面の凹凸で位置が決まる。
 
 - **設備**：[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)、[破断分割装置](https://ygms3208.github.io/equipment/fracture-splitting-machine/)
-- **検査**：—
 - **管理ポイント**：破断面の欠け・異物、再組付け精度
 
 ### OP60 ボルト締結・大端仕上げ（研削）
@@ -141,4 +137,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[専用機・トランスファーマシンの構造と仕組み](https://ygms3208.github.io/machine-tools/transfer-machine/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「コネクティングロッドの製造工程」https://ygms3208.github.io/parts/connecting-rod/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「コネクティングロッドの製造工程」https://ygms3208.github.io/parts/connecting-rod/（更新 2026-12-05、CC BY-NC 4.0）

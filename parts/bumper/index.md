@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/bumper/
 description: "バンパーは成形→表面処理→塗装→切削の流れでつくられる。全6工程の内容と、使う工作機械・検査機、ウェルドラインなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ PP＋タルク＋エラストマ
 大型射出成形機で成形する。ホットランナの多点ゲートで流れを制御する。
 
 - **設備**：[射出成形機](https://ygms3208.github.io/equipment/injection-molding-machine/)、[ハンドリングロボット](https://ygms3208.github.io/equipment/material-handling-robot/)
-- **検査**：—
 - **管理ポイント**：ウェルドライン、ひけ、反り、寸法
 
 ### OP20 前処理（表面処理）
@@ -44,7 +43,6 @@ PP＋タルク＋エラストマ
 洗浄し、PPに塗料が付くよう火炎やプラズマで表面を活性化する。
 
 - **設備**：[洗浄機](https://ygms3208.github.io/equipment/parts-washer/)、[火炎・プラズマ処理装置](https://ygms3208.github.io/equipment/flame-plasma-treatment-system/)
-- **検査**：—
 - **管理ポイント**：濡れ性、清浄度
 
 ### OP30 塗装（塗装）
@@ -52,7 +50,6 @@ PP＋タルク＋エラストマ
 プライマー・ベース・クリアを塗り、80〜90℃の低温で焼き付ける。
 
 - **設備**：[塗装ロボット](https://ygms3208.github.io/equipment/painting-robot/)、[塗装ブース](https://ygms3208.github.io/equipment/paint-booth/)、[乾燥・焼付炉](https://ygms3208.github.io/equipment/paint-curing-oven/)
-- **検査**：—
 - **管理ポイント**：車体色との色合わせ、ブツ、密着
 
 ### OP40 穴あけ（切削）
@@ -60,7 +57,6 @@ PP＋タルク＋エラストマ
 駐車センサやウォッシャの穴を超音波パンチであける。
 
 - **設備**：[超音波カッタ・ウォータジェット](https://ygms3208.github.io/equipment/ultrasonic-waterjet-cutter/)
-- **検査**：—
 - **管理ポイント**：穴位置、白化
 
 ### OP50 組付け（組立）
@@ -68,7 +64,6 @@ PP＋タルク＋エラストマ
 リインフォースやブラケット、センサを取り付ける。
 
 - **設備**：[超音波溶接機](https://ygms3208.github.io/equipment/ultrasonic-welding-machine/)、[樹脂溶着機](https://ygms3208.github.io/equipment/plastic-welding-machine/)
-- **検査**：—
 - **管理ポイント**：溶着強度
 
 ### OP60 検査（検査）
@@ -116,4 +111,4 @@ PP＋タルク＋エラストマ
 [樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[ロボットによるワーク着脱の構造と仕組み](https://ygms3208.github.io/machine-tools/automation/robot-loading/)
 
 ---
-出典：製造工程図鑑「バンパーの製造工程」https://ygms3208.github.io/parts/bumper/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「バンパーの製造工程」https://ygms3208.github.io/parts/bumper/（更新 2026-12-05、CC BY-NC 4.0）

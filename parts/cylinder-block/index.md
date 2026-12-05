@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/cylinder-block/
 description: "シリンダーブロックは鋳造→熱処理→切削→表面処理→…の流れでつくられる。全14工程の内容と、使う工作機械・検査機、水素量などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -63,7 +63,6 @@ language: ja
 鋳鉄ライナーを金型にセットし、溶湯を高速で射出して鋳ぐるむ。高強度品は低圧鋳造や砂型を使う。
 
 - **設備**：[ダイカストマシン](https://ygms3208.github.io/equipment/die-casting-machine/)、[ハンドリングロボット](https://ygms3208.github.io/equipment/material-handling-robot/)
-- **検査**：—
 - **管理ポイント**：鋳巣（ガス巻込み・引け巣）、金型温度、高速射出（4〜6m/s）、ライナー密着
 
 ### OP30 トリミング・ショット（鋳造）
@@ -71,7 +70,6 @@ language: ja
 湯口・オーバーフロー・バリを除き、ショットで表面を整える。
 
 - **設備**：[トリミングプレス](https://ygms3208.github.io/equipment/trim-press/)、[ショットブラスト機](https://ygms3208.github.io/equipment/shot-blasting-machine/)
-- **検査**：—
 - **管理ポイント**：切断面の欠け、変形
 
 ### OP40 熱処理（T5／T6）（熱処理）
@@ -95,7 +93,6 @@ language: ja
 以降の全工程の基準となる面と基準穴（ロケートピン穴）を加工する。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：基準穴の位置・径、基準面の平面度
 
 ### OP70 荒加工（面削・ボア荒・穴あけ）（切削）
@@ -103,7 +100,6 @@ language: ja
 6面の荒加工、ボア荒、ボルト穴、油路・水路を加工する。量産ラインは横形MCを10〜20台並べてガントリーローダでつなぐ。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)、[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)、[トランスファーマシン・専用機](https://ygms3208.github.io/equipment/transfer-machine/)
-- **検査**：—
 - **管理ポイント**：穴位置、油路の貫通、切粉の残留
 
 ### OP80 クランクジャーナル穴ラインボーリング（切削）
@@ -127,7 +123,6 @@ language: ja
 ライナーの代わりに、ボア内面へ鉄系の溶射皮膜をつける。冷却性と軽量化に有利。
 
 - **設備**：[溶射装置](https://ygms3208.github.io/equipment/thermal-spray-system/)
-- **検査**：—
 - **管理ポイント**：皮膜の密着強度、気孔率、膜厚
 
 ### OP110 ボアホーニング（研削）
@@ -221,4 +216,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[ロボットによるワーク着脱の構造と仕組み](https://ygms3208.github.io/machine-tools/automation/robot-loading/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[専用機・トランスファーマシンの構造と仕組み](https://ygms3208.github.io/machine-tools/transfer-machine/)
 
 ---
-出典：製造工程図鑑「シリンダーブロックの製造工程」https://ygms3208.github.io/parts/cylinder-block/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「シリンダーブロックの製造工程」https://ygms3208.github.io/parts/cylinder-block/（更新 2026-12-05、CC BY-NC 4.0）

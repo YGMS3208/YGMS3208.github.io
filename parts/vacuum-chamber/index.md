@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/vacuum-chamber/
 description: "ウエハを入れて真空の中で成膜やエッチングを行う箱。アルミの厚いブロックから削り出すか、ステンレスの板を溶接してつくる。Oリングで封じるシール面の面粗さと平面度、表面処理と洗浄、ヘリウムリーク試験で真空を保証する。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 ブロックから内部の空間とポートを荒く削り、必要なら焼鈍で残留応力を下げる。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)、[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)
-- **検査**：—
 - **管理ポイント**：そり
 
 ### OP30 仕上げ加工（切削）
@@ -125,4 +124,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)
 
 ---
-出典：製造工程図鑑「真空チャンバの製造工程」https://ygms3208.github.io/parts/vacuum-chamber/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「真空チャンバの製造工程」https://ygms3208.github.io/parts/vacuum-chamber/（更新 2026-12-05、CC BY-NC 4.0）

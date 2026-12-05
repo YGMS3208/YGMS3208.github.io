@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/track-link/
 description: "油圧ショベルやブルドーザの履帯（キャタピラ）をつなぐ鍛造の部品。ピンとブシュで左右のリンクをつなぎ、上面を転輪が転がる。砂や石の中で摩耗と衝撃を受け続けるため、上面を焼入れして硬くし、穴はピンを圧入できる精度で仕上げる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -43,7 +43,6 @@ language: ja
 棒材を加熱して型鍛造し、外周のバリを打ち抜く。
 
 - **設備**：[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)、[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)、[トリミングプレス](https://ygms3208.github.io/equipment/trim-press/)
-- **検査**：—
 - **管理ポイント**：形、かぶり・欠肉
 
 ### OP20 焼入れ・焼戻し（全体）（熱処理）
@@ -75,7 +74,6 @@ language: ja
 左右のリンクにピンとブシュを圧入し、シールを入れてつなぐ。圧入力を全数記録する。
 
 - **設備**：[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)
-- **検査**：—
 - **管理ポイント**：圧入荷重、リンクの平行
 
 ### OP60 検査（検査）
@@ -121,4 +119,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[専用機・トランスファーマシンの構造と仕組み](https://ygms3208.github.io/machine-tools/transfer-machine/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「履帯リンクの製造工程」https://ygms3208.github.io/parts/track-link/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「履帯リンクの製造工程」https://ygms3208.github.io/parts/track-link/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-a6061/
 description: "A6061（Al-Mg-Si 系アルミニウム合金（熱処理形））の特徴と削り方。強さ・さびにくさ・削りやすさのバランスがよく、装置の部品・治具・自動車や半導体装置の部品など、アルミの削り出しでもっとも。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # A6061：特徴と削り方（切削条件の目安・トラブル対策）
-
-A6061 は Mg と Si を含む熱処理形のアルミ合金で、T6（溶体化・人工時効）で引張強さ 260 MPa 以上になる。強さ・さびにくさ・削りやすさのバランスがよく、装置の部品・治具・自動車や半導体装置の部品など、アルミの削り出しでもっとも多く使われる。
 
 **答え：**A6061 は Mg と Si を含む熱処理形のアルミ合金で、T6（溶体化・人工時効）で引張強さ 260 MPa 以上になる。強さ・さびにくさ・削りやすさのバランスがよく、装置の部品・治具・自動車や半導体装置の部品など、アルミの削り出しでもっとも多く使われる。
 
@@ -122,4 +120,4 @@ A6063 は押出しに向き、サッシや形材に使う。強さは A6061 よ�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「A6061：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-a6061/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「A6061：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-a6061/（更新 2026-12-05、CC BY-NC 4.0）

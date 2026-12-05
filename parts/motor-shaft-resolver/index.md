@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/motor-shaft-resolver/
 description: "モータシャフト（中空）・レゾルバは鍛造→切削→歯切り→熱処理→…の流れでつくられる。全7工程の内容と、使う工作機械・検査機、肉厚の偏りなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 鋼管を冷間鍛造で絞るか、中実材を鍛造してからガンドリルで貫通穴をあける。
 
 - **設備**：[冷間鍛造プレス](https://ygms3208.github.io/equipment/cold-forging-press/)、[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：肉厚の偏り、穴の曲がり
 
 ### OP20 旋削（切削）
@@ -126,4 +125,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「モータシャフト（中空）・レゾルバの製造工程」https://ygms3208.github.io/parts/motor-shaft-resolver/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「モータシャフト（中空）・レゾルバの製造工程」https://ygms3208.github.io/parts/motor-shaft-resolver/（更新 2026-12-05、CC BY-NC 4.0）

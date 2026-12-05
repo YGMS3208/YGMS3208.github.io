@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-scm415/
 description: "SCM415・SCM420（浸炭用の機械構造用合金鋼（肌焼鋼））の特徴と削り方。変速機の歯車・シャフト・等速ジョイントなど、自動車の駆動系の多くがこの材料。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）
-
-SCM415・SCM420 は炭素を 0.2%前後に抑えた浸炭用の合金鋼（肌焼鋼）で、表面に炭素をしみ込ませて焼入れすると、表面は HRC 58〜62、中は粘い状態になる。変速機の歯車・シャフト・等速ジョイントなど、自動車の駆動系の多くがこの材料。浸炭前のやわらかい状態で削り、浸炭後は研削や焼入れ鋼旋削で仕上げる。
 
 **答え：**SCM415・SCM420 は炭素を 0.2%前後に抑えた浸炭用の合金鋼（肌焼鋼）で、表面に炭素をしみ込ませて焼入れすると、表面は HRC 58〜62、中は粘い状態になる。変速機の歯車・シャフト・等速ジョイントなど、自動車の駆動系の多くがこの材料。浸炭前のやわらかい状態で削り、浸炭後は研削や焼入れ鋼旋削で仕上げる。
 
@@ -126,4 +124,4 @@ SCM415・SCM420 は炭素を 0.2%前後に抑えた浸炭用の合金鋼（肌�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-scm415/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SCM415・SCM420（浸炭鋼）：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-scm415/（更新 2026-12-05、CC BY-NC 4.0）

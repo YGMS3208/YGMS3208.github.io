@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-suj2/
 description: "SUJ2（高炭素クロム軸受鋼）の特徴と削り方。軸受の内輪・外輪・玉・ころのほか、リニアガイドのレール、ゲージ、ピンにも使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SUJ2：特徴と削り方（切削条件の目安・トラブル対策）
-
-SUJ2 は炭素約1%・クロム約1.5%の軸受鋼で、焼入れ・焼戻しで HRC 58〜64 になり、転がり疲れに強い。軸受の内輪・外輪・玉・ころのほか、リニアガイドのレール、ゲージ、ピンにも使う。焼なまし（球状化）した状態で削り、焼入れ後は研削・超仕上げで仕上げる。
 
 **答え：**SUJ2 は炭素約1%・クロム約1.5%の軸受鋼で、焼入れ・焼戻しで HRC 58〜64 になり、転がり疲れに強い。軸受の内輪・外輪・玉・ころのほか、リニアガイドのレール、ゲージ、ピンにも使う。焼なまし（球状化）した状態で削り、焼入れ後は研削・超仕上げで仕上げる。
 
@@ -119,4 +117,4 @@ CBN で焼入れ鋼旋削すれば削れる。ドリルやタップは難しい�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SUJ2：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-suj2/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SUJ2：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-suj2/（更新 2026-12-05、CC BY-NC 4.0）

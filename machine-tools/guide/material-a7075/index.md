@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-a7075/
 description: "A7075（Al-Zn-Mg-Cu 系アルミニウム合金（超々ジュラルミン））の特徴と削り方。航空機の構造部品、スポーツ用品、強さが要る治具・金型（試作型）に使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # A7075：特徴と削り方（切削条件の目安・トラブル対策）
-
-A7075 は亜鉛・マグネシウム・銅を含む超々ジュラルミンで、T6 で引張強さ 500 MPa を超え、アルミ合金でもっとも強い部類。航空機の構造部品、スポーツ用品、強さが要る治具・金型（試作型）に使う。削りやすいが、さびやすく、溶接には向かない。
 
 **答え：**A7075 は亜鉛・マグネシウム・銅を含む超々ジュラルミンで、T6 で引張強さ 500 MPa を超え、アルミ合金でもっとも強い部類。航空機の構造部品、スポーツ用品、強さが要る治具・金型（試作型）に使う。削りやすいが、さびやすく、溶接には向かない。
 
@@ -117,4 +115,4 @@ A2017 は銅を主に含むジュラルミンで、T4 で 350 MPa 前後。A7075
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「A7075：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-a7075/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「A7075：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-a7075/（更新 2026-12-05、CC BY-NC 4.0）

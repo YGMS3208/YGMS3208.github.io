@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/e-axle-assembly/
 description: "e-Axle組立・試験は減速機サブ組立→ロータ挿入→インバータ結合の流れでつくられる。全5工程の内容と、使う工作機械・検査機、圧入荷重などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ e-Axle組立・試験
 ギヤ・軸受・デフを組み付ける。
 
 - **設備**：[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)
-- **検査**：—
 - **管理ポイント**：圧入荷重
 
 ### OP20 ロータ挿入（組立）
@@ -44,7 +43,6 @@ e-Axle組立・試験
 強い磁力でロータがステータに吸い付くため、治具で芯出ししながら挿入する。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：接触による傷、同軸
 
 ### OP30 インバータ結合（組立）
@@ -52,7 +50,6 @@ e-Axle組立・試験
 インバータを搭載し、三相バスバーを接続する。
 
 - **設備**：[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：接続トルク
 
 ### OP40 油充填・リーク（検査）
@@ -96,4 +93,4 @@ e-Axle組立・試験
 [組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「e-Axle組立・試験の製造工程」https://ygms3208.github.io/parts/e-axle-assembly/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「e-Axle組立・試験の製造工程」https://ygms3208.github.io/parts/e-axle-assembly/（更新 2026-12-05、CC BY-NC 4.0）

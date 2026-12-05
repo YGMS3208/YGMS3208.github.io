@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-skd61/
 description: "SKD61（熱間金型用の合金工具鋼）の特徴と削り方。ダイカスト型・熱間鍛造型・押出し型に使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SKD61：特徴と削り方（切削条件の目安・トラブル対策）
-
-SKD61 は Cr 約5%・Mo・V を含む熱間金型用ダイス鋼で、高温でも強さが落ちにくく、熱割れ（ヒートチェック）に強い。ダイカスト型・熱間鍛造型・押出し型に使う。焼入れ・焼戻しで HRC 45〜52 にして使い、荒加工は焼なまし材、仕上げは焼入れ後に行うことが多い。
 
 **答え：**SKD61 は Cr 約5%・Mo・V を含む熱間金型用ダイス鋼で、高温でも強さが落ちにくく、熱割れ（ヒートチェック）に強い。ダイカスト型・熱間鍛造型・押出し型に使う。焼入れ・焼戻しで HRC 45〜52 にして使い、荒加工は焼なまし材、仕上げは焼入れ後に行うことが多い。
 
@@ -103,4 +101,4 @@ HRC 44〜48 前後が目安。高くすると摩耗に強いが割れやすく�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SKD61：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-skd61/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SKD61：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-skd61/（更新 2026-12-05、CC BY-NC 4.0）

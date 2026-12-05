@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/subframe/
 description: "サスペンションメンバ（サブフレーム）はプレス→接合→塗装の流れでつくられる。全5工程の内容と、使う工作機械・検査機、割れなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 構成部品をトランスファ・タンデムでプレスする。
 
 - **設備**：[トランスファープレス](https://ygms3208.github.io/equipment/transfer-press/)
-- **検査**：—
 - **管理ポイント**：割れ、寸法
 
 ### OP20 アーク溶接（接合）
@@ -52,7 +51,6 @@ language: ja
 取付ブラケットとカラーを溶接する。
 
 - **設備**：[アーク溶接ロボット](https://ygms3208.github.io/equipment/arc-welding-robot/)
-- **検査**：—
 - **管理ポイント**：取付位置
 
 ### OP40 電着塗装（塗装）
@@ -60,7 +58,6 @@ language: ja
 防錆塗装する。
 
 - **設備**：[電着塗装設備](https://ygms3208.github.io/equipment/electrocoating-line/)
-- **検査**：—
 - **管理ポイント**：膜厚
 
 ### OP50 精度検査（検査）
@@ -92,4 +89,4 @@ language: ja
 [プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車の塗装とは](https://ygms3208.github.io/methods/painting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「サスペンションメンバ（サブフレーム）の製造工程」https://ygms3208.github.io/parts/subframe/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「サスペンションメンバ（サブフレーム）の製造工程」https://ygms3208.github.io/parts/subframe/（更新 2026-12-05、CC BY-NC 4.0）

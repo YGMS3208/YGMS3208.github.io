@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/medium-speed-fuel-injection-pump/
 description: "中速機関燃料噴射ポンプ（プランジャ・バレル）は切削→熱処理→研削の流れでつくられる。全9工程の内容と、使う工作機械・検査機、削り代などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 棒材からプランジャとバレルの外形・内径を旋削し、バレルには燃料が出入りする小穴（スピルポート）をあける。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)
-- **検査**：—
 - **管理ポイント**：削り代、小穴の位置、内径の真直度
 
 ### OP20 リードの加工（切削）
@@ -44,7 +43,6 @@ language: ja
 プランジャを回すと噴射量が変わるよう、外周に斜めの切欠き（リード）を加工する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：リードの角度と位置（噴射量の基準）、プランジャ上端からの距離、縁のバリ
 
 ### OP30 焼入れ・サブゼロ・焼戻し（熱処理）
@@ -52,7 +50,6 @@ language: ja
 真空炉で焼き入れ、寸法が時間とともに変わらないよう低温処理（サブゼロ）をしてから焼き戻す。
 
 - **設備**：[真空浸炭炉](https://ygms3208.github.io/equipment/vacuum-carburizing-furnace/)、[焼戻し炉](https://ygms3208.github.io/equipment/tempering-furnace/)
-- **検査**：—
 - **管理ポイント**：硬さ（HRC60前後）、残留オーステナイト、ひずみ
 
 ### OP40 精密研削（研削）
@@ -84,7 +81,6 @@ language: ja
 鍛鋼の本体に、バレルがはまる穴、燃料の吸入・吐出の通路、取付面を加工し、交差穴の角のバリを取る。
 
 - **設備**：[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)、[バリ取り装置](https://ygms3208.github.io/equipment/deburring-machine/)
-- **検査**：—
 - **管理ポイント**：穴の位置と同軸度、交差部のバリ、耐圧
 
 ### OP80 組立（組立）
@@ -92,7 +88,6 @@ language: ja
 本体にバレル・プランジャ、吐出弁、ローラ付きのタペット、噴射量を変えるラックと歯車を組み付ける。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)、[ナットランナー](https://ygms3208.github.io/equipment/nutrunner/)
-- **検査**：—
 - **管理ポイント**：締付けトルク、ラックの動きの軽さ、清浄度
 
 ### OP90 噴射量の調整試験（検査）
@@ -144,4 +139,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)[センタレス研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/centerless-grinder/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)
 
 ---
-出典：製造工程図鑑「中速機関燃料噴射ポンプ（プランジャ・バレル）の製造工程」https://ygms3208.github.io/parts/medium-speed-fuel-injection-pump/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「中速機関燃料噴射ポンプ（プランジャ・バレル）の製造工程」https://ygms3208.github.io/parts/medium-speed-fuel-injection-pump/（更新 2026-12-05、CC BY-NC 4.0）

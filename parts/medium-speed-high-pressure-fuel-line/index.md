@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/medium-speed-high-pressure-fuel-line/
 description: "中速機関高圧燃料管・コモンレールは鍛造→切削→表面処理の流れでつくられる。全8工程の内容と、使う工作機械・検査機、内面の傷・へこみなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 管の端を据え込んで継手のシール面になる頭部をつくるか、継手を溶接・ねじ止めする。
 
 - **設備**：[冷間鍛造プレス](https://ygms3208.github.io/equipment/cold-forging-press/)
-- **検査**：—
 - **管理ポイント**：頭部の形状、内面のしわ（割れの起点）、シール面の粗さ
 
 ### OP30 曲げ加工（鍛造）
@@ -52,7 +51,6 @@ language: ja
 機関の配置に合わせて、厚肉管を3次元に曲げる。
 
 - **設備**：[パイプベンダー](https://ygms3208.github.io/equipment/tube-bender/)
-- **検査**：—
 - **管理ポイント**：曲げ形状、断面の偏平、内側のしわ
 
 ### OP40 蓄圧器の加工（切削）
@@ -60,7 +58,6 @@ language: ja
 鍛鋼の蓄圧器に長い主穴をガンドリルであけ、接続口の交差穴とねじを加工して、交差部の角のバリを取って丸める。
 
 - **設備**：[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)、[横形マシニングセンタ](https://ygms3208.github.io/equipment/horizontal-machining-center/)、[バリ取り装置](https://ygms3208.github.io/equipment/deburring-machine/)
-- **検査**：—
 - **管理ポイント**：交差部の角の形、主穴の内面粗さ、残留バリ
 
 ### OP50 自緊処理（鍛造）
@@ -68,7 +65,6 @@ language: ja
 使用圧力を上回る超高圧を内部にかけて内面に圧縮の残留応力を残し、圧力の繰返しによる疲労割れを防ぐ（行うものがある）。
 
 - **設備**：[高圧自緊処理装置（オートフレッテージ）](https://ygms3208.github.io/equipment/autofrettage-machine/)
-- **検査**：—
 - **管理ポイント**：処理圧力、保持時間、処理後の内径
 
 ### OP60 洗浄・清浄度確認（表面処理）
@@ -84,7 +80,6 @@ language: ja
 高圧管を外側の保護管に通し、両端の継手と、漏れを知らせる検知口を組み付ける。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：内管と外管のすき間、継手の締付け、漏れ検知口の通り
 
 ### OP80 耐圧試験（検査）
@@ -130,4 +125,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[横形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)
 
 ---
-出典：製造工程図鑑「中速機関高圧燃料管・コモンレールの製造工程」https://ygms3208.github.io/parts/medium-speed-high-pressure-fuel-line/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「中速機関高圧燃料管・コモンレールの製造工程」https://ygms3208.github.io/parts/medium-speed-high-pressure-fuel-line/（更新 2026-12-05、CC BY-NC 4.0）

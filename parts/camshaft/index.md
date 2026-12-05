@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/camshaft/
 description: "カムシャフトは切削→鍛造→研削の流れでつくられる。全7工程の内容と、使う工作機械・検査機、全長などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -47,7 +47,6 @@ language: ja
 鋼管を切断し、端部を加工する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)
-- **検査**：—
 - **管理ポイント**：全長、端面
 
 ### OP20 カムロブ製造（鍛造）
@@ -55,7 +54,6 @@ language: ja
 カムを鍛造または焼結でつくり、軸穴を加工して焼き入れる。
 
 - **設備**：[パーツフォーマ（冷間圧造機）](https://ygms3208.github.io/equipment/cold-former/)、[高周波焼入れ装置](https://ygms3208.github.io/equipment/induction-hardening-machine/)
-- **検査**：—
 - **管理ポイント**：硬さ、軸穴寸法
 
 ### OP30 カム組付け（拡管・圧入）（組立）
@@ -63,7 +61,6 @@ language: ja
 カムを位相を合わせて鋼管に通し、マンドレルで鋼管を内側から拡げて固定する。
 
 - **設備**：[圧入機](https://ygms3208.github.io/equipment/press-fit-machine/)
-- **検査**：—
 - **管理ポイント**：カム位相、締結強度（すべりトルク）
 
 ### OP40 ジャーナル研削（研削）
@@ -71,7 +68,6 @@ language: ja
 ジャーナルを円筒研削する。
 
 - **設備**：[円筒研削盤](https://ygms3208.github.io/equipment/cylindrical-grinder/)
-- **検査**：—
 - **管理ポイント**：径寸法、真円度、振れ
 
 ### OP50 カム研削（研削）
@@ -87,7 +83,6 @@ language: ja
 カム・ジャーナル面を仕上げて洗浄する。
 
 - **設備**：[超仕上げ盤](https://ygms3208.github.io/equipment/superfinishing-machine/)、[洗浄機](https://ygms3208.github.io/equipment/parts-washer/)
-- **検査**：—
 - **管理ポイント**：表面粗さ、清浄度
 
 ### OP70 最終検査（検査）
@@ -129,4 +124,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「カムシャフトの製造工程」https://ygms3208.github.io/parts/camshaft/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「カムシャフトの製造工程」https://ygms3208.github.io/parts/camshaft/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/radiator-grille/
 description: "ラジエータグリル（めっき樹脂）は成形→表面処理の流れでつくられる。全4工程の内容と、使う工作機械・検査機、ウェルドなどの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ ABS・PC/ABS
 めっきグレードの樹脂を成形する。
 
 - **設備**：[射出成形機](https://ygms3208.github.io/equipment/injection-molding-machine/)
-- **検査**：—
 - **管理ポイント**：ウェルド、ひけ（めっき後に目立つ）
 
 ### OP20 エッチング・触媒付与（表面処理）
@@ -44,7 +43,6 @@ ABS・PC/ABS
 表面を化学的に荒らし、めっきが付く触媒を付ける。六価クロムを使わないエッチングへの移行が進む。
 
 - **設備**：[めっき設備](https://ygms3208.github.io/equipment/plating-line/)
-- **検査**：—
 - **管理ポイント**：密着力
 
 ### OP30 めっき（表面処理）
@@ -82,4 +80,4 @@ ABS・PC/ABS
 [樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「ラジエータグリル（めっき樹脂）の製造工程」https://ygms3208.github.io/parts/radiator-grille/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ラジエータグリル（めっき樹脂）の製造工程」https://ygms3208.github.io/parts/radiator-grille/（更新 2026-12-05、CC BY-NC 4.0）

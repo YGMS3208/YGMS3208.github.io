@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/gas-turbine-compressor-blades/
 description: "ガスタービン圧縮機翼（動翼・静翼）は鍛造→熱処理→切削→研削→…の流れでつくられる。全9工程の内容と、使う工作機械・検査機、翼厚の取り代などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 棒材を切断して加熱し、根元のブロックと薄い翼部をスクリュープレスなどで型鍛造する。翼面の取り代を少なくした精密鍛造を使うことが多い。
 
 - **設備**：[ビレットシャー・切断機](https://ygms3208.github.io/equipment/billet-cutting-machine/)、[誘導加熱装置](https://ygms3208.github.io/equipment/induction-heater/)、[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：翼厚の取り代、ねじれ角、加熱温度、型温度・潤滑
 
 ### OP20 バリ抜き・熱処理（熱処理）
@@ -44,7 +43,6 @@ language: ja
 バリを抜き、焼入れ焼戻し（12Cr鋼）や析出硬化処理（17-4PH相当）で強さを出す。ねじれや曲がりはプレスで矯正する。
 
 - **設備**：[トリミングプレス](https://ygms3208.github.io/equipment/trim-press/)、[焼戻し炉](https://ygms3208.github.io/equipment/tempering-furnace/)、[矯正機](https://ygms3208.github.io/equipment/straightening-machine/)
-- **検査**：—
 - **管理ポイント**：硬さ、ねじれ・曲がり、組織
 
 ### OP30 根元の加工（切削）
@@ -52,7 +50,6 @@ language: ja
 ディスクの溝にはまる根元（ダブテール）を、ブローチ・研削・フライス削りで加工する。翼を位置決めする基準になるので、最初に精度を出す。
 
 - **設備**：[ブローチ盤](https://ygms3208.github.io/equipment/broaching-machine/)、[平面研削盤](https://ygms3208.github.io/equipment/surface-grinder/)
-- **検査**：—
 - **管理ポイント**：根元の輪郭形状、基準面の位置、表面粗さ
 
 ### OP40 翼面の切削（切削）
@@ -60,7 +57,6 @@ language: ja
 根元をつかみ、翼の先端を支えながら、背側・腹側・前縁・後縁を同時5軸でらせん状に削る。薄くてたわむため、治具と削る順番を工夫する。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：翼形の誤差、翼厚、前縁・後縁の丸み、びびり
 
 ### OP50 翼面の研磨（研削）
@@ -68,7 +64,6 @@ language: ja
 前縁・後縁の丸みを整え、切削の跡をベルトや砥石で磨いて表面を滑らかにする。ロボットや専用のベルト研磨機を使うことが多い。
 
 - **設備**：[バリ取り装置](https://ygms3208.github.io/equipment/deburring-machine/)
-- **検査**：—
 - **管理ポイント**：表面粗さ、前縁の形、磨きすぎ（翼厚の不足）
 
 ### OP60 ショットピーニング（表面処理）
@@ -76,7 +71,6 @@ language: ja
 根元と翼面に圧縮残留応力を与え、振動による疲労や、異物が当たったときの損傷に強くする。
 
 - **設備**：[ショットピーニング機](https://ygms3208.github.io/equipment/shot-peening-machine/)
-- **検査**：—
 - **管理ポイント**：ピーニング強度（アークハイト）、カバレージ、薄い部分の変形
 
 ### OP70 耐食コーティング（表面処理）
@@ -84,7 +78,6 @@ language: ja
 湿った空気や塩分による腐食、汚れの付着を防ぐため、翼面に耐食皮膜（アルミ粉を含む無機皮膜など）を付けることがある。
 
 - **設備**：[コーティング装置](https://ygms3208.github.io/equipment/coating-machine/)
-- **検査**：—
 - **管理ポイント**：膜厚、密着性、根元への付着（マスキング）
 
 ### OP80 固有振動数の確認（検査）
@@ -146,4 +139,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[平面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/surface-grinder/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)
 
 ---
-出典：製造工程図鑑「ガスタービン 圧縮機翼（動翼・静翼）の製造工程」https://ygms3208.github.io/parts/gas-turbine-compressor-blades/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ガスタービン 圧縮機翼（動翼・静翼）の製造工程」https://ygms3208.github.io/parts/gas-turbine-compressor-blades/（更新 2026-12-05、CC BY-NC 4.0）

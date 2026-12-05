@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/precision-press-die/
 description: "帯状の板を送りながら、何段階もの打ち抜き・曲げを1台の金型で順に行い、コネクタ端子やモータコア、精密板金部品を毎分数百回の速さでつくる順送金型。パンチとダイのすき間（クリアランス）は板厚の数%で、数μmの精度で仕上げる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-06
-updated: 2026-11-08
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -43,7 +43,6 @@ language: ja
 製品図から、帯板の上に打ち抜き・曲げの工程を並べ、各工程のパンチ・ダイ・ガイドの形を設計する。曲げの戻り（スプリングバック）を解析で見込む。
 
 - **設備**：—
-- **検査**：—
 - **管理ポイント**：材料の歩留まり、工程の数と順番、スプリングバックの見込み
 
 ### OP20 材料切断・荒加工（切削）
@@ -51,7 +50,6 @@ language: ja
 プレート類とパンチ・ダイの素材を切断し、マシニングセンタで外形と穴を荒く削る。
 
 - **設備**：[立形マシニングセンタ](https://ygms3208.github.io/equipment/vertical-machining-center/)
-- **検査**：—
 - **管理ポイント**：取り代の見込み
 
 ### OP30 真空焼入れ・焼戻し（サブゼロ処理）（熱処理）
@@ -67,7 +65,6 @@ language: ja
 プレートの上下面と側面を研削し、厚さ・平行・直角を出す。金型の積み重ねの精度がここで決まる。
 
 - **設備**：[平面研削盤](https://ygms3208.github.io/equipment/surface-grinder/)
-- **検査**：—
 - **管理ポイント**：平行度、厚さの合わせ
 
 ### OP50 ワイヤ放電加工（切削）
@@ -75,7 +72,6 @@ language: ja
 ダイの穴、パンチの外形、ストリッパの穴を、焼入れした状態でワイヤ放電で切り抜く。仕上げの回数を重ねて、寸法と面を整える。
 
 - **設備**：[放電加工機](https://ygms3208.github.io/equipment/electrical-discharge-machine/)
-- **検査**：—
 - **管理ポイント**：ダイ穴とパンチのクリアランス、変質層
 
 ### OP60 成形研削（パンチ）（研削）
@@ -83,7 +79,6 @@ language: ja
 パンチの先端の輪郭を、形にドレスした砥石で研削する。放電加工より面がよく、切れ刃の寿命が延びる。
 
 - **設備**：[成形研削盤](https://ygms3208.github.io/equipment/profile-grinder/)
-- **検査**：—
 - **管理ポイント**：輪郭の精度、切れ刃のエッジ
 
 ### OP70 ジグ研削（ガイド穴・ダイ穴）（研削）
@@ -99,7 +94,6 @@ language: ja
 曲げや絞りの成形部、刻印などの形を、形彫放電や高速のマシニングで仕上げ、必要に応じて磨く。
 
 - **設備**：[放電加工機](https://ygms3208.github.io/equipment/electrical-discharge-machine/)、[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)
-- **検査**：—
 - **管理ポイント**：成形面の粗さ、電極の消耗
 
 ### OP90 組立・トライ（試し打ち）（組立）
@@ -145,4 +139,4 @@ language: ja
 [熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[平面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/surface-grinder/)[放電加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/edm/)[立形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-machining-center/)
 
 ---
-出典：製造工程図鑑「精密プレス金型（順送金型）の製造工程」https://ygms3208.github.io/parts/precision-press-die/（更新 2026-11-08、CC BY-NC 4.0）
+出典：製造工程図鑑「精密プレス金型（順送金型）の製造工程」https://ygms3208.github.io/parts/precision-press-die/（更新 2026-12-05、CC BY-NC 4.0）

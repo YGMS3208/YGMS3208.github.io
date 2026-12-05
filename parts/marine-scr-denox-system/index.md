@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/marine-scr-denox-system/
 description: "舶用SCR脱硝装置（反応器・触媒）は成形→熱処理→プレス→接合の流れでつくられる。全8工程の内容と、使う工作機械・検査機、セルの大きさ（すすで詰まらない目の粗さ）などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 酸化チタンを主成分にバナジウムやタングステンの酸化物を加えた練り土を、ハニカムの口金から押し出す。
 
 - **設備**：[押出成形機](https://ygms3208.github.io/equipment/extruder/)
-- **検査**：—
 - **管理ポイント**：セルの大きさ（すすで詰まらない目の粗さ）、壁の厚さ、成分
 
 ### OP20 乾燥・焼成（熱処理）
@@ -52,7 +51,6 @@ language: ja
 切りそろえた触媒ブロックを鋼製の枠に詰め、すき間を耐熱マットでふさいで、交換単位のモジュールにする。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：すき間（排ガスの素通り防止）、ブロックの割れ・欠け、モジュールの重量と識別
 
 ### OP40 鋼板の切断・曲げ（プレス）
@@ -60,7 +58,6 @@ language: ja
 反応器の外板、補強材、フランジを鋼板から切り出し、曲げ加工する。
 
 - **設備**：[プラズマ・ガス切断機](https://ygms3208.github.io/equipment/plasma-gas-cutting-machine/)、[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)、[プレスブレーキ（曲げ加工機）](https://ygms3208.github.io/equipment/press-brake/)
-- **検査**：—
 - **管理ポイント**：寸法、切断面の品質、曲げ角度
 
 ### OP50 反応器の溶接組立（接合）
@@ -76,7 +73,6 @@ language: ja
 排気管の途中に、尿素水を霧にして吹き込むノズルと、排ガスと均一に混ぜる混合器（ミキサ）を組み込んだ管をつくる。
 
 - **設備**：[ベンディングロール（板曲げロール）](https://ygms3208.github.io/equipment/plate-bending-roll/)、[アーク溶接機（半自動・TIG）](https://ygms3208.github.io/equipment/manual-arc-welding-machine/)
-- **検査**：—
 - **管理ポイント**：混合器の羽根の角度、ノズルの取付け位置、溶接の品質
 
 ### OP70 付帯機器・断熱の組付け（組立）
@@ -84,7 +80,6 @@ language: ja
 触媒モジュールを収め、圧縮空気ですすを吹き飛ばす装置（スートブロワ）と温度・差圧・NOxの計器を付け、外側を断熱材で覆う。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：モジュールの密閉、計器の取付け、断熱の施工
 
 ### OP80 作動試験・NOx計測（検査）
@@ -134,4 +129,4 @@ language: ja
 [樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「舶用SCR脱硝装置（反応器・触媒）の製造工程」https://ygms3208.github.io/parts/marine-scr-denox-system/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「舶用SCR脱硝装置（反応器・触媒）の製造工程」https://ygms3208.github.io/parts/marine-scr-denox-system/（更新 2026-12-05、CC BY-NC 4.0）

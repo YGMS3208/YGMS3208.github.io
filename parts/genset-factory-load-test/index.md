@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/genset-factory-load-test/
 description: "発電機セット工場負荷試験は試験準備・計測接続→始動試験→保護装置の作動試験の流れでつくられる。全10工程の内容と、使う工作機械・検査機、計器の校正などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 発電機セットを負荷試験装置（ロードバンク）と計測装置につなぎ、燃料・冷却水を接続する。
 
 - **設備**：[負荷試験装置（ロードバンク）](https://ygms3208.github.io/equipment/load-bank/)
-- **検査**：—
 - **管理ポイント**：計器の校正、ケーブルの容量、相回転
 
 ### OP20 始動試験（検査）
@@ -60,7 +59,6 @@ language: ja
 負荷を25・50・75・100%と段階的に上げ、各段で電圧・周波数・電流・出力・温度を記録する。短時間の過負荷をかけることもある。
 
 - **設備**：[負荷試験装置（ロードバンク）](https://ygms3208.github.io/equipment/load-bank/)
-- **検査**：—
 - **管理ポイント**：電圧・周波数の安定度、排気温度、燃料消費量
 
 ### OP50 ステップ負荷・過渡応答試験（検査）
@@ -76,7 +74,6 @@ language: ja
 定格負荷で数時間運転し続け、冷却水・潤滑油・排気・発電機巻線の温度が飽和して規定内に収まるか確かめる。
 
 - **設備**：[負荷試験装置（ロードバンク）](https://ygms3208.github.io/equipment/load-bank/)
-- **検査**：—
 - **管理ポイント**：温度の飽和値、油圧・水温、漏れ
 
 ### OP70 振動・騒音測定（検査）
@@ -108,7 +105,6 @@ language: ja
 試験後に締付けと漏れを点検し、試験成績書をまとめる。冷却水・燃料の扱いを決めて防錆・輸送固定をし、出荷する。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)
-- **検査**：—
 - **管理ポイント**：試験成績書、輸送中の固定、防錆
 
 ## この部品で使う設備
@@ -132,4 +128,4 @@ language: ja
 [自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「発電機セット工場負荷試験の製造工程」https://ygms3208.github.io/parts/genset-factory-load-test/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「発電機セット工場負荷試験の製造工程」https://ygms3208.github.io/parts/genset-factory-load-test/（更新 2026-12-05、CC BY-NC 4.0）

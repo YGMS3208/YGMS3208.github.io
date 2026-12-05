@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/low-speed-engine-crosshead/
 description: "クロスヘッド（ピン・シュー）は鍛造→切削→研削→鋳造の流れでつくられる。全10工程の内容と、使う工作機械・検査機、機械的性質などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ language: ja
 大型旋盤で軸受面、ガイドシューとの取付け部、ピストン棒の取付け面を削る。
 
 - **設備**：[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)
-- **検査**：—
 - **管理ポイント**：研削取り代、取付け面の位置、振れ
 
 ### OP30 油穴・取付け穴の加工（切削）
@@ -52,7 +51,6 @@ language: ja
 ピンの中に潤滑油と冷却油の通路をあけ、ピストン棒やシューの取付けボルト穴を加工する。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)、[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)
-- **検査**：—
 - **管理ポイント**：油穴の位置と交差、穴縁のバリ・面取り、ねじ精度
 
 ### OP40 軸受面の研削（研削）
@@ -84,7 +82,6 @@ language: ja
 鋳鋼（または鋼）でシュー本体をつくり、ホワイトメタルを張る面を荒加工する。
 
 - **設備**：[自硬性砂型造型設備（大型鋳物）](https://ygms3208.github.io/equipment/no-bake-sand-molding/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)
-- **検査**：—
 - **管理ポイント**：鋳造欠陥、取り代、ホワイトメタルの保持形状（あり溝など）
 
 ### OP80 ホワイトメタルの鋳込み（鋳造）
@@ -100,7 +97,6 @@ language: ja
 ホワイトメタルの摺動面と油溝を仕上げ、ガイド面とのすき間を決める寸法にする。
 
 - **設備**：[門形マシニングセンタ](https://ygms3208.github.io/equipment/double-column-machining-center/)
-- **検査**：—
 - **管理ポイント**：摺動面の平面度・寸法、油溝の形、角の面取り
 
 ### OP100 組立・寸法確認（組立）
@@ -108,7 +104,6 @@ language: ja
 ピンとガイドシュー、連接棒上端の軸受を組み合わせ、すき間と寸法を確認する。
 
 - **設備**：[天井クレーン（大型）](https://ygms3208.github.io/equipment/overhead-crane/)、[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)
-- **検査**：—
 - **管理ポイント**：軸受すき間、シューとガイドのすき間、ボルト締付け力
 
 ## この部品で使う設備
@@ -158,4 +153,4 @@ language: ja
 [鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[鋳造とは](https://ygms3208.github.io/methods/casting/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)[門形マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 
 ---
-出典：製造工程図鑑「クロスヘッド（ピン・シュー）の製造工程」https://ygms3208.github.io/parts/low-speed-engine-crosshead/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「クロスヘッド（ピン・シュー）の製造工程」https://ygms3208.github.io/parts/low-speed-engine-crosshead/（更新 2026-12-05、CC BY-NC 4.0）

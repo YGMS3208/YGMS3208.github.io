@@ -32,6 +32,9 @@ CSS = ("/*gx*/.gx{max-width:860px}.gx h2{scroll-margin-top:calc(var(--gn) + 20px
        ".layers h3{margin:0 0 6px;font-size:18px}.layers p{margin:.4em 0;font-size:15px}.layers .st{display:inline-block;font-size:11.5px;letter-spacing:.1em;padding:2px 9px;border-radius:999px;margin-right:6px;border:1px solid var(--hair)}"
        ".layers .st.now{border-color:#1F7A5C;color:#1F7A5C}.layers .st.near{border-color:var(--accent);color:var(--accent)}.layers .st.far{border-color:var(--mark);color:var(--mark)}"
        "@media (max-width:640px){.bars .r{grid-template-columns:7em minmax(0,1fr) 3.6em}.layers>li{padding-left:20px;padding-top:48px}}"
-       "@media (max-width:760px){.gx .tw{overflow:visible}.gx table{min-width:0}.gx thead{display:none}.gx tr{display:block;padding:14px 0;border-bottom:1px solid var(--hair)}"
-       ".gx td{display:block;border:0;padding:3px 0;white-space:normal}.gx td:first-child{font-size:16px;padding-bottom:6px}"
-       ".gx td+td::before{content:attr(data-l);display:block;font-size:11px;letter-spacing:.1em;color:var(--muted);margin-top:4px}}")
+       # phones: tables of 3 columns or more stack into cards (2-column tables stay tables); short column names sit beside the value (table.lbs, atlas.js)
+       "@media (max-width:760px){.gx .tw:has(tr>:nth-child(3)){overflow:visible}.gx .tw:has(tr>:nth-child(3)) table{min-width:0}.gx .tw:has(tr>:nth-child(3)) thead{display:none}.gx .tw:has(tr>:nth-child(3)) tr{display:block;padding:14px 0;border-bottom:1px solid var(--hair)}"
+       ".gx .tw:has(tr>:nth-child(3)) td{display:block;border:0;padding:3px 0;white-space:normal}.gx .tw:has(tr>:nth-child(3)) td:first-child{font-size:16px;padding-bottom:6px}"
+       ".gx .tw:has(tr>:nth-child(3)) td+td::before{content:attr(data-l);display:block;font-size:11px;letter-spacing:.1em;color:var(--muted);margin-top:4px}"
+       ".gx .tw:has(tr>:nth-child(3)) table.lbs td+td{position:relative;padding-left:104px;min-height:26px}.gx .tw:has(tr>:nth-child(3)) table.lbs td+td::before{position:absolute;left:0;top:5px;width:96px;margin:0;letter-spacing:.02em;line-height:1.5}"
+       ".gx .tw:not(:has(tr>:nth-child(3))) table{min-width:0}.gx .tw:not(:has(tr>:nth-child(3))) td{white-space:normal}}")

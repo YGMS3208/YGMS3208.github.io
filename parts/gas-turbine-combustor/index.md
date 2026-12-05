@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/gas-turbine-combustor/
 description: "ガスタービン燃焼器（ライナ・尾筒）はプレス→接合→切削→熱処理→…の流れでつくられる。全8工程の内容と、使う工作機械・検査機、切断面の酸化・熱影響などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 耐熱合金の薄板をレーザで展開形状に切断する。
 
 - **設備**：[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)
-- **検査**：—
 - **管理ポイント**：切断面の酸化・熱影響、寸法
 
 ### OP20 成形（プレス）
@@ -60,7 +59,6 @@ language: ja
 壁に小さな冷却孔（フィルム冷却・多孔冷却）を、レーザで斜めに打ち抜く。形式によっては数千個以上になる。
 
 - **設備**：[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)
-- **検査**：—
 - **管理ポイント**：穴径・角度、再凝固層、穴の数・位置、反対側の壁への損傷
 
 ### OP50 熱処理（熱処理）
@@ -68,7 +66,6 @@ language: ja
 成形・溶接で生じた残留応力とひずみを取り、組織を整える。酸化を避けて真空炉で処理する。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)
-- **検査**：—
 - **管理ポイント**：温度・保持時間、ひずみ、酸化
 
 ### OP60 遮熱コーティング（表面処理）
@@ -84,7 +81,6 @@ language: ja
 燃料と空気を混ぜる旋回羽根（スワラ）や燃料の噴射孔を持つノズルを、旋削・5軸加工・放電加工でつくり、ろう付けで組む。複雑な内部流路を持つものは金属積層造形（3Dプリンタ）でつくる例もある。
 
 - **設備**：[5軸マシニングセンタ](https://ygms3208.github.io/equipment/5-axis-machining-center/)、[放電加工機](https://ygms3208.github.io/equipment/electrical-discharge-machine/)、[ろう付け炉](https://ygms3208.github.io/equipment/brazing-furnace/)
-- **検査**：—
 - **管理ポイント**：噴射孔の径、羽根の角度、ろう付けの回り
 
 ### OP80 流量試験・最終検査（検査）
@@ -140,4 +136,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[溶接・接合とは](https://ygms3208.github.io/methods/joining/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)[5軸マシニングセンタの構造と仕組み](https://ygms3208.github.io/machine-tools/5-axis-machining-center/)[放電加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/edm/)
 
 ---
-出典：製造工程図鑑「ガスタービン 燃焼器（ライナ・尾筒）の製造工程」https://ygms3208.github.io/parts/gas-turbine-combustor/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「ガスタービン 燃焼器（ライナ・尾筒）の製造工程」https://ygms3208.github.io/parts/gas-turbine-combustor/（更新 2026-12-05、CC BY-NC 4.0）

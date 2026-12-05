@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/railway-wheel/
 description: "レールの上を転がり、ブレーキの熱にも耐える一体の鋼製車輪。鋼塊を鍛造・圧延して車輪の形にし、リム（外周）の踏面を焼入れして摩耗に強くする。立形旋盤で仕上げ、超音波探傷とバランスを確かめる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 プレスで円盤に鍛造し、圧延機でリムとフランジを広げ、もう一度プレスで板部の形を整える。
 
 - **設備**：[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)、[リングローリングミル](https://ygms3208.github.io/equipment/ring-rolling-mill/)
-- **検査**：—
 - **管理ポイント**：形状の取り代、表面のきず
 
 ### OP30 踏面焼入れ・焼戻し（熱処理）
@@ -123,4 +122,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)
 
 ---
-出典：製造工程図鑑「鉄道車輪の製造工程」https://ygms3208.github.io/parts/railway-wheel/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「鉄道車輪の製造工程」https://ygms3208.github.io/parts/railway-wheel/（更新 2026-12-05、CC BY-NC 4.0）

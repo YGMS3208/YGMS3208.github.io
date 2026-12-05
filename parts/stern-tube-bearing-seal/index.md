@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/stern-tube-bearing-seal/
 description: "船尾管軸受・シールは鋳造→切削→成形の流れでつくられる。全8工程の内容と、使う工作機械・検査機、鋳造欠陥などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 鋳鉄や鋼で軸受の筒（裏金）をつくり、外径と内径を荒加工する。
 
 - **設備**：[遠心鋳造機](https://ygms3208.github.io/equipment/centrifugal-casting-machine/)、[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：鋳造欠陥、取り代、ホワイトメタルの保持溝
 
 ### OP20 ホワイトメタルの鋳込み（鋳造）
@@ -44,7 +43,6 @@ language: ja
 裏金の内面を清浄にして錫の下地をつけ（ティンニング）、回転させながらホワイトメタルを鋳込む。
 
 - **設備**：[遠心鋳造機](https://ygms3208.github.io/equipment/centrifugal-casting-machine/)、[めっき設備](https://ygms3208.github.io/equipment/plating-line/)、[溶解炉](https://ygms3208.github.io/equipment/melting-furnace/)
-- **検査**：—
 - **管理ポイント**：接着の状態、鋳込み温度と冷却、メタルの組織
 
 ### OP30 接着検査（検査）
@@ -60,7 +58,6 @@ language: ja
 内面を仕上げ中ぐりし、油溝を加工する。軸のたわみに合わせて後部の内面をわずかに傾けて削ることもある。
 
 - **設備**：[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)、[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：内径と軸とのすき間、傾きの量、油溝の形
 
 ### OP50 シールハウジング・ライナの加工（切削）
@@ -68,7 +65,6 @@ language: ja
 シールの環状ハウジング（青銅・ステンレスの鋳物など）と、軸側のライナ（クロム鋼）を旋削し、ライナの外周を研削する。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[円筒研削盤](https://ygms3208.github.io/equipment/cylindrical-grinder/)
-- **検査**：—
 - **管理ポイント**：ライナの外径と振れ、表面粗さ（シールの寿命）、硬さ
 
 ### OP60 シールリングの成形（成形）
@@ -76,7 +72,6 @@ language: ja
 フッ素ゴムなどでリップ形のシールリングを金型で成形・加硫する（専門メーカーでつくることが多い）。
 
 - **設備**：[加硫装置](https://ygms3208.github.io/equipment/vulcanizing-equipment/)
-- **検査**：—
 - **管理ポイント**：リップの寸法と形、ゴム硬さ、接合部の品質
 
 ### OP70 シール組立・圧力試験（検査）
@@ -132,4 +127,4 @@ language: ja
 [鋳造とは](https://ygms3208.github.io/methods/casting/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[樹脂成形・成形加工とは](https://ygms3208.github.io/methods/molding/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[円筒研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)
 
 ---
-出典：製造工程図鑑「船尾管軸受・シールの製造工程」https://ygms3208.github.io/parts/stern-tube-bearing-seal/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「船尾管軸受・シールの製造工程」https://ygms3208.github.io/parts/stern-tube-bearing-seal/（更新 2026-12-05、CC BY-NC 4.0）

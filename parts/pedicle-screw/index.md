@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/pedicle-screw/
 description: "背骨（椎骨）にねじ込み、上下のスクリューを1本のロッドでつないで背骨を固定するねじ。頭はロッドを受けるU字の受け（チューリップ）で、首振りできる形も多い。チタン合金を主軸移動形自動旋盤で削り、ねじとU字の溝、ロッドを止める内ねじを1台で仕上げる。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -59,7 +59,6 @@ language: ja
 ねじ山とU字の縁のバリを取り、表面を整える。
 
 - **設備**：[バリ取り装置](https://ygms3208.github.io/equipment/deburring-machine/)
-- **検査**：—
 - **管理ポイント**：バリがないこと
 
 ### OP40 陽極酸化・刻印（表面処理）
@@ -67,7 +66,6 @@ language: ja
 サイズを色で見分けられるよう陽極酸化で着色し、ロットを刻印する。
 
 - **設備**：[めっき設備](https://ygms3208.github.io/equipment/plating-line/)、[レーザ加工機](https://ygms3208.github.io/equipment/laser-processing-machine/)
-- **検査**：—
 - **管理ポイント**：色、刻印
 
 ### OP50 組立・洗浄（組立）
@@ -117,4 +115,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[主軸移動形自動旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)[レーザ加工機の構造と仕組み](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「椎弓根スクリューの製造工程」https://ygms3208.github.io/parts/pedicle-screw/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「椎弓根スクリューの製造工程」https://ygms3208.github.io/parts/pedicle-screw/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/medium-speed-engine-crankshaft/
 description: "中速機関クランク軸（一体鍛造）は鍛造→切削→熱処理→研削の流れでつくられる。全13工程の内容と、使う工作機械・検査機、水素量などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-07
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,7 +44,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（調質）
 鋼塊を1,200℃前後に加熱し、大型プレスで据え込みと伸ばしを繰り返して内部の空隙を圧着させ、軸状の素材にする。
 
 - **設備**：[自由鍛造プレス（大型）](https://ygms3208.github.io/equipment/open-die-forging-press/)
-- **検査**：—
 - **管理ポイント**：鍛錬成形比、加熱温度、内部欠陥の圧着、寸法の削り代
 
 ### OP30 スローの成形（鍛造）
@@ -52,7 +51,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（調質）
 比較的小さいものは型鍛造で、大きいものは専用の型装置を付けたプレスでピン部を1スローずつ据え込み・曲げて、鍛流線（ファイバ）がクランクの形に沿って途切れない素材にする。ブロック状に鍛えた素材からスローを削り出す方法もある。
 
 - **設備**：[自由鍛造プレス（大型）](https://ygms3208.github.io/equipment/open-die-forging-press/)、[熱間鍛造プレス](https://ygms3208.github.io/equipment/hot-forging-press/)
-- **検査**：—
 - **管理ポイント**：鍛流線の連続性、スローの位相、欠肉・かぶり
 
 ### OP40 予備熱処理・荒削り（切削）
@@ -60,7 +58,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（調質）
 焼ならしと水素を抜く徐冷で組織を整え、焼入れの効果を中心まで届かせるため、調質の前に大型旋盤で外形を荒削りしておく。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)、[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)
-- **検査**：—
 - **管理ポイント**：削り代の残し方、曲がり、組織の均一さ
 
 ### OP50 焼入れ焼戻し（調質）（熱処理）
@@ -68,7 +65,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（調質）
 竪型炉に吊り下げて加熱し、焼入れ槽に沈めて焼き入れ、焼戻しで必要な強さとねばさを出す。吊り下げるのは自重による曲がりを防ぐため。
 
 - **設備**：[焼鈍・焼ならし炉](https://ygms3208.github.io/equipment/annealing-normalizing-furnace/)、[焼戻し炉](https://ygms3208.github.io/equipment/tempering-furnace/)
-- **検査**：—
 - **管理ポイント**：焼入れの冷却速度、焼戻し温度、硬さのばらつき、曲がり
 
 ### OP60 材料試験・超音波探傷（検査）
@@ -84,7 +80,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（調質）
 大型旋盤でジャーナル、フランジ、軸端を中仕上げ・仕上げ旋削する。複数の振れ止めで支え、自重によるたわみを抑える。
 
 - **設備**：[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)
-- **検査**：—
 - **管理ポイント**：ジャーナルの同軸度（振れ）、自重たわみ、仕上げ削り代
 
 ### OP80 ピンの加工（切削）
@@ -92,7 +87,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（調質）
 ピンはジャーナルと中心がずれているため、ピン中心で回るよう偏心させて取り付けて旋削するか、工作物をゆっくり回しながら工具を追従させる旋回フライス（ホワーリング）で削る。
 
 - **設備**：[大型旋盤（重切削）](https://ygms3208.github.io/equipment/heavy-duty-lathe/)、[クランクシャフトミラー](https://ygms3208.github.io/equipment/crankshaft-milling-machine/)
-- **検査**：—
 - **管理ポイント**：ピンの行程（ストローク）と位相角、ピンとジャーナルの平行度、フィレット（すみ肉）の形状
 
 ### OP90 油穴・取付け穴の加工（切削）
@@ -100,7 +94,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（調質）
 ジャーナルからピンへ潤滑油を送る斜めの油穴を深穴加工し、出口の角を丸めて応力集中を避ける。釣合い重り（カウンタウェイト）の取付けねじ穴もあける。
 
 - **設備**：[ガンドリル・深穴加工機](https://ygms3208.github.io/equipment/deep-hole-drilling-machine/)、[横中ぐりフライス盤](https://ygms3208.github.io/equipment/horizontal-boring-mill/)、[バリ取り装置](https://ygms3208.github.io/equipment/deburring-machine/)
-- **検査**：—
 - **管理ポイント**：穴の位置と角度、出口の丸み（R）、交差部のバリ
 
 ### OP100 表面硬化（機種による）（熱処理）
@@ -124,7 +117,6 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（調質）
 釣合い重りを別に取り付ける機種では、ボルトを油圧で伸ばして締め、必要に応じて大型のバランシングマシンで回転のつり合いを確かめて修正する。
 
 - **設備**：[油圧ボルトテンショナ](https://ygms3208.github.io/equipment/hydraulic-bolt-tensioner/)、[バランシングマシン](https://ygms3208.github.io/equipment/balancing-machine/)
-- **検査**：—
 - **管理ポイント**：ボルトの伸び（締付け力）、残留アンバランス、重りの取付け位置
 
 ### OP130 最終検査（検査）
@@ -194,4 +186,4 @@ Cr-Mo鋼・Ni-Cr-Mo鋼（調質）
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[鍛造とは](https://ygms3208.github.io/methods/forging/)[切削加工とは](https://ygms3208.github.io/methods/machining/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)
 
 ---
-出典：製造工程図鑑「中速機関クランク軸（一体鍛造）の製造工程」https://ygms3208.github.io/parts/medium-speed-engine-crankshaft/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「中速機関クランク軸（一体鍛造）の製造工程」https://ygms3208.github.io/parts/medium-speed-engine-crankshaft/（更新 2026-12-05、CC BY-NC 4.0）

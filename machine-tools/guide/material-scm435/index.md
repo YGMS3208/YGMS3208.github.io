@@ -4,13 +4,11 @@ url: https://ygms3208.github.io/machine-tools/guide/material-scm435/
 description: "SCM435（クロムモリブデン鋼（機械構造用合金鋼））の特徴と削り方。高強度ボルト・軸・歯車・コネクティングロッドなどに使う。成分・硬さ・熱伝導率、旋削・エンドミル・ドリルの切削条件の目安、トラブルと対策、この材料でつくる部品。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # SCM435：特徴と削り方（切削条件の目安・トラブル対策）
-
-SCM435 は Cr と Mo を加えた機械構造用合金鋼（クロモリ）で、焼入れ・焼戻し（調質）で 900 MPa 級の強さと粘りを両立する。高強度ボルト・軸・歯車・コネクティングロッドなどに使う。調質後に削ることが多く、硬いぶん S45C より切削速度を下げる。
 
 **答え：**SCM435 は Cr と Mo を加えた機械構造用合金鋼（クロモリ）で、焼入れ・焼戻し（調質）で 900 MPa 級の強さと粘りを両立する。高強度ボルト・軸・歯車・コネクティングロッドなどに使う。調質後に削ることが多く、硬いぶん S45C より切削速度を下げる。
 
@@ -122,4 +120,4 @@ SCM435 は Cr と Mo を加えた機械構造用合金鋼（クロモリ）で�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「SCM435：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-scm435/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「SCM435：特徴と削り方（切削条件の目安・トラブル対策）」https://ygms3208.github.io/machine-tools/guide/material-scm435/（更新 2026-12-05、CC BY-NC 4.0）

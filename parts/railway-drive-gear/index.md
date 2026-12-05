@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/railway-drive-gear/
 description: "電車のモータの回転を、減速して車軸に伝える歯車の組。モータ側の小歯車と、車軸に圧入した大歯車がはすば歯車でかみ合い、歯数比はおよそ1：6前後。浸炭焼入れした歯を研削で仕上げ、静かに長く回るように歯当たりを整える。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -51,7 +51,6 @@ language: ja
 内径・外径・端面を削り、歯切りの基準をつくる。
 
 - **設備**：[NC旋盤](https://ygms3208.github.io/equipment/cnc-lathe/)、[立形旋盤](https://ygms3208.github.io/equipment/vertical-turning-lathe/)
-- **検査**：—
 - **管理ポイント**：基準面の振れ
 
 ### OP30 歯切り（歯車）
@@ -131,4 +130,4 @@ language: ja
 [切削加工とは](https://ygms3208.github.io/methods/machining/)[研削加工とは](https://ygms3208.github.io/methods/grinding/)[熱処理とは](https://ygms3208.github.io/methods/heat-treatment/)[歯切り・歯車加工とは](https://ygms3208.github.io/methods/gear-cutting/)[NC旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/cnc-lathe/)[立形旋盤の構造と仕組み](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)[ホブ盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)[内面研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/internal-grinder/)[歯車研削盤の構造と仕組み](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
 
 ---
-出典：製造工程図鑑「駆動歯車装置の製造工程」https://ygms3208.github.io/parts/railway-drive-gear/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「駆動歯車装置の製造工程」https://ygms3208.github.io/parts/railway-drive-gear/（更新 2026-12-05、CC BY-NC 4.0）

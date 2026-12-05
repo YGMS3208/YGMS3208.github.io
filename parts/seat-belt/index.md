@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/parts/seat-belt/
 description: "シートベルトは表面処理→プレスの流れでつくられる。全5工程の内容と、使う工作機械・検査機、引張強度などの管理のポイントを図解で解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-10-19
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -36,7 +36,6 @@ language: ja
 ポリエステルを細幅織機で織る。
 
 - **設備**：[織機](https://ygms3208.github.io/equipment/weaving-machine/)
-- **検査**：—
 - **管理ポイント**：引張強度、伸び
 
 ### OP20 染色・熱セット（表面処理）
@@ -44,7 +43,6 @@ language: ja
 染色し、熱で寸法を安定させる。
 
 - **設備**：[染色・熱処理設備](https://ygms3208.github.io/equipment/dyeing-heat-setting-line/)
-- **検査**：—
 - **管理ポイント**：色、伸び
 
 ### OP30 リトラクタ部品（プレス）
@@ -52,7 +50,6 @@ language: ja
 フレームやロック部品をプレスでつくり、ぜんまいばねを成形する。
 
 - **設備**：[順送プレス](https://ygms3208.github.io/equipment/progressive-die-press/)
-- **検査**：—
 - **管理ポイント**：寸法
 
 ### OP40 プリテンショナ組立（組立）
@@ -60,7 +57,6 @@ language: ja
 ガス発生器とピストン・ギヤを組む。
 
 - **設備**：[専用組立機](https://ygms3208.github.io/equipment/dedicated-assembly-machine/)
-- **検査**：—
 - **管理ポイント**：組付け、トレーサビリティ
 
 ### OP50 組立・機能検査（検査）
@@ -92,4 +88,4 @@ language: ja
 [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)[表面処理とは](https://ygms3208.github.io/methods/surface-treatment/)[プレス加工とは](https://ygms3208.github.io/methods/stamping/)[組立（締結・圧入・かしめ）とは](https://ygms3208.github.io/methods/assembly/)[自動車部品の検査とは](https://ygms3208.github.io/methods/inspection/)
 
 ---
-出典：製造工程図鑑「シートベルトの製造工程」https://ygms3208.github.io/parts/seat-belt/（更新 2026-10-19、CC BY-NC 4.0）
+出典：製造工程図鑑「シートベルトの製造工程」https://ygms3208.github.io/parts/seat-belt/（更新 2026-12-05、CC BY-NC 4.0）
