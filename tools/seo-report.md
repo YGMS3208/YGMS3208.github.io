@@ -1,8 +1,8 @@
 # SEO 点検レポート
 
-対象 2513 ページ（うち検索に出すページ 898、意図して検索に出さないページ 1614）。`python3 tools/seo_audit.py` で作り直す。
+対象 2514 ページ（うち検索に出すページ 899、意図して検索に出さないページ 1614）。`python3 tools/seo_audit.py` で作り直す。
 - エラー：0 件
-- 注意：1427 件
+- 注意：1428 件
 
 ## エラー（直す）
 
@@ -40,7 +40,7 @@
 - /machine-tools/guide/taper-angles/（185字）
 - /machine-tools/guide/tool-presetter/（162字）
 
-### 本文からのリンクが1本だけ（1346）
+### 本文からのリンクが1本だけ（1347）
 
 - /machine-tools/glossary/balance-grade/
 - /machine-tools/glossary/cable-carrier/
@@ -67,6 +67,7 @@
 - /machine-tools/glossary/stepping-motor/
 - /machine-tools/glossary/tolerance-grade/
 - /machine-tools/glossary/wheel-concentration/
+- /making/
 - /methods/chemical-processing/
 - /methods/logistics/
 - /methods/maintenance/
@@ -81,8 +82,7 @@
 - /parts/adas-camera/op50/
 - /parts/air-circuit-breaker/op10/
 - /parts/air-circuit-breaker/op20/
-- /parts/air-circuit-breaker/op30/
-- …ほか 1306 件
+- …ほか 1307 件
 
 ### 本文が少ない（400字未満）（60）
 

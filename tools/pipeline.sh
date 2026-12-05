@@ -18,6 +18,7 @@ python3 m3d.py                     # 3D views (bundle from m3d/m3d.bundle.js; pa
 python3 callouts.py                # pin each callout number to the parts it names (callout_parts.json)
 python3 social.py                  # official X account: footer, twitter:site, sameAs, about page
 python3 profile.py                 # operator profile and site description on every page (about, home, JSON-LD)
+python3 making.py                  # /making/ : how this atlas was made (the operator's note), shared .lp-* landing parts
 python3 navmenu.py                 # menu links to the machine selection navigator
 python3 figdefs.py                 # gradients of the explanatory figures (gx2d.py) on the pages that have them
 python3 ogmeta.py                  # share cards for glossary terms and guides (images: og/make_cards.js)

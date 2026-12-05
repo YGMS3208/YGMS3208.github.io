@@ -38,6 +38,7 @@ bash tools/pipeline.sh
 | `social.py` | 公式X（@kotei_zukan）：フッター、`twitter:site`、`sameAs`、「この図鑑について」、`llms.txt` |
 | `navmenu.py` | メニューとトップに「工作機械の選定ナビ」へのリンクを足す（`<main>` の外なので更新日は変わらない） |
 | `profile.py` | 運営者の紹介（工作機械に携わる人間）と図鑑の説明：「この図鑑について」、トップの導入、全ページの Person・WebSite の構造化データ |
+| `making.py` | 「この図鑑の作り方」（`/making/`）：運営者のnote（AIへの指示と手順）の紹介。共通の `.lp-*`、画面の写真は `tools/making/`、noteのURLは `NOTE_URL` |
 | `callouts.py` + `callout_parts.json` | 構造図の番号ごとに、指す部品（分解の部品番号）を固定する。部品番号は図を `class="el"` で区切った順（0 始まり）。最初の部品に引出線の点が付いて動く |
 | `seo_boost.py` | 検索：1つの話題に1ページ（用語と詳しいページの重複をまとめる）、用語ページの使われ方の文、FAQPage、短い説明文の補い、フォントの先読みと app.js の後読み |
 | `geo.py` | AI検索・LLM向け：robots.txt（AIクローラーの方針）、各ページの Markdown 版と alternate リンク、Article の構造化データ（作成者・日付・ライセンス）、用語の DefinedTermSet、`data/atlas.json` と Dataset、llms.txt の案内と llms-full.txt、「この図鑑について」の引用とAI利用（`geo.py pre`） |

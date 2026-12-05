@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/about/
 description: "製造工程図鑑の説明（9分野の部品と工程、工作機械18機種、実務ハンドブック）、運営者（Machine Tool Scout、工作機械に携わる個人）、編集方針、図解と文章の利用条件（CC BY-NC 4.0）、誤りの報告方法。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -21,6 +21,8 @@ language: ja
 本サイトは所属する企業とは関係のない、個人のサイトです。特定の企業や製品を推奨するものではありません。
 
 更新のお知らせと「今日の1語」は、X（[@kotei_zukan](https://x.com/kotei_zukan)）で配信しています。ページ末尾の「ポスト」から共有すると、このアカウントが付きます。
+
+この図鑑をどう作ったか（AIへの指示と手順）は、[この図鑑の作り方](https://ygms3208.github.io/making/)にまとめた。
 
 ## Cookieについて
 
@@ -70,4 +72,4 @@ language: ja
 - **誤りを見つけたら**：[X（@kotei_zukan）](https://x.com/kotei_zukan)か GitHub でお知らせください。直したページは更新日が変わります。
 
 ---
-出典：製造工程図鑑「この図鑑について」https://ygms3208.github.io/about/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「この図鑑について」https://ygms3208.github.io/about/（更新 2026-12-05、CC BY-NC 4.0）

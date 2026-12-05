@@ -1756,3 +1756,18 @@ var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isI
 Array.prototype.forEach.call(L, function(s){ io.observe(s); });
 window.addEventListener("beforeprint", function(){ Array.prototype.forEach.call(document.querySelectorAll("svg[data-src]"), get); });
 })();
+
+/* ---------- copy a block of text: button[data-copy-from="<id>"] (e.g. a sample prompt on a landing page) ----------
+   the button answers "コピーしました"; when the clipboard is refused, the text is selected so it can be copied by hand */
+(function(){
+"use strict";
+document.addEventListener("click", function(ev){
+  var b = ev.target.closest && ev.target.closest("button[data-copy-from]"); if(!b) return;
+  var src = document.getElementById(b.getAttribute("data-copy-from")); if(!src) return;
+  var label = b.getAttribute("data-label") || b.textContent; b.setAttribute("data-label", label);
+  function done(m, ok){ b.textContent = m; b.classList.toggle("ok", ok); clearTimeout(b._t); b._t = setTimeout(function(){ b.textContent = label; b.classList.remove("ok"); }, 1800); }
+  (navigator.clipboard ? navigator.clipboard.writeText(src.textContent) : Promise.reject()).then(function(){ done("コピーしました", true); }, function(){
+    try { var r = document.createRange(); r.selectNodeContents(src); var s = getSelection(); s.removeAllRanges(); s.addRange(r); } catch(e){}
+    done("選択しました", false); });
+});
+})();
