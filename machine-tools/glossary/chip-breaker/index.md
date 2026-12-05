@@ -36,6 +36,7 @@ language: ja
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)切りくずが長くつながりやすく、チップブレーカの選び方が要
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)チップブレーカには、使える切込みと送りの範囲（適用範囲）があり、その外では切りくずが切れない。
 - [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)まず疑う：送りが小さすぎて、チップブレーカに切りくずが当たらない（とくに仕上げ・軟らかい材料）。
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)チップブレーカのある工具、高圧のクーラントで切りくずを切る。
 - [S45Cとは](https://ygms3208.github.io/machine-tools/guide/material-s45c/)切りくずは連続形になりやすいので、チップブレーカの選び方と送りで切りくずを切る。
 - [立形旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/training/)切りくずが短く折れる送り・切込みと刃形（チップブレーカ）を選ぶのが根本の対策になる。
 

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/machine-selection/
 description: "工作機械は形・大きさ・精度・数量の4つでほぼ決まる。材料・形・加工・寸法・公差・月産を入れると、工程の流れ、向く機種、仕様の範囲、必要な台数、自動化、打ち合わせで確かめることを出す無料の選定ナビ。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -16,7 +16,7 @@ language: ja
 
 ## 選定ナビ：条件を入れる
 
-分かるところだけ入れればよい。形を選ぶと、よくある加工が先に選ばれる。結果は条件を変えるたびに変わる。
+分かるところだけ入れればよい。形を選ぶと、よくある加工が先に選ばれる。図面の材料・寸法・公差・めっき・数量の書き込みは、いちばん上の欄にそのまま貼り付けて「読み取る」を押せば、フォームに入る（読み取った内容は下に出るので、違っていればフォームで直す）。結果は条件を変えるたびに変わる。
 
 **結果の扱い**機種と仕様の範囲は、一般的な考え方による目安。同じ部品でも、工場の既存の設備、治具、工程の分け方、メーカーの機種の構成で答えは変わる。最後はメーカーの仕様書、干渉の確認、試し加工（テストカット）で確かめる。
 
@@ -33,6 +33,7 @@ language: ja
 | 軸・ピン | [NC旋盤](https://ygms3208.github.io/machine-tools/cnc-lathe/)（長いものは心押台・振れ止め） | 穴・溝・平面もあり多品種なら[複合加工機](https://ygms3208.github.io/machine-tools/turn-mill/)、φ32以下の細長い量産品は[主軸移動形自動旋盤](https://ygms3208.github.io/machine-tools/swiss-type-lathe/) |
 | 円板・フランジ・リング | [NC旋盤](https://ygms3208.github.io/machine-tools/cnc-lathe/) | 外径 φ500 以上で短く重いものは[立形旋盤](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/) |
 | 小径の旋削部品 | [主軸移動形自動旋盤](https://ygms3208.github.io/machine-tools/swiss-type-lathe/) | 短く太いものは NC旋盤＋バーフィーダ |
+| パイプ・薄肉の筒 | [NC旋盤](https://ygms3208.github.io/machine-tools/cnc-lathe/)（管材をバーフィーダで送り、コレットで軽くつかむ） | 横穴があれば回転工具・Y軸・第2主軸付きのNC旋盤。数万個で形が変わらないなら、管の切断＋プレスの穴抜きのラインも比べる |
 | 角物（1〜2面） | [立形マシニングセンタ](https://ygms3208.github.io/machine-tools/vertical-machining-center/) | 量産の多面加工は[横形マシニングセンタ](https://ygms3208.github.io/machine-tools/horizontal-machining-center/)、長さ 1.3m を超える大物は[門形マシニングセンタ](https://ygms3208.github.io/machine-tools/double-column-machining-center/) |
 | 曲面・斜めの面と穴 | [5軸マシニングセンタ](https://ygms3208.github.io/machine-tools/5-axis-machining-center/) | 量産で面の向きが決まっているなら横形MC＋治具 |
 | 歯車 | NC旋盤（素材）→ [ホブ盤](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/) | 内歯車・段のすぐ近くの歯は[スカイビング盤](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)、焼入れ後の精度は[歯車研削盤](https://ygms3208.github.io/machine-tools/gear-grinding-machine/) |
@@ -75,6 +76,26 @@ language: ja
 | 中品種・中量（月に数百〜数千個） | 汎用機＋ロボット・ガントリーローダ・パレットチェンジャで無人化（[自動化の進め方](https://ygms3208.github.io/machine-tools/guide/automation-planning/)） |
 | 少品種・大量（月に数万個） | 工程を分けてラインにする。1個1分を切るなら専用機・[トランスファーマシン](https://ygms3208.github.io/machine-tools/transfer-machine/)（[ラインの計画](https://ygms3208.github.io/machine-tools/guide/line-planning/)） |
 
+## 例：黄銅パイプに大きな横穴、めっき仕上げの量産品はどの機械か
+
+**答え：**C2700 の管（外径φ39.9・内径φ38.5・肉厚0.7mm・長さ40.7mm）に φ23.5 の横穴を貫通させ、ニッケル＋クロムめっきで仕上げる部品を、1ロット300〜40,000個で作るなら、第一候補は**管材をバーフィーダで送る、回転工具・Y軸・第2主軸付きのNC旋盤**。端面・面取り・横穴・突切り・背面までを1台で終える。数が月に数万個で形がほとんど変わらないなら、管の切断と端面の加工、プレスでの穴抜きを分けたラインも比べる（どれも目安で、最後は試し加工で決める）。
+
+読者から届いた質問の例である。[この条件を選定ナビで開く](?mat=brass&shape=pipe&D=39.9&L=40.7&H=40&ID=38.5&xd=23.5&tol=0.05&ra=3.2&qty=40000&mix=few&hrs=16&days=20&ct=0&lot=300&plt=5.2&ops=turn.xhole.plate#sn-nav)と、同じ考え方の結果が出る。
+
+（図：外径φ39.9・肉厚0.7mm の黄銅の管に、φ23.5 の横穴を貫通させる例。寸法は質問の例で、図は模式図（縮尺はおおよそ）。）
+
+| 見るところ | この部品では | 決め方の目安 |
+|---|---|---|
+| 素材 | 肉厚0.7mm の筒。棒から削り出すと、素材の約93%が切りくずになる | 黄銅の管（C2700 の継目無管など）から作る。管の外径・内径の公差が図面に入るなら、内径は削らずに済む。入らなければ内径を軽く削る（薄肉なので一度に削る量を小さく） |
+| つかみ方 | 外径に対して肉が非常に薄い（外径の約1.8%） | コレットか、全周で当たる生爪で、低い圧力でつかむ。3つ爪で強くつかむと、はずした後に楕円・三角形に戻る（[薄物のつかみ方](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)） |
+| 横穴 | φ23.5 は外径の約6割。同じ径のドリルでは薄い肉が引き込まれ、ばりが大きい | 小さめのエンドミルを回転工具に付け、Y軸とZ軸の円弧補間で回して抜く。Y軸のストロークは穴の半径（11.75mm）より大きいこと |
+| 材料 | C2700 は鉛の少ない黄銅で、快削黄銅（C3604）より切りくずが長くつながる | チップブレーカのある工具、高圧のクーラントで切りくずを切る。バーフィーダの無人運転では、切りくずの絡みがいちばん止まる原因になる |
+| めっき | Ni 5μm 以上＋Cr 0.2μm 以上。外径は直径で約0.01mm 太る。穴の中はめっきが薄く付く | 図面の寸法がめっきの前か後かを決める。装飾のめっきは削り目・ばり・打痕をそのまま映すので、ばり取り・洗浄・部品どうしが当たらない運び方まで決めてから外注する |
+| 測り方 | 内径 ±0.05mm。薄肉は楕円になりやすい | 2点の測定（ノギス・内側マイクロメータ）と、通り・止まりのゲージ（全周で当たる）では値が変わる。どちらで合否を決めるかを先に決める |
+| 台数 | 月産40,000個・1日16時間・月20日・可動率85%なら、1個あたりに使える時間は約24.5秒 | 1個 45〜60秒（目安）の加工なら 2〜3台。1ロット300個のときは段取りの時間が効くので、コレットの交換とプログラムの呼び出しで段取りを短くする |
+
+同じ質問は「量産なら専用機」と答えがちだが、ロットが300個から40,000個まで変わるなら、段取りを替えて流せる汎用のNC旋盤を並べたほうが、品種が増えたときにも使える。逆に、品種が1つで何年も変わらないなら、多軸自動盤や、切断・穴抜き・ばり取りをつないだ専用のラインのほうが1個の費用は下がる（[ラインの計画](https://ygms3208.github.io/machine-tools/guide/line-planning/)）。
+
 ## 機種を決めた後に確かめること
 
 - **仕様書**：[旋盤・研削盤の仕様書](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)、[マシニングセンタの仕様書](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)の項目を順に。
@@ -101,6 +122,10 @@ language: ja
 
 量産で多面を削るなら横形（切りくずが落ち、パレットで段取りが外に出せる）。1〜2面の少量なら立形。詳しくは[立形と横形の違い](https://ygms3208.github.io/machine-tools/guide/vertical-vs-horizontal-mc/)。
 
+**Q. パイプに横穴がある部品は、旋盤とマシニングセンタのどちらで削る？**
+
+数百個以上なら、回転工具・Y軸・第2主軸付きのNC旋盤で、端面から横穴・突切りまで1台で終えることが多い（移し替えがなく、横穴と端面の位置がずれない）。品種が1つで月に数万個なら、管の切断と、プレスでの穴抜きや専用の穴あけ機に分けるほうが速い。横穴が大きく肉が薄いときは、ドリルよりエンドミルの円弧補間のほうが、ばりと変形が小さい（目安）。
+
 **Q. このナビにメーカーや型式が出ないのはなぜ？**
 
 型式は毎年のように変わり、オプションで仕様も変わるため。このナビは機種の種類と仕様の範囲までをしぼり、その条件でメーカーに仕様書と見積りを求める使い方を想定している（[機種別のメーカーの例](https://ygms3208.github.io/machine-tools/guide/machine-tool-makers/)）。
@@ -122,4 +147,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の選び方：加工の条件から機種と仕様を決める選定ナビ」https://ygms3208.github.io/machine-tools/guide/machine-selection/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の選び方：加工の条件から機種と仕様を決める選定ナビ」https://ygms3208.github.io/machine-tools/guide/machine-selection/（更新 2026-12-05、CC BY-NC 4.0）

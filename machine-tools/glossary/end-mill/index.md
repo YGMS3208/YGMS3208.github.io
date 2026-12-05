@@ -45,7 +45,7 @@ language: ja
 - [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)
 - [硬さの換算表（HRC・HV・HB）](https://ygms3208.github.io/machine-tools/guide/hardness-conversion/)
 - [旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)
-- [A5052とは](https://ygms3208.github.io/machine-tools/guide/material-a5052/)
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-end-mill)
 

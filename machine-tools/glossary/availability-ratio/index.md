@@ -32,6 +32,7 @@ language: ja
 
 ## 可動率が出てくるページ
 
+- [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)月産40,000個・1日16時間・月20日・可動率85%なら、1個あたりに使える時間は約24.5秒
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)サイクルタイム、工程能力（Cpk）、可動率が約束に届かない
 - [段取り替えの短縮（SMED）](https://ygms3208.github.io/machine-tools/guide/setup-reduction/)可動率とOEEの計算は設備計画の基本の計算ツールで確かめられる。
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
