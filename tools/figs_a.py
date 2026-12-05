@@ -135,7 +135,7 @@ def fig_plunge_traverse():
     o += wheel(x0 + 120, cy - 26 - 58, 46, 116, spindle=False)
     o += line(x0 + 8, cy - 26, x0 + 268, cy - 26, "x-mfe")
     o += arrow2(x0 + 30, cy + 46, x0 + 246, cy + 46) + txt(x0 + 138, cy + 66, "テーブル（工作物）が往復する", "acc", "middle")
-    o += dim(x0 + 8, cy + 86, x0 + 268, cy + 86, "削る長さ ＞ 砥石の幅", (0, 16))
+    o += dim(x0 + 8, cy + 86, x0 + 268, cy + 86, "削る長さ ＞ 砥石の幅", (0, 13))
     o += arrow(x0 + 120, 28, x0 + 120, 50) + txt(x0 + 130, 42, "往復の端で少し切り込む", "acc")
     return figure(640, 300, "プランジ研削とトラバース研削", o,
                   "削る長さが砥石の幅より短ければ、砥石を真っすぐ押し込むプランジ研削で速く仕上がる（左）。長ければ、工作物を載せたテーブルを往復させ、往復の端で少しずつ切り込むトラバース研削になり、時間がかかる（右）。青い線が研いだ面。")
@@ -158,7 +158,7 @@ def fig_centre_hole():
     o += cl(20, cy, 630, cy)
     a0, a1, r = math.radians(150), math.radians(210), 92
     o += pline([(apex + r * math.cos(a0 + (a1 - a0) * i / 16), cy + r * math.sin(a0 + (a1 - a0) * i / 16)) for i in range(17)], "x-dim")
-    o += txt(apex - r - 8, cy + 4, "60°", "b", "end")
+    o += txt(apex - r - 8, cy + 4, "60°", "b on", "end")
     o += callout(x0 + 24, cy - 17, 380, 44, "円すい面が当たる所（回転の中心が決まる）", "start", "sm")
     o += callout(apex + 18, cy, 420, 272, "奥の逃げ（先端は当てない）", "start", "sm")
     o += txt(150, 82, "センタ（60°・回らない）", "b", "middle")
@@ -181,7 +181,7 @@ def fig_gauge_end():
     o += circ(wx, cy - 40, 4, "x-ld") + circ(wx, cy + 40, 4, "x-ld")
     o += rect(wx + 190, cy - 76, 90, 152, "x-dk", 6) + txt(wx + 235, cy + 100, "定寸装置", "sm", "middle")
     o += arrow(wx + 235, cy - 100, wx + 205, cy - 100) + txt(wx + 240, cy - 96, "手前から入る", "acc")
-    o += dim(wx - 64, cy - 40, wx - 64, cy + 40, "", (0, 0)) + txt(wx - 70, cy + 4, "外径", "sm", "end")
+    o += dim(wx - 64, cy - 40, wx - 64, cy + 40, "", (0, 0)) + txt(wx - 70, cy + 4, "外径", "sm on", "end")
     o += txt(150, 316, "砥石（この向きでは円に見える）", "sm", "middle")
     o += txt(wx, 316, "工作物", "sm", "middle")
     return figure(640, 330, "定寸装置の測定子が外径を挟む", o,
@@ -317,7 +317,7 @@ def fig_dress():
     o += rect(dx - 22, cy + 150, 44, 26, "x-pt", 3)
     o += arrow2(230, cy + 192, 390, cy + 192) + txt(310, cy + 210, "砥石の幅を横切る（リード：砥石1回転あたりの送り）", "acc", "middle")
     o += pline([(222 + i * 8, cy + 100 - (2 if i % 2 else 0)) for i in range(20)], "x-ol")
-    o += callout(dx + 2, cy + 98, 400, 262, "ダイヤの先で外周を薄く削り、", "start", "sm") + txt(400, 278, "切れ刃をつくり直す", "sm")
+    o += callout(dx + 2, cy + 98, 400, 262, "ダイヤの先で外周を薄く削り、", "start", "sm") + txt(404, 282, "切れ刃をつくり直す", "sm")
     return figure(640, 380, "単石ダイヤモンドでのドレス", o,
                   "回っている砥石の外周に単石ダイヤモンドを当て、砥石の幅を横切るように送る。砥石1回転あたりの送り（リード）が大きいほど表面が粗くよく切れ（面は粗い）、小さいほど細かく面は良いが焼けやすい。1パスの切込みは粗研削で 10〜30μm、仕上げで 2〜5μm が目安。")
 
@@ -350,7 +350,7 @@ def fig_creep():
     o += poly([(20, 196), (150, 196), (150, 170), (200, 170), (200, 230), (20, 230)], "x-fr") + line(20, 196, 150, 196, "x-mfe")
     o += wheel_end(150, 134, 62) + rot(150, 134, 72, 72, 200, 250)
     o += arrow(190, 250, 120, 250) + txt(110, 274, "ゆっくり1回で深く", "acc", "middle")
-    o += dim(208, 170, 208, 196, "", (0, 0)) + txt(204, 188, "1〜10mm", "sm", "end")
+    o += dim(208, 170, 208, 196, "", (0, 0)) + txt(204, 188, "1〜10mm", "sm on", "end")
     # 2 jig grinding: planetary motion (top view)
     o += view(240, 22, "ジグ研削（上から）")
     cx, cy = 330, 150
@@ -449,7 +449,7 @@ def fig_xdia():
     o += line(60, cy - 60, 320, cy - 60, "x-mfe")
     o += pline([(60, cy - 55), (320, cy - 55)], "x-gh") + pline([(60, cy + 55), (320, cy + 55)], "x-gh")
     o += tool_turn(330, cy - 60, 180, .9)
-    o += dim(240, cy - 60, 240, cy + 60, "", (0, 0)) + txt(232, cy + 4, "X（直径）", "b", "end")
+    o += dim(240, cy - 60, 240, cy + 60, "", (0, 0)) + txt(232, cy + 4, "X（直径）", "b on", "end")
     o += txt(400, cy + 10, "X を 0.01 動かすと", "b") + txt(400, cy + 32, "直径が 0.01 変わる", "acc") + txt(400, cy + 54, "（刃物台は半径で 0.005 動く）", "sm")
     o += cl(40, cy, 340, cy)
     return figure(640, 260, "旋盤の X は直径で指令する", o,

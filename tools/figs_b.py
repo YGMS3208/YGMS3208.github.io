@@ -77,10 +77,10 @@ def fig_pullstud():
     o += rect(tx1 + 110, cy - 20, 80, 40, "x-dk")
     o += arrow(528, cy, 580, cy) + txt(588, cy - 2, "引き込む", "acc") + txt(588, cy + 16, "（皿ばね）", "sm")
     o += line(tx0, cy - r0, tx1, cy - r1, "x-mfe") + line(tx0, cy + r0, tx1, cy + r1, "x-mfe")
-    o += callout(tx1 + 50, cy + 18, 400, 260, "プルスタッド（機械メーカーの指定品）", "start", "sm")
+    o += callout(tx1 + 50, cy + 18, 400, 300, "プルスタッド（機械メーカーの指定品）", "start", "sm")
     o += callout(220, cy - 48, 230, 34, "7/24 テーパで当たる", "start", "acc")
     o += cl(30, cy, 620, cy)
-    return figure(690, 300, "プルスタッドとドローバー", o,
+    return figure(690, 316, "プルスタッドとドローバー", o,
                   "ホルダの後端のプルスタッドを、主軸の中のドローバーの爪がつかみ、皿ばねの力で奥へ引き込んで、テーパ（青）を主軸に密着させる。引込みの角度・長さ・ねじは機械ごとに決まっているので、機械メーカーの指定品を使う。締めすぎるとテーパの小端が膨らみ、振れが増える。")
 
 @add("spindle-interfaces", "i-dual")
@@ -162,9 +162,9 @@ def fig_vise():
     o += rect(60, 270, 520, 22, "x-pt", 3)
     o += rect(110, 230, 420, 40, "x-dk", 3)
     o += rect(130, 150, 60, 80, "x-dk", 3) + rect(360, 150, 60, 80, "x-dk", 3)
-    o += rect(190, 206, 170, 24, "x-st") + txt(275, 222, "平行台（パラレル）", "sm", "middle")
+    o += rect(190, 206, 170, 24, "x-st") + txt(275, 222, "平行台（パラレル）", "sm on", "middle")
     o += rect(190, 120, 170, 86, "x-fr")
-    o += txt(275, 166, "工作物", "sm", "middle")
+    o += txt(275, 166, "工作物", "sm on", "middle")
     o += txt(160, 142, "固定口金", "sm", "middle") + txt(390, 142, "移動口金", "sm", "middle")
     o += line(190, 150, 190, 206, "x-mfe") + line(360, 150, 360, 206, "x-mfe")
     o += dim(104, 150, 104, 206, "", (0, 0)) + txt(98, 182, "つかむ深さ", "sm", "end")
@@ -185,7 +185,7 @@ def fig_zero():
         o += poly([(x - 30, base + 6), (x - 12, base + 10), (x - 12, base + 18), (x - 30, base + 18)], "x-tl") + poly([(x + 30, base + 6), (x + 12, base + 10), (x + 12, base + 18), (x + 30, base + 18)], "x-tl")
         o += arrow(x, base + 34, x, base + 50)
     o += rect(110, base - 78, 420, 32, "x-pt", 3) + txt(320, base - 58, "治具（下にプルスタッドを付ける）", "sm", "middle")
-    o += block(200, base - 158, 240, 80, 0, "x-fr") + txt(320, base - 112, "工作物", "sm", "middle")
+    o += block(200, base - 158, 240, 80, 0, "x-fr") + txt(320, base - 112, "工作物", "sm on", "middle")
     o += txt(320, 320, "受けが引き込んで固定　繰返し精度 5μm 以下（目安）", "acc", "middle")
     o += txt(320, 52, "機械の外で治具に付けておき、機械の中では載せ替えるだけ", "b", "middle")
     return figure(640, 336, "ゼロポイントクランプ", o,
@@ -316,8 +316,8 @@ def fig_rz():
     a0, a1 = math.radians(-35), math.radians(35)
     arc = [(cx + r * math.sin(a0 + (a1 - a0) * i / 16), yc + r * math.cos(a0 + (a1 - a0) * i / 16)) for i in range(17)]
     o += poly([(cx - 110, yc + 30), (cx - 70, yc - 20), (cx + 80, yc - 20), (cx + 110, yc + 30)] + arc[::-1], "x-tl")
-    o += pline([(cx, yc), (cx + r * math.sin(a1 * .6), yc + r * math.cos(a1 * .6))], "x-dim") + txt(cx + 30, yc + 56, "r", "b")
-    o += dim(80 + f, yb + 46, 80 + 2 * f, yb + 46, "送り f", (0, 16), "b")
+    o += pline([(cx, yc), (cx + r * math.sin(a1 * .6), yc + r * math.cos(a1 * .6))], "x-dim") + txt(cx + 30, yc + 56, "r", "b on")
+    o += dim(80 + f, yb + 46, 80 + 2 * f, yb + 46, "送り f", (0, 16), "b on")
     hpk = r - r * math.cos(hw)
     xp = 80 + 3.5 * f
     o += line(xp - 30, yb - hpk, xp + 40, yb - hpk, "x-gh") + line(xp + 10, yb, xp + 40, yb, "x-gh")
@@ -333,7 +333,7 @@ def fig_rz():
 def fig_g41():
     o = view(20, 22, "上から見た図（外側の輪郭を G41 で削る）")
     x, y, w, h, R = 150, 90, 260, 150, 22
-    o += rect(x, y, w, h, "x-top", 10) + txt(x + w / 2, y + h / 2 + 4, "工作物", "sm", "middle")
+    o += rect(x, y, w, h, "x-top", 10) + txt(x + w / 2, y + h / 2 + 4, "工作物", "sm on", "middle")
     o += rect(x, y, w, h, "x-mfe", 10)
     o += rect(x - R, y - R, w + 2 * R, h + 2 * R, "x-gh", 10 + R)
     for px, py in [(x + 70, y - R), (x + w + R, y + 80), (x + 140, y + h + R), (x - R, y + 60)]:

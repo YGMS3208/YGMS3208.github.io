@@ -1569,3 +1569,16 @@ function load(){ try { var p = new URLSearchParams(location.search); if(!p.has("
   for(var k in nums) nums[k].value = v[k]; for(k in chipB) chipB[k].setAttribute("aria-pressed", v.ops[k] ? "true" : "false"); } catch(e){} }
 load(); run();
 })();
+
+/* ---------- figures drawn on demand: svg[data-src] (the glossary list) ----------
+   the box, label and caption are already in the page; the drawing (JSON string of the svg's inside) is fetched when it comes near */
+(function(){
+"use strict";
+var L = document.querySelectorAll("svg[data-src]"); if(!L.length) return;
+function get(s){ if(!s.getAttribute("data-src")) return; var u = s.getAttribute("data-src"); s.removeAttribute("data-src");
+  fetch(u).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(b){ s.innerHTML = b; }).catch(function(){ s.setAttribute("data-src", u); }); }
+if(!("IntersectionObserver" in window)){ Array.prototype.forEach.call(L, get); return; }
+var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ io.unobserve(e.target); get(e.target); } }); }, { rootMargin: "900px 0px" });
+Array.prototype.forEach.call(L, function(s){ io.observe(s); });
+window.addEventListener("beforeprint", function(){ Array.prototype.forEach.call(document.querySelectorAll("svg[data-src]"), get); });
+})();

@@ -24,7 +24,7 @@ _TL = [(0, "#A98843"), (.14, "#D9BE7F"), (.32, "#FBF0CE"), (.56, "#DCC184"), (.8
 _DK = [(0, "#3C4148"), (.25, "#6E757D"), (.45, "#59606A"), (1, "#2A2E33")]
 _PT = [(0, "#FBFAF7"), (.6, "#EEECE6"), (1, "#DCDAD2")]
 DEFS = ("".join([_lg("x-st", _ST), _lg("x-stv", _ST, False), _lg("x-gw", _GW), _lg("x-gwv", _GW, False), _lg("x-tl", _TL), _lg("x-tlv", _TL, False),
-                 _lg("x-dk", _DK), _lg("x-dkv", _DK, False), _lg("x-pt", _PT),
+                 _lg("x-dk", _DK), _lg("x-dkv", _DK, False), _lg("x-pt", _PT), _lg("x-ptd", [(0, "#3B3A36"), (.6, "#302F2B"), (1, "#262521")]),
                  _lg("x-top", [(0, "#FFFFFF"), (1, "#E3E7EB")]), _lg("x-side", [(0, "#B9C0C7"), (1, "#8E979F")]),
                  _lg("x-fr", [(0, "#DCE3EA"), (1, "#B8C2CC")])])
         + '<radialGradient id="x-gwe" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#F3EEE6"/><stop offset=".7" stop-color="#D4CCBE"/><stop offset="1" stop-color="#ADA495"/></radialGradient>'
@@ -213,6 +213,7 @@ def figure(w, h, label, body, cap, motion=False):
 
 if __name__ == "__main__":
     # preview: python3 tools/gx2d.py [filter] -> /_preview_fig.html (all figures of figs_*.py, not committed)
+    #          python3 tools/gx2d.py gl:[filter] -> the glossary figures (gterms_*.py, filter on the term id)
     import sys, glob, importlib, os
     here = os.path.dirname(os.path.abspath(__file__)); site = os.path.dirname(here)
     sys.path.insert(0, here)
@@ -224,7 +225,15 @@ if __name__ == "__main__":
     out = [f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="/assets/{css}"><style>{gxstyle.CSS}{x} body{{background:var(--bg)}} .w{{max-width:780px;margin:20px auto}}</style></head>'
            f'<body><svg width="0" height="0" style="position:absolute"><defs>{DEFS}</defs></svg><main><div class="gx w">']
     n = 0
-    for f in sorted(glob.glob(here + "/figs_*.py")):
+    gl = only.startswith("gl:")
+    if gl:
+        only = only[3:]
+        for f in sorted(glob.glob(here + "/gterms_*.py")):
+            M = importlib.import_module(os.path.basename(f)[:-3])
+            for k, fn in M.FIG.items():
+                if only and only not in k: continue
+                out.append(f"<h3>{n}: {k}</h3>" + fn()); n += 1
+    for f in ([] if gl else sorted(glob.glob(here + "/figs_*.py"))):
         M = importlib.import_module(os.path.basename(f)[:-3])
         for (slug, sec), fn in list(getattr(M, "PAGE_FIGS", {}).items()) + list(M.FIGS.items()):
             if only and only not in slug + "#" + sec: continue

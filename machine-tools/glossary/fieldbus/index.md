@@ -20,6 +20,8 @@ PLC・センサ・サーボアンプなどを、1本の通信線でつなぐネ�
 
 配線が減り、センサの値や機器の状態をまとめて読める。どの規格を使うかは、装置のメーカーとラインでそろえる。
 
+（図：フィールドネットワークは、PLC・センサ・サーボアンプなどを1本の通信線でつなぐネットワーク。配線が減り、多くのデータをやりとりでき、機器の状態も読み出せる。EtherCAT・PROFINET・CC-Link IE など、規格をそろえて選ぶ。）
+
 別名・言い換え：EtherCAT・IO-Link・CC-Link・PROFINET・EtherNet/IP
 
 [フィールドネットワークをもっと詳しく（図解のページへ）](https://ygms3208.github.io/machine-tools/guide/fa-components/)

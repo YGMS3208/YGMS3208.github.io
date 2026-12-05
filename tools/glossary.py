@@ -5,6 +5,8 @@ import glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, S)
 from glossary_data import TERMS, CATS, BLOCKERS
+from gxstyle import CSS as GXCSS
+import gterms_a, gterms_b, gterms_c, gterms_d, gterms_e, gterms_f, gterms_g
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(SITE)
@@ -22,6 +24,21 @@ for t in T.values():
     if t["page"]:
         assert os.path.exists(t["page"].lstrip("/") + "index.html"), t["page"]
 
+# ---------- figures: one explanatory figure per term (gterms_*.py, drawn with gtk.py) ----------
+FIG = {}
+for _m in (gterms_a, gterms_b, gterms_c, gterms_d, gterms_e, gterms_f, gterms_g):
+    FIG.update(_m.FIG)
+assert set(FIG) == set(T), ("glossary figures missing / extra", sorted(set(T) - set(FIG)), sorted(set(FIG) - set(T)))
+FIGH = {k: f() for k, f in FIG.items()}
+_SV = re.compile(r'^(<figure class="lab x-ill"><div class="x-sc"><svg viewBox="[^"]*" role="img" aria-label="[^"]*"[^>]*>)(.*)(</svg></div><figcaption class="legend2">.*</figcaption></figure>)$', re.S)
+def fig_lazy(k):
+    """the index shows every figure, but loads its drawing only when it comes near (atlas.js: svg[data-src]).
+    The box, the label and the caption are in the page from the start, so nothing moves when the drawing arrives."""
+    a, body, c = _SV.match(FIGH[k]).groups()
+    os.makedirs(f"machine-tools/glossary/{k}", exist_ok=True)
+    open(f"machine-tools/glossary/{k}/fig.json", "w", encoding="utf-8").write(json.dumps(body, ensure_ascii=False))
+    return a[:-1] + f' data-src="{GURL}{k}/fig.json?v={hashlib.sha1(body.encode()).hexdigest()[:8]}">' + c
+
 # ---------- glossary json (for hover previews) ----------
 gj = json.dumps({k: [v["term"], v["yomi"], v["short"]] for k, v in T.items()}, ensure_ascii=False, separators=(",", ":"))
 gjp = f"assets/glossary.{hashlib.sha1(gj.encode()).hexdigest()[:10]}.json"
@@ -32,7 +49,7 @@ open(gjp, "w", encoding="utf-8").write(gj)
 # ---------- glossary page ----------
 tpl = open("machine-tools/guide/index.html", encoding="utf-8").read()
 title = "工作機械 用語辞典｜主軸・ドレッシング・工具補正などをやさしく解説｜工作機械図鑑"
-desc = f"工作機械の用語{len(T)}語を、初心者向けの「ひとこと」と実務者向けの「詳しく」の2段で解説。構造、切削、NCと段取り、研削、歯車、放電・レーザ、精度と測定、自動化、安全の9分野。"
+desc = f"工作機械の用語{len(T)}語を、1語ずつ図解し、初心者向けの「ひとこと」と実務者向けの「詳しく」で解説。構造、切削、NCと段取り、研削、歯車、放電・レーザ、精度と測定、自動化、安全の9分野。"
 head = tpl[:tpl.index("<style>")]
 head = re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", head)
 head = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + ea(desc), head)
@@ -62,7 +79,7 @@ def entry(t):
     al = f'<span class="al">別名：{e("・".join(t["alias"]))}</span>' if t["alias"] else ""
     return (f'<article class="gt" id="t-{t["id"]}" data-s="{ea((t["term"] + t["yomi"] + t["en"] + "".join(t["alias"])).lower())}">'
             f'<header><h3><a href="{GURL}{t["id"]}/">{e(t["term"])}</a></h3><p class="yo"><span>{e(t["yomi"])}</span><span lang="en">{e(t["en"])}</span></p>{al}</header>'
-            f'<div class="bd"><p class="gs">{e(t["short"])}</p><p class="gd"><span class="lb">詳しく</span>{e(t["detail"])}</p>'
+            f'<div class="bd"><p class="gs">{e(t["short"])}</p>{fig_lazy(t["id"])}<p class="gd"><span class="lb">詳しく</span>{e(t["detail"])}</p>'
             f'<footer>{"<span class=rl><b>関連</b>" + rel + "</span>" if rel else ""}{more}</footer></div></article>')
 
 secs, chips = [], []
@@ -74,14 +91,18 @@ for cid, cname, cen in CATS:
 main = ('<main id="main"><div class="page"><nav class="wrap crumbs" aria-label="現在地"><a href="/">トップ</a><span class="sep">/</span>'
         '<a href="/machine-tools/">工作機械図鑑</a><span class="sep">/</span><span>用語辞典</span></nav>'
         '<section class="phero wrap"><p class="eyebrow" lang="en">GLOSSARY</p><h1 class="d2">工作機械 用語辞典</h1>'
-        f'<p class="sub lead" style="margin:20px auto 0">工作機械の現場で使う{len(T)}の言葉を、まず「ひとこと」でつかみ、必要なら「詳しく」で仕組みと実務の勘どころまで読めるようにまとめた。本文中の点線の付いた言葉からも、ここへ移動できる。</p></section>'
+        f'<p class="sub lead" style="margin:20px auto 0">工作機械の現場で使う{len(T)}の言葉を、まず「ひとこと」と図でつかみ、必要なら「詳しく」で仕組みと実務の勘どころまで読めるようにまとめた。本文中の点線の付いた言葉からも、ここへ移動できる。</p></section>'
         '<div class="gtool"><div class="wrap"><label class="sr" for="gq">用語を絞り込む</label>'
         '<input id="gq" type="search" placeholder="用語・よみ・英語で絞り込む（例：ドレス、spindle）" autocomplete="off" enterkeyhint="search">'
         f'<nav class="gchips" aria-label="分野">{"".join(chips)}</nav></div></div>'
         f'<div class="wrap gbody">{"".join(secs)}<p class="gnone" id="gnone" hidden>当てはまる用語がありません。短い言葉で試してください。</p></div>'
         '</div></main>')
+# figures in the list: a little smaller than on the term pages, a quiet skeleton until the drawing arrives
+GICSS = (".gt>*{min-width:0}.gt .lab.x-ill{margin:14px 0 18px;padding:clamp(12px,1.8vw,20px)}.gt .lab.x-ill svg{max-width:620px}"
+         ".gt .lab.x-ill svg[data-src]{background:linear-gradient(100deg,transparent 30%,color-mix(in srgb,var(--ink) 5%,transparent) 50%,transparent 70%) 0 0/250% 100%;animation:skel 1.4s linear infinite;border-radius:6px}"
+         "@media (prefers-reduced-motion:reduce){.gt .lab.x-ill svg[data-src]{animation:none}}")
 os.makedirs("machine-tools/glossary", exist_ok=True)
-page = head + style + between + body_open + main + foot
+page = head + style.replace("</style>", GXCSS + GICSS + "</style>", 1) + between + body_open + main + foot
 page = page.replace('<a href="/machine-tools/guide/">選び方</a>', '<a href="/machine-tools/guide/">選び方</a>')  # noop guard
 open("machine-tools/glossary/index.html", "w", encoding="utf-8").write(page)
 
@@ -179,7 +200,8 @@ for t in T.values():
     occh = "".join(f'<li><a href="/{q[:-len("index.html")]}">{e(ptitle(q))}</a></li>' for q in occ)
     al = f'<p class="tal">別名・言い換え：{e("・".join(t["alias"]))}</p>' if t["alias"] else ""
     more = f'<p><a class="lnk" href="{t["page"]}">{e(t["term"])}をもっと詳しく（図解のページへ）</a></p>' if t["page"] else ""
-    det = "".join(f"<p>{e(x)}</p>" for x in re.split(r"(?<=。)(?=.{60,})", t["detail"]) if x)
+    det = [f"<p>{e(x)}</p>" for x in re.split(r"(?<=。)(?=.{60,})", t["detail"]) if x]
+    det = det[0] + FIGH[t["id"]] + "".join(det[1:])
     main = ('<main id="main"><div class="page"><nav class="wrap crumbs" aria-label="現在地"><a href="/">トップ</a><span class="sep">/</span>'
             f'<a href="/machine-tools/">工作機械図鑑</a><span class="sep">/</span><a href="{GURL}">用語辞典</a><span class="sep">/</span><span>{e(t["term"])}</span></nav>'
             f'<section class="phero wrap"><p class="eyebrow">{e(CATN[t["cat"]])}</p><h1 class="d2">{e(t["term"])}とは</h1>'
