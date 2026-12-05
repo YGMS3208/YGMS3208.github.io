@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/
 description: "円筒研削盤の商談で出る言葉を解説。心間距離と振り、最大工作物質量、センタ穴の形と品質、チャック作業との違い、肩の際の研削とアンギュラ研削盤、砥石の幅とプランジ・トラバース、定寸装置の測定子の入る場所、長物・重量物の振れ止め、取付・加工可否の確かめ方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-01
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -67,15 +67,15 @@ language: ja
 
 - [取付・加工可否の確認：図面を受け取ってから○×を返すまで FEASIBILITY CHECK](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 
+- [加工の見積りナビ：問い合わせの文から単価・工程・機械を出す QUOTE NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)
+
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
-
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「円筒研削盤の打ち合わせを読み解く：心間・センタ穴・肩研削・定寸・重量物」https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「円筒研削盤の打ち合わせを読み解く：心間・センタ穴・肩研削・定寸・重量物」https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/（更新 2026-12-05、CC BY-NC 4.0）

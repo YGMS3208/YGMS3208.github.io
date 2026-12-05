@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/cnc-lathe/
 description: "NC旋盤とは、チャックでつかんだ工作物を主軸で回転させ、刃物台の工具をNC装置の指令で径方向と軸方向に動かして、外径・内径・端面・溝・ねじなどを削る工作機械である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -105,7 +105,7 @@ NC旋盤を入れるときの打ち合わせから、毎日の使い方、現場
 
 カタログの線図の読み方：[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)／[干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
 
-実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[ねじの下穴](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[ねじの下穴](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**加工範囲**最大の工作物を、チャックと爪を付けた状態で回せるか。振り・最大加工径・最大加工長を決める図面の最大径と全長、素材の形（棒材・鍛造品・鋳物）**主軸とチャック**チャックの大きさ（6・8・10インチなど）、棒材を通すなら主軸の貫通穴径、最高回転数と出力・トルク最大径を荒削りするのに必要なトルクと、小径を仕上げる周速**刃物台**工具本数、回転工具（ミーリング）とY軸の要否キー溝・横穴・平取りを旋盤で済ませるか、別の機械に回すか**2工程目の扱い**第2主軸で裏側まで1台で仕上げるか、2台に分けるか両端を削る部品の割合と、裏返しで基準が変わる精度項目**長い工作物の支え**心押台・振れ止めの要否長さと径の比が大きい軸（目安で4倍を超える）が多いか**自動化**バーフィーダ、ガントリーローダ、ロボットのどれで材料を入れ替えるか、無人で何時間回すか1日の生産数、夜間運転の有無**切りくずとクーラント**チップコンベヤの形式、高圧クーラントの要否材質（鋼は長い切りくず、鋳鉄は粉状）と切りくずの量
 
@@ -237,4 +237,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [主軸移動形自動旋盤 主軸移動形自動旋盤とは、棒材をつかんだ主軸が軸方向に動いて材料を送り出し、ガイドブッシュで支えたすぐ近くの位置で工具が削っていく自動旋盤であ…](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)
 
 ---
-出典：製造工程図鑑「NC旋盤」https://ygms3208.github.io/machine-tools/cnc-lathe/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「NC旋盤」https://ygms3208.github.io/machine-tools/cnc-lathe/（更新 2026-12-05、CC BY-NC 4.0）

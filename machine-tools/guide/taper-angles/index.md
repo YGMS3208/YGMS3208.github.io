@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/taper-angles/
 description: "テーパ比（1/20、1:20）とテーパ角（全角・半角）の換算、円筒研削盤・内面研削盤でテーパを削るときにテーブル・主軸台・砥石台を何度旋回するか（旋回角＝半角）を解説。モールステーパ・7/24（BT）・1/10（HSK）・1/12（軸受）などの換算表、「5度」が全角か半角かの見分け方、旋回範囲、ダイヤルゲージとサインバーでの合わせ方、当たりの確かめ方、計算ツール付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -129,15 +129,15 @@ NC 旋盤は X と Z の補間でそのまま削れる。汎用旋盤では、�
 
 - [取付・加工可否の確認：図面を受け取ってから○×を返すまで FEASIBILITY CHECK](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 
+- [加工の見積りナビ：問い合わせの文から単価・工程・機械を出す QUOTE NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)
+
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
-
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「テーパの呼び方と旋回角：「1/20」「5度」は何度振るか」https://ygms3208.github.io/machine-tools/guide/taper-angles/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「テーパの呼び方と旋回角：「1/20」「5度」は何度振るか」https://ygms3208.github.io/machine-tools/guide/taper-angles/（更新 2026-12-05、CC BY-NC 4.0）

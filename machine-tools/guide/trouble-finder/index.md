@@ -86,6 +86,7 @@ language: ja
 | キリ・ザグリ・深さの指示が読めない | 直径→種類→深さの順に読む | [穴の指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/#dd-holes) |
 | 加工の値段が高い・会社で倍ちがう | 公差・内側の角R・つかみ直しの回数・数量 | [値段を上げる10の指示](https://ygms3208.github.io/machine-tools/guide/drawing-cost/#dc-ten) |
 | 図面からどの機械でつくるか分からない | 形が機械を、公差が仕上げを、熱処理が順番を決める | [形と機械の対応](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/#dp-map) |
+| 短い問い合わせの文から見積りを早く出したい | 工程を決め、1個の時間×時間単価＋段取り÷ロット数＋材料で出す。書いていないことを確かめる | [加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/#qn-nav) |
 
 ## ほかのガイド
 

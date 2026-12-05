@@ -333,6 +333,7 @@ PAGES["sales-qa"] = dict(
 {QA("機械は何年使えるか", "目安として、油性の研削液を使う研削盤は20年前後（オーバーホールでさらに使う例も）、水溶性クーラントのマシニングセンタは15年前後。使い方と保守、NC 装置の部品の供給期限で変わる。→ " + A("meeting-machine-renewal/#r-life", "寿命の目安"))}
 
 <p>図面について聞かれたときに、その場で答えられること・設計者に聞くことの分け方は<a href="/machine-tools/guide/drawing-inquiry/">図面の問い合わせの仕方</a>に、図面の読み方は<a href="/machine-tools/guide/drawing-basics/">図面の読み方（全6回）</a>にまとめた。</p>
+<p>取引先から届いた数行の問い合わせ（材料・φ・±・#600・L・数量/L）から、工程・機械・単価の目安と、見積りの前に確かめることを出すには<a href="/machine-tools/guide/quote-estimator/">見積りナビ</a>が使える。</p>
 <h2 id="q-mc">マシニングセンタ</h2>
 {QA("テーブル積載質量は治具込みか", "治具と工作物の合計。多くは均等に載せたときの値。→ " + A("spec-machining-center/#m-table", "テーブル") + "")}
 {QA("隣接工具なしの最大工具径とは", "マガジンで両隣を空けたときに入る径。大径のフェイスミルに使う。そのぶん本数が減る。→ " + A("spec-machining-center/#m-atc", "ATC") + "")}

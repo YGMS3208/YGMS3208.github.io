@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/spec-machining-center/
 description: "マシニングセンタの仕様書の項目を解説。テーブル作業面・積載質量（均等荷重）・T溝の幅、テーブル上面から主軸端面までの距離、主軸テーパ（BT・HSK）と出力・トルク（連続定格・30分定格）、ATCの工具本数・最大工具径（隣接あり／なし）・最大工具長さ・質量・モーメント、Tool to Tool と Chip to Chip、プルスタッドの角度、早送りと加速度、位置決め精度の書き方の違い、APC、クーラントの圧力。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -92,15 +92,15 @@ BT のツールホルダの尾部に付けるプルスタッドは、主軸の�
 
 - [取付・加工可否の確認：図面を受け取ってから○×を返すまで FEASIBILITY CHECK](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 
+- [加工の見積りナビ：問い合わせの文から単価・工程・機械を出す QUOTE NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)
+
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
-
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「マシニングセンタの仕様書の読み方：テーブル・主軸・ATC・送り」https://ygms3208.github.io/machine-tools/guide/spec-machining-center/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「マシニングセンタの仕様書の読み方：テーブル・主軸・ATC・送り」https://ygms3208.github.io/machine-tools/guide/spec-machining-center/（更新 2026-12-05、CC BY-NC 4.0）

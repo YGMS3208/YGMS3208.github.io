@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/gear-grinding-machine/
 description: "歯車研削盤とは、熱処理で硬くなった歯車の歯面を砥石で削り、熱処理ひずみや歯形・歯すじ・ピッチの誤差を取り除いて、高い精度で静かにかみ合う歯車に仕上げる工作機械である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -96,7 +96,7 @@ language: ja
 
 研削の仕上がりを左右する：[研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)
 
-実務ハンドブック：[研削条件と砥石](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)／[テーパと旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[研削条件と砥石](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)／[テーパと旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**歯車の諸元**モジュール、歯数、外径、歯幅、ねじれ角、圧力角、軸付きか穴付きか歯車の図面（諸元表）**研削の方式**ねじ状砥石で連続して削る創成研削か、1歯ずつ削る成形研削か生産量、モジュールの大きさ**精度と修整**精度等級（JIS B 1702-1）、歯形修整・クラウニング（歯の中央をわずかに膨らませる）などの修整量設計の要求、騒音の目標**砥石とドレッサ**砥石の種類、ねじ状砥石の形をつくるダイヤロールドレッサ（諸元ごとに必要）品種の数（ドレッサの数と費用に直結）**計測**機上での歯形・歯すじの計測、歯車測定機との連携全数検査か抜取りか**前工程**研削の取り代と熱処理ひずみの大きさ熱処理後の歯形と振れのデータ
 
@@ -226,4 +226,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [ギヤスカイビング盤 ギヤスカイビング盤とは、歯車状の工具と工作物を、軸を互いに傾けた状態で高速に同期回転させ、そのとき生じる刃のすべりで歯を少しずつ削り取り、内…](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)
 
 ---
-出典：製造工程図鑑「歯車研削盤」https://ygms3208.github.io/machine-tools/gear-grinding-machine/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「歯車研削盤」https://ygms3208.github.io/machine-tools/gear-grinding-machine/（更新 2026-12-05、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-lathe/
 description: "NC旋盤・複合加工機の商談で出る言葉を解説。振りと最大加工径の違いと爪・タレットの干渉、チャックの把握範囲と爪の付け替え、長物のL/Dと心押し・振れ止め、バー作業能力と主軸貫通穴、薄肉ワークの変形と生爪成形・把握力、表裏の2工程と第2主軸、取付・加工可否の確かめ方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-01
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -81,15 +81,15 @@ language: ja
 
 - [取付・加工可否の確認：図面を受け取ってから○×を返すまで FEASIBILITY CHECK](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 
+- [加工の見積りナビ：問い合わせの文から単価・工程・機械を出す QUOTE NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)
+
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
 - [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
-
-- [円筒研削盤の打ち合わせを読み解く：心間・センタ穴・肩研削・定寸・重量物 READING A MEETING: CYLINDRICAL GRINDERS](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉」https://ygms3208.github.io/machine-tools/guide/meeting-lathe/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉」https://ygms3208.github.io/machine-tools/guide/meeting-lathe/（更新 2026-12-05、CC BY-NC 4.0）

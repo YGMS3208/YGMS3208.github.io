@@ -68,6 +68,8 @@ language: ja
 
 機械の仕様との照らし合わせ（ワークが機械に載るか）は[加工できるかの判定](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)、商談で聞かれる細かい質問は[商談でよく聞かれる質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)にまとめた。
 
+短い問い合わせの文から、確かめることと問い合わせ文の下書きを自動で作るなら[見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)に貼り付ける。
+
 ## 練習図面で確かめる8か所
 
 練習図面を、加工する側の目で見ると、次の8か所を確かめたくなる。図面で答えられるか、誰が決めるかまで考える。

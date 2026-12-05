@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/installation/
 description: "工作機械の据付けの準備を解説。電源容量（kVA）と電圧・ブレーカ・接地、エアの圧力・流量・露点、床の耐荷重とコンクリートの厚さ・独立基礎・アンカー、レベル出しの基準と再調整、搬入経路とクレーン・輸送用固定金具、置く場所の温度・振動・日当たり、クーラントと消防法、輸出時の規格（EUの機械規則など）。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -80,15 +80,15 @@ language: ja
 
 - [取付・加工可否の確認：図面を受け取ってから○×を返すまで FEASIBILITY CHECK](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 
+- [加工の見積りナビ：問い合わせの文から単価・工程・機械を出す QUOTE NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)
+
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
-
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「据付けとユーティリティ：電源・エア・基礎・搬入の決めごと」https://ygms3208.github.io/machine-tools/guide/installation/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「据付けとユーティリティ：電源・エア・基礎・搬入の決めごと」https://ygms3208.github.io/machine-tools/guide/installation/（更新 2026-12-05、CC BY-NC 4.0）

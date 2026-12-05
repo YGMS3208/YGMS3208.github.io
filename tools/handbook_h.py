@@ -471,6 +471,7 @@ PAGES["workpiece-feasibility"] = dict(
  ["数量", "月の数・ロット", "段取り・治具・自動化の要否"]])}
 
 <p>図面の記号（φ・キリ・ザグリ・h7・普通公差）の読み方は<a href="/machine-tools/guide/drawing-dimensions/">寸法と公差の読み方</a>、見積り前に図面で確かめる20の項目は<a href="/machine-tools/guide/drawing-inquiry/">図面の問い合わせの仕方</a>にある。</p>
+<p>拾った条件から、工程と1個の時間・単価の目安まで出すには<a href="/machine-tools/guide/quote-estimator/">見積りナビ</a>を使う。</p>
 <h2 id="f-match">機械の制約と照らす</h2>
 <p>拾った値を、機種の仕様書の値と並べる。大事なのは、<b>仕様書の値の意味</b>をそろえることである（振りと最大工作物径、ストロークと届く範囲、積載と慣性）。機種ごとの読み方は次のページにある。</p>
 <ul>

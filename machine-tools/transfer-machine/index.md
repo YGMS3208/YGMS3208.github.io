@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/transfer-machine/
 description: "専用機とは、特定の部品の決まった加工だけを高い能率で行うよう設計した工作機械である。そのうち複数の加工ステーションを搬送装置でつなぎ、工作物を順送りして連続加工するものをトランスファーマシンという。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -89,7 +89,7 @@ language: ja
 
 専用機・トランスファーマシンを入れるときの打ち合わせから、毎日の使い方、現場で押さえておくべき勘どころ、お客様からよく聞かれる質問の答え方まで。
 
-実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[ねじの下穴](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[ねじの下穴](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**対象部品と生産量**年間の生産量、タクトタイム（需要から決まる1個あたりの時間）と、それに収めるための目標サイクルタイム部品図面、生産計画**工程の分け方**加工をいくつのステーションに分けるか各工程の加工時間**搬送の方式**回転して送るロータリ式か、直線に送るリニア式か、加工ヘッドを替えられる柔軟な構成か将来の品種追加やモデルチェンジの見込み**品質の保証**全数計測、取付けミスを防ぐ仕組み（ポカヨケ）重要寸法と保証のレベル**立会いと受入れ**試運転で何個削り、どの基準（工程能力指数Cpkなど）で合格とするか受入れの判定基準**保全と引き渡し**予備品、図面、プログラム、保全の教育社内の保全体制
 
@@ -209,4 +209,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [レーザ加工機 レーザ加工機とは、レーザ光をレンズや鏡で小さな点に集め、その高いエネルギーで材料を溶かしたり蒸発させたりして、切断・溶接・穴あけ・マーキング…](https://ygms3208.github.io/machine-tools/laser-machine/)
 
 ---
-出典：製造工程図鑑「専用機・トランスファーマシン」https://ygms3208.github.io/machine-tools/transfer-machine/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「専用機・トランスファーマシン」https://ygms3208.github.io/machine-tools/transfer-machine/（更新 2026-12-05、CC BY-NC 4.0）

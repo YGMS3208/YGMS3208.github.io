@@ -6,7 +6,7 @@ import difflib, glob, hashlib, html, json, os, re, sys
 S = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, S)
 from gxstyle import CSS
 from handbook_lib import G
-import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q, handbook_r
+import handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q, handbook_r, handbook_s
 
 # helpers from products.py (same loader as guides.py)
 _src = open(os.path.join(S, "products.py"), encoding="utf-8").read()
@@ -19,7 +19,7 @@ exec(_helpers, _g)
 e, write, read, page, crumbs_html = _g["e"], _g["write"], _g["read"], _g["page"], _g["crumbs_html"]
 
 PAGES = {}
-for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q, handbook_r): PAGES.update(m.PAGES)
+for m in (handbook_a, handbook_b, handbook_c, handbook_d, handbook_e, handbook_f, handbook_g, handbook_h, handbook_i, handbook_j, handbook_k, handbook_l, handbook_m, handbook_n, handbook_o, handbook_p, handbook_q, handbook_r, handbook_s): PAGES.update(m.PAGES)
 # explanatory figures for sections that were text only (figs_*.py): each goes right after the first paragraph or list of its section
 import figs_a, figs_b, figs_c, figs_d
 def _put_fig(slug, sec, html):
@@ -39,7 +39,7 @@ ORDER = ["learning-path", "cutting-conditions", "cutting-tools", "nc-programming
          "3d-scanner", "scan-to-cad", "gdt", "workholding", "setup-reduction", "coolant-mql",
          "sales-qa", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation",
          "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines"]
-ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J + handbook_l.ORDER_L + handbook_l.ORDER_L_FA + handbook_m.ORDER_M + handbook_n.ORDER_N + handbook_o.ORDER_O + handbook_p.ORDER_P + handbook_q.ORDER_Q + handbook_r.ORDER_R
+ORDER += handbook_k.ORDER_K + handbook_i.ORDER_I + handbook_j.ORDER_J + handbook_l.ORDER_L + handbook_l.ORDER_L_FA + handbook_m.ORDER_M + handbook_n.ORDER_N + handbook_o.ORDER_O + handbook_p.ORDER_P + handbook_q.ORDER_Q + handbook_r.ORDER_R + handbook_s.ORDER_S
 assert set(ORDER) == set(PAGES), set(ORDER) ^ set(PAGES)
 
 # ---- the learning path: each step names pages to read; handbook pages show "previous / next" along it ----
@@ -100,7 +100,7 @@ GROUPS = [["learning-path", "machine-selection", "history-industry", "convention
           handbook_i.ORDER_I + ["hardness-conversion"],
           handbook_l.ORDER_L,
           handbook_j.ORDER_J + ["trouble-finder"],
-          ["sales-qa", "workpiece-feasibility", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines", "meeting-machine-renewal", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation"]]
+          ["sales-qa", "workpiece-feasibility", "quote-estimator", "meeting-internal-grinder", "meeting-lathe", "meeting-machining-center", "meeting-cylindrical-grinder", "meeting-gear-machines", "meeting-machine-renewal", "taper-angles", "spec-lathe-grinder", "spec-machining-center", "installation"]]
 def more_list(slug):
     """6 guides: the same group first, then the start page; the full list is one link away"""
     grp = next((g for g in GROUPS if slug in g), [])
@@ -214,7 +214,7 @@ for p in glob.glob("machine-tools/*/index.html"):
     if slug in ("5-axis-machining-center", "horizontal-machining-center", "vertical-machining-center"): links += [("five-axis-utilization", "5軸で稼ぐ使い方"), ("stock-grip", "つかみ代と素材費"), ("unattended-maintenance", "無人運転の保全")]
     links += [("fits-tolerances", "はめあいと公差"), ("surface-roughness", "表面粗さ")]
     if slug in CUT: links += [("threads-tap-drill", "ねじの下穴")]
-    links += [("workpiece-feasibility", "取付・加工可否の確認"), ("machine-selection", "選定ナビ")]
+    links += [("workpiece-feasibility", "取付・加工可否の確認"), ("machine-selection", "選定ナビ"), ("quote-estimator", "見積りナビ")]
     links += [("accuracy-testing", "精度検査"), ("maintenance-basics", "保全"), ("hydraulics", "油圧・空圧"), ("safety", "安全"), ("installation", "据付け"), ("sales-qa", "商談の細かい質問")]
     tip = ('<p class="tal hbline" style="margin-top:10px;font-size:14px">実務ハンドブック：'
            + "／".join(f'<a href="{G}{a}/">{b}</a>' for a, b in links) + "</p>")

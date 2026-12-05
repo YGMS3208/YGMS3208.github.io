@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/
 description: "ホブ盤・歯車研削盤・ギヤスカイビング盤の商談で出る言葉を解説。加工できるモジュール・歯数・外径・歯幅・ねじれ角の範囲、段付き歯車のホブの逃げと肩、内歯車の加工法の選び方、精度等級と歯車研削の要否、アーバと治具、歯車測定、取付・加工可否の確かめ方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-01
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -85,15 +85,15 @@ language: ja
 
 - [取付・加工可否の確認：図面を受け取ってから○×を返すまで FEASIBILITY CHECK](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 
+- [加工の見積りナビ：問い合わせの文から単価・工程・機械を出す QUOTE NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)
+
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
-
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「歯車加工機の打ち合わせを読み解く：モジュール・歯数・段付き・逃げ・精度等級」https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「歯車加工機の打ち合わせを読み解く：モジュール・歯数・段付き・逃げ・精度等級」https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/（更新 2026-12-05、CC BY-NC 4.0）

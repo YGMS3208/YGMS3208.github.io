@@ -33,6 +33,7 @@ language: ja
 
 ## 通し送り研削が出てくるページ
 
+- [加工の見積りの出し方](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)磨くのは切る前か後か：定尺（4m など）のまま、通し送りのセンタレス研磨機で外径を磨いてから切ると、1本ずつ磨くより速く、端のだれも出ない。
 - [工作機械とは](https://ygms3208.github.io/machine-tools/)
 - [センタレス研削盤で加工する部品と工程](https://ygms3208.github.io/equipment/centerless-grinder/)
 - [吸排気バルブ OP60 軸部・シート面研削](https://ygms3208.github.io/parts/engine-valve/op60/)

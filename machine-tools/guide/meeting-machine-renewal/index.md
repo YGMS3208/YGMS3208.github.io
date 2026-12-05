@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/
 description: "マシニングセンタの更新の商談で出る言葉を解説。角ガイド（取り付けた鋼の案内ときさげ）とリニアガイド、鋳物一体ベッドと溶接構造、ギア主軸とビルトイン主軸、トラニオン形5軸の剛性、旋削機能付き5軸、クイル付き横形での工程集約、機械の寿命、建て替えと納期・参考見積り。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -163,15 +163,15 @@ language: ja
 
 - [取付・加工可否の確認：図面を受け取ってから○×を返すまで FEASIBILITY CHECK](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 
+- [加工の見積りナビ：問い合わせの文から単価・工程・機械を出す QUOTE NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)
+
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
-
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命」https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/（更新 2026-12-03、CC BY-NC 4.0）
+出典：製造工程図鑑「設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命」https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/（更新 2026-12-05、CC BY-NC 4.0）

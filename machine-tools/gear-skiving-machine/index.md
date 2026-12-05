@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/gear-skiving-machine/
 description: "ギヤスカイビング盤とは、歯車状の工具と工作物を、軸を互いに傾けた状態で高速に同期回転させ、そのとき生じる刃のすべりで歯を少しずつ削り取り、内歯車やスプラインを連続して加工する工作機械である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -90,7 +90,7 @@ language: ja
 
 ギヤスカイビング盤を入れるときの打ち合わせから、毎日の使い方、現場で押さえておくべき勘どころ、お客様からよく聞かれる質問の答え方まで。
 
-実務ハンドブック：[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**歯車の条件**内歯か外歯か、諸元、歯の奥にある段や壁との距離歯車の図面。工具が抜ける余裕があるか**工具**スカイビングカッタの設計と、工具と工作物の軸を傾ける角度（交差角）工具メーカーとの相談が必要**機械**専用機か、複合加工機や5軸機の機能を使うか生産量、ほかの加工との集約**同期の性能**工具と工作物を高速で正確に同期させる剛性と制御精度の要求**工具の寿命**寿命と再研削の体制工具費の目標
 
@@ -204,4 +204,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [歯車研削盤 歯車研削盤とは、熱処理で硬くなった歯車の歯面を砥石で削り、熱処理ひずみや歯形・歯すじ・ピッチの誤差を取り除いて、高い精度で静かにかみ合う歯車…](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)
 
 ---
-出典：製造工程図鑑「ギヤスカイビング盤」https://ygms3208.github.io/machine-tools/gear-skiving-machine/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「ギヤスカイビング盤」https://ygms3208.github.io/machine-tools/gear-skiving-machine/（更新 2026-12-05、CC BY-NC 4.0）

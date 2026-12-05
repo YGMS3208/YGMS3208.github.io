@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/surface-grinder/
 description: "平面研削盤とは、テーブルに固定した工作物を往復または回転させながら、高速で回る砥石を当てて、平らな面や溝・段を高い平面度と平行度、滑らかな面に仕上げる工作機械である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -96,7 +96,7 @@ language: ja
 
 研削の仕上がりを左右する：[研削盤のクーラントユニット](https://ygms3208.github.io/machine-tools/guide/grinding-coolant/)
 
-実務ハンドブック：[研削条件と砥石](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)／[テーパと旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[研削条件と砥石](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)／[テーパと旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**加工範囲**テーブルの大きさとストロークワークの寸法、1回に並べる個数**機械の形**テーブルが往復する角テーブル形か、回る回転テーブル形かワークの形、量産か単品か**ワークの保持**電磁チャックの磁力、磁石が効かない材料（アルミ・ステンレスの一部など）の治具材質と大きさ**精度の要求**平面度、平行度、面粗さ図面の公差**ドレス装置**テーブル上のドレッサか、上から当てるオーバーヘッドドレッサか、形をつくる成形ドレスの要否溝や段など形のある研削の有無**クーラント**ろ過の細かさ面粗さの要求
 
@@ -228,4 +228,4 @@ A操作・プログラム・日常点検・定期保全の教育内容と日数�
 - [センタレス研削盤 センタレス研削盤とは、工作物をセンタで支えずに、研削砥石・調整車・受板（ブレード）の3点で支えて回しながら、外周面を研削する工作機械である。…](https://ygms3208.github.io/machine-tools/centerless-grinder/)
 
 ---
-出典：製造工程図鑑「平面研削盤」https://ygms3208.github.io/machine-tools/surface-grinder/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「平面研削盤」https://ygms3208.github.io/machine-tools/surface-grinder/（更新 2026-12-05、CC BY-NC 4.0）

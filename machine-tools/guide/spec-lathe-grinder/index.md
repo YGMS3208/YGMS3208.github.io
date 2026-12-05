@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/
 description: "NC旋盤と円筒研削盤・内面研削盤・平面研削盤の仕様書の項目を解説。ベッド上の振りと最大加工径の違い、心間距離、主軸端（A2-5/6/8、D1）とチャックの大きさ、主軸貫通穴とバー作業能力、X軸の直径指定、タレットの工具本数とシャンク、心押台のモールステーパ、砥石寸法（外径×幅×穴径）と周速、旋回角、内研軸の回転数の決め方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -115,15 +115,15 @@ language: ja
 
 - [取付・加工可否の確認：図面を受け取ってから○×を返すまで FEASIBILITY CHECK](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
 
+- [加工の見積りナビ：問い合わせの文から単価・工程・機械を出す QUOTE NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)
+
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
-
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「旋盤・研削盤の仕様書の読み方：振り・心間・主軸端・旋回角」https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「旋盤・研削盤の仕様書の読み方：振り・心間・主軸端・旋回角」https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/（更新 2026-12-05、CC BY-NC 4.0）

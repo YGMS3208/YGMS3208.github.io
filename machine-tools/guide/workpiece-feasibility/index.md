@@ -30,6 +30,8 @@ language: ja
 
 図面の記号（φ・キリ・ザグリ・h7・普通公差）の読み方は[寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)、見積り前に図面で確かめる20の項目は[図面の問い合わせの仕方](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/)にある。
 
+拾った条件から、工程と1個の時間・単価の目安まで出すには[見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)を使う。
+
 ## 機械の制約と照らす
 
 拾った値を、機種の仕様書の値と並べる。大事なのは、**仕様書の値の意味**をそろえることである（振りと最大工作物径、ストロークと届く範囲、積載と慣性）。機種ごとの読み方は次のページにある。
@@ -77,13 +79,13 @@ language: ja
 
 - [商談でよく聞かれる細かい質問：答えの目安と確かめ方 SALES Q&A](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
+- [加工の見積りナビ：問い合わせの文から単価・工程・機械を出す QUOTE NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)
+
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 
 - [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
-
-- [円筒研削盤の打ち合わせを読み解く：心間・センタ穴・肩研削・定寸・重量物 READING A MEETING: CYLINDRICAL GRINDERS](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
