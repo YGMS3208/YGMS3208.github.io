@@ -18,7 +18,7 @@ MT = "/machine-tools/"
 def A(slug, text): return f'<a href="{G}{slug}/">{text}</a>'
 def M(slug, text): return f'<a href="{MT}{slug}/">{text}</a>'
 def QA(q, a): return f'<details class="qa"><summary>{q}</summary><div class="qb"><p>{a}</p></div></details>'
-def LEAD(t): return f'<p class="lead-a"><b>答え：</b>{t}</p>'
+def LEAD(t): return f'<p class="lead-a"><b>この回の要点：</b>{t}</p>'
 def MEM(t): return f'<div class="mem"><b>覚える一言</b><p>{t}</p></div>'
 def QUIZ(q, opts, ans, why):
     """a quiz: the choices become buttons (atlas.js); without the script the answer is printed below"""

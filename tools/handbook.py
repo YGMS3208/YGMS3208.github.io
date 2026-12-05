@@ -123,7 +123,7 @@ def hero_lead(p):
     """The lead under the title, unless the answer box at the top of the body already says the same (phones: one less screen)."""
     m = re.search(r'<p class="lead-a"[^>]*>(.*?)</p>', p["body"][:1500], re.S)
     if m:
-        a = re.sub(r"<[^>]+>", "", m.group(1)); a = re.sub(r"^答え[：:]", "", a)
+        a = re.sub(r"<[^>]+>", "", m.group(1)); a = re.sub(r"^(答え|この回の要点)[：:]", "", a)
         if difflib.SequenceMatcher(None, p["lead"][:160], a[:160]).ratio() > 0.6: return ""
     return f'<p class="sub lead" style="margin:20px auto 0">{e(p["lead"])}</p>'
 
