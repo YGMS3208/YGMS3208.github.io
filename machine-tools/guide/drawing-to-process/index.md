@@ -24,7 +24,7 @@ language: ja
 
 | 図面の特徴 | まず考える機械 | メモ（目安） |
 |---|---|---|
-| 丸い（軸・円盤・リング） | [NC旋盤](https://ygms3208.github.io/machine-tools/cnc-lathe/) | φ32 以下の小物の量産は{M('swiss-type-lathe', '主軸移動形自動旋盤')} |
+| 丸い（軸・円盤・リング） | [NC旋盤](https://ygms3208.github.io/machine-tools/cnc-lathe/) | φ32 以下の小物の量産は[主軸移動形自動旋盤](https://ygms3208.github.io/machine-tools/swiss-type-lathe/) |
 | 丸い部品に横穴・平らな面・キー溝 | [複合加工機](https://ygms3208.github.io/machine-tools/turn-mill/)・回転工具付きの旋盤 | 1回つかんで終わらせると、位置の精度が出る |
 | 角い・平らな面・ポケット・穴の位置 | [立形マシニングセンタ](https://ygms3208.github.io/machine-tools/vertical-machining-center/) | 4面・5面を削るなら横形・5軸 |
 | ±0.01 以下・IT6・Ra 0.4 以下 | [円筒研削盤](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)・[内面研削盤](https://ygms3208.github.io/machine-tools/internal-grinder/)・[平面研削盤](https://ygms3208.github.io/machine-tools/surface-grinder/) | 焼入れした面の仕上げもここ |
@@ -97,7 +97,7 @@ language: ja
 
 **Q. 図面だけで工程が決められないことは？**
 
-材料の形（丸棒か、鍛造品か、鋳物か）、数量、相手部品との組み方、どこを基準に測るか。図面に書いていなければ確かめる（{A('drawing-inquiry', '第6回')}）。
+材料の形（丸棒か、鍛造品か、鋳物か）、数量、相手部品との組み方、どこを基準に測るか。図面に書いていなければ確かめる（[第6回](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/)）。
 
 ## ほかのガイド
 

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/
 description: "タップの下穴径は呼び径−ピッチが基本でM6は5.0mm、M8は6.8mm、M10は8.5mm。並目・細目・ユニファイの早見表、ひっかかり率と下穴、盛上げタップの下穴（目安D−0.5P）、止まり穴の深さを計算ツール付きで解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -85,7 +85,7 @@ language: ja
 | 切削タップ（スパイラル） | 止まり穴に。切りくずを上へ出す |
 | 切削タップ（ポイント） | 通り穴に。切りくずを先へ押し出す。折れにくい |
 | 盛上げタップ（転造タップ） | 切りくずが出ない。アルミ・軟鋼・ステンレスの延びる材料に。下穴の精度が大事（大きいと山が足りず、小さいと折れる）。鋳鉄・硬い材料には向かない |
-| 同期タップ（リジッドタップ） | 主軸の回転と送りを同期させる（送り＝回転数×ピッチ）。マシニングセンタの標準。{A('cutting-conditions', '切削条件と計算')}の穴あけの計算で送りを出せる |
+| 同期タップ（リジッドタップ） | 主軸の回転と送りを同期させる（送り＝回転数×ピッチ）。マシニングセンタの標準。[切削条件と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)の穴あけの計算で送りを出せる |
 | ねじの等級 | めねじはふつう 6H、おねじは 6g。合否は通り側・止まり側のねじゲージで見る |
 | かかり長さ（ねじ込む長さ） | 鋼どうしで 1D、鋳鉄で 1.5D、アルミで 2D 前後（目安）。めねじ側が弱い材料ほど長くする |
 
@@ -122,4 +122,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「ねじの下穴径の早見表：M3〜M30の並目・細目、ひっかかり率と盛上げタップ」https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「ねじの下穴径の早見表：M3〜M30の並目・細目、ひっかかり率と盛上げタップ」https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/（更新 2026-12-05、CC BY-NC 4.0）

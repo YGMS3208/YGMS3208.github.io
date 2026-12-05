@@ -40,11 +40,11 @@ language: ja
 - [塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/)
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)曲げはプレスブレーキ、量産の打抜きはプレス
 - [SKD11とは](https://ygms3208.github.io/machine-tools/guide/material-skd11/)
-- [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)旋削、フライス、穴あけ、研削、ホーニング、放電加工、レーザ切断、{A('shearing', 'せん断')}
 - [プレス機械の種類と選び方](https://ygms3208.github.io/machine-tools/guide/press-machines/)
 - [工作機械とは](https://ygms3208.github.io/machine-tools/)
 - [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)
 - [プレス加工とは](https://ygms3208.github.io/methods/stamping/)
+- [ブスバー加工機とは](https://ygms3208.github.io/equipment/busbar-processing-machine/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-shearing)
 

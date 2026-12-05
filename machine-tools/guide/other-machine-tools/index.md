@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/other-machine-tools/
 description: "横中ぐり盤は大物の穴を主軸を伸ばして削る機械、ブローチ盤は刃の並んだ工具を引いてキー溝やスプラインを1回で仕上げる機械。形削り盤・のこ盤・ホーニング盤・ラップ盤・超仕上げ盤・ねじ転造盤・歯車形削り盤と、加工法の分類DIN 8580を解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -27,8 +27,8 @@ language: ja
 | ラップ盤 | ラップ（定盤）と砥粒で、少しずつすり合わせる | シール面、ゲージ、ウェハ、ポンプの部品 | 平面度・粗さを極めるとき |
 | 超仕上げ盤 | 細かい砥石を押し当て、短い振幅で揺らす | 軸受の軌道面、クランクピン | 研削の後に Ra 0.1 以下の面にする |
 | ねじ転造盤 | 丸ダイス・平ダイスで材料を押してねじを作る（削らない） | ボルト、ボールねじの素材 | 繊維が切れないので強い。量産のねじの多く |
-| 歯車形削り盤（ギヤシェーパ） | ピニオン形の工具を往復させて歯を削る | 内歯車、段の付いた歯車 | ホブが逃げられない形に。{M('gear-skiving-machine', 'スカイビング盤')}に置き換わりつつある |
-| ギヤシェービング盤 | シェービングカッタとかみ合わせて歯面を薄く削る | 焼入れ前の歯車の仕上げ | 焼入れ後は{M('gear-grinding-machine', '歯車研削盤')}へ |
+| 歯車形削り盤（ギヤシェーパ） | ピニオン形の工具を往復させて歯を削る | 内歯車、段の付いた歯車 | ホブが逃げられない形に。[スカイビング盤](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)に置き換わりつつある |
+| ギヤシェービング盤 | シェービングカッタとかみ合わせて歯面を薄く削る | 焼入れ前の歯車の仕上げ | 焼入れ後は[歯車研削盤](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)へ |
 
 代表的な機械は[工作機械図鑑](https://ygms3208.github.io/machine-tools/)の18機種にまとめた。汎用の旋盤・フライス盤・ボール盤は[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)を参照。
 
@@ -60,10 +60,10 @@ language: ja
 
 | グループ | 意味 | この図鑑の例 |
 |---|---|---|
-| 1 成形（Urformen） | 形のない材料から形をつくる | 鋳造、ダイカスト、焼結、{A('hybrid-am', '金属の積層造形')} |
+| 1 成形（Urformen） | 形のない材料から形をつくる | 鋳造、ダイカスト、焼結、[金属の積層造形](https://ygms3208.github.io/machine-tools/guide/hybrid-am/) |
 | 2 塑性加工（Umformen） | 材料を押して形を変える（体積はそのまま） | [鍛造](https://ygms3208.github.io/machine-tools/guide/forging-types/)、[プレス](https://ygms3208.github.io/machine-tools/guide/press-machines/)、[圧延・押出し](https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/)、ねじ転造 |
-| 3 分離（Trennen） | 材料を取り除く・切り離す | 旋削、フライス、穴あけ、研削、ホーニング、放電加工、レーザ切断、{A('shearing', 'せん断')} |
-| 4 接合（Fügen） | 部品をつなぐ | 溶接、ろう付け、圧入（{A('fits-tolerances', 'はめあい')}）、ねじ締結 |
+| 3 分離（Trennen） | 材料を取り除く・切り離す | 旋削、フライス、穴あけ、研削、ホーニング、放電加工、レーザ切断、[せん断](https://ygms3208.github.io/machine-tools/guide/shearing/) |
+| 4 接合（Fügen） | 部品をつなぐ | 溶接、ろう付け、圧入（[はめあい](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)）、ねじ締結 |
 | 5 被覆（Beschichten） | 表面に層をつける | めっき、塗装、溶射、PVD コーティング |
 | 6 材料の性質を変える | 組織や性質を変える | 焼入れ、浸炭、窒化、焼なまし |
 
@@ -100,4 +100,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類」https://ygms3208.github.io/machine-tools/guide/other-machine-tools/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類」https://ygms3208.github.io/machine-tools/guide/other-machine-tools/（更新 2026-12-05、CC BY-NC 4.0）

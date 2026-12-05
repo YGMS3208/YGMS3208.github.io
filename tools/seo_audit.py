@@ -70,6 +70,10 @@ for url, s in pages.items():
     if "max-snippet:-1" not in head: warn["max-snippet の指定がない"].append(url)
     main = s[s.find("<main"):s.find("</main>")] if "<main" in s else s
     n = len(text_of(main))
+    # generator code left in the page text (a plain string where an f-string was meant, e.g. {A('slug', 'text')})
+    vis = html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<script\b.*?</script>|<style\b.*?</style>", "", main, flags=re.S)))
+    for m in re.finditer(r"\{[A-Za-z_][A-Za-z_0-9.]*[(}\[]", vis):
+        err["生成スクリプトのコードが本文に出ている（f文字列の f の付け忘れなど）"].append(f"{url}: {vis[m.start():m.start() + 40]}"); break
     if n < 400: thin.append((n, url))
     for img in re.findall(r"<img\b[^>]*>", main):
         if 'alt="' not in img: warn["img に alt がない"].append(url); break

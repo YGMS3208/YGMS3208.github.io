@@ -47,13 +47,13 @@ language: ja
 | 記号 | 種類 | 記号の意味 | 削りやすさ・注意（目安） |
 |---|---|---|---|
 | SS400 | 一般構造用圧延鋼材 | 400＝引張強さ 400N/mm² 以上（成分の決まりはゆるい） | 削りやすい。黒皮付きの板や形鋼が多い |
-| S45C | 機械構造用炭素鋼 | 45＝炭素 約0.45%、C＝炭素鋼 | ふつう。焼入れできる。{A('material-s45c', 'S45C')} |
-| SCM435 | クロムモリブデン鋼 | Cr と Mo を含む。35＝炭素 約0.35% | 調質して使うことが多い。{A('material-scm435', 'SCM435')} |
-| SUS304 | ステンレス鋼 | 18%Cr・8%Ni のオーステナイト系 | 粘って削りにくい、加工硬化する。{A('material-sus304', 'SUS304')} |
-| A5052 | アルミ合金（5000系） | Al-Mg 系。後ろの P は板、BE は押出し棒 | 軽く削りやすい。むしれ・バリに注意。{A('material-a5052', 'A5052')} |
-| C3604 | 快削黄銅 | 銅と亜鉛に鉛（快削） | とても削りやすい。自動盤の小物。{A('material-c3604', 'C3604')} |
-| FC250 | ねずみ鋳鉄 | 250＝引張強さ 250N/mm² 以上 | 粉の切りくず。鋳肌の砂を噛む。{A('material-cast-iron', '鋳鉄')} |
-| SKD11 | 冷間金型用の合金工具鋼 | D＝ダイス用 | 硬い。焼入れ後は研削・放電加工。{A('material-skd11', 'SKD11')} |
+| S45C | 機械構造用炭素鋼 | 45＝炭素 約0.45%、C＝炭素鋼 | ふつう。焼入れできる。[S45C](https://ygms3208.github.io/machine-tools/guide/material-s45c/) |
+| SCM435 | クロムモリブデン鋼 | Cr と Mo を含む。35＝炭素 約0.35% | 調質して使うことが多い。[SCM435](https://ygms3208.github.io/machine-tools/guide/material-scm435/) |
+| SUS304 | ステンレス鋼 | 18%Cr・8%Ni のオーステナイト系 | 粘って削りにくい、加工硬化する。[SUS304](https://ygms3208.github.io/machine-tools/guide/material-sus304/) |
+| A5052 | アルミ合金（5000系） | Al-Mg 系。後ろの P は板、BE は押出し棒 | 軽く削りやすい。むしれ・バリに注意。[A5052](https://ygms3208.github.io/machine-tools/guide/material-a5052/) |
+| C3604 | 快削黄銅 | 銅と亜鉛に鉛（快削） | とても削りやすい。自動盤の小物。[C3604](https://ygms3208.github.io/machine-tools/guide/material-c3604/) |
+| FC250 | ねずみ鋳鉄 | 250＝引張強さ 250N/mm² 以上 | 粉の切りくず。鋳肌の砂を噛む。[鋳鉄](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/) |
+| SKD11 | 冷間金型用の合金工具鋼 | D＝ダイス用 | 硬い。焼入れ後は研削・放電加工。[SKD11](https://ygms3208.github.io/machine-tools/guide/material-skd11/) |
 
 材料の後ろに付く記号（-D は引抜き・磨き、-H は焼入れ性の保証、P・B・BD・BE・T は板・棒・引抜き棒・押出し棒・管）で、買う材料の形が決まる。材料ごとの削り方と条件の目安は[被削材の削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/)から各ページへ。
 
@@ -121,7 +121,7 @@ language: ja
 
 **Q. HRC と HB は換算できる？**
 
-目安の換算表はあるが、正式な換算式はない。図面と同じ方法で測った値で判定する（{A('hardness-conversion', '硬さの換算表')}）。
+目安の換算表はあるが、正式な換算式はない。図面と同じ方法で測った値で判定する（[硬さの換算表](https://ygms3208.github.io/machine-tools/guide/hardness-conversion/)）。
 
 **Q. 熱処理やめっきは誰がする？**
 

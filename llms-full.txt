@@ -2932,7 +2932,7 @@ language: ja
 |---|---|---|
 | 1 | 図番と版（改訂の番号） | 手元の図面が最新の版か。改訂の欄に何が変わったかが書いてある |
 | 2 | 品名・数量 | 何に使う部品か、いくつつくるか（数量で機械と段取りが変わる） |
-| 3 | 材料 | S45C、SUS304、A5052 など（{A('drawing-surface-material', '第3回')}） |
+| 3 | 材料 | S45C、SUS304、A5052 など（[第3回](https://ygms3208.github.io/machine-tools/guide/drawing-surface-material/)） |
 | 4 | 尺度 | 1:1、1:2 など。図の上の長さを定規で測って寸法にしない（必ず数字を読む） |
 | 5 | 投影法 | 第三角法か第一角法か（円すい台の記号） |
 | 6 | 普通公差・単位 | 公差を書いていない寸法の許される幅（JIS B 0405 の f・m・c・v）、単位はふつう mm |
@@ -3175,7 +3175,7 @@ language: ja
 | φ10H7 | 直径10、公差 H7 の穴 | ドリルの後にリーマかボーリング（下穴は少し小さく） |
 | φ9キリ φ14ザグリ深さ9 | 通し穴 φ9 の上に、φ14 深さ9 の段（ボルトの頭を沈める） | ドリル→ザグリ用のエンドミル（または座ぐりカッタ） |
 | φ9キリ 90°皿ザグリ φ18 | 通し穴の入口を 90° の円すいに（皿ねじの頭） | ドリル→面取りカッタ |
-| M8×1.25 深さ15 | ねじの呼び M8、ピッチ 1.25、ねじの深さ 15 | 下穴 φ6.8 を深さ18ほど→タップ（{A('threads-tap-drill', 'ねじの下穴径')}） |
+| M8×1.25 深さ15 | ねじの呼び M8、ピッチ 1.25、ねじの深さ 15 | 下穴 φ6.8 を深さ18ほど→タップ（[ねじの下穴径](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)） |
 | 4-M6 深さ12 PCD60 等配 | 直径60の円の上に、等しい間隔で4つ | マシニングセンタで位置を決めて加工 |
 
 新しい JIS の書き方では、ザグリを ⌴、皿ザグリを ⌵、深さを ↧ の記号で書く。古い図面の「キリ」「ザグリ」「深さ」と意味は同じ。めねじは**ねじの深さ**と**下穴の深さ**が別で、止まり穴なら下穴をねじより深くする（タップの先は食い付きのぶん、ねじ山ができないため）。
@@ -3228,7 +3228,7 @@ language: ja
 
 長さの寸法の値（JIS B 0405、最新版を確かめる）。面取りと角の丸み、角度にも別の表がある。形の普通公差（真直度・平面度など）は JIS B 0419（H・K・L）で、表題欄に「JIS B 0419-K」のように書く。練習図面の φ35 は普通公差 m で ±0.3、φ80 も ±0.3、全長 120 も ±0.3 になる。
 
-**よくある間違い**表題欄に普通公差が書いていない図面がある。そのまま「適当に」削ると、受け入れ検査でもめる。等級（m など）を必ず確かめる（{A('drawing-inquiry', '第6回')}の確かめる項目の1つ）。
+**よくある間違い**表題欄に普通公差が書いていない図面がある。そのまま「適当に」削ると、受け入れ検査でもめる。等級（m など）を必ず確かめる（[第6回](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/)の確かめる項目の1つ）。
 
 ## 寸法の入れ方で、誤差が積み重なる
 
@@ -3254,11 +3254,11 @@ language: ja
 
 **Q. 公差が厳しいのは何μmから？**
 
-目安として、±0.05 くらいまではふつうの切削、±0.01〜0.02 は精密な切削や研削、±0.005 以下は研削・ラップの領域。部品の大きさと材料、焼入れの有無で変わる。{A('drawing-cost', '第5回')}で時間の目安をまとめた。
+目安として、±0.05 くらいまではふつうの切削、±0.01〜0.02 は精密な切削や研削、±0.005 以下は研削・ラップの領域。部品の大きさと材料、焼入れの有無で変わる。[第5回](https://ygms3208.github.io/machine-tools/guide/drawing-cost/)で時間の目安をまとめた。
 
 **Q. φ25h7 の軸は、何で測る？**
 
-マイクロメータ（読み 0.001mm）か、限界ゲージ（通り側・止まり側）。量産ではエアマイクロや自動の測定機も使う。測るときは温度に注意し、20℃ に近い状態で測る（{A('defects-measurement', '測定の不良')}）。
+マイクロメータ（読み 0.001mm）か、限界ゲージ（通り側・止まり側）。量産ではエアマイクロや自動の測定機も使う。測るときは温度に注意し、20℃ に近い状態で測る（[測定の不良](https://ygms3208.github.io/machine-tools/guide/defects-measurement/)）。
 
 **Q. 角度の公差が書いていないときは？**
 
@@ -3424,7 +3424,7 @@ language: ja
 
 **Q. 加工の現場を知るには？**
 
-加工する会社の工場を見せてもらい、自分が扱う部品がどの機械で、どの順番で削られているかを見る。この図鑑の[工作機械図鑑](https://ygms3208.github.io/machine-tools/)と{A('learning-path', '学びの順路')}で、機械のしくみを先に知っておくと、見たものが分かる。
+加工する会社の工場を見せてもらい、自分が扱う部品がどの機械で、どの順番で削られているかを見る。この図鑑の[工作機械図鑑](https://ygms3208.github.io/machine-tools/)と[学びの順路](https://ygms3208.github.io/machine-tools/guide/learning-path/)で、機械のしくみを先に知っておくと、見たものが分かる。
 
 **Q. 問い合わせに答えた内容は、どう残す？**
 
@@ -3500,13 +3500,13 @@ language: ja
 | 記号 | 種類 | 記号の意味 | 削りやすさ・注意（目安） |
 |---|---|---|---|
 | SS400 | 一般構造用圧延鋼材 | 400＝引張強さ 400N/mm² 以上（成分の決まりはゆるい） | 削りやすい。黒皮付きの板や形鋼が多い |
-| S45C | 機械構造用炭素鋼 | 45＝炭素 約0.45%、C＝炭素鋼 | ふつう。焼入れできる。{A('material-s45c', 'S45C')} |
-| SCM435 | クロムモリブデン鋼 | Cr と Mo を含む。35＝炭素 約0.35% | 調質して使うことが多い。{A('material-scm435', 'SCM435')} |
-| SUS304 | ステンレス鋼 | 18%Cr・8%Ni のオーステナイト系 | 粘って削りにくい、加工硬化する。{A('material-sus304', 'SUS304')} |
-| A5052 | アルミ合金（5000系） | Al-Mg 系。後ろの P は板、BE は押出し棒 | 軽く削りやすい。むしれ・バリに注意。{A('material-a5052', 'A5052')} |
-| C3604 | 快削黄銅 | 銅と亜鉛に鉛（快削） | とても削りやすい。自動盤の小物。{A('material-c3604', 'C3604')} |
-| FC250 | ねずみ鋳鉄 | 250＝引張強さ 250N/mm² 以上 | 粉の切りくず。鋳肌の砂を噛む。{A('material-cast-iron', '鋳鉄')} |
-| SKD11 | 冷間金型用の合金工具鋼 | D＝ダイス用 | 硬い。焼入れ後は研削・放電加工。{A('material-skd11', 'SKD11')} |
+| S45C | 機械構造用炭素鋼 | 45＝炭素 約0.45%、C＝炭素鋼 | ふつう。焼入れできる。[S45C](https://ygms3208.github.io/machine-tools/guide/material-s45c/) |
+| SCM435 | クロムモリブデン鋼 | Cr と Mo を含む。35＝炭素 約0.35% | 調質して使うことが多い。[SCM435](https://ygms3208.github.io/machine-tools/guide/material-scm435/) |
+| SUS304 | ステンレス鋼 | 18%Cr・8%Ni のオーステナイト系 | 粘って削りにくい、加工硬化する。[SUS304](https://ygms3208.github.io/machine-tools/guide/material-sus304/) |
+| A5052 | アルミ合金（5000系） | Al-Mg 系。後ろの P は板、BE は押出し棒 | 軽く削りやすい。むしれ・バリに注意。[A5052](https://ygms3208.github.io/machine-tools/guide/material-a5052/) |
+| C3604 | 快削黄銅 | 銅と亜鉛に鉛（快削） | とても削りやすい。自動盤の小物。[C3604](https://ygms3208.github.io/machine-tools/guide/material-c3604/) |
+| FC250 | ねずみ鋳鉄 | 250＝引張強さ 250N/mm² 以上 | 粉の切りくず。鋳肌の砂を噛む。[鋳鉄](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/) |
+| SKD11 | 冷間金型用の合金工具鋼 | D＝ダイス用 | 硬い。焼入れ後は研削・放電加工。[SKD11](https://ygms3208.github.io/machine-tools/guide/material-skd11/) |
 
 材料の後ろに付く記号（-D は引抜き・磨き、-H は焼入れ性の保証、P・B・BD・BE・T は板・棒・引抜き棒・押出し棒・管）で、買う材料の形が決まる。材料ごとの削り方と条件の目安は[被削材の削りやすさ比較](https://ygms3208.github.io/machine-tools/guide/work-materials/)から各ページへ。
 
@@ -3574,7 +3574,7 @@ language: ja
 
 **Q. HRC と HB は換算できる？**
 
-目安の換算表はあるが、正式な換算式はない。図面と同じ方法で測った値で判定する（{A('hardness-conversion', '硬さの換算表')}）。
+目安の換算表はあるが、正式な換算式はない。図面と同じ方法で測った値で判定する（[硬さの換算表](https://ygms3208.github.io/machine-tools/guide/hardness-conversion/)）。
 
 **Q. 熱処理やめっきは誰がする？**
 
@@ -3627,7 +3627,7 @@ language: ja
 
 | 図面の特徴 | まず考える機械 | メモ（目安） |
 |---|---|---|
-| 丸い（軸・円盤・リング） | [NC旋盤](https://ygms3208.github.io/machine-tools/cnc-lathe/) | φ32 以下の小物の量産は{M('swiss-type-lathe', '主軸移動形自動旋盤')} |
+| 丸い（軸・円盤・リング） | [NC旋盤](https://ygms3208.github.io/machine-tools/cnc-lathe/) | φ32 以下の小物の量産は[主軸移動形自動旋盤](https://ygms3208.github.io/machine-tools/swiss-type-lathe/) |
 | 丸い部品に横穴・平らな面・キー溝 | [複合加工機](https://ygms3208.github.io/machine-tools/turn-mill/)・回転工具付きの旋盤 | 1回つかんで終わらせると、位置の精度が出る |
 | 角い・平らな面・ポケット・穴の位置 | [立形マシニングセンタ](https://ygms3208.github.io/machine-tools/vertical-machining-center/) | 4面・5面を削るなら横形・5軸 |
 | ±0.01 以下・IT6・Ra 0.4 以下 | [円筒研削盤](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)・[内面研削盤](https://ygms3208.github.io/machine-tools/internal-grinder/)・[平面研削盤](https://ygms3208.github.io/machine-tools/surface-grinder/) | 焼入れした面の仕上げもここ |
@@ -3700,7 +3700,7 @@ language: ja
 
 **Q. 図面だけで工程が決められないことは？**
 
-材料の形（丸棒か、鍛造品か、鋳物か）、数量、相手部品との組み方、どこを基準に測るか。図面に書いていなければ確かめる（{A('drawing-inquiry', '第6回')}）。
+材料の形（丸棒か、鍛造品か、鋳物か）、数量、相手部品との組み方、どこを基準に測るか。図面に書いていなければ確かめる（[第6回](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/)）。
 
 ## ほかのガイド
 
@@ -10209,7 +10209,7 @@ url: https://ygms3208.github.io/machine-tools/guide/other-machine-tools/
 description: "横中ぐり盤は大物の穴を主軸を伸ばして削る機械、ブローチ盤は刃の並んだ工具を引いてキー溝やスプラインを1回で仕上げる機械。形削り盤・のこ盤・ホーニング盤・ラップ盤・超仕上げ盤・ねじ転造盤・歯車形削り盤と、加工法の分類DIN 8580を解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -10232,8 +10232,8 @@ language: ja
 | ラップ盤 | ラップ（定盤）と砥粒で、少しずつすり合わせる | シール面、ゲージ、ウェハ、ポンプの部品 | 平面度・粗さを極めるとき |
 | 超仕上げ盤 | 細かい砥石を押し当て、短い振幅で揺らす | 軸受の軌道面、クランクピン | 研削の後に Ra 0.1 以下の面にする |
 | ねじ転造盤 | 丸ダイス・平ダイスで材料を押してねじを作る（削らない） | ボルト、ボールねじの素材 | 繊維が切れないので強い。量産のねじの多く |
-| 歯車形削り盤（ギヤシェーパ） | ピニオン形の工具を往復させて歯を削る | 内歯車、段の付いた歯車 | ホブが逃げられない形に。{M('gear-skiving-machine', 'スカイビング盤')}に置き換わりつつある |
-| ギヤシェービング盤 | シェービングカッタとかみ合わせて歯面を薄く削る | 焼入れ前の歯車の仕上げ | 焼入れ後は{M('gear-grinding-machine', '歯車研削盤')}へ |
+| 歯車形削り盤（ギヤシェーパ） | ピニオン形の工具を往復させて歯を削る | 内歯車、段の付いた歯車 | ホブが逃げられない形に。[スカイビング盤](https://ygms3208.github.io/machine-tools/gear-skiving-machine/)に置き換わりつつある |
+| ギヤシェービング盤 | シェービングカッタとかみ合わせて歯面を薄く削る | 焼入れ前の歯車の仕上げ | 焼入れ後は[歯車研削盤](https://ygms3208.github.io/machine-tools/gear-grinding-machine/)へ |
 
 代表的な機械は[工作機械図鑑](https://ygms3208.github.io/machine-tools/)の18機種にまとめた。汎用の旋盤・フライス盤・ボール盤は[汎用工作機械](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)を参照。
 
@@ -10265,10 +10265,10 @@ language: ja
 
 | グループ | 意味 | この図鑑の例 |
 |---|---|---|
-| 1 成形（Urformen） | 形のない材料から形をつくる | 鋳造、ダイカスト、焼結、{A('hybrid-am', '金属の積層造形')} |
+| 1 成形（Urformen） | 形のない材料から形をつくる | 鋳造、ダイカスト、焼結、[金属の積層造形](https://ygms3208.github.io/machine-tools/guide/hybrid-am/) |
 | 2 塑性加工（Umformen） | 材料を押して形を変える（体積はそのまま） | [鍛造](https://ygms3208.github.io/machine-tools/guide/forging-types/)、[プレス](https://ygms3208.github.io/machine-tools/guide/press-machines/)、[圧延・押出し](https://ygms3208.github.io/machine-tools/guide/rolling-extrusion/)、ねじ転造 |
-| 3 分離（Trennen） | 材料を取り除く・切り離す | 旋削、フライス、穴あけ、研削、ホーニング、放電加工、レーザ切断、{A('shearing', 'せん断')} |
-| 4 接合（Fügen） | 部品をつなぐ | 溶接、ろう付け、圧入（{A('fits-tolerances', 'はめあい')}）、ねじ締結 |
+| 3 分離（Trennen） | 材料を取り除く・切り離す | 旋削、フライス、穴あけ、研削、ホーニング、放電加工、レーザ切断、[せん断](https://ygms3208.github.io/machine-tools/guide/shearing/) |
+| 4 接合（Fügen） | 部品をつなぐ | 溶接、ろう付け、圧入（[はめあい](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)）、ねじ締結 |
 | 5 被覆（Beschichten） | 表面に層をつける | めっき、塗装、溶射、PVD コーティング |
 | 6 材料の性質を変える | 組織や性質を変える | 焼入れ、浸炭、窒化、焼なまし |
 
@@ -10305,7 +10305,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類」https://ygms3208.github.io/machine-tools/guide/other-machine-tools/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「中ぐり盤・ブローチ盤・ホーニング盤とは：そのほかの工作機械と、加工法の分類」https://ygms3208.github.io/machine-tools/guide/other-machine-tools/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -12065,7 +12065,7 @@ language: ja
 | 旋削・フライス（荒） | 6.3〜12.5 |  |
 | 旋削・フライス（仕上げ） | 0.8〜3.2 | 送りとノーズRで決まる（下の式）。ワイパーチップで 0.4 も |
 | ワイヤ放電加工 | 0.4〜3.2 | 仕上げの回数で変わる |
-| 研削 | 0.1〜1.6 | 円筒・平面・内面研削。{A('grinding-conditions', '研削条件')}で変わる |
+| 研削 | 0.1〜1.6 | 円筒・平面・内面研削。[研削条件](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)で変わる |
 | ホーニング | 0.05〜0.4 | シリンダ、油圧部品。クロスハッチを付ける |
 | 超仕上げ・ラッピング | 0.012〜0.2 | 軸受の転走面、シール面、ゲージ |
 
@@ -12103,7 +12103,7 @@ language: ja
 
 **Q. 粗さと寸法公差は関係ある？**
 
-ある。粗さが寸法の公差に比べて大きいと、測る場所で寸法が変わる。IT6 くらいの精密な寸法では Ra 0.4〜0.8 以下が目安になる。{A('fits-tolerances', 'はめあい')}と合わせて決める。
+ある。粗さが寸法の公差に比べて大きいと、測る場所で寸法が変わる。IT6 くらいの精密な寸法では Ra 0.4〜0.8 以下が目安になる。[はめあい](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)と合わせて決める。
 
 ## ほかのガイド
 
@@ -12278,7 +12278,7 @@ url: https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/
 description: "タップの下穴径は呼び径−ピッチが基本でM6は5.0mm、M8は6.8mm、M10は8.5mm。並目・細目・ユニファイの早見表、ひっかかり率と下穴、盛上げタップの下穴（目安D−0.5P）、止まり穴の深さを計算ツール付きで解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -12359,7 +12359,7 @@ language: ja
 | 切削タップ（スパイラル） | 止まり穴に。切りくずを上へ出す |
 | 切削タップ（ポイント） | 通り穴に。切りくずを先へ押し出す。折れにくい |
 | 盛上げタップ（転造タップ） | 切りくずが出ない。アルミ・軟鋼・ステンレスの延びる材料に。下穴の精度が大事（大きいと山が足りず、小さいと折れる）。鋳鉄・硬い材料には向かない |
-| 同期タップ（リジッドタップ） | 主軸の回転と送りを同期させる（送り＝回転数×ピッチ）。マシニングセンタの標準。{A('cutting-conditions', '切削条件と計算')}の穴あけの計算で送りを出せる |
+| 同期タップ（リジッドタップ） | 主軸の回転と送りを同期させる（送り＝回転数×ピッチ）。マシニングセンタの標準。[切削条件と計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)の穴あけの計算で送りを出せる |
 | ねじの等級 | めねじはふつう 6H、おねじは 6g。合否は通り側・止まり側のねじゲージで見る |
 | かかり長さ（ねじ込む長さ） | 鋼どうしで 1D、鋳鉄で 1.5D、アルミで 2D 前後（目安）。めねじ側が弱い材料ほど長くする |
 
@@ -12396,7 +12396,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「ねじの下穴径の早見表：M3〜M30の並目・細目、ひっかかり率と盛上げタップ」https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「ねじの下穴径の早見表：M3〜M30の並目・細目、ひっかかり率と盛上げタップ」https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/（更新 2026-12-05、CC BY-NC 4.0）
 
 
 ========
@@ -28796,11 +28796,11 @@ language: ja
 - [塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/)
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)曲げはプレスブレーキ、量産の打抜きはプレス
 - [SKD11とは](https://ygms3208.github.io/machine-tools/guide/material-skd11/)
-- [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)旋削、フライス、穴あけ、研削、ホーニング、放電加工、レーザ切断、{A('shearing', 'せん断')}
 - [プレス機械の種類と選び方](https://ygms3208.github.io/machine-tools/guide/press-machines/)
 - [工作機械とは](https://ygms3208.github.io/machine-tools/)
 - [素材工程（材料の受入・切断・混練）とは](https://ygms3208.github.io/methods/material-preparation/)
 - [プレス加工とは](https://ygms3208.github.io/methods/stamping/)
+- [ブスバー加工機とは](https://ygms3208.github.io/equipment/busbar-processing-machine/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-shearing)
 
@@ -32664,7 +32664,7 @@ language: ja
 - [切削条件の計算と決め方](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)加工硬化しやすい。切込みと送りを小さくしすぎない。構成刃先に注意…
 - [切削工具の種類と選び方](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)
 - [深絞り加工とは](https://ygms3208.github.io/machine-tools/guide/deep-drawing/)
-- [図面の表面粗さ・材料記号・熱処理・めっき指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-surface-material/)粘って削りにくい、加工硬化する。{A('material-sus304', 'SUS304')}…
+- [図面の表面粗さ・材料記号・熱処理・めっき指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-surface-material/)粘って削りにくい、加工硬化する。SUS304…
 - [塑性加工とは](https://ygms3208.github.io/machine-tools/guide/forming-basics/)
 - [A5052とは](https://ygms3208.github.io/machine-tools/guide/material-a5052/)
 - [インコネル718とは](https://ygms3208.github.io/machine-tools/guide/material-inconel718/)加工硬化が強い。刃先でこすらず、切込みは前の加工で硬くなった層より深くとる。…
