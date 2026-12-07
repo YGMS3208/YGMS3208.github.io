@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/making/
 description: "この図鑑は、AI（Claude Code）に日本語で指示を出して作った。約2,500ページ・用語370語の図解・サーバー代0円。見た目の基準、図の描かせ方、自動で作り直す仕組み、公開前の確かめ方など、出した指示を順番どおりにまとめたnoteを紹介する。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -16,7 +16,7 @@ AIに頼んで、ここまで作れる。
 
 noteで公開予定[図鑑を見る](https://ygms3208.github.io/)
 
-- ページ：2,521
+- ページ：2,522
 - 製造工程：1,421
 - 用語をすべて図解：370
 - 枚の写真（図はすべて自作）：0
@@ -111,4 +111,4 @@ noteで公開予定
 ここで紹介しているnoteは、この図鑑の運営者が書いた有料の記事です。
 
 ---
-出典：製造工程図鑑「この図鑑の作り方：AIへの指示書」https://ygms3208.github.io/making/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「この図鑑の作り方：AIへの指示書」https://ygms3208.github.io/making/（更新 2026-12-08、CC BY-NC 4.0）

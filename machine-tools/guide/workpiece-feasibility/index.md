@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/
 description: "工作機械の商談で図面を受け取ったときの取付・加工可否（○×）の確認の手順を解説。図面から拾う項目、機械の制約（振り・ストローク・質量・工具・旋回）との照合、取り付け方とゆがみ、判定の区分（○・△・×）と理由の書き方、一覧表のひな形、よくある見落としと、商社・メーカー・ユーザーの役割。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -85,11 +85,11 @@ language: ja
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全 READING A MEETING: VERTICAL TURNING LATHE](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「取付・加工可否の確認：図面を受け取ってから○×を返すまで」https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「取付・加工可否の確認：図面を受け取ってから○×を返すまで」https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/（更新 2026-12-08、CC BY-NC 4.0）

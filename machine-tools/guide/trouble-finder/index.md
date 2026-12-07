@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/trouble-finder/
 description: "工作機械の現場の困りごとから、原因の候補と読むべきページを引ける逆引き一覧。びびり、面粗さ、寸法のばらつき、熱、穴の位置、研削焼け、工具の欠けと抜け、切りくず、送り軸のアラーム、主軸の異音、チャックの把握力、段取りの長さ、稼働の低さ、衝突、安全。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -86,6 +86,7 @@ language: ja
 | キリ・ザグリ・深さの指示が読めない | 直径→種類→深さの順に読む | [穴の指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/#dd-holes) |
 | 加工の値段が高い・会社で倍ちがう | 公差・内側の角R・つかみ直しの回数・数量 | [値段を上げる10の指示](https://ygms3208.github.io/machine-tools/guide/drawing-cost/#dc-ten) |
 | 図面からどの機械でつくるか分からない | 形が機械を、公差が仕上げを、熱処理が順番を決める | [形と機械の対応](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/#dp-map) |
+| 長い軸の端面のタップがびびる・折れる | チャックから遠い端は、ワークも工具も突き出しが長い。立旋盤で上から下ろすか、支えを足す | [長い軸の端面タップ](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-long) |
 | 短い問い合わせの文から見積りを早く出したい | 工程を決め、1個の時間×時間単価＋段取り÷ロット数＋材料で出す。書いていないことを確かめる | [加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/#qn-nav) |
 
 ## ほかのガイド
@@ -105,4 +106,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-08、CC BY-NC 4.0）

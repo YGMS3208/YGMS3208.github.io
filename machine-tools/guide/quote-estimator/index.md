@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/quote-estimator/
 description: "加工の単価は（材料＋1個の時間×時間単価＋段取り÷ロット数＋外注）×（1＋管理費・利益）。問い合わせの文を貼ると、工程・機械・時間・単価・台数と、見積り前に確かめる点を出す無料の見積りナビ。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -133,11 +133,11 @@ language: ja
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全 READING A MEETING: VERTICAL TURNING LATHE](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「加工の見積りナビ：問い合わせの文から単価・工程・機械を出す」https://ygms3208.github.io/machine-tools/guide/quote-estimator/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「加工の見積りナビ：問い合わせの文から単価・工程・機械を出す」https://ygms3208.github.io/machine-tools/guide/quote-estimator/（更新 2026-12-08、CC BY-NC 4.0）

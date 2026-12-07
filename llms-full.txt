@@ -9,8 +9,8 @@ title: "製造工程図鑑｜自動車・航空機・建機・鉄道・医療機
 url: https://ygms3208.github.io/
 description: "自動車・航空機・建設機械・鉄道車両・医療機器・ロボット・半導体製造装置・舶用エンジン・発電設備・機械要素の部品が、どんな工程と工作機械・検査機でつくられるかを図解で解説。183部品・1421工程・283設備と、EV・ハイブリッド・エンジン車の違いまで。"
 author: Machine Tool Scout（製造工程図鑑）
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-12-08
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -308,7 +308,7 @@ language: ja
 
 仕様書と商談
 
-[商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)[内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
+[商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)[内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[立旋盤（ミーリング付き）の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)[マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
 
 ## 283の設備。
 
@@ -365,7 +365,7 @@ language: ja
 Manufacturing Process Atlas183 Parts · 1421 Operations · 283 Equipment
 
 ---
-出典：製造工程図鑑「製造工程図鑑：部品の製造工程と工作機械を図解」https://ygms3208.github.io/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「製造工程図鑑：部品の製造工程と工作機械を図解」https://ygms3208.github.io/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -375,13 +375,13 @@ url: https://ygms3208.github.io/about/
 description: "製造工程図鑑の説明（9分野の部品と工程、工作機械18機種、実務ハンドブック）、運営者（Machine Tool Scout、工作機械に携わる個人）、編集方針、図解と文章の利用条件（CC BY-NC 4.0）、誤りの報告方法。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # この図鑑について
 
-製造工程図鑑は、部品がどんな工程と工作機械・検査機でつくられているかを、自作の図解で一つずつ説明する個人運営の図鑑です。自動車・航空機と宇宙・建設機械と農業機械・鉄道車両・医療機器・ロボットと半導体製造装置・舶用エンジン・データセンター向け非常用発電・機械要素と金型の9分野で、183部品・1,421工程・283設備を収めています。「工作機械図鑑」では18機種の構造と軸の動きを3Dで確かめられ、実務ハンドブックとガイド（112ページ）では切削条件・精度・保全・自動化・商談まで、現場で判断に使える目安の数字と計算ツールを、用語辞典（370語）とあわせてまとめています。2026年9月に「自動車製造工程図鑑」として公開し、2026年10月に分野を広げて、いまの名前になりました。
+製造工程図鑑は、部品がどんな工程と工作機械・検査機でつくられているかを、自作の図解で一つずつ説明する個人運営の図鑑です。自動車・航空機と宇宙・建設機械と農業機械・鉄道車両・医療機器・ロボットと半導体製造装置・舶用エンジン・データセンター向け非常用発電・機械要素と金型の9分野で、183部品・1,421工程・283設備を収めています。「工作機械図鑑」では18機種の構造と軸の動きを3Dで確かめられ、実務ハンドブックとガイド（113ページ）では切削条件・精度・保全・自動化・商談まで、現場で判断に使える目安の数字と計算ツールを、用語辞典（370語）とあわせてまとめています。2026年9月に「自動車製造工程図鑑」として公開し、2026年10月に分野を広げて、いまの名前になりました。
 
 ## 運営者
 
@@ -443,7 +443,7 @@ language: ja
 - **誤りを見つけたら**：[X（@kotei_zukan）](https://x.com/kotei_zukan)か GitHub でお知らせください。直したページは更新日が変わります。
 
 ---
-出典：製造工程図鑑「この図鑑について」https://ygms3208.github.io/about/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「この図鑑について」https://ygms3208.github.io/about/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -453,7 +453,7 @@ url: https://ygms3208.github.io/machine-tools/guide/
 description: "工作機械を選ぶときは、まずワークの形（丸いか角いか）で機種の系統を決め、次に求める精度、生産量と自動化、ワークの大きさや材質で絞り込む。カタログの数値だけで決めず、実際のワークで試し削りをして確かめることが大切である。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -513,7 +513,7 @@ language: ja
 
 仕様書と商談
 
-[商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)[内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
+[商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)[内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[立旋盤（ミーリング付き）の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)[マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
 
 ## 条件から機種を絞り込む
 
@@ -599,7 +599,7 @@ language: ja
 - [フィジカルAIと工作機械 ESSAY](https://ygms3208.github.io/machine-tools/physical-ai/)
 
 ---
-出典：製造工程図鑑「工作機械の選び方」https://ygms3208.github.io/machine-tools/guide/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の選び方」https://ygms3208.github.io/machine-tools/guide/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -4659,7 +4659,7 @@ url: https://ygms3208.github.io/machine-tools/guide/guideways/
 description: "工作機械の案内面（摺動面）を比較。すべり案内（樹脂貼り・きさげ）、リニアガイド（ボール・ローラ）、静圧案内の仕組みと、減衰性・剛性・摩擦・速さ・寿命・保守・コストの違い、機械の用途による選び方、保全の点検項目まで。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-15
-updated: 2026-11-25
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -4705,6 +4705,8 @@ language: ja
 | μmの精度と滑らかな面がほしい研削盤 | すべり案内、静圧案内 | 低速でも滑らかに動き、振動が少ない |
 | 超精密加工機、大型の精密研削盤 | 静圧案内 | 接触せず、摩耗も引っかかりもない |
 
+軸ごとに方式を分ける機械もある。大型の立旋盤で X軸だけをリニアガイドにすると、小さな動きの追従が良くなり、衝突したあとも部品の交換で戻せる。刃先の剛性は案内の方式よりラムの太さで決まる（[ミーリング付き立旋盤の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-guide)）。
+
 ## 保全の現場で見るところ
 
 - **潤滑**：すべり案内は摺動面油の給油量と、給油ポンプの作動を毎日確認する。リニアガイドは給脂（グリス）または集中給油の量と間隔。どちらも給油切れは焼付きと精度低下に直結する。
@@ -4735,7 +4737,7 @@ language: ja
 - [工作機械の選び方 GUIDE](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「案内面（すべり案内・リニアガイド・静圧案内）の比較」https://ygms3208.github.io/machine-tools/guide/guideways/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「案内面（すべり案内・リニアガイド・静圧案内）の比較」https://ygms3208.github.io/machine-tools/guide/guideways/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -9358,7 +9360,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/
 description: "内面研削盤の商談・仕様打ち合わせで出る言葉を図で解説。カバー振り（カバー内径）とワーク最大外径の関係とチャックの爪、カバーを大きくすると主軸台（ワークヘッド）を旋回できない理由とオーバーハング、大は小を兼ねない理由、薄物ワークの歪みと治具立て・重ね押さえ、取付・加工可否リスト（○×）の読み方。計算ツール付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -9485,14 +9487,14 @@ language: ja
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全 READING A MEETING: VERTICAL TURNING LATHE](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク」https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク」https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -9502,7 +9504,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-lathe/
 description: "NC旋盤・複合加工機の商談で出る言葉を解説。振りと最大加工径の違いと爪・タレットの干渉、チャックの把握範囲と爪の付け替え、長物のL/Dと心押し・振れ止め、バー作業能力と主軸貫通穴、薄肉ワークの変形と生爪成形・把握力、表裏の2工程と第2主軸、取付・加工可否の確かめ方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -9542,6 +9544,8 @@ language: ja
 | 3〜8 前後 | チャック＋心押し（センタで押す） | センタ穴の形と大きさ、押付け力 |
 | 8〜10 を超える | 心押し＋振れ止め | 振れ止めの当たる外径を先に仕上げる |
 | 細くて長い小物 | 主軸移動形自動旋盤 | [刃物のすぐ横でガイドブッシュが支える](https://ygms3208.github.io/machine-tools/swiss-type-lathe/) |
+
+長さ 800mm を超える軸の端面に大きいタップをあけるなら、横形よりミーリング付きの立旋盤が向くことがある。理由と高さの確かめ方は[立旋盤（ミーリング付き）の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-long)にある。
 
 ## バー材（棒材から連続で削る）
 
@@ -9583,14 +9587,14 @@ language: ja
 
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全 READING A MEETING: VERTICAL TURNING LATHE](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉」https://ygms3208.github.io/machine-tools/guide/meeting-lathe/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉」https://ygms3208.github.io/machine-tools/guide/meeting-lathe/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -9600,7 +9604,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/
 description: "マシニングセンタの更新の商談で出る言葉を解説。角ガイド（取り付けた鋼の案内ときさげ）とリニアガイド、鋳物一体ベッドと溶接構造、ギア主軸とビルトイン主軸、トラニオン形5軸の剛性、旋削機能付き5軸、クイル付き横形での工程集約、機械の寿命、建て替えと納期・参考見積り。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -9680,6 +9684,8 @@ language: ja
 | テストカット | 旋削の面と、その後の穴位置の精度を実物で確かめる |
 
 旋盤とマシニングを1台にまとめる考え方は[複合加工機](https://ygms3208.github.io/machine-tools/turn-mill/)にも共通する。
+
+反対に、立旋盤の側に ATC の主軸を付けて、旋削と端面の穴あけ・タップを1台で済ませる選び方もある（[ミーリング付き立旋盤の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-process)）。
 
 ## 工程集約：横中ぐり盤＋横形、門形からの置き換え
 
@@ -9770,7 +9776,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命」https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命」https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -9851,6 +9857,200 @@ language: ja
 
 ---
 出典：製造工程図鑑「マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り」https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/（更新 2026-12-05、CC BY-NC 4.0）
+
+
+========
+---
+title: "ミーリング付き立旋盤の選び方｜ターレットとATC・長い軸の端面タップ・案内面・置き爪の安全｜工作機械図鑑"
+url: https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/
+description: "ミーリング付き立旋盤の選び方。大きいタップや穴あけはターレットよりATC主軸（BT50・二面拘束）が強い。長い軸の端面タップ、クロスレールの高さ、X軸リニアと摺動面、置き爪の遠心力、鋳物の切りくず、納期と中古の注意。"
+author: Machine Tool Scout（製造工程図鑑）
+published: 2026-12-07
+updated: 2026-12-08
+license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
+language: ja
+---
+# 立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全
+
+「ターレットだとタップでずれる」「横形だと軸の端のタップがびびる」「X軸だけリニアガイド」「爪の締め忘れが一番多い」「主軸を止めて突くのはやめて」。ミーリング付きの大型立旋盤を選ぶ打ち合わせで出る言葉を、理由と数字と確かめ方で整理した。
+
+**答え：**旋削のほかに**穴あけ・タップ（目安で M12 を超えるもの）・リーマ・軽いエンドミル**まで1台でこなすなら、マシニングセンタと同じ**BT50（二面拘束）の主軸とATC**を持つ立旋盤を選ぶ。長い軸の端面に穴をあけるなら、**ワークの高さ＋工具の長さ＋逃げ**がラムの下に収まる、クロスレールが上下する機種にする。案内面の方式より**ラムの太さ**を見て、置き爪の**締め忘れ**と**ドアのインターロック**を安全の要にする。
+
+## どんな打ち合わせか（会社名・機種名は伏せる）
+
+φ1,000〜1,500mm 級の大物を、旋削と端面の穴あけ・タップまで社内で仕上げたい部品加工の会社と、立旋盤のメーカー・商社との打ち合わせの例。大物の旋盤と大物のマシニングセンタを2台並べる場所はなく、**ミーリング付きの立旋盤1台**で済ませたい、という相談だった。以下の数字はその場の話と一般的な目安で、機種ごとに仕様書で確かめる。旋盤の打ち合わせ全般（振り・爪・長物）は[旋盤・複合加工機の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)、機械そのものは[立形旋盤](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)のページにある。
+
+## ターレット式とATC式：穴あけ・タップに強いのはどちらか
+
+大きいタップや深い穴に強いのは**ATC式（主軸に工具を付ける形）**。ターレット式は安いが、もともと回らないバイトを締める台に回転工具を載せる形なので、タップの反力で割出しの歯や取付け面がずれ、びびりやすい。
+
+（図：ターレット式は、回らない刃物を締める台に回転工具を載せる。大きいタップの反力が割出しの歯や取付け面にかかり、ずれ・びびりの元になる。ATC式は、マシニングセンタと同じ BT50 の主軸で、テーパと端面の2か所が当たる（二面拘束）。）
+
+タップの反力（トルク）は、ねじのピッチの2乗と径に比例して大きくなる。目安の式 **Mc ≒ P² × D × kc ÷ 8,000**（N·m。P はピッチ、D は呼び径、kc は比切削抵抗で中炭素鋼を 2,000N/mm² とした）で比べると、M36 は M12 の約16倍になる。
+
+| ねじ | ピッチ | トルクの目安 | M12 との比 |
+|---|---|---|---|
+| M12 | P1.75 | 約 9 N·m | 1倍 |
+| M20 | P2.5 | 約 31 N·m | 3倍 |
+| M24 | P3 | 約 54 N·m | 6倍 |
+| M30 | P3.5 | 約 92 N·m | 10倍 |
+| M36 | P4 | 約 144 N·m | 16倍 |
+
+二面拘束の仕組みは[主軸インタフェースの比較](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)にある。ある試験の例では、ATC式の立旋盤で S55C に **M36 のタップを1回で**通している（下穴・タップ・切削油で変わる目安）。ターレット式の回転工具で出せるトルクは、中形の機種で数十 N·m のものが多いので、仕様書の「回転工具の出力・トルク」をこの表と比べる。
+
+| 比べる所 | ターレット式（回転工具） | ATC式（主軸） |
+|---|---|---|
+| 工具の付け方 | 回らない刃物台に回転工具のユニットを載せる | マシニングセンタと同じ BT50。テーパと端面で当たる（二面拘束） |
+| 得意 | 旋削が主で、小さい穴・小さいタップ | 大きいタップ・深い穴・リーマ・軽いエンドミル |
+| 工具の数 | ターレットの面の数（8〜12前後） | ATC のマガジンの本数（形で決まる） |
+| 価格 | 安い | 高い |
+| 確かめること | 回転工具のトルク・出力、ずれたときの直し方 | 工具の本数、ATC の位置とワークの干渉、旋削のホルダ（角・中ぐり）を何本付けるか |
+
+## 長い軸の端面タップ：横形でびびり、立形で安定する理由
+
+長さ 800〜1,500mm の軸の端面に穴をあけるとき、横形の複合加工機では**チャックから遠い端**を削るので、ワークの端も工具も長く突き出してびびり、タップが折れやすい。立旋盤なら軸はテーブルに座り、工具はラムの真下へまっすぐ下りるので、タップの推力とトルクをテーブルとラムで受けられる。
+
+（図：横形では、チャックから遠い端に穴をあけるので、ワークの端も工具も長く突き出す。立形では、軸がテーブルに座り、工具はラムの真下へまっすぐ下りる。ワークの高さ＋工具の長さ＋逃げが、テーブル面からラムの下端までに収まるかを確かめる。）
+
+- **円周上の穴は C軸で割り出す**：端面の穴は、テーブルを回す C軸と、ラムを動かす X軸で、どの位置にも届く。円周上の穴・タップだけなら **Y軸や5軸は要らない**。
+- **ワークを落とし込めない形がある**：テーブルの中央に主軸の軸受とモータを集めた形（テーブル一体型）は、中央に穴がなく、長い軸を床下へ落とし込めない。中央はふたで、治具を付ける基準の穴（めねじ）があるものが多い。
+- **高さを先に足し算する**：下の表のように、ワークの高さ＋爪・当て金＋工具（ホルダを含む）＋逃げが、テーブル面からラムの下端（いちばん上げたとき）までに収まるか。クロスレールが固定の機種は、最大ワーク高さが低い。
+- **背の高い軸は倒れない支えを**：重心が高いと、爪だけでは傾く。上側を振れ止めや治具で支え、回転数を落とす。
+
+| 高さの足し算（例） | mm（目安） |
+|---|---|
+| ワーク（軸）の高さ | 1,000 |
+| 爪・当て金・敷き板 | 50 |
+| 工具（ホルダを含む） | 250 |
+| 工具交換・早送りの逃げ | 50 |
+| テーブル面からラムの下端まで、要る距離 | **1,350 以上** |
+
+## X軸のリニアガイドと摺動面：剛性を決めるのはラム
+
+刃先の剛性を主に決めるのは、**ラムの太さ（断面）と突出しの長さ、構造全体のねじれ**で、X軸の案内がリニアガイドか摺動面かの差は小さい。違いが出るのは、小さな動きの追従（寸法の決まり方）と、衝突したあとの直しやすさ。
+
+（図：刃先に切削の力がかかると、ラムが片持ちのはりのようにたわむ（点線は大げさに描いた形）。たわみはラムの断面と突出しの長さでほぼ決まり、X軸の案内がリニアガイドか摺動面かの差は、それに比べて小さい。）
+
+| 比べる所 | X軸がリニアガイド | すべて摺動面 |
+|---|---|---|
+| 小さな動きの追従 | 摩擦が小さく、指令どおりに止まりやすい。外径・内径の寸法が決まりやすい | 静摩擦と動摩擦の差で、小さな動きが遅れることがある |
+| 振動を抑える力（減衰） | 小さめ | 大きい。重切削のびびりに強いと言われる |
+| 刃先の剛性 | ラムの太さと構造で決まる（案内の差は小さい） | 同じ |
+| 衝突したあと | レールとブロックの交換と調整で元に戻せる | きさげ・再研削になり、元の状態には戻りにくい。日数と費用がかかる |
+| 保守 | 潤滑と異物に注意。ふつうの使い方で交換が要ることは少ない（ある打ち合わせでの話） | 潤滑油の管理と、きさげ面の当たり |
+
+「リニアガイドは剛性が低い」という一言で比べず、ラムの断面・突出し・送りの方式まで含めて、同じ条件の切削の試験か、メーカーの剛性のデータで比べる。案内面の種類は[案内面の比較](https://ygms3208.github.io/machine-tools/guide/guideways/)に詳しい。
+
+## 置き爪の締め忘れとドアのインターロック
+
+大型の立旋盤でいちばん多い事故は、**置き爪の締め忘れでワークや爪が飛ぶ**こと。テーブルに置いた爪は回すと遠心力で外へ引っ張られ、その力は回転数の2乗に比例する。
+
+（図：立旋盤のテーブルに置いた爪は、回すと遠心力で外へ引っ張られる。締め忘れた爪や当て金は、回転数の2乗に比例する力で飛ぶ。数字は一例の目安。）
+
+- **ドアのインターロックは外さない**：重いカバーと、鍵付きのドアのインターロックで、ドアが開いていると回らないようにする。
+- **「免責の書面」では外せない**：使う側が「事故があってもメーカーの責任は問わない」と書面を出して、ドアを開けたままの運転を頼む例がある。メーカーは応じないのがふつうで、事故のときには、安全装置を外すと知っていた証拠としてメーカーの責任が問われうる、と説明される。法的な扱いは最新の法令と専門家に確かめる（[工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)）。
+- **回す前の手順を決める**：すべての爪と当て金の締付けを1つずつ確かめる、最初は低い回転数で回す、重心が偏るワークは釣合いを取る。
+
+## 鋳物（乾式）と切りくずの出し方
+
+鋳物は乾式で削ることが多く、細かい粉の切りくずが出る。クーラントで切りくずを流してコンベアへ送る形の機械は、乾式の鋳物と相性が悪く、汚れと詰まりの元になる。鋳物を削るなら、**テーブルの下から掻き出す形**など、切りくずを機械的に出す機種を選ぶ。
+
+| 切りくずの出し方 | 合う加工 | 確かめること |
+|---|---|---|
+| クーラントで流してコンベアへ | 鋼の湿式加工 | 鋳物の乾式で粉がたまらないか |
+| テーブルの下から掻き出す | 鋳物の乾式も | 掻き出しの構造と掃除口、案内面のカバー・ワイパー、集じん |
+
+## 主軸を止めて突く加工（スロッター加工）は避ける
+
+主軸を止めて、刃物を上下に突き下ろしてキー溝などを削る使い方は、衝撃が**主軸の軸受と Z軸の送り**に直接かかり、機械を壊す元になる。1回はできても保証の外になる。キー溝は、ATC の主軸に付けたエンドミルで削るか、スロッター・ブローチなど専用の機械に回す。
+
+## 大物の測り方：機上計測と現合
+
+φ1,000〜1,500mm 級のワークが入る三次元測定機はほとんどなく、現場では**機上のタッチプローブ（タッチセンサ）**で測るか、**現合**（相手の部品の実寸に合わせて削る）で合わせることが多い。
+
+- **機上計測は機械の誤差を含む**：同じ機械で削って測るので、位置の誤差や熱による変位は見えない。基準のリングやブロックを同じ機械で測って補正し、温度が落ち着いてから測る（[長時間運転の精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)）。
+- **現合は記録を残す**：相手の部品と組で合わせるので、互換性がない。組の番号と実寸を記録する。
+
+## 1台で済ませる工程：旋削×穴あけ×研削
+
+大物の旋盤と大物のマシニングセンタを2台入れる代わりに、ミーリング付きの立旋盤1台にすると、設備の費用・置き場・付け替えの手間をまとめて減らせる。
+
+| 比べる所 | 大物の旋盤＋大物のマシニングセンタ | ミーリング付きの立旋盤1台 |
+|---|---|---|
+| 設備の費用・置き場 | 2台分 | 1台分 |
+| 付け替え | 機械を移るたびに芯出し | 1回の段取りで旋削と穴あけ |
+| 旋削面と穴の位置関係 | 付け替えの精度で決まる | 同じ段取りなので合わせやすい |
+| 苦手 | — | 重いフライス削り・深いポケット・中心を向かない横穴。旋削と穴あけが1台に重なる |
+
+社内に大型の研削盤があれば、**荒旋削 → 穴あけ・タップ → 浸炭焼入れ → 研削（または旋盤での仕上げ）**のように、焼入れの前後で工程を組み替えられる。タップは硬くなる前にあけ、焼入れでのひずみは研削の取り代で吸収する（[円筒研削盤](https://ygms3208.github.io/machine-tools/cylindrical-grinder/)、[熱処理](https://ygms3208.github.io/methods/heat-treatment/)）。
+
+## 価格と納期の動き（2026年時点の目安）
+
+- **価格は上がり続けている**：大型の工作機械の価格は、この5〜10年で大きく上がった（ある打ち合わせでは「10年前の1.3〜1.5倍」という話。目安）。部品と人件費が上がり続けているので、待っても下がりにくいという見方が多い。
+- **納期は1年以上が当たり前**：大型のテーブル軸受や NC 装置の手配に1年ほどかかり、受注生産の大型機は1年以上になることが多い。参考見積りを早めに取り、仕様を固め、据付けの基礎工事を並べて進める（[設備更新の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)、[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)）。
+- **安い海外製は項目で比べる**：初めの価格だけでなく、塗装と錆、部品の在庫、技術者の拠点と駆け付けの時間を確かめる。
+- **中古は履歴を確かめる**（[中古機・レトロフィットの見方](https://ygms3208.github.io/machine-tools/guide/used-machines/)）：銘板（製造番号・年）、メーカーのサービスの登録、改造や NC の載せ替えの有無。メーカーの手が入っていない改造があると、修理を断られることがある。大型機の完全なオーバーホールは、新品と費用が変わらないこともある。
+
+市場の数字は[工作機械の市場の動き](https://ygms3208.github.io/machine-tools/guide/market-trends/)にまとめている。
+
+## 仕様の打ち合わせで確かめる項目
+
+| 項目 | 確かめること | なぜ |
+|---|---|---|
+| テーブル径と振り | 最大ワーク径に、爪の段取り（内張り・外張り）の余裕があるか | テーブル径いっぱいのワークは爪を置く場所がない |
+| 最大ワーク高さ | クロスレールが上下するか、ラムの下端までの距離 | 長い軸の端面に工具が届くか |
+| テーブル中央 | 穴があるか（落とし込めるか）、治具を付ける基準 | テーブル一体型は穴がない |
+| 工具の付け方 | ターレットか ATC か、テーパ（BT50・二面拘束）、工具の本数 | 大きいタップ・穴あけの強さ |
+| 回転工具のトルク | いちばん大きいタップのトルクの目安と比べる | M36 は M12 の約16倍 |
+| C軸 | 割出しの単位とクランプの強さ | 円周上の穴の位置 |
+| 案内面とラム | X軸の方式、ラムの断面、衝突したときの直し方 | 刃先の剛性と停止の時間 |
+| 切りくず | 流す形か掻き出す形か | 鋳物の乾式 |
+| 安全 | ドアのインターロック、爪の確認の手順 | ワークの飛散 |
+| 計測 | 機上のタッチプローブ | 大物は三次元測定機に入らない |
+| 納期・中古 | 主な部品の手配、受注生産か。中古なら銘板・サービス登録・改造 | 1年以上・修理を断られる |
+
+**数値の扱い**トルク・遠心力・高さの数字は一般的な式による目安、価格と納期はある打ち合わせでの話である。機種の仕様書、メーカーの説明、試し加工で確かめること。
+
+## ミーリング付き立旋盤のよくある質問
+
+**Q. ミーリング付きの立旋盤があれば、マシニングセンタは要らないか**
+
+旋削と、端面の穴あけ・タップ・軽いエンドミルなら1台で済む。重いフライス削り、深いポケット、中心を向かない横穴、品種の多い穴あけは、マシニングセンタのほうが速く確実。1台に旋削と穴あけが重なると、その機械が空かなくなる点も考える。
+
+**Q. Y軸がなくても、端面のどこにでも穴をあけられるか**
+
+端面の穴は、C軸（テーブルの回転）と X軸の組合せで、どの位置にも届く。Y軸が要るのは、中心を通らない向きの横穴や、中心からずれたまっすぐな溝を削るとき。
+
+**Q. ターレット式ではタップはできないのか**
+
+できる。小さいねじ（目安で M10〜M12 くらいまで）や数の少ない穴なら、ターレット式の回転工具で足りることが多い。大きいねじ・深い穴・数の多い穴は、回転工具のトルクと剛性が足りるかを仕様書で確かめ、足りなければ ATC 式にする。
+
+**Q. 書面を出せば、ドアを開けたまま回してもらえるか**
+
+メーカーは応じないのがふつう。書面は、事故のときに安全装置を外すと知っていた証拠になり、メーカーの責任が問われうると説明される。法的な扱いは最新の法令と専門家に確かめる。
+
+**Q. 中古の大型立旋盤を買うときに確かめることは**
+
+銘板（製造番号・年）、メーカーのサービスの登録、改造や NC の載せ替えの有無、テーブル軸受と主軸の状態、案内面の摩耗。メーカーの手が入っていない改造があると、修理を断られることがある。
+
+## ほかのガイド
+
+- [商談でよく聞かれる細かい質問：答えの目安と確かめ方 SALES Q&A](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+
+- [取付・加工可否の確認：図面を受け取ってから○×を返すまで FEASIBILITY CHECK](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)
+
+- [加工の見積りナビ：問い合わせの文から単価・工程・機械を出す QUOTE NAVIGATOR](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)
+
+- [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
+
+- [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
+
+- [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
+
+- [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
+
+---
+出典：製造工程図鑑「立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全」https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -10505,7 +10705,7 @@ url: https://ygms3208.github.io/machine-tools/guide/quote-estimator/
 description: "加工の単価は（材料＋1個の時間×時間単価＋段取り÷ロット数＋外注）×（1＋管理費・利益）。問い合わせの文を貼ると、工程・機械・時間・単価・台数と、見積り前に確かめる点を出す無料の見積りナビ。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -10634,14 +10834,14 @@ language: ja
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全 READING A MEETING: VERTICAL TURNING LATHE](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「加工の見積りナビ：問い合わせの文から単価・工程・機械を出す」https://ygms3208.github.io/machine-tools/guide/quote-estimator/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「加工の見積りナビ：問い合わせの文から単価・工程・機械を出す」https://ygms3208.github.io/machine-tools/guide/quote-estimator/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -10941,7 +11141,7 @@ url: https://ygms3208.github.io/machine-tools/guide/safety/
 description: "工作機械の安全を体系的に解説。労働安全衛生法と機械の包括的な安全基準に関する指針、ISO 12100のリスク低減の3ステップ、ISO 16090-1・ISO 23125の運転モード（自動・段取り・特別）、インターロックと施錠式、機能安全（PL・停止カテゴリ）、ロボットセルの安全、研削盤とレーザの決まり、外為法の輸出管理、EU機械規則などの海外規格。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-04
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -10983,6 +11183,7 @@ ISO 16090-1（マシニングセンタなど）と ISO 23125（旋盤）では�
 - **無効化の防止**：インターロックのスイッチは、テープや予備のアクチュエータで簡単にだませない形式と取り付け方にする（ISO 14119）。だます必要があるほど作業がしにくいなら、作業手順か機械の設計を見直す。
 - **窓**：扉の窓は、チャックの爪や工具の破片が飛んでも破れない強さが要る。ポリカーボネートの窓はクーラントや油で劣化して強さが落ちるため、決めた周期で交換する。
 - **チャックの爪の飛散**：高い回転では遠心力で把握力が下がる。チャックの許容回転数と、プログラムの最高回転数の制限を必ず守る。
+- **立旋盤の置き爪**：大型の立旋盤では、置き爪や当て金の締め忘れでワークが飛ぶ事故が多い。遠心力は回転数の2乗に比例する（[置き爪の遠心力の例](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-safety)）。
 
 ## 機能安全：安全装置の信頼性
 
@@ -11029,7 +11230,7 @@ ISO 16090-1（マシニングセンタなど）と ISO 23125（旋盤）では�
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「工作機械の安全：運転モード・インターロック・法令と規格」https://ygms3208.github.io/machine-tools/guide/safety/（更新 2026-12-04、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械の安全：運転モード・インターロック・法令と規格」https://ygms3208.github.io/machine-tools/guide/safety/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -11039,7 +11240,7 @@ url: https://ygms3208.github.io/machine-tools/guide/sales-qa/
 description: "工作機械の商談・仕様打ち合わせでよく聞かれる細かい質問と答えの目安。テーパの旋回角（1/20、7/24、モールステーパ、5度は全角か半角か）、旋盤の振り・バー能力・X軸の直径指定・主軸端、研削盤の砥石の周速・旋回範囲・内研軸、マシニングセンタの積載質量・隣接工具・Tool to Tool・プルスタッド・定格出力・位置決め精度、電源容量・エア・基礎・輸送金具・輸出の規格。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -11092,6 +11293,14 @@ language: ja
 **Q. 心押台のセンタは何番か**
 
 中形の旋盤でモールステーパ No.4〜No.5 が多い（目安）。手持ちのセンタと合わせる。
+
+**Q. ターレット式の立旋盤で、大きいタップはあけられるか**
+
+小さいねじ（目安で M10〜M12 くらいまで）なら足りることが多い。M36 のトルクは M12 の約16倍（目安）で、回転工具の出力・トルクを仕様書で確かめる。大きいタップが多いなら ATC 主軸の形にする。→ [ターレット式とATC式](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-turret)
+
+**Q. 免責の書面を出せば、ドアを開けたまま回せるか**
+
+メーカーは応じないのがふつう。書面は事故のときに安全装置を外すと知っていた証拠になり、メーカーの責任が問われうると説明される。法的な扱いは最新の法令と専門家に確かめる。→ [置き爪とインターロック](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-safety)
 
 ## 研削盤
 
@@ -11217,14 +11426,14 @@ CE マーキングが要る。機械指令は EU の機械規則（2023/1230）�
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全 READING A MEETING: VERTICAL TURNING LATHE](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「商談でよく聞かれる細かい質問：答えの目安と確かめ方」https://ygms3208.github.io/machine-tools/guide/sales-qa/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「商談でよく聞かれる細かい質問：答えの目安と確かめ方」https://ygms3208.github.io/machine-tools/guide/sales-qa/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -12856,7 +13065,7 @@ url: https://ygms3208.github.io/machine-tools/guide/trouble-finder/
 description: "工作機械の現場の困りごとから、原因の候補と読むべきページを引ける逆引き一覧。びびり、面粗さ、寸法のばらつき、熱、穴の位置、研削焼け、工具の欠けと抜け、切りくず、送り軸のアラーム、主軸の異音、チャックの把握力、段取りの長さ、稼働の低さ、衝突、安全。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-28
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -12938,6 +13147,7 @@ language: ja
 | キリ・ザグリ・深さの指示が読めない | 直径→種類→深さの順に読む | [穴の指示の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/#dd-holes) |
 | 加工の値段が高い・会社で倍ちがう | 公差・内側の角R・つかみ直しの回数・数量 | [値段を上げる10の指示](https://ygms3208.github.io/machine-tools/guide/drawing-cost/#dc-ten) |
 | 図面からどの機械でつくるか分からない | 形が機械を、公差が仕上げを、熱処理が順番を決める | [形と機械の対応](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/#dp-map) |
+| 長い軸の端面のタップがびびる・折れる | チャックから遠い端は、ワークも工具も突き出しが長い。立旋盤で上から下ろすか、支えを足す | [長い軸の端面タップ](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-long) |
 | 短い問い合わせの文から見積りを早く出したい | 工程を決め、1個の時間×時間単価＋段取り÷ロット数＋材料で出す。書いていないことを確かめる | [加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/#qn-nav) |
 
 ## ほかのガイド
@@ -12957,7 +13167,7 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「困りごとから探す」https://ygms3208.github.io/machine-tools/guide/trouble-finder/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -13707,7 +13917,7 @@ url: https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/
 description: "工作機械の商談で図面を受け取ったときの取付・加工可否（○×）の確認の手順を解説。図面から拾う項目、機械の制約（振り・ストローク・質量・工具・旋回）との照合、取り付け方とゆがみ、判定の区分（○・△・×）と理由の書き方、一覧表のひな形、よくある見落としと、商社・メーカー・ユーザーの役割。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -13788,14 +13998,14 @@ language: ja
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全 READING A MEETING: VERTICAL TURNING LATHE](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「取付・加工可否の確認：図面を受け取ってから○×を返すまで」https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「取付・加工可否の確認：図面を受け取ってから○×を返すまで」https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -17609,9 +17819,9 @@ JISの座標の決まりでは、Z軸のまわりの回転をC軸と呼ぶ。
 - [ホブ盤とは](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)主な軸は、ホブを回すホブ主軸、工作物を載せて回すテーブル（C軸）、切込みを与える径方向のX軸、ホブを歯幅方向に送るZ軸、ホブの傾きを合わせる旋回軸（A軸）である。
 - [3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)回転軸は、X軸まわりをA軸、Y軸まわりをB軸、Z軸まわりをC軸と呼ぶ。
 - [マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
 - [複合加工機とは](https://ygms3208.github.io/machine-tools/turn-mill/)
-- [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-c-axis)
 
@@ -19381,6 +19591,7 @@ language: ja
 
 - [門形マシニングセンタとは](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 - [門形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/double-column-machining-center/training/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [立形旋盤とは](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)クロスレール刃物台を左右（X）に案内する横けた
 - [立形旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/training/)条件設定テーブルの回転数を決める、クロスレールの高さとラムの突き出しを決める、ハンドル送りで刃先を上端面に寄せる
 - [門形マシニングセンタで加工する部品と工程](https://ygms3208.github.io/equipment/double-column-machining-center/)左右2本のコラムと、その上に渡した横けた（クロスレール）で門形の骨組みを作り、横けたに沿って主軸頭が移動する。
@@ -20882,6 +21093,7 @@ language: ja
 
 ## 二面拘束が出てくるページ
 
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [工作機械の剛性・びびり・熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)BT（7/24テーパ）、HSK・二面拘束
 - [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)二面拘束かどうかも確かめる（主軸インタフェースの比較）
 - [ツールホルダの選び方](https://ygms3208.github.io/machine-tools/guide/tool-holders/)二面拘束のホルダを普通の主軸に入れたらどうなるか普通のBTホルダとして働くだけで、端面は当たらない。
@@ -23638,8 +23850,8 @@ language: ja
 - [ギヤスカイビング盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-skiving-machine/training/)
 - [工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
-- [中古工作機械の選び方とレトロフィット](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-interlock)
 
@@ -23968,12 +24180,12 @@ FA部品・機械要素
 - [図面から加工工程を読む](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/)
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)
 - [円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)測定子が工作物の外径を挟むので、測定子が入る場所（肩・溝・キー溝との位置）が要る。
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)主軸を止めて、刃物を上下に突き下ろしてキー溝などを削る使い方は、衝撃が主軸の軸受と Z軸の送りに直接かかり、機械を壊す元になる。
 - [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
-- [主軸インタフェースの比較](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)BT・CAT・SKはどれも7/24（勾配7/24）のテーパだが、フランジの形、キー溝の位置、プルスタッドのねじが違い、互換性はない。
+- [主軸インタフェースの比較](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)
 - [複合加工機とは](https://ygms3208.github.io/machine-tools/turn-mill/)
 - [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
-- [立形旋盤とは](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-key-way)
 
@@ -26230,9 +26442,9 @@ language: ja
 - [寸法と公差の読み方](https://ygms3208.github.io/machine-tools/guide/drawing-dimensions/)ドリルの後にリーマかボーリング（下穴は少し小さく）
 - [図面の問い合わせの仕方](https://ygms3208.github.io/machine-tools/guide/drawing-inquiry/). めねじの深さと下穴の深さ、ねじの等級
 - [SCM435とは](https://ygms3208.github.io/machine-tools/guide/material-scm435/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [ねじの下穴径の早見表（M3〜M30）](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
-- [専用機・トランスファーマシンの段取り・操作手順](https://ygms3208.github.io/machine-tools/transfer-machine/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-pilot-hole)
 
@@ -27422,7 +27634,7 @@ NC・プログラム・段取り
 - [CAMと工具経路の種類](https://ygms3208.github.io/machine-tools/guide/cam-toolpaths/)
 - [研削条件と砥石の選び方](https://ygms3208.github.io/machine-tools/guide/grinding-conditions/)
 - [すべり案内とリニアガイドの違い](https://ygms3208.github.io/machine-tools/guide/guideways/)
-- [Gコード・NCプログラムの基本](https://ygms3208.github.io/machine-tools/guide/nc-programming/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-rapid-traverse)
 
@@ -28566,9 +28778,10 @@ language: ja
 - [すべり案内とリニアガイドの違い](https://ygms3208.github.io/machine-tools/guide/guideways/)相手面には樹脂（フッ素樹脂系のシート）を貼り、きさげ（手作業で面を薄く削り、油だまりと当たりをつくる仕上げ）で当たりを整えるのが一般的。
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)すべり面の傷・きさげの残り、リニアガイドのがた
 - [鋳鉄とは](https://ygms3208.github.io/machine-tools/guide/material-cast-iron/)形の自由度が高く、振動を吸収し（減衰）、熱で変形しにくく、案内面をきさげで仕上げられるため。
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)きさげ・再研削になり、元の状態には戻りにくい。
 - [工作機械の商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)鋼の案内を取り付けてきさげした角ガイドは、摩耗しても再きさげとすき間の調整で精度を戻せるため。
 - [中古工作機械の選び方とレトロフィット](https://ygms3208.github.io/machine-tools/guide/used-machines/)すべり面のきさげの模様が消えている、かじりの傷、リニアガイドのがた・さび
-- [工作機械とは](https://ygms3208.github.io/machine-tools/)そのため工作機械の製造では、ベッドなどの構造物の剛性を高め、案内面をきさげ（手作業で表面をわずかずつ削り取って平らにする技能）で仕上げ、組立てや検査を温度管理された環境で行う。
+- [工作機械とは](https://ygms3208.github.io/machine-tools/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-scraping)
 
@@ -29590,6 +29803,7 @@ language: ja
 
 ## 比切削抵抗が出てくるページ
 
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)P はピッチ、D は呼び径、kc は比切削抵抗で中炭素鋼を 2,000N/mm² とした）で比べると、M36 は M12 の約16倍になる。
 - [工作機械の剛性・びびり・熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)工具・主軸系の固有振動数・減衰比・剛性（ハンマリング試験で求める）と、被削材の比切削抵抗を入れると、回転数ごとにびびらずに切り込める限界の幅を描く。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-specific-cutting-force)
@@ -30074,7 +30288,7 @@ language: ja
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
 - [円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)
 - [旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
-- [主軸移動形自動旋盤とは](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-steady-rest)
 
@@ -31721,9 +31935,9 @@ language: ja
 - [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)ツールプリセッタ・機内計測で補正値を確かめる
 - [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)摩耗補正を一定個数ごとに入れる（機内計測やインプロセスゲージで自動補正）
 - [AM複合加工機（ハイブリッド加工機）とは](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 - [無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
-- [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-touch-probe)
 
@@ -32136,8 +32350,8 @@ language: ja
 - [タレットとは](https://ygms3208.github.io/machine-tools/components/turret/)工具ホルダ・バイト旋削用の工具を固定する
 - [汎用工作機械とは](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
 - [旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
-- [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-turning-tool)
 
@@ -33076,7 +33290,7 @@ url: https://ygms3208.github.io/machine-tools/
 description: "工作機械とは、金属などを刃物・砥石・放電・光で削って、部品を決まった形と寸法に仕上げる機械。旋盤・マシニングセンタ・研削盤・歯車加工機など18機種の種類と違い、仕組み、価格の目安、選び方を図と3Dで解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -33163,7 +33377,7 @@ language: ja
 
 仕様書と商談
 
-[商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)[内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
+[商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)[内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[立旋盤（ミーリング付き）の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)[マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
 
 ## 機種から、仕組みへ。
 
@@ -33441,7 +33655,7 @@ NC化と合わせて、加工以外の作業の自動化も進んだ。マシニ
 [工作機械の学び方（10のステップ）](https://ygms3208.github.io/machine-tools/guide/learning-path/)から読むのがおすすめです。用語は[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)、数字は[実務ハンドブック](https://ygms3208.github.io/machine-tools/guide/)の計算ツールで確かめられます。
 
 ---
-出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========
@@ -45147,7 +45361,7 @@ language: ja
 
 カタログの線図の読み方：[主軸のトルク線図の見方](https://ygms3208.github.io/machine-tools/guide/spindle-torque-chart/)／[干渉図・動作範囲図の見方](https://ygms3208.github.io/machine-tools/guide/interference-diagram/)
 
-実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[ねじの下穴](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
+実務ハンドブック：[切削条件の計算](https://ygms3208.github.io/machine-tools/guide/cutting-conditions/)／[切削工具](https://ygms3208.github.io/machine-tools/guide/cutting-tools/)／[ツールホルダ](https://ygms3208.github.io/machine-tools/guide/tool-holders/)／[ワーク保持](https://ygms3208.github.io/machine-tools/guide/workholding/)／[NCプログラム](https://ygms3208.github.io/machine-tools/guide/nc-programming/)／[仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)／[打ち合わせの読み方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)／[はめあいと公差](https://ygms3208.github.io/machine-tools/guide/fits-tolerances/)／[表面粗さ](https://ygms3208.github.io/machine-tools/guide/surface-roughness/)／[ねじの下穴](https://ygms3208.github.io/machine-tools/guide/threads-tap-drill/)／[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)／[選定ナビ](https://ygms3208.github.io/machine-tools/guide/machine-selection/)／[見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)／[精度検査](https://ygms3208.github.io/machine-tools/guide/accuracy-testing/)／[保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)／[油圧・空圧](https://ygms3208.github.io/machine-tools/guide/hydraulics/)／[安全](https://ygms3208.github.io/machine-tools/guide/safety/)／[据付け](https://ygms3208.github.io/machine-tools/guide/installation/)／[商談の細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)
 
 ITEMDECIDEPREPARE**加工範囲**テーブル径、最大の振り（回せる径）、最大の高さ最大ワークの外径と高さ**積載と重心**積載質量と、重心がずれたワークの回転ワークの質量、形の偏り**テーブル**最高回転数とトルク大径の荒加工と小径の仕上げの両方**刃物台**ラム式・タレット式・ATC、ミーリングや穴あけ（C軸）の要否横穴やボルト穴を立形旋盤で削るか**チャック**爪を1本ずつ動かせる単動チャックか、そろって動く連動チャックか偏ったワークや鋳物の有無**搬入**クレーン、床のピット、ワークの置き場工場のクレーン能力
 
@@ -48472,7 +48686,7 @@ url: https://ygms3208.github.io/making/
 description: "この図鑑は、AI（Claude Code）に日本語で指示を出して作った。約2,500ページ・用語370語の図解・サーバー代0円。見た目の基準、図の描かせ方、自動で作り直す仕組み、公開前の確かめ方など、出した指示を順番どおりにまとめたnoteを紹介する。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -48484,7 +48698,7 @@ AIに頼んで、ここまで作れる。
 
 noteで公開予定[図鑑を見る](https://ygms3208.github.io/)
 
-- ページ：2,521
+- ページ：2,522
 - 製造工程：1,421
 - 用語をすべて図解：370
 - 枚の写真（図はすべて自作）：0
@@ -48579,7 +48793,7 @@ noteで公開予定
 ここで紹介しているnoteは、この図鑑の運営者が書いた有料の記事です。
 
 ---
-出典：製造工程図鑑「この図鑑の作り方：AIへの指示書」https://ygms3208.github.io/making/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「この図鑑の作り方：AIへの指示書」https://ygms3208.github.io/making/（更新 2026-12-08、CC BY-NC 4.0）
 
 
 ========

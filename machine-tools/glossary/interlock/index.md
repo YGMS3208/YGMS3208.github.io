@@ -38,8 +38,8 @@ language: ja
 - [ギヤスカイビング盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/gear-skiving-machine/training/)
 - [工作機械の保全](https://ygms3208.github.io/machine-tools/guide/maintenance-basics/)
 - [設備規格と完成立会いの指摘事項](https://ygms3208.github.io/machine-tools/guide/maintenance-standards/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [工作機械の安全](https://ygms3208.github.io/machine-tools/guide/safety/)
-- [中古工作機械の選び方とレトロフィット](https://ygms3208.github.io/machine-tools/guide/used-machines/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-interlock)
 

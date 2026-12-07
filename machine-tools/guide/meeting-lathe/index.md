@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-lathe/
 description: "NC旋盤・複合加工機の商談で出る言葉を解説。振りと最大加工径の違いと爪・タレットの干渉、チャックの把握範囲と爪の付け替え、長物のL/Dと心押し・振れ止め、バー作業能力と主軸貫通穴、薄肉ワークの変形と生爪成形・把握力、表裏の2工程と第2主軸、取付・加工可否の確かめ方。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -44,6 +44,8 @@ language: ja
 | 3〜8 前後 | チャック＋心押し（センタで押す） | センタ穴の形と大きさ、押付け力 |
 | 8〜10 を超える | 心押し＋振れ止め | 振れ止めの当たる外径を先に仕上げる |
 | 細くて長い小物 | 主軸移動形自動旋盤 | [刃物のすぐ横でガイドブッシュが支える](https://ygms3208.github.io/machine-tools/swiss-type-lathe/) |
+
+長さ 800mm を超える軸の端面に大きいタップをあけるなら、横形よりミーリング付きの立旋盤が向くことがある。理由と高さの確かめ方は[立旋盤（ミーリング付き）の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-long)にある。
 
 ## バー材（棒材から連続で削る）
 
@@ -85,11 +87,11 @@ language: ja
 
 - [内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク READING A MEETING: INTERNAL GRINDER](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)
 
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全 READING A MEETING: VERTICAL TURNING LATHE](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉」https://ygms3208.github.io/machine-tools/guide/meeting-lathe/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉」https://ygms3208.github.io/machine-tools/guide/meeting-lathe/（更新 2026-12-08、CC BY-NC 4.0）

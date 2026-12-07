@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/guideways/
 description: "工作機械の案内面（摺動面）を比較。すべり案内（樹脂貼り・きさげ）、リニアガイド（ボール・ローラ）、静圧案内の仕組みと、減衰性・剛性・摩擦・速さ・寿命・保守・コストの違い、機械の用途による選び方、保全の点検項目まで。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-15
-updated: 2026-11-25
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -50,6 +50,8 @@ language: ja
 | μmの精度と滑らかな面がほしい研削盤 | すべり案内、静圧案内 | 低速でも滑らかに動き、振動が少ない |
 | 超精密加工機、大型の精密研削盤 | 静圧案内 | 接触せず、摩耗も引っかかりもない |
 
+軸ごとに方式を分ける機械もある。大型の立旋盤で X軸だけをリニアガイドにすると、小さな動きの追従が良くなり、衝突したあとも部品の交換で戻せる。刃先の剛性は案内の方式よりラムの太さで決まる（[ミーリング付き立旋盤の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-guide)）。
+
 ## 保全の現場で見るところ
 
 - **潤滑**：すべり案内は摺動面油の給油量と、給油ポンプの作動を毎日確認する。リニアガイドは給脂（グリス）または集中給油の量と間隔。どちらも給油切れは焼付きと精度低下に直結する。
@@ -80,4 +82,4 @@ language: ja
 - [工作機械の選び方 GUIDE](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「案内面（すべり案内・リニアガイド・静圧案内）の比較」https://ygms3208.github.io/machine-tools/guide/guideways/（更新 2026-11-25、CC BY-NC 4.0）
+出典：製造工程図鑑「案内面（すべり案内・リニアガイド・静圧案内）の比較」https://ygms3208.github.io/machine-tools/guide/guideways/（更新 2026-12-08、CC BY-NC 4.0）

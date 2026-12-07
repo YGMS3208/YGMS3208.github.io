@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/
 description: "マシニングセンタの更新の商談で出る言葉を解説。角ガイド（取り付けた鋼の案内ときさげ）とリニアガイド、鋳物一体ベッドと溶接構造、ギア主軸とビルトイン主軸、トラニオン形5軸の剛性、旋削機能付き5軸、クイル付き横形での工程集約、機械の寿命、建て替えと納期・参考見積り。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-03
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -84,6 +84,8 @@ language: ja
 | テストカット | 旋削の面と、その後の穴位置の精度を実物で確かめる |
 
 旋盤とマシニングを1台にまとめる考え方は[複合加工機](https://ygms3208.github.io/machine-tools/turn-mill/)にも共通する。
+
+反対に、立旋盤の側に ATC の主軸を付けて、旋削と端面の穴あけ・タップを1台で済ませる選び方もある（[ミーリング付き立旋盤の打ち合わせ](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-process)）。
 
 ## 工程集約：横中ぐり盤＋横形、門形からの置き換え
 
@@ -174,4 +176,4 @@ language: ja
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命」https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「設備更新の打ち合わせを読み解く：角ガイドときさげ・鋳物ベッド・ギア主軸・トラニオン・工程集約・寿命」https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/（更新 2026-12-08、CC BY-NC 4.0）

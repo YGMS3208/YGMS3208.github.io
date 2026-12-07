@@ -33,6 +33,7 @@ language: ja
 
 ## 二面拘束が出てくるページ
 
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [工作機械の剛性・びびり・熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)BT（7/24テーパ）、HSK・二面拘束
 - [マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)二面拘束かどうかも確かめる（主軸インタフェースの比較）
 - [ツールホルダの選び方](https://ygms3208.github.io/machine-tools/guide/tool-holders/)二面拘束のホルダを普通の主軸に入れたらどうなるか普通のBTホルダとして働くだけで、端面は当たらない。

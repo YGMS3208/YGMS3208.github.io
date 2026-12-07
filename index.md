@@ -3,8 +3,8 @@ title: "製造工程図鑑｜自動車・航空機・建機・鉄道・医療機
 url: https://ygms3208.github.io/
 description: "自動車・航空機・建設機械・鉄道車両・医療機器・ロボット・半導体製造装置・舶用エンジン・発電設備・機械要素の部品が、どんな工程と工作機械・検査機でつくられるかを図解で解説。183部品・1421工程・283設備と、EV・ハイブリッド・エンジン車の違いまで。"
 author: Machine Tool Scout（製造工程図鑑）
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-12-08
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -302,7 +302,7 @@ language: ja
 
 仕様書と商談
 
-[商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)[内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
+[商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)[内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[立旋盤（ミーリング付き）の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)[マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
 
 ## 283の設備。
 
@@ -359,4 +359,4 @@ language: ja
 Manufacturing Process Atlas183 Parts · 1421 Operations · 283 Equipment
 
 ---
-出典：製造工程図鑑「製造工程図鑑：部品の製造工程と工作機械を図解」https://ygms3208.github.io/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「製造工程図鑑：部品の製造工程と工作機械を図解」https://ygms3208.github.io/（更新 2026-12-08、CC BY-NC 4.0）

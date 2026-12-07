@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/
 description: "工作機械とは、金属などを刃物・砥石・放電・光で削って、部品を決まった形と寸法に仕上げる機械。旋盤・マシニングセンタ・研削盤・歯車加工機など18機種の種類と違い、仕組み、価格の目安、選び方を図と3Dで解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-10-02
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -91,7 +91,7 @@ language: ja
 
 仕様書と商談
 
-[商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)[内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
+[商談でよく聞かれる細かい質問](https://ygms3208.github.io/machine-tools/guide/sales-qa/)[取付・加工可否の確認](https://ygms3208.github.io/machine-tools/guide/workpiece-feasibility/)[加工の見積りナビ](https://ygms3208.github.io/machine-tools/guide/quote-estimator/)[内面研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/)[旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)[立旋盤（ミーリング付き）の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)[マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)[円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)[歯車加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-gear-machines/)[設備更新の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machine-renewal/)[テーパの呼び方と旋回角](https://ygms3208.github.io/machine-tools/guide/taper-angles/)[旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)[マシニングセンタの仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-machining-center/)[据付けとユーティリティ](https://ygms3208.github.io/machine-tools/guide/installation/)
 
 ## 機種から、仕組みへ。
 
@@ -369,4 +369,4 @@ NC化と合わせて、加工以外の作業の自動化も進んだ。マシニ
 [工作機械の学び方（10のステップ）](https://ygms3208.github.io/machine-tools/guide/learning-path/)から読むのがおすすめです。用語は[用語辞典](https://ygms3208.github.io/machine-tools/glossary/)、数字は[実務ハンドブック](https://ygms3208.github.io/machine-tools/guide/)の計算ツールで確かめられます。
 
 ---
-出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「工作機械図鑑」https://ygms3208.github.io/machine-tools/（更新 2026-12-08、CC BY-NC 4.0）

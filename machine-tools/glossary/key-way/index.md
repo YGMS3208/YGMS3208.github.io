@@ -32,12 +32,12 @@ FA部品・機械要素
 - [図面から加工工程を読む](https://ygms3208.github.io/machine-tools/guide/drawing-to-process/)
 - [工作機械の歴史と業界](https://ygms3208.github.io/machine-tools/guide/history-industry/)
 - [円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)測定子が工作物の外径を挟むので、測定子が入る場所（肩・溝・キー溝との位置）が要る。
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)主軸を止めて、刃物を上下に突き下ろしてキー溝などを削る使い方は、衝撃が主軸の軸受と Z軸の送りに直接かかり、機械を壊す元になる。
 - [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
-- [主軸インタフェースの比較](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)BT・CAT・SKはどれも7/24（勾配7/24）のテーパだが、フランジの形、キー溝の位置、プルスタッドのねじが違い、互換性はない。
+- [主軸インタフェースの比較](https://ygms3208.github.io/machine-tools/guide/spindle-interfaces/)
 - [複合加工機とは](https://ygms3208.github.io/machine-tools/turn-mill/)
 - [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
 - [立形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-machining-center/training/)
-- [立形旋盤とは](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-key-way)
 

@@ -42,7 +42,7 @@ language: ja
 - [工作機械の選び方](https://ygms3208.github.io/machine-tools/guide/machine-selection/)
 - [円筒研削盤の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-cylindrical-grinder/)
 - [旋盤・複合加工機の打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
-- [主軸移動形自動旋盤とは](https://ygms3208.github.io/machine-tools/swiss-type-lathe/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-steady-rest)
 

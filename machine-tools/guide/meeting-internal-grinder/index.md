@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/
 description: "内面研削盤の商談・仕様打ち合わせで出る言葉を図で解説。カバー振り（カバー内径）とワーク最大外径の関係とチャックの爪、カバーを大きくすると主軸台（ワークヘッド）を旋回できない理由とオーバーハング、大は小を兼ねない理由、薄物ワークの歪みと治具立て・重ね押さえ、取付・加工可否リスト（○×）の読み方。計算ツール付き。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-12-01
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -131,11 +131,11 @@ language: ja
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全 READING A MEETING: VERTICAL TURNING LATHE](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク」https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「内面研削盤の打ち合わせを読み解く：カバー振り・主軸台旋回・薄物ワーク」https://ygms3208.github.io/machine-tools/guide/meeting-internal-grinder/（更新 2026-12-08、CC BY-NC 4.0）

@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/machine-tools/guide/sales-qa/
 description: "工作機械の商談・仕様打ち合わせでよく聞かれる細かい質問と答えの目安。テーパの旋回角（1/20、7/24、モールステーパ、5度は全角か半角か）、旋盤の振り・バー能力・X軸の直径指定・主軸端、研削盤の砥石の周速・旋回範囲・内研軸、マシニングセンタの積載質量・隣接工具・Tool to Tool・プルスタッド・定格出力・位置決め精度、電源容量・エア・基礎・輸送金具・輸出の規格。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-11-30
-updated: 2026-12-05
+updated: 2026-12-08
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -57,6 +57,14 @@ language: ja
 **Q. 心押台のセンタは何番か**
 
 中形の旋盤でモールステーパ No.4〜No.5 が多い（目安）。手持ちのセンタと合わせる。
+
+**Q. ターレット式の立旋盤で、大きいタップはあけられるか**
+
+小さいねじ（目安で M10〜M12 くらいまで）なら足りることが多い。M36 のトルクは M12 の約16倍（目安）で、回転工具の出力・トルクを仕様書で確かめる。大きいタップが多いなら ATC 主軸の形にする。→ [ターレット式とATC式](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-turret)
+
+**Q. 免責の書面を出せば、ドアを開けたまま回せるか**
+
+メーカーは応じないのがふつう。書面は事故のときに安全装置を外すと知っていた証拠になり、メーカーの責任が問われうると説明される。法的な扱いは最新の法令と専門家に確かめる。→ [置き爪とインターロック](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/#v-safety)
 
 ## 研削盤
 
@@ -182,11 +190,11 @@ CE マーキングが要る。機械指令は EU の機械規則（2023/1230）�
 
 - [旋盤・複合加工機の打ち合わせを読み解く：振り・爪・長物・バー材・薄肉 READING A MEETING: LATHES](https://ygms3208.github.io/machine-tools/guide/meeting-lathe/)
 
-- [マシニングセンタの打ち合わせを読み解く：ワーク振り・干渉・治具・工具・多数個取り READING A MEETING: MACHINING CENTERS](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [立旋盤（ミーリング付き）の打ち合わせを読み解く：ATC主軸・長い軸の端面タップ・案内面・安全 READING A MEETING: VERTICAL TURNING LATHE](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 
 - [工作機械の学び方：はじめての10ステップ START HERE](https://ygms3208.github.io/machine-tools/guide/learning-path/)
 
 - [ガイドとハンドブックをすべて見る ALL GUIDES](https://ygms3208.github.io/machine-tools/guide/)
 
 ---
-出典：製造工程図鑑「商談でよく聞かれる細かい質問：答えの目安と確かめ方」https://ygms3208.github.io/machine-tools/guide/sales-qa/（更新 2026-12-05、CC BY-NC 4.0）
+出典：製造工程図鑑「商談でよく聞かれる細かい質問：答えの目安と確かめ方」https://ygms3208.github.io/machine-tools/guide/sales-qa/（更新 2026-12-08、CC BY-NC 4.0）

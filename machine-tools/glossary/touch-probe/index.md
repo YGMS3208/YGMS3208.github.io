@@ -42,9 +42,9 @@ language: ja
 - [エンドミル加工の不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-milling/)ツールプリセッタ・機内計測で補正値を確かめる
 - [旋削の加工不良の原因と対策](https://ygms3208.github.io/machine-tools/guide/defects-turning/)摩耗補正を一定個数ごとに入れる（機内計測やインプロセスゲージで自動補正）
 - [AM複合加工機（ハイブリッド加工機）とは](https://ygms3208.github.io/machine-tools/guide/hybrid-am/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [困りごとから探す](https://ygms3208.github.io/machine-tools/guide/trouble-finder/)
 - [無人運転の寸法精度](https://ygms3208.github.io/machine-tools/guide/unattended-accuracy/)
-- [横形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/horizontal-machining-center/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-touch-probe)
 

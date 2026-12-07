@@ -44,8 +44,8 @@ language: ja
 - [タレットとは](https://ygms3208.github.io/machine-tools/components/turret/)工具ホルダ・バイト旋削用の工具を固定する
 - [汎用工作機械とは](https://ygms3208.github.io/machine-tools/guide/conventional-machines/)
 - [旋盤とマシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/lathe-vs-machining-center/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [中ぐり盤・ブローチ盤・ホーニング盤とは](https://ygms3208.github.io/machine-tools/guide/other-machine-tools/)
-- [旋盤・研削盤の仕様書の読み方](https://ygms3208.github.io/machine-tools/guide/spec-lathe-grinder/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-turning-tool)
 

@@ -4,7 +4,7 @@
  "source": "https://ygms3208.github.io/",
  "license": "CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/",
  "author": "Machine Tool Scout（製造工程図鑑）",
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "language": "ja",
  "note": "部品ごとの製造工程（工程番号・工程名・工法・説明・使う設備と検査・管理ポイント）。数値は目安で、メーカーの推奨値や規格を優先すること。",
  "parts": [

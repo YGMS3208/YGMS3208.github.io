@@ -2,7 +2,7 @@
 
 `python3 tools/fig_audit.py` がガイドの各ページの h2 の節を調べ、図・表・計算ツール・3D がなく、本文が長い節を並べる。上ほど、しくみ・形・動きを説明している（図にすると分かりやすい）。図は `gx2d.py` の部品で `figs_*.py` に描き、`handbook.py` が節の最初の段落の後に入れる。
 
-- 対象の節：330（うち、しくみ・形・動きの説明が多いもの：53）
+- 対象の節：334（うち、しくみ・形・動きの説明が多いもの：54）
 
 | 優先度 | ページ | 節 | 見出し | 文字数 |
 |---:|---|---|---|---:|
@@ -52,6 +52,7 @@
 | 6 | material-s45c | m-parts | S45C（またはその仲間）でつくる部品 | 651 |
 | 6 | meeting-gear-machines | g-grade | 精度等級と、研削が要るか | 164 |
 | 6 | rolling-extrusion | parts | 圧延・引抜き・転造を使う部品 | 312 |
+| 6 | safety | s-guard | ガードとインターロック | 411 |
 | 6 | sheet-metal | sm-design | 図面を描くときの注意 | 180 |
 | 6 | spec-machining-center | m-stud | プルスタッドとツールホルダ | 199 |
 | 6 | spec-machining-center | m-feed | 送り・精度 | 319 |
@@ -70,9 +71,10 @@
 | 5 | material-adc12 | m-how | ADC12の削り方のポイント | 194 |
 | 5 | material-ss400 | m-how | SS400の削り方のポイント | 210 |
 | 5 | material-suj2 | m-parts | SUJ2（またはその仲間）でつくる部品 | 362 |
+| 5 | meeting-vertical-lathe | v-cost | 価格と納期の動き（2026年時点の目安） | 451 |
 | 5 | nc-vs-conventional |  | NC工作機械を使うために必要なこと | 291 |
 | 5 | rigidity-thermal | r-feed | 送り系の選び方の数字 | 278 |
-| 5 | safety | s-guard | ガードとインターロック | 338 |
+| 5 | sales-qa | q-lathe | 旋盤 | 619 |
 | 5 | tool-management | m-room | 工具室と在庫 | 209 |
 | 5 | vertical-vs-horizontal-mc |  | 自動化との相性 | 283 |
 | 5 | vertical-vs-horizontal-mc |  | 選び分けの目安 | 253 |
@@ -127,7 +129,6 @@
 | 3 | rigidity-thermal | r-dynamic | 動剛性と減衰 | 213 |
 | 3 | rigidity-thermal | r-budget | 誤差を積み上げる（誤差バジェット） | 213 |
 | 3 | rigidity-thermal |  | ほかのガイド | 362 |
-| 3 | sales-qa | q-lathe | 旋盤 | 353 |
 | 3 | sales-qa | q-mc | マシニングセンタ | 525 |
 | 3 | scan-to-cad | c-reverse | リバースエンジニアリング | 184 |
 | 3 | setup-reduction | s-adjust | 調整をなくす | 176 |
@@ -165,6 +166,7 @@
 | 2 | material-skd11 | m-parts | SKD11（またはその仲間）でつくる部品 | 207 |
 | 2 | material-sus316 | m-how | SUS316・SUS316Lの削り方のポイント | 153 |
 | 2 | meeting-internal-grinder | i-roi | 稟議と対象ワーク | 261 |
+| 2 | meeting-vertical-lathe | v-measure | 大物の測り方：機上計測と現合 | 242 |
 | 2 | nc-vs-conventional |  | NCで何ができるようになったか | 291 |
 | 2 | nc-vs-conventional |  | ほかのガイド | 159 |
 | 2 | other-forming |  | ほかのガイド | 368 |
@@ -193,7 +195,7 @@
 | 1 | forming-basics | f-equipment | 主な設備 | 167 |
 | 1 | gdt |  | ほかのガイド | 355 |
 | 1 | grinding-coolant | c-spec | 導入の打ち合わせで決めること | 324 |
-| 1 | guideways |  | ほかのガイド | 209 |
+| 1 | guideways |  | ほかのガイド | 208 |
 | 1 | history-industry | h-mother | マザーマシンとは | 172 |
 | 1 | history-industry | h-stats | 業界統計の読み方 | 331 |
 | 1 | hybrid-am |  | ほかのガイド | 357 |
@@ -217,20 +219,22 @@
 | 1 | material-scm435 | m-how | SCM435の削り方のポイント | 207 |
 | 1 | meeting-cylindrical-grinder |  | ほかのガイド | 372 |
 | 1 | meeting-gear-machines |  | ほかのガイド | 372 |
-| 1 | meeting-lathe |  | ほかのガイド | 389 |
+| 1 | meeting-lathe |  | ほかのガイド | 400 |
 | 1 | meeting-machine-renewal |  | ほかのガイド | 372 |
 | 1 | meeting-machining-center |  | ほかのガイド | 372 |
+| 1 | meeting-vertical-lathe | v-case | どんな打ち合わせか（会社名・機種名は伏せる） | 226 |
+| 1 | meeting-vertical-lathe |  | ほかのガイド | 372 |
 | 1 | nc-programming | n-skill | 技能検定との関係 | 146 |
 | 1 | nc-vs-conventional |  | 汎用機が今も使われる理由 | 222 |
 | 1 | nc-vs-conventional |  | 選び分けの目安 | 214 |
 | 1 | physical-ai-trends | t-ask | AI をうたう製品で確かめること | 155 |
 | 1 | press-machines | p-safety | プレスの安全 | 287 |
-| 1 | quote-estimator |  | ほかのガイド | 404 |
+| 1 | quote-estimator |  | ほかのガイド | 415 |
 | 1 | robot-safety | s-measures | 対策の部品 | 170 |
 | 1 | robot-safety |  | ほかのガイド | 410 |
 | 1 | safety | s-law | 法令と規格の体系 | 362 |
 | 1 | safety | s-export | 輸出管理 | 243 |
-| 1 | sales-qa |  | ほかのガイド | 415 |
+| 1 | sales-qa |  | ほかのガイド | 426 |
 | 1 | scan-to-cad | c-map | カラーマップの読み方 | 160 |
 | 1 | scan-to-cad |  | ほかのガイド | 355 |
 | 1 | shearing | s-fb | ファインブランキング（精密打抜き） | 145 |
@@ -243,7 +247,7 @@
 | 1 | ultra-precision |  | ほかのガイド | 355 |
 | 1 | used-machines | u-law | 法令と安全 | 365 |
 | 1 | used-machines |  | ほかのガイド | 357 |
-| 1 | workpiece-feasibility |  | ほかのガイド | 403 |
+| 1 | workpiece-feasibility |  | ほかのガイド | 414 |
 | 0 | accuracy-testing | a-unc | 測った値の合否をどう判定するか | 409 |
 | 0 | cam-toolpaths | c-tol | 公差・点の間隔・スムージング | 145 |
 | 0 | cam-toolpaths |  | ほかのガイド | 274 |
@@ -312,7 +316,7 @@
 | 0 | material-sus440c |  | ほかのガイド | 375 |
 | 0 | material-ti64 | m-parts | Ti-6Al-4V（またはその仲間）でつくる部品 | 502 |
 | 0 | material-ti64 |  | ほかのガイド | 375 |
-| 0 | meeting-internal-grinder |  | ほかのガイド | 379 |
+| 0 | meeting-internal-grinder |  | ほかのガイド | 390 |
 | 0 | nc-programming |  | ほかのガイド | 274 |
 | 0 | other-machine-tools |  | ほかのガイド | 319 |
 | 0 | physical-ai-trends |  | ほかのガイド | 402 |

@@ -31,6 +31,7 @@ language: ja
 
 ## 比切削抵抗が出てくるページ
 
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)P はピッチ、D は呼び径、kc は比切削抵抗で中炭素鋼を 2,000N/mm² とした）で比べると、M36 は M12 の約16倍になる。
 - [工作機械の剛性・びびり・熱変位](https://ygms3208.github.io/machine-tools/guide/rigidity-thermal/)工具・主軸系の固有振動数・減衰比・剛性（ハンマリング試験で求める）と、被削材の比切削抵抗を入れると、回転数ごとにびびらずに切り込める限界の幅を描く。
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-specific-cutting-force)

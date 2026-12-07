@@ -40,9 +40,9 @@ JISの座標の決まりでは、Z軸のまわりの回転をC軸と呼ぶ。
 - [ホブ盤とは](https://ygms3208.github.io/machine-tools/gear-hobbing-machine/)主な軸は、ホブを回すホブ主軸、工作物を載せて回すテーブル（C軸）、切込みを与える径方向のX軸、ホブを歯幅方向に送るZ軸、ホブの傾きを合わせる旋回軸（A軸）である。
 - [3軸と5軸マシニングセンタの違い](https://ygms3208.github.io/machine-tools/guide/3-axis-vs-5-axis/)回転軸は、X軸まわりをA軸、Y軸まわりをB軸、Z軸まわりをC軸と呼ぶ。
 - [マシニングセンタの打ち合わせを読み解く](https://ygms3208.github.io/machine-tools/guide/meeting-machining-center/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [無人運転の保全](https://ygms3208.github.io/machine-tools/guide/unattended-maintenance/)
 - [複合加工機とは](https://ygms3208.github.io/machine-tools/turn-mill/)
-- [複合加工機の段取り・操作手順](https://ygms3208.github.io/machine-tools/turn-mill/training/)
 
 [用語辞典の一覧で見る](https://ygms3208.github.io/machine-tools/glossary/#t-c-axis)
 

@@ -35,6 +35,7 @@ language: ja
 
 - [門形マシニングセンタとは](https://ygms3208.github.io/machine-tools/double-column-machining-center/)
 - [門形マシニングセンタの段取り・操作手順](https://ygms3208.github.io/machine-tools/double-column-machining-center/training/)
+- [ミーリング付き立旋盤の選び方](https://ygms3208.github.io/machine-tools/guide/meeting-vertical-lathe/)
 - [立形旋盤とは](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/)クロスレール刃物台を左右（X）に案内する横けた
 - [立形旋盤の段取り・操作手順](https://ygms3208.github.io/machine-tools/vertical-turning-lathe/training/)条件設定テーブルの回転数を決める、クロスレールの高さとラムの突き出しを決める、ハンドル送りで刃先を上端面に寄せる
 - [門形マシニングセンタで加工する部品と工程](https://ygms3208.github.io/equipment/double-column-machining-center/)左右2本のコラムと、その上に渡した横けた（クロスレール）で門形の骨組みを作り、横けたに沿って主軸頭が移動する。
