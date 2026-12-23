@@ -1,140 +1,150 @@
 # -*- coding: utf-8 -*-
+"""Drawings for the machine-elements industry (products.py): four equipment principle drawings and three parts.
+Redrawn on 2026-12-01 to the level of the original drawings. House style: see iso.py.
+Equipment principle drawings follow the originals: machine body in pt, tool in t (gold), workpiece in w, sections hatched (cut),
+hot zones in h, motion arrows (a/af) and a few short labels (al). Part drawings carry no text."""
 import math, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from iso import Scene
+from iso import Scene, circle, gear_profile, rounded_rect, stadium
 
+def ring_holes(n, R, r, a0=0.0):
+    return [(R * math.cos(a0 + 2 * math.pi * i / n), R * math.sin(a0 + 2 * math.pi * i / n), r) for i in range(n)]
+
+# ---------------------------------------------------------------- equipment (principle drawings)
 def jig_grinder():
-    s = Scene(48, 156, k=0.92)
-    s.shadow(95, 45, 92, 7)
-    s.box(0, 0, 0, 200, 90, 14, "m")                 # bed
-    s.box(18, 10, 14, 150, 70, 8, "pt")               # table
-    s.box(30, 14, 22, 110, 56, 12, "w")              # workpiece plate
-    for (hx, hy) in [(48, 30), (118, 30), (48, 58), (118, 58)]:
-        s.disc_on_top(hx, hy, 34, 6.5, "dk")
-    s.disc_on_top(84, 42, 34, 8, "dk")
-    s.box(170, 60, 14, 26, 26, 128, "m", d=-200)      # column
-    s.box(76, 70, 120, 110, 18, 22, "m", d=-150)       # head arm
-    s.cyl((84, 42, 104), "z", 12, 38, "m", d=-120)     # spindle head
-    s.cyl((84, 42, 58), "z", 3.5, 46, "m", cap=False, d=-110)  # quill
-    s.cyl((84, 42, 32), "z", 5, 26, "t", d=-60)        # wheel in the hole
-    s.arc((84, 42, 132), "z", 20, 3.4, 5.6)
-    s.arc((84, 42, 66), "z", 9, -0.4, 1.6)
-    s.arrow((214, 40, 104), (214, 40, 60), both=True)
-    s.textp((214, 40, 82), "上下往復", anchor="start", cls="al", dx=8)
-    s.textp((84, 42, 146), "遊星運動で穴径を広げる", anchor="middle", cls="al", dy=-6)
-    s.textp((84, 42, 66), "砥石の自転", anchor="end", dx=-16, dy=2)
-    s.textp((0, 0, 0), "焼入れした工作物", anchor="start", dx=4, dy=24)
+    s = Scene(52, 166, k=0.9)
+    s.shadow(110, 40, 118, 9)
+    s.box(0, 0, 0, 220, 86, 16, "pt")                          # bed
+    s.box(16, 8, 16, 160, 70, 10, "pt", d=20)                  # table
+    s.box(186, 40, 16, 34, 40, 150, "pt", d=-160)              # column
+    s.box(74, 50, 140, 126, 30, 26, "pt", d=-150)              # head arm
+    # workpiece: hardened plate cut open through the bore
+    s.box(40, 18, 26, 64, 54, 26, "w", d=8)
+    s.box(104, 18, 26, 40, 54, 26, "w", d=6)
+    s.quad([(104, 18, 26), (104, 18, 52), (104, 72, 52), (104, 72, 26)], "cut", d=5)
+    for (hx, hy) in [(58, 34), (58, 60), (128, 60)]:
+        s.disc_on_top(hx, hy, 52, 5.5, "bg", d=4)
+    s.cyl((104, 45, 26), "z", 13, 26, "w", cap=False, d=3, el=False)
+    s.cyl((104, 45, 112), "z", 16, 30, "pt", d=-120)           # spindle head
+    s.cyl((104, 45, 62), "z", 4, 52, "m", d=-110)              # quill
+    s.cyl((106, 45, 30), "z", 7, 22, "t", d=-60)               # small wheel in the bore
+    s.arc((104, 45, 146), "z", 22, 3.4, 5.6)
+    s.arc((104, 45, 40), "z", 11, -0.4, 1.8)
+    s.arrow((232, 60, 104), (232, 60, 64), both=True)
+    s.textp((104, 45, 160), "遊星運動", anchor="middle", cls="al", dy=-4)
+    s.textp((232, 60, 84), "上下", anchor="start", cls="al", dx=8)
     return s.svg("ジグ研削盤の原理図")
 
 def profile_grinder():
-    s = Scene(44, 154, k=0.95)
-    s.shadow(110, 45, 100, 7)
-    s.box(0, 0, 0, 220, 90, 14, "m")
-    s.box(20, 12, 14, 170, 66, 8, "dk")               # magnetic chuck
-    s.box(70, 34, 22, 60, 22, 30, "w")                # punch blank
-    s.cyl((100, 18, 92), "y", 34, 10, "t", d=-30)
-    s.cyl((100, 28, 92), "y", 30, 8, "t", d=-31)
-    s.cyl((100, 36, 92), "y", 24, 6, "t", d=-32)
-    s.box(196, 20, 22, 18, 30, 26, "pt")              # dresser block
-    s.cyl((205, 35, 48), "z", 3, 14, "m")
-    s.arrow((30, -14, 14), (180, -14, 14), both=True)
-    s.arc((100, 18, 92), "y", 40, 2.2, 3.6)
-    s.textp((100, 18, 132), "成形した砥石", anchor="middle", dy=-2)
-    s.textp((58, 34, 64), "パンチ（工作物）", anchor="end")
-    s.textp((205, 35, 66), "ドレッサ", anchor="middle", dy=-4)
-    s.textp((205, 35, 66), "砥石の形をつくる", anchor="middle", cls="al", dy=-18)
-    s.textp((105, -14, 14), "テーブル往復", anchor="middle", cls="al", dy=18)
+    s = Scene(40, 160, k=0.92)
+    s.shadow(120, 45, 120, 8)
+    s.box(0, 0, 0, 236, 90, 16, "pt")                          # bed / table
+    s.box(18, 12, 16, 180, 66, 10, "dk", d=10)                 # magnetic chuck
+    for i in range(8):
+        s.box(24 + i * 22, 14, 26, 1, 62, .4, "pt", d=9, el=False)
+    prof = [(0, 0), (60, 0), (60, 30), (48, 30), (44, 22), (36, 22), (30, 36), (22, 22), (12, 22), (8, 30), (0, 30)]
+    s.prism(prof, (76, 30, 26), "y", 26, "w", d=0)              # punch blank with a formed profile
+    for i, (rr, w) in enumerate([(36, 6), (40, 6), (34, 5), (40, 6), (36, 6)]):   # formed wheel (profile dressed into it)
+        s.cyl((106, 26 + i * 4.6, 102), "y", rr, 4.6, "t", d=-30 - i * .1)
+    s.cyl((106, 18, 102), "y", 9, 8, "m", d=-29)
+    s.box(200, 26, 26, 22, 30, 30, "pt", d=-5)                 # dresser
+    s.cyl((211, 41, 56), "z", 3, 12, "m", r2=1, d=-6)
+    s.arrow((40, -14, 16), (190, -14, 16), both=True)
+    s.arc((106, 18, 102), "y", 46, 2.2, 3.6)
+    s.textp((115, -14, 16), "テーブル往復", anchor="middle", cls="al", dy=20)
     return s.svg("成形研削盤の原理図")
 
 def vacuum_furnace():
-    s = Scene(44, 150, k=0.9)
-    s.shadow(110, 40, 110, 8)
-    s.box(10, 20, 0, 210, 40, 10, "m")               # base
-    s.cyl((0, 40, 50), "x", 40, 200, "m", cap=False, d=20)   # chamber shell
-    s.cyl((200, 40, 50), "x", 40, 8, "dk", d=-40)            # door
-    s.cyl((50, 40, 50), "x", 27, 110, "h", cap=False, d=-5)  # hot zone
-    for i in range(3):
-        s.box(66 + i * 30, 32, 34, 20, 18, 16, "w", d=-20 - i)
-    s.textp((60, 40, 104), "真空中で加熱", anchor="middle", cls="al", dy=-4)
-    s.textp((178, 40, 104), "窒素ガスで急冷", anchor="middle", cls="al", dy=-4)
-    s.arrow((166, 40, 98), (166, 40, 74))
-    s.arrow((188, 40, 98), (188, 40, 74))
-    s.textp((96, 32, 34), "焼入れする部品", anchor="middle", dy=46)
+    s = Scene(30, 154, k=0.88)
+    s.shadow(130, 40, 132, 9)
+    s.box(10, 10, 0, 240, 60, 12, "pt")                        # base
+    # chamber cut open on the front: back wall, floor, hatched section of the double wall
+    s.box(20, 50, 12, 200, 8, 112, "pt", d=40)                 # back wall
+    s.box(20, 10, 12, 200, 40, 8, "pt", d=30)                  # floor
+    s.box(20, 10, 116, 200, 48, 8, "pt", d=-60)                # roof
+    s.quad([(20, 10, 12), (220, 10, 12), (220, 10, 20), (20, 10, 20)], "cut", d=-61)
+    s.quad([(20, 10, 116), (220, 10, 116), (220, 10, 124), (20, 10, 124)], "cut", d=-62)
+    s.box(40, 46, 22, 130, 4, 90, "h", d=35)                   # heating elements (hot zone)
+    for i in range(6):
+        s.box(46 + i * 21, 44, 26, 3, 3, 84, "h", d=34)
+    for i in range(3):                                         # tray of gears
+        for j in range(2):
+            s.cyl((70 + i * 34, 22 + j * 16, 28), "z", 10, 9, "w", hole=4, d=10 - i - j)
+    s.box(52, 16, 20, 124, 34, 8, "m", d=12)                   # tray
+    s.cyl((220, 34, 64), "x", 44, 14, "dk", d=-80)             # door
+    s.cyl((234, 34, 64), "x", 16, 10, "m", d=-81)
+    s.arrow((100, 34, 110), (100, 34, 84))
+    s.arrow((150, 34, 110), (150, 34, 84))
+    s.textp((125, 34, 130), "窒素ガスで急冷", anchor="middle", cls="al", dy=-6)
     return s.svg("真空熱処理炉の原理図")
 
 def lead_tester():
-    s = Scene(36, 150, k=0.95)
-    s.shadow(120, 40, 112, 7)
-    s.box(0, 0, 0, 240, 80, 14, "m")
-    s.box(10, 30, 14, 22, 22, 34, "m", d=10)
-    s.box(196, 30, 14, 22, 22, 34, "m", d=5)
-    s.cyl((32, 41, 40), "x", 8, 164, "w", d=0)
-    for i in range(18):
-        s.cyl((40 + i * 8.6, 41, 40), "x", 8.3, 1.6, "dk", cap=False, d=-1)
-    s.box(40, 4, 14, 150, 8, 4, "pt", d=-30)
-    s.box(104, 0, 18, 26, 16, 14, "pt", d=-35)
-    s.box(114, 9, 32, 5, 4, 7, "t", d=-36)
-    s.box(226, -2, 14, 12, 14, 14, "dk", d=-40)
-    s.line((130, 7, 25), (226, 7, 25), "beam")
-    s.arc((32, 41, 40), "x", 15, 1.0, 2.8)
-    s.arrow((104, -14, 14), (150, -14, 14))
-    s.textp((28, 41, 62), "1回転させる", anchor="middle", cls="al", dy=-6)
-    s.textp((127, -14, 14), "1リード分の移動を測る", anchor="middle", cls="al", dy=18)
-    s.textp((232, 5, 28), "レーザ測長器", anchor="end", dx=8, dy=-14)
-    s.textp((120, 41, 50), "ボールねじ", anchor="middle", dy=-12)
+    s = Scene(30, 156, k=0.92)
+    s.shadow(130, 40, 124, 7)
+    s.box(0, 0, 0, 258, 84, 16, "pt")                          # granite bed
+    s.box(6, 30, 16, 26, 26, 40, "pt", d=10)                   # headstock
+    s.box(220, 30, 16, 26, 26, 40, "pt", d=4)                  # tailstock
+    s.cyl((32, 43, 46), "x", 9, 188, "w", d=0)                 # ball-screw shaft
+    for i in range(20):
+        s.cyl((44 + i * 8.4, 43, 46), "x", 9.4, 2.4, "dk", cap=False, d=-1)
+    s.box(44, 6, 16, 170, 10, 4, "m", d=-30)                   # guide
+    s.box(110, 2, 20, 30, 18, 16, "pt", d=-35)                 # measuring carriage
+    s.box(122, 14, 36, 6, 6, 10, "t", d=-36)                   # probe in the groove
+    s.box(236, -4, 16, 14, 16, 16, "dk", d=-40)                # laser interferometer
+    s.line((140, 10, 28), (236, 10, 28), "laserl")
+    s.arc((32, 43, 46), "x", 16, 1.0, 2.8)
+    s.arrow((110, -16, 16), (160, -16, 16))
+    s.textp((24, 43, 70), "1回転", anchor="middle", cls="al", dy=-4)
+    s.textp((135, -16, 16), "1リードの移動を測る", anchor="middle", cls="al", dy=20)
     return s.svg("リード測定機の原理図")
 
-# ---------- product images ----------
+# ---------------------------------------------------------------- parts (no text)
 def precision_jig():
-    s = Scene(60, 140, k=1.0)
-    s.shadow(100, 45, 100, 8)
-    s.box(0, 0, 0, 200, 90, 16, "w")                  # base plate (ground)
-    s.box(20, 14, 16, 120, 60, 10, "w")               # sub plate
-    for (hx, hy) in [(32, 24), (128, 24), (32, 64), (128, 64)]:
-        s.disc_on_top(hx, hy, 26, 4, "dk")
-    s.cyl((58, 44, 26), "z", 5, 16, "t", d=-5)        # round locating pin
-    s.cyl((108, 44, 26), "z", 5, 16, "t", d=-6)       # diamond pin
-    s.cyl((84, 26, 26), "z", 7, 4, "m", hole=4, d=-7)  # drill bushing
-    s.cyl((84, 62, 26), "z", 7, 4, "m", hole=4, d=-8)
-    s.box(156, 18, 16, 24, 16, 22, "dk", d=-20)        # clamps
-    s.box(156, 56, 16, 24, 16, 22, "dk", d=-25)
-    s.box(146, 22, 38, 34, 8, 6, "m", d=-21)
-    s.box(146, 60, 38, 34, 8, 6, "m", d=-26)
-    s.box(4, 70, 16, 12, 16, 12, "m", d=-40)          # stopper
+    s = Scene(44, 150, k=0.92)
+    s.shadow(120, 50, 124, 10)
+    s.prism(rounded_rect(240, 110, 6), (120, 55, 0), "z", 20, "w", holes=[(-108, -46, 3), (108, -46, 3), (-108, 46, 3), (108, 46, 3)], d=40)   # base plate
+    s.prism(rounded_rect(150, 76, 4), (110, 55, 20), "z", 14, "w", holes=[(-20, 0, 9), (30, 0, 9)], d=30)                                    # sub plate
+    for (x, y) in [(52, 30), (52, 80), (168, 30), (168, 80)]:                              # rest pads
+        s.cyl((x, y, 34), "z", 6, 4, "m", d=20 - x / 100)
+    s.cyl((70, 55, 34), "z", 5, 14, "m", r2=4, d=18)                                       # round locating pin
+    s.prism([(-5, -2.4), (5, -2.4), (5, 2.4), (-5, 2.4)], (150, 55, 34), "z", 14, "m", d=17)   # diamond pin
+    for (x, y, dd) in [(214, 24, 5), (214, 86, -10), (14, 86, -5)]:                        # hydraulic swing clamps
+        s.cyl((x, y, 20), "z", 11, 30, "dk", d=dd)
+        s.cyl((x, y, 50), "z", 4, 8, "m", d=dd - 1)
+        s.prism(stadium(30, 5), (x - 15, y, 58), "z", 7, "m", holes=[(15, 0, 2.2)], d=dd - 2)
+    for x in (100, 140):                                                                   # drill-bushing plate on posts
+        s.cyl((x, 18, 34), "z", 5, 40, "m", d=-20 - x / 100)
+    s.prism(rounded_rect(70, 16, 3), (120, 18, 74), "z", 8, "w", holes=[(-16, 0, 4), (0, 0, 4), (16, 0, 4)], d=-30)
     return s.svg("高精度治具の模式図")
 
 def press_die():
-    s = Scene(56, 152, k=1.0)
-    s.shadow(104, 42, 104, 8)
-    s.box(0, 0, 0, 210, 84, 20, "m")                  # lower die set
-    s.box(30, 14, 20, 150, 56, 12, "w")               # die plate
-    for i in range(4):
-        s.disc_on_top(62 + i * 30, 40, 32, 5.5, "dk")
-    s.box(14, 22, 32, 40, 36, 1.5, "cu", d=-2)        # strip (entering)
-    for (gx, gy) in [(12, 10), (198, 10), (12, 74), (198, 74)]:
-        s.cyl((gx, gy, 20), "z", 5, 70, "t", d=-(gy) - 10)
-    s.box(0, 0, 90, 210, 84, 18, "m", d=-150)
-    for i in range(4):
-        s.cyl((62 + i * 30, 40, 52), "z", 5, 38, "w", d=-60 - i)
-    s.arrow((-8, 20, 70), (-8, 20, 40))
+    s = Scene(52, 162, k=0.9)
+    s.shadow(116, 44, 122, 10)
+    s.prism(rounded_rect(240, 100, 5), (116, 50, 0), "z", 22, "w", d=40)                    # lower die set
+    s.prism(rounded_rect(170, 60, 3), (116, 50, 22), "z", 16, "w", holes=[(-60, 0, 6), (-30, 0, 6), (0, 0, 7), (30, 0, 7), (60, -10, 4), (60, 10, 4)], d=30)  # die plate
+    s.box(20, 38, 38, 196, 24, 1.6, "cu", d=20)                                            # strip being punched
+    for (x, y, dd) in [(8, 8, 25), (224, 8, 0), (8, 92, 10), (224, 92, -20)]:             # guide posts
+        s.cyl((x, y, 22), "z", 6, 96, "m", d=dd)
+        s.cyl((x, y, 22), "z", 9, 8, "w", d=dd + 1)
+    s.prism(rounded_rect(240, 100, 5), (116, 50, 118), "z", 22, "w", d=-80)                # upper die set (lifted)
+    for i, x in enumerate((56, 86, 116, 146)):                                             # punches
+        s.cyl((x, 50, 74), "z", 6 if i < 2 else 7, 44, "m", d=-60 - i)
+    s.prism(rounded_rect(170, 60, 3), (116, 50, 104), "z", 14, "w", d=-70)                 # punch plate
     return s.svg("精密プレス金型（順送）の模式図")
 
 def forming_rolls():
-    s = Scene(52, 156, k=1.0)
-    s.shadow(110, 40, 108, 8)
-    s.box(0, 0, 0, 220, 80, 12, "m")
-    s.box(0, 22, 12, 20, 36, 112, "m", d=30)
-    s.box(200, 22, 12, 20, 36, 112, "m", d=-10)
-    s.cyl((20, 40, 40), "x", 6, 180, "m", cap=False, d=5)
-    s.cyl((56, 40, 40), "x", 18, 28, "w", d=0)
-    s.cyl((84, 40, 40), "x", 18, 26, "w", r2=30, d=-1)
-    s.cyl((110, 40, 40), "x", 30, 24, "w", r2=18, d=-1.5)
-    s.cyl((134, 40, 40), "x", 18, 28, "w", d=-2)
-    s.cyl((20, 40, 100), "x", 6, 180, "m", cap=False, d=-3)
-    s.cyl((56, 40, 100), "x", 24, 28, "w", d=-4)
-    s.cyl((84, 40, 100), "x", 24, 26, "w", r2=12, d=-5)
-    s.cyl((110, 40, 100), "x", 12, 24, "w", r2=24, d=-5.5)
-    s.cyl((134, 40, 100), "x", 24, 28, "w", d=-6)
+    s = Scene(44, 178, k=0.8)
+    s.shadow(126, 40, 126, 10)
+    def roll(z, upper, dd):
+        s.cyl((0, 40, z), "x", 10, 250, "m", d=dd + 3)                                    # shaft
+        prof = [(56, 20, 30, 30), (76, 20, 30, 42), (96, 24, 42, 42), (120, 20, 42, 30), (140, 20, 30, 30)] if not upper else \
+               [(56, 20, 38, 38), (76, 20, 38, 26), (96, 24, 26, 26), (120, 20, 26, 38), (140, 20, 38, 38)]
+        for i, (x, L, r1, r2) in enumerate(prof):
+            s.cyl((x, 40, z), "x", r1, L, "w", r2=r2, d=dd - i * .1)
+        s.cyl((40, 40, z), "x", 16, 16, "w", d=dd + 1)                                    # spacer collars
+        s.cyl((160, 40, z), "x", 16, 16, "w", holes=[(0, 0, 10.5)], d=dd - 1)
+    roll(52, False, 10)
+    roll(125, True, -20)
     return s.svg("フォーミングロールの模式図")
 
 ALL = {
@@ -144,13 +154,15 @@ ALL = {
 }
 
 if __name__ == "__main__":
-    import re
-    import os; site = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    idx = open(site + "/index.html", encoding="utf-8").read()
-    style = re.search(r"<style>(.*?)</style>", idx, re.S).group(1)
-    body = idx[idx.index("<body"):]
-    defs = re.search(r"<svg[^>]*>.*?</svg>", body, re.S).group(0)
-    cells = "".join(f'<figure class="stage" style="width:480px;display:inline-block;margin:8px">{fn()}<figcaption>{k}</figcaption></figure>' for k, fn in ALL.items())
-    out = f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="/assets/fonts.e4e64f28e6.css"><style>{style}</style></head><body style="padding:10px;background:var(--bg)">{defs}{cells}</body></html>'
-    open(site + "/_preview_draw.html", "w", encoding="utf-8").write(out)
-    print("ok")
+    site = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    head = open(site + "/parts/img/piston.svg", encoding="utf-8").read()
+    head = head[:head.index("</defs></svg>") + len("</defs></svg>")].replace('<svg xmlns="http://www.w3.org/2000/svg" class="ilu " viewBox="0 0 320 200">', "")
+    import glob
+    css = sorted(glob.glob(site + "/assets/site.*.css"))[-1].replace(site, "")
+    XS = '<svg xmlns="http://www.w3.org/2000/svg" class='
+    cells = ""
+    for k, fn in ALL.items():
+        svg = fn().replace("<svg class=", XS, 1).replace(">", ">" + head, 1)
+        cells += f'<figure style="width:420px;display:inline-block;margin:4px;background:#f2f2f0">{svg}<figcaption>{k}</figcaption></figure>'
+    open(site + "/_preview_draw.html", "w", encoding="utf-8").write(f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="{css}"></head><body style="width:1320px;font:12px sans-serif">{cells}</body></html>')
+    print("preview: /_preview_draw.html")

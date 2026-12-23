@@ -99,10 +99,14 @@ def crumbs_html(items):
 MFOOT = f'<div class="wrap mfoot"><p>文・図：<a href="/about/">Machine Tool Scout</a>　公開 <time datetime="{TODAY}">{TODAY_J}</time>　更新 <time datetime="{TODAY}">{TODAY_J}</time></p></div>'
 ARROWS = re.search(r'<div class="arrows">.*?</div>', read("parts/marine-reduction-gear/index.html"), re.S).group(0)
 
+import opscenes
+OPSVG = {}
 def thumb_for_op(op, part):
-    for sl, _ in op[5] + op[6]:
-        return eq_info(sl)["svg"]
-    return part_svg(part)
+    """process drawing with THIS part in it (never the equipment page's principle drawing; CLAUDE.md 1-2)"""
+    key = (part["slug"], op[0])
+    if key not in OPSVG:
+        OPSVG[key] = opscenes.scene(part_svg(part), op, part["slug"], f"{part['name']}のOP{op[0]}「{op[1]}」の工程図")
+    return OPSVG[key]
 
 PSVG = {}
 def part_svg(p):
@@ -147,7 +151,7 @@ for pi, p in enumerate(PARTS):
         return "、".join(f'<a href="/equipment/{sl}/">{e(eq_info(sl)["name"])}</a>' for sl, _ in lst) or '<span class="muted">—</span>'
     oplist = "".join(
         f'<article class="opx" id="op{op[0]}"><span class="no tn">{op[0]}</span><div class="bd"><div class="hrow"><h3>{e(op[1])}</h3><span class="kchip {op[3]}"><i></i>{e(op[2])}</span></div>'
-        f'<p>{e(op[4])}</p><dl><div><dt>設備</dt><dd>{eqlinks(op[5])}</dd></div><div><dt>検査</dt><dd>{eqlinks(op[6])}</dd></div>'
+        f'<p>{e(op[4])}</p><dl><div><dt>設備</dt><dd>{eqlinks(op[5])}</dd></div>{('<div><dt>検査</dt><dd>' + eqlinks(op[6]) + '</dd></div>') if op[6] else ''}'
         f'<div><dt>管理ポイント</dt><dd>{e("、".join(op[7]))}</dd></div></dl><a class="lnk sm" href="{base}op{op[0]}/">OP{op[0]}の工程図を見る</a></div></article>' for op in p["ops"])
     def lst(sls):
         cnt = {}
@@ -204,8 +208,10 @@ for pi, p in enumerate(PARTS):
             return (f'<section class="sec tight"{pad}><div class="wrap"><div class="hd"><p class="eyebrow" lang="en">{lab}</p><h2 class="d3">{h2}</h2></div>'
                     f'<div class="eqt"><div class="r th"><span lang="en">{"MACHINE" if head == "m" else "INSPECTION"}</span><span lang="en">SPEC</span><span lang="en">MAKERS</span></div>{rr}</div></div></section>')
         first = (op[5] or op[6] or [("", "")])[0][0]
-        fig = eq_info(first)["svg"] if first else part_svg(p)
-        figcap = f"{p['name']}のOP{op[0]}「{op[1]}」の原理図（模式図）" if first else f"{p['name']}のイメージ（模式図）"
+        fig = thumb_for_op(op, p) if first else part_svg(p)
+        figcap = f"{p['name']}のOP{op[0]}「{op[1]}」の工程図（模式図）" if first else f"{p['name']}のイメージ（模式図）"
+        mini = (f'<div class="stage thumb">{eq_info(first)["svg"]}</div><p>主な設備 — <a href="/equipment/{first}/">{e(eq_info(first)["name"])}</a>の原理図</p>' if first
+                else f'<div class="stage thumb">{part_svg(p)}</div><p>対象の部品 — {e(p["name"])}</p>')
         prv = p["ops"][k - 1] if k > 0 else None
         nxt = p["ops"][k + 1] if k + 1 < len(p["ops"]) else None
         onav = ('<div class="wrap"><nav class="next" aria-label="前後の工程">'
@@ -222,7 +228,7 @@ for pi, p in enumerate(PARTS):
                  f'<p class="eyebrow">OPERATION {k + 1} / {len(p["ops"])}</p><h1 class="d3">{e(op[1])}</h1><div class="row"><span class="kchip {op[3]}"><i></i>{e(op[2])}</span>'
                  f'<a href="{base}">{e(p["name"])}</a></div></div></section></div>'
                  f'<div class="wrap ovis"><figure class="stage">{fig}<figcaption>{e(figcap)}</figcaption></figure></div>'
-                 f'<div class="wrap oside"><div><p class="desc">{e(op[4])}</p></div><div class="mini"><div class="stage thumb">{part_svg(p)}</div><p>対象の部品 — {e(p["name"])}</p></div></div>'
+                 f'<div class="wrap oside"><div><p class="desc">{e(op[4])}</p></div><div class="mini">{mini}</div></div>'
                  + nomach + eqt(op[5], "m") + eqt(op[6], "i") +
                  f'<section class="sec tight" style="padding-top:0"><div class="wrap"><div class="hd"><p class="eyebrow" lang="en">CHECK POINTS</p><h2 class="d3">管理ポイント</h2></div><ul class="checks">{checks}</ul></div></section>'
                  + onav + '<div style="height:40px"></div></div>' + MFOOT + "</main>")
@@ -489,5 +495,5 @@ write("llms.txt", "\n".join(L))
 # ---------- home: guides ----------
 h = read("index.html")
 h = h.replace('<a class="pill" href="/machine-tools/guide/">工作機械の選び方</a></div>',
-              f'<a class="pill" href="/machine-tools/guide/">工作機械の選び方</a><a class="pill" href="{GUIDE_URL}">歯車の教科書（種類・モジュール・精度・加工法）</a><a class="pill" href="/machine-tools/glossary/">工作機械 用語辞典（149語）</a></div>', 1)
+              f'<a class="pill" href="/machine-tools/guide/">工作機械の選び方</a><a class="pill" href="{GUIDE_URL}">歯車の教科書（種類・モジュール・精度・加工法）</a><a class="pill" href="/machine-tools/glossary/">工作機械 用語辞典</a></div>', 1)
 write("index.html", h)

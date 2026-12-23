@@ -177,6 +177,8 @@ for p in pages:
     s = s.replace("/" + old_js, "/" + new_js)
     s = s.replace('<meta name="theme-color" content="#F4F4F2"', '<meta name="theme-color" content="#F1EFE9"')
     s = s.replace('<meta name="theme-color" content="#0B0B0C"', '<meta name="theme-color" content="#0F0F0E"')
+    # a process with no inspection of its own: leave the row out instead of showing a dash (shorter on phones)
+    s = s.replace('<div><dt>検査</dt><dd><span class="muted">—</span></dd></div>', "")
     if s != o:
         open(p, "w", encoding="utf-8").write(s); count += 1
 print("pages updated:", count, "js:", new_js)

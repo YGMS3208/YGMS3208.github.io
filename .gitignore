@@ -1,2 +1,5 @@
 __pycache__/
 node_modules/
+tools/gsc/*.zip
+tools/gsc/*.csv
+_preview*.html

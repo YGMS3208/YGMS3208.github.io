@@ -1,33 +1,115 @@
-# 検索エンジンとAI検索は歓迎します。AIの学習用クローラーはお断りしています。
+# 製造工程図鑑 — クローラーの方針
+# 検索エンジン、AI検索、AIアシスタントが人の依頼でページを読むこと、AIの学習のいずれも歓迎します。
+# Google-Extended（Gemini と回答への利用）も許可しています。
+# 文章と図解の利用条件は CC BY-NC 4.0（出典を明記）です。サーバーに過大な負荷をかける収集用クローラーだけお断りしています。
+# AI向けの案内: https://ygms3208.github.io/llms.txt （全文は /llms-full.txt、各ページの Markdown は /<ページ>/index.md）
 
-User-agent: GPTBot
-Disallow: /
+User-agent: Googlebot
+Allow: /
 
 User-agent: Google-Extended
-Disallow: /
+Allow: /
 
-User-agent: CCBot
-Disallow: /
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: Google-NotebookLM
+Allow: /
+
+User-agent: Google-Agent
+Allow: /
+
+User-agent: Gemini-Deep-Research
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: MicrosoftPreview
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
 
 User-agent: ClaudeBot
-Disallow: /
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
 
 User-agent: anthropic-ai
-Disallow: /
+Allow: /
+
+User-agent: Applebot
+Allow: /
 
 User-agent: Applebot-Extended
-Disallow: /
+Allow: /
 
-User-agent: Bytespider
-Disallow: /
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Amzn-User
+Allow: /
 
 User-agent: meta-externalagent
-Disallow: /
+Allow: /
 
 User-agent: Meta-ExternalAgent
-Disallow: /
+Allow: /
+
+User-agent: meta-externalfetcher
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
 
 User-agent: cohere-training-data-crawler
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: AI2Bot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: PanguBot
+Allow: /
+
+User-agent: Bytespider
 Disallow: /
 
 User-agent: Diffbot
@@ -36,22 +118,7 @@ Disallow: /
 User-agent: Omgilibot
 Disallow: /
 
-User-agent: Amazonbot
-Disallow: /
-
-User-agent: cohere-ai
-Disallow: /
-
-User-agent: AI2Bot
-Disallow: /
-
-User-agent: FacebookBot
-Disallow: /
-
 User-agent: Timpibot
-Disallow: /
-
-User-agent: PanguBot
 Disallow: /
 
 User-agent: ImagesiftBot

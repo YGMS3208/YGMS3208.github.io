@@ -75,7 +75,7 @@ var GL = "/machine-tools/glossary/", onGL = location.pathname.indexOf(GL) === 0,
 function ss(k, v){ try { if(v === undefined) return JSON.parse(sessionStorage.getItem(k) || "null"); if(v === null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, JSON.stringify(v)); } catch(e){ return null; } }
 /* returning from the glossary: put the reader back where they were */
 var rs = ss(RKEY);
-if(rs && rs.u === location.href.split("#")[0]){ ss(RKEY, null); window.addEventListener("load", function(){ window.scrollTo(0, rs.y); }); }
+if(rs && rs.u === location.href.split("#")[0]){ ss(RKEY, null); window.__glBack = 1; (document.readyState === "complete" ? function(f){ setTimeout(f, 0); } : function(f){ window.addEventListener("load", f); })(function(){ window.scrollTo(0, rs.y); }); }
 /* leaving for the glossary */
 if(!onGL) d.addEventListener("click", function(e){
   var a = e.target.closest && e.target.closest('a[href^="' + GL + '"]');
@@ -555,8 +555,9 @@ figs.forEach(function(f){ io.observe(f); });
 "use strict";
 var d = document, boxes = d.querySelectorAll(".calc[data-calc]"); if(!boxes.length) return;
 var PI = Math.PI;
-function f(x, n){ if(!isFinite(x)) return "—"; return x.toLocaleString("ja-JP", { minimumFractionDigits: n, maximumFractionDigits: n }); }
-/* inputs: [key, label, unit, default, step]; outputs: [key, label, unit, digits] */
+function dms(a){ var dg = Math.floor(a), m = (a - dg) * 60, mi = Math.floor(m), sc = Math.round((m - mi) * 60); if(sc === 60){ mi++; sc = 0; } if(mi === 60){ dg++; mi = 0; } return dg + "°" + String(mi).padStart(2, "0") + "′" + String(sc).padStart(2, "0") + "″"; }
+function f(x, n){ if(!isFinite(x)) return "—"; return x.toLocaleString("ja-JP", { minimumFractionDigits: n < 0 ? 0 : n, maximumFractionDigits: Math.abs(n) }); }
+/* inputs: [key, label, unit, default, step, (choices)]; outputs: [key, label, unit, digits (negative: up to that many, only when needed)] */
 var CALC = {
   turning: {
     inputs: [["D", "工作物の直径 D", "mm", 60, 1], ["vc", "切削速度 Vc", "m/min", 200, 5], ["f", "送り f", "mm/rev", 0.2, 0.01], ["ap", "切込み ap", "mm", 2, 0.1], ["re", "ノーズR rε", "mm", 0.8, 0.1], ["L", "削る長さ L", "mm", 100, 1], ["kc", "比切削抵抗 kc", "N/mm²", 2000, 50]],
@@ -629,6 +630,30 @@ var CALC = {
       return { dep: dep, pw: pw, cpp: tot * 10000 / v.parts, sv: sv, pb: v.inv / sv,
         msg: "単純回収年数＝投資額÷年間の削減額。付帯費（治具、初期の工具一式、ローダ、基礎・電源工事、教育）を本体と別の行で見積もると、相見積の比較がしやすい。" }; }
   },
+  swing: {
+    inputs: [["C", "カバー内径（振り）", "mm", 360, 10], ["J", "爪がワーク外径より外に出る量（片側）", "mm", 18, 1], ["G", "爪とカバーのすき間（片側）", "mm", 12, 1], ["W", "加工したいワークの外径", "mm", 325, 1]],
+    out: [["max", "このカバーで取り付けられる最大外径", "mm", 0], ["need", "そのワークに要るカバー内径", "mm", 0], ["rest", "余裕（＋）／不足（−）", "mm", 0]],
+    calc: function(v){ var m = v.C - 2 * (v.J + v.G), need = v.W + 2 * (v.J + v.G);
+      return { max: m, need: need, rest: m - v.W, msg: (m >= v.W ? "取り付けられる寸法。ただし工作物の質量・慣性、主軸の回転数、カバーの扉の開き、旋回したときの干渉は別に確かめる。" : "このカバーには入らない。カバーを大きくするか、爪の出ない取り付け方（端面クランプ・治具）を考える。カバーを大きくすると、主軸台の旋回や小物の作業性に影響することがある。") }; }
+  },
+  taper: {
+    inputs: [["D", "大端の径 D", "mm", 30, 0.1], ["d", "小端の径 d", "mm", 25, 0.1], ["L", "テーパの長さ L", "mm", 100, 1]],
+    out: [["x", "テーパ比 1：x の x", "", 2], ["inc", "テーパ角（全角）", "°", 4], ["half", "旋回角（半角）", "°", 4], ["mpm", "直径の変化（1mあたり）", "mm", 2]],
+    calc: function(v){ var c = (v.D - v.d) / v.L, h = Math.atan(c / 2) * 180 / Math.PI;
+      return { x: 1 / c, inc: 2 * h, half: h, mpm: c * 1000, msg: "旋回角（半角）は " + dms(h) + "、全角は " + dms(2 * h) + "。テーブル・主軸台・砥石台を振るのは半角の分。" }; }
+  },
+  taperset: {
+    inputs: [["x", "テーパ比 1：x の x", "", 20, 1], ["La", "ダイヤルゲージを当てて動かす長さ", "mm", 100, 10]],
+    out: [["half", "旋回角（半角）", "°", 4], ["inc", "テーパ角（全角）", "°", 4], ["dr", "その長さでの半径の変化（ダイヤルの読み）", "mm", 3], ["dd", "その長さでの直径の差", "mm", 3]],
+    calc: function(v){ var c = 1 / v.x, h = Math.atan(c / 2) * 180 / Math.PI;
+      return { half: h, inc: 2 * h, dr: v.La * c / 2, dd: v.La * c, msg: "1：" + v.x + " は「長さ " + v.x + " で直径が 1 変わる」。旋回角は " + dms(h) + "（全角 " + dms(2 * h) + "）。" }; }
+  },
+  taperdeg: {
+    inputs: [["A", "図面のテーパ角", "°", 5, 0.5], ["full", "その角度は全角か（全角＝1、半角＝0）", "", 1, 1], ["La", "確かめる長さ", "mm", 100, 10]],
+    out: [["half", "旋回角（半角）", "°", 4], ["x", "テーパ比 1：x の x", "", 3], ["dd", "その長さでの直径の差", "mm", 3]],
+    calc: function(v){ var h = v.full >= 0.5 ? v.A / 2 : v.A, c = 2 * Math.tan(h * Math.PI / 180);
+      return { half: h, x: 1 / c, dd: v.La * c, msg: (v.full >= 0.5 ? "全角 " + v.A + "° なら、振るのは半分の " + dms(h) + "。" : "半角（片側）" + v.A + "° なら、振るのはそのまま " + dms(h) + "。") + "図面の角度が全角か半角かは、角度の寸法線が両側の母線の間か、中心線と母線の間かで見分ける。" }; }
+  },
   shrinkfit: {
     inputs: [["D", "穴の径 D", "mm", 20, 1], ["fit", "締め代（直径）", "mm", 0.04, 0.005], ["gap", "差し込むためのすき間（直径）", "mm", 0.02, 0.005], ["a", "ホルダの線膨張係数", "×10⁻⁶/℃", 12, 0.5], ["room", "室温", "℃", 20, 1]],
     out: [["dt", "必要な温度上昇", "℃", 0], ["temp", "加熱温度の目安", "℃", 0], ["grow", "その温度での穴の広がり", "μm", 1]],
@@ -660,6 +685,122 @@ var CALC = {
       if(v.x >= glo && v.x <= ghi) j = "合格と言える"; else if(v.x < v.lo - v.U || v.x > v.hi + v.U) j = "不合格と言える"; else j = "判定できない（不確かさの帯の中）";
       return { ratio: r, glo: glo, ghi: ghi, msg: "判定：" + j + "。ISO 14253-1 の考え方では、合格を言うには公差の両端から不確かさの分だけ内側に入っている必要がある。比は4：1以上、できれば10：1が目安。" }; }
   },
+  blanking: {
+    inputs: [["L", "切り口の長さ（外周＋穴の周）", "mm", 200, 1], ["t", "板厚", "mm", 2, 0.1], ["sb", "引張強さ σB", "N/mm²", 400, 10], ["k", "せん断抵抗÷引張強さ", "", 0.8, 0.05]],
+    out: [["kN", "抜き力", "kN", 1], ["tf", "抜き力", "tf", 1], ["need", "プレス能力の目安（3割の余裕）", "kN", 0]],
+    calc: function(v){ var P = v.L * v.t * v.sb * v.k / 1000; return { kN: P, tf: P / 9.807, need: P * 1.3, msg: "抜き力 P＝L×t×τ（τ≒0.8σB）。ストリッパ力（抜き力の数%〜10%前後）と刃先の摩耗も見込む。シャー角を付けるとピークを下げられる。目安であり、型・プレスメーカーの値と試し抜きで確かめる。" }; }
+  },
+  bending: {
+    inputs: [["t", "板厚", "mm", 2, 0.1], ["b", "曲げ長さ", "mm", 1000, 10], ["V", "V 幅（ダイの溝の幅）", "mm", 16, 1], ["sb", "引張強さ σB", "N/mm²", 400, 10]],
+    out: [["kN", "曲げ力", "kN", 0], ["tpm", "1mあたり", "tf/m", 1], ["ri", "内側の曲げ半径（目安）", "mm", 1], ["fmin", "最小フランジ長さ（目安）", "mm", 1]],
+    calc: function(v){ var P = 1.33 * v.b * v.t * v.t * v.sb / v.V / 1000, r = v.V / v.t;
+      return { kN: P, tpm: P / 9.807 / (v.b / 1000), ri: v.V / 6, fmin: v.V * 0.7, msg: "エアベンド（V曲げ）の目安。V 幅÷板厚＝" + r.toFixed(1) + (r < 6 ? "（小さい：力が大きく、型と板に跡が付きやすい）" : r > 12 ? "（大きい：内R が大きく、角度がばらつきやすい）" : "（6〜12 の範囲。8 前後が標準）") + "。プレスブレーキのメーカーの曲げ力表がある場合はそちらを優先する。" }; }
+  },
+  drawing: {
+    inputs: [["d", "容器の内径（パンチ径）", "mm", 50, 1], ["h", "容器の深さ", "mm", 40, 1], ["t", "板厚", "mm", 1, 0.1], ["sb", "引張強さ σB", "N/mm²", 350, 10], ["lim", "1回目の限界絞り比（軟鋼は1.8〜2.0）", "", 1.9, 0.05]],
+    out: [["D", "ブランク径", "mm", 1], ["beta", "絞り比 D÷d", "", 2], ["n", "絞りの回数（目安）", "回", 0], ["kN", "1回目の絞り力（k＝0.8）", "kN", 0]],
+    calc: function(v){ var D = Math.sqrt(v.d * v.d + 4 * v.d * v.h), b = D / v.d, n = 1, dd = D / v.lim;
+      while (dd > v.d && n < 12) { dd = dd / 1.25; n++; }
+      var d1 = Math.max(v.d, D / v.lim), P = Math.PI * d1 * v.t * v.sb * 0.8 / 1000;
+      return { D: D, beta: b, n: n, kN: P, msg: (b <= v.lim ? "1回で絞れる範囲（目安）。" : "1回目は直径 約" + (D / v.lim).toFixed(1) + "mm まで、その後は1回あたり絞り比1.25前後で再絞り（目安）。") + "ブランク径は平らな底・角の丸みなしの近似。実際は成形シミュレーションと試し打ちで決める。" }; }
+  },
+  multipart: {
+    inputs: [["price", "1個の単価", "円", 480, 10], ["n", "1面に付ける数", "個", 6, 1], ["f", "面の数", "面", 3, 1], ["ct", "1パレット（全部の面）の加工時間", "分", 75, 5], ["night", "無人で回す時間", "時間", 6, 0.5], ["pal", "用意したパレットの数", "枚", 4, 1], ["rate", "機械の時間あたりの費用（償却・電力・保全）", "円/時", 2800, 100]],
+    out: [["set", "1段取り（1パレット）の売上", "円", 0], ["run", "時間内に回せるパレット", "枚", 0], ["sales", "無人の時間の売上", "円", 0], ["ph", "機械1時間あたりの売上", "円/時", 0], ["gain", "機械の費用を引いた額", "円", 0]],
+    calc: function(v){ var per = v.price * v.n * v.f, can = Math.floor(v.night * 60 / v.ct + 1e-9), run = Math.min(v.pal, can), sales = per * run;
+      var m = v.pal < can ? "パレットが足りず、時間が " + Math.round(v.night * 60 - v.pal * v.ct) + " 分余る（あと " + (can - v.pal) + " 枚あれば埋まる）。" : (v.pal > can ? "時間内に全部は回らない（" + (v.pal - can) + " 枚残る）。" : "パレットの数と時間がちょうど合っている。");
+      return { set: per, run: run, sales: sales, ph: per / (v.ct / 60), gain: sales - v.rate * run * v.ct / 60,
+        msg: m + "工具費・素材費・検査の手間は別。工具の寿命が夜の数にもつか、1つの誤りが全数の不良にならないか（シミュレーション・初品の確認）を確かめる。" }; }
+  },
+  grip: {
+    inputs: [["w", "素材の幅", "mm", 80, 1], ["d", "素材の奥行", "mm", 60, 1], ["g1", "いまのつかみ代", "mm", 12, 0.5], ["g2", "変えた後のつかみ代", "mm", 5, 0.5], ["q", "年間の数", "個", 1200, 10], ["rho", "比重（鋼7.85・SUS 7.9・チタン合金4.43・アルミ2.7）", "g/cm³", 7.93, 0.01], ["yen", "素材の単価（自社の購入単価）", "円/kg", 900, 50]],
+    out: [["kg1", "1個のつかみ代の質量（いま）", "kg", 3], ["c1", "年間のつかみ代の素材費（いま）", "万円", 1], ["c2", "年間のつかみ代の素材費（変えた後）", "万円", 1], ["save", "年間の削減額", "万円", 1], ["pct", "削減率", "%", 0]],
+    calc: function(v){ var k = v.w * v.d * v.rho / 1e6, kg1 = k * v.g1, kg2 = k * v.g2, c1 = kg1 * v.q * v.yen / 1e4, c2 = kg2 * v.q * v.yen / 1e4;
+      return { kg1: kg1, c1: c1, c2: c2, save: c1 - c2, pct: (v.g1 - v.g2) / v.g1 * 100,
+        msg: "つかみ代の部分だけの素材費（幅×奥行×つかみ代×比重×単価×数）。切断の取り代、つかみ代を減らすための前加工（歯形・アリ溝・ねじ穴）の時間と治具の費用は別に足して比べる。" }; }
+  },
+  coolconc: {
+    inputs: [["brix", "屈折計の読み（Brix）", "%", 5.5, 0.1], ["k", "屈折計の係数（クーラントのメーカーの値）", "", 1.5, 0.1], ["target", "目標の濃度", "%", 7, 0.5], ["V", "タンクの中の液量", "L", 400, 10]],
+    out: [["c", "いまの濃度", "%", 1], ["water", "目標まで下げるのに足す水", "L", 0], ["stock", "目標まで上げるのに足す原液", "L", 1]],
+    calc: function(v){ var c = v.brix * v.k, w = c > v.target ? v.V * (c / v.target - 1) : 0, s = c < v.target ? v.V * (v.target - c) / (100 - v.target) : 0;
+      var m = c > v.target * 1.2 ? "濃い：泡・漏れ・皮膚のかぶれ・原液のむだの原因。水を足す（タンクの空きが足りなければ、液を抜いてから）。" : (c < v.target * 0.8 ? "薄い：さび・腐敗・工具寿命の低下の原因。原液を足すか、濃いめの補給液を使う。" : "目標の近く。蒸発で減った分は水だけで補う。");
+      return { c: c, water: w, stock: s, msg: m + "濃度＝屈折計の読み×係数。係数はクーラントごとに違うので、メーカーの資料で確かめる。" }; }
+  },
+  ram: {
+    inputs: [["B", "サドルの案内の長さ", "mm", 900, 10], ["g", "案内の上端と下端のずれ（すき間・たわみ）", "μm", 10, 1], ["L", "ラムの突出し（サドル下面から工具の先）", "mm", 1000, 50], ["F", "横向きの切削力", "N", 2000, 100], ["a", "ラムの一辺", "mm", 350, 10], ["w", "ラムの肉厚", "mm", 45, 1]],
+    out: [["tilt", "傾きによる先端のずれ", "μm", 1], ["bend", "ラムのたわみ", "μm", 1], ["sum", "合計", "μm", 1], ["half", "突出しを半分にしたとき", "μm", 1]],
+    calc: function(v){ var I = (Math.pow(v.a, 4) - Math.pow(Math.max(0, v.a - 2 * v.w), 4)) / 12, fn = function(L){ return [v.g * L / v.B, v.F * Math.pow(L, 3) / (3 * 130000 * I) * 1000]; };
+      var x = fn(v.L), y = fn(v.L / 2);
+      return { tilt: x[0], bend: x[1], sum: x[0] + x[1], half: y[0] + y[1], msg: "傾きの分は突出しに比例し、たわみの分は突出しの3乗で増える。ラムは中空の角柱（鋳鉄 E＝130GPa）、サドルとクロスレールは動かないとした計算で、実際はこれより大きくなる。比べるための目安。" }; }
+  },
+  hobbing: {
+    inputs: [["m", "モジュール（歯直角）", "mm", 3, 0.25], ["z", "歯数", "枚", 40, 1], ["b", "歯幅", "mm", 25, 1], ["D", "ホブの外径", "mm", 90, 5], ["s", "ホブの条数", "条", 2, 1], ["vc", "切削速度", "m/min", 100, 5], ["fa", "送り（工作物1回転あたり）", "mm/rev", 2, 0.1], ["n", "重ねて削る枚数", "枚", 1, 1]],
+    out: [["rpm", "ホブの回転数", "min⁻¹", 0], ["tab", "工作物の回転数", "min⁻¹", 1], ["E", "食付きの長さ", "mm", 1], ["t", "1個の切削時間", "秒", 0]],
+    calc: function(v){ var h = 2.25 * v.m, E = Math.sqrt(h * Math.max(0, v.D - h)), U = v.m, n = 1000 * v.vc / (PI * v.D), nt = n * v.s / v.z, len = E + v.b * v.n + U;
+      return { rpm: n, tab: nt, E: E, t: len / (nt * v.fa) * 60 / v.n, msg: "平歯車を1回で切る場合の計算（抜けはモジュールと同じ長さとした）。食付きは送る長さの " + Math.round(E / len * 100) + "%。はすば歯車は食付きが長くなる。着脱・位置決め・面取りの時間は別。切削速度と送りは工具メーカーの推奨値を優先する。" }; }
+  },
+  span: {
+    inputs: [["m", "モジュール（歯直角）", "mm", 3, 0.25], ["z", "歯数", "枚", 40, 1], ["al", "圧力角", "°", 20, 0.5], ["be", "ねじれ角", "°", 0, 1], ["x", "転位係数", "", 0, 0.05], ["W", "測ったまたぎ歯厚（0なら計算だけ）", "mm", 0, 0.01]],
+    out: [["k", "またぐ枚数", "枚", 0], ["w", "またぎ歯厚 W（すき間なしの値）", "mm", 3], ["dw", "測定値との差", "mm", 3], ["da", "追加の切込み（径方向）", "mm", 3]],
+    calc: function(v){ var r = PI / 180, a = v.al * r, b = v.be * r, at = Math.atan(Math.tan(a) / Math.cos(b)), inv = function(q){ return Math.tan(q) - q; };
+      var zv = v.z * inv(at) / inv(a), k = Math.max(2, Math.round(zv * v.al / 180 + 0.5 + 2 * v.x / (PI * Math.tan(a)))), w = v.m * Math.cos(a) * ((k - 0.5) * PI + v.z * inv(at)) + 2 * v.x * v.m * Math.sin(a), dw = v.W > 0 ? v.W - w : "—";
+      var bb = Math.asin(Math.sin(b) * Math.cos(a)), need = w * Math.sin(bb);
+      return { k: k, w: w, dw: dw, da: v.W > 0 ? dw / (2 * Math.sin(a)) : "—", msg: (v.W > 0 ? (dw > 0 ? "まだ歯が厚い。上の切込みを足す（バックラッシのための薄め代は、図面の許容差で別に見る）。" : "計算値より薄い。図面の許容差の中かを確かめる。") : "図面の値は、この値からバックラッシのための薄め代を引いた範囲で決まる。") + (v.be > 0 ? "はすば歯車でまたぐには、歯幅がおよそ " + need.toFixed(1) + "mm より広く要る。狭ければオーバーピンで測る。" : "") }; }
+  },
+  overpin: {
+    inputs: [["m", "モジュール（歯直角）", "mm", 3, 0.25], ["z", "歯数", "枚", 40, 1], ["al", "圧力角", "°", 20, 0.5], ["be", "ねじれ角", "°", 0, 1], ["x", "転位係数", "", 0, 0.05], ["dp", "ピン（玉）の径", "mm", 5.2, 0.1]],
+    out: [["dm", "オーバーピン寸法 dM", "mm", 3], ["dr", "歯厚が0.01mm薄いときの変化", "mm", 3], ["best", "ピン径の目安（1.728×モジュール）", "mm", 2]],
+    calc: function(v){ var r = PI / 180, a = v.al * r, b = v.be * r, at = Math.atan(Math.tan(a) / Math.cos(b)), inv = function(q){ return Math.tan(q) - q; };
+      function dM(ds){ var i = inv(at) + v.dp / (v.z * v.m * Math.cos(a)) - PI / (2 * v.z) + 2 * v.x * Math.tan(a) / v.z + ds / (v.m * v.z), q = 0.5; if(!(i > 0)) return NaN;
+        for(var j = 0; j < 80; j++){ q -= (inv(q) - i) / Math.pow(Math.tan(q), 2); if(q < 0.01) q = 0.01; if(q > 1.5) q = 1.5; }
+        return v.m * v.z * Math.cos(at) / (Math.cos(b) * Math.cos(q)) * (v.z % 2 ? Math.cos(PI / (2 * v.z)) : 1) + v.dp; }
+      var d0 = dM(0); return { dm: d0, dr: dM(-0.01) - d0, best: 1.728 * v.m, msg: "すき間なし（理論の歯厚）の値。図面の値は、バックラッシのための薄め代だけ小さくなる。はすば歯車はピンではなく玉で測る。ピン径が違うと寸法も変わるので、必ず組で書く。" }; }
+  },
+  fit: {
+    inputs: [["D", "基準寸法（1〜500）", "mm", 25, 1],
+      ["h", "穴の公差クラス", "", 1, 1, [[0, "H6"], [1, "H7"], [2, "H8"], [3, "H9"], [4, "G7"], [5, "F8"], [6, "JS7"]]],
+      ["s", "軸の公差クラス", "", 3, 1, [[0, "d9"], [1, "e8"], [2, "f7"], [3, "g6"], [4, "h6"], [5, "h7"], [6, "h9"], [7, "js6"], [8, "k6"], [9, "m6"], [10, "n6"], [11, "p6"], [12, "r6"], [13, "s6"]]]],
+    out: [["hu", "穴の上の許容差", "μm", -1], ["hl", "穴の下の許容差", "μm", -1], ["su", "軸の上の許容差", "μm", -1], ["sl", "軸の下の許容差", "μm", -1], ["cmax", "最大すきま（−はしめしろ）", "μm", -1], ["cmin", "最小すきま（−はしめしろ）", "μm", -1]],
+    calc: function(v){
+      /* ISO 286-1 / JIS B 0401: standard tolerance grades and fundamental deviations (μm), size steps up to 500 mm */
+      var B = [3, 6, 10, 18, 30, 50, 80, 120, 180, 250, 315, 400, 500], i = B.findIndex(function(b){ return v.D <= b; });
+      if(!(v.D > 0) || i < 0) return { hu: NaN, hl: NaN, su: NaN, sl: NaN, cmax: NaN, cmin: NaN };
+      var IT = { 6: [6, 8, 9, 11, 13, 16, 19, 22, 25, 29, 32, 36, 40], 7: [10, 12, 15, 18, 21, 25, 30, 35, 40, 46, 52, 57, 63],
+        8: [14, 18, 22, 27, 33, 39, 46, 54, 63, 72, 81, 89, 97], 9: [25, 30, 36, 43, 52, 62, 74, 87, 100, 115, 130, 140, 155] };
+      var UP = { d: [-20, -30, -40, -50, -65, -80, -100, -120, -145, -170, -190, -210, -230], e: [-14, -20, -25, -32, -40, -50, -60, -72, -85, -100, -110, -125, -135],
+        f: [-6, -10, -13, -16, -20, -25, -30, -36, -43, -50, -56, -62, -68], g: [-2, -4, -5, -6, -7, -9, -10, -12, -14, -15, -17, -18, -20] };
+      var LO = { k: [0, 1, 1, 1, 2, 2, 2, 3, 3, 4, 4, 4, 5], m: [2, 4, 6, 7, 8, 9, 11, 13, 15, 17, 20, 21, 23],
+        n: [4, 8, 10, 12, 15, 17, 20, 23, 27, 31, 34, 37, 40], p: [6, 12, 15, 18, 22, 26, 32, 37, 43, 50, 56, 62, 68] };
+      var RS = { r: [[3, 10], [6, 15], [10, 19], [18, 23], [30, 28], [50, 34], [65, 41], [80, 43], [100, 51], [120, 54], [140, 63], [160, 65], [180, 68], [200, 77], [225, 80], [250, 84], [280, 94], [315, 98], [355, 108], [400, 114], [450, 126], [500, 132]],
+        s: [[3, 14], [6, 19], [10, 23], [18, 28], [30, 35], [50, 43], [65, 53], [80, 59], [100, 71], [120, 79], [140, 92], [160, 100], [180, 108], [200, 122], [225, 130], [250, 140], [280, 158], [315, 170], [355, 190], [400, 208], [450, 232], [500, 252]] };
+      function half(g){ var t = IT[g][i]; return g >= 7 && t % 2 ? (t - 1) / 2 : t / 2; }
+      var H = [["H", 6], ["H", 7], ["H", 8], ["H", 9], ["G", 7], ["F", 8], ["JS", 7]][Math.round(v.h)] || ["H", 7];
+      var S = [["d", 9], ["e", 8], ["f", 7], ["g", 6], ["h", 6], ["h", 7], ["h", 9], ["js", 6], ["k", 6], ["m", 6], ["n", 6], ["p", 6], ["r", 6], ["s", 6]][Math.round(v.s)] || ["g", 6];
+      var hl, hu, sl, su, t = IT[H[1]][i];
+      if(H[0] === "JS"){ hu = half(H[1]); hl = -hu; } else { hl = H[0] === "H" ? 0 : -UP[H[0].toLowerCase()][i]; hu = hl + t; }
+      var ts = IT[S[1]][i], L = S[0];
+      if(L === "js"){ su = half(S[1]); sl = -su; }
+      else if(UP[L]){ su = UP[L][i]; sl = su - ts; }
+      else if(L === "h"){ su = 0; sl = -ts; }
+      else { sl = LO[L] ? LO[L][i] : RS[L].find(function(r){ return v.D <= r[0]; })[1]; su = sl + ts; }
+      var cmax = hu - sl, cmin = hl - su, name = H[0] + H[1] + "/" + S[0] + S[1], kind,
+        mm = function(x){ return (v.D + x / 1000).toFixed(3); };
+      if(cmin >= 0) kind = "すきまばめ（いつもすきまがある）";
+      else if(cmax <= 0) kind = "しまりばめ（いつもしめしろがある。圧入・焼ばめ）";
+      else kind = "中間ばめ（組み合わせによって、すきまにも、しめしろにもなる）";
+      return { hu: hu, hl: hl, su: su, sl: sl, cmax: cmax, cmin: cmin,
+        msg: name + " は " + kind + "。穴 " + mm(hl) + "〜" + mm(hu) + " mm、軸 " + mm(sl) + "〜" + mm(su) + " mm。JIS B 0401（ISO 286）の表による。実際の部品は規格の本文と図面の指示で確かめる。" };
+    }
+  },
+  tapdrill: {
+    inputs: [["D", "ねじの呼び径 D", "mm", 10, 1], ["P", "ピッチ P", "mm", 1.5, 0.25], ["rate", "ねらうひっかかり率", "%", 85, 5], ["L", "必要なねじの長さ", "mm", 15, 1]],
+    out: [["cut", "切削タップの下穴径", "mm", 2], ["dp", "よく使う下穴径 D−P", "mm", 2], ["roll", "盛上げタップの下穴径（目安）", "mm", 2], ["d1", "めねじの谷の径 D1（基準）", "mm", 3], ["depth", "止まり穴の下穴の深さ（目安）", "mm", 1]],
+    calc: function(v){
+      var H1 = 0.54127 * v.P, cut = v.D - 2 * H1 * v.rate / 100, dp = v.D - v.P;
+      return { cut: cut, dp: dp, roll: v.D - 0.5 * v.P, d1: v.D - 2 * H1, depth: v.L + 3 * v.P,
+        msg: "メートルねじのひっかかりの高さ H1＝0.541×P。D−P の下穴は、ひっかかり率およそ92%にあたる。ひっかかり率を75〜85%に下げてもねじの強さはほとんど変わらず、タップの負担は大きく減る。盛上げタップは削らずに材料を押し上げるので、下穴はD−0.5P前後と大きくなる（タップメーカーの表を優先）。止まり穴は食付き部の山の分（3P前後）とドリルの先端（約0.3×下穴径）を足した深さにする。" };
+    }
+  },
   clamp: {
     inputs: [["Fc", "切削力（工作物を動かす向き）", "N", 1500, 50], ["sf", "安全率", "", 2.5, 0.5], ["mu", "摩擦係数", "", 0.15, 0.01], ["nc", "クランプの数", "個", 2, 1]],
     out: [["Ft", "必要なクランプ力（合計）", "N", 0], ["Fe", "クランプ1個あたり", "N", 0], ["kN", "1個あたり", "kN", 2]],
@@ -672,11 +813,14 @@ boxes.forEach(function(box){
   var form = d.createElement("form"), read = d.createElement("div"), msg = d.createElement("p"), ins = {}, outs = {};
   form.setAttribute("onsubmit", "return false"); read.className = "read"; msg.className = "msg"; read.setAttribute("aria-live", "polite");
   def.inputs.forEach(function(i){
-    var lb = d.createElement("label"), sp = d.createElement("span"), inp = d.createElement("input");
+    /* i[5] (optional): a list of [value, label] turns the field into a choice */
+    var lb = d.createElement("label"), sp = d.createElement("span"), inp = d.createElement(i[5] ? "select" : "input");
     sp.textContent = i[1] + (i[2] ? "（" + i[2] + "）" : "");
-    inp.type = "number"; inp.inputMode = "decimal"; inp.step = i[4]; inp.value = box.getAttribute("data-" + i[0].toLowerCase()) || i[3];
+    if(i[5]) i[5].forEach(function(o){ var op = d.createElement("option"); op.value = o[0]; op.textContent = o[1]; inp.appendChild(op); });
+    else { inp.type = "number"; inp.inputMode = "decimal"; inp.step = i[4]; }
+    inp.value = box.getAttribute("data-" + i[0].toLowerCase()) || i[3];
     lb.appendChild(sp); lb.appendChild(inp); form.appendChild(lb); ins[i[0]] = inp;
-    inp.addEventListener("input", run);
+    inp.addEventListener(i[5] ? "change" : "input", run);
   });
   def.out.forEach(function(o){
     var dv = d.createElement("div"), b = d.createElement("b"), s = d.createElement("span");
@@ -1053,6 +1197,8 @@ var d = document;
 d.querySelectorAll("main .tw table").forEach(function(t){
   var hs = [].map.call(t.querySelectorAll("thead th"), function(th){ return th.textContent.trim(); });
   if(!hs.length) return;
+  /* short column names sit beside the value when the table stacks (atlas.css: table.lbs) */
+  if(hs.slice(1).every(function(h){ return h.length <= 8; })) t.classList.add("lbs");
   t.querySelectorAll("tbody tr").forEach(function(tr){ [].forEach.call(tr.children, function(td, i){ if(!td.hasAttribute("data-l") && hs[i]) td.setAttribute("data-l", hs[i]); }); });
 });
 /* print: open the answers */
@@ -1231,4 +1377,763 @@ if(h1 && !RM && !d.querySelector(".home") && h1.getBoundingClientRect().top < in
   h1.setAttribute("aria-label", text); h1.classList.add("split");
   h1.querySelectorAll(".ch").forEach(function(c){ c.setAttribute("aria-hidden", "true"); });
 }
+})();
+
+/* ---------- machine selection navigator: <div class="lab selnav"> with its data in <script class="selnav-data"> ----------
+   From the work (material, shape, operations, size, tolerance, roughness, quantity, product mix) it builds the process
+   route with the machine types, the spec ranges to ask for, the number of machines from the takt time, ways to automate,
+   what to check, related guides and parts of this atlas. Rules are rough guides; the page says so. */
+(function(){
+"use strict";
+var d = document, box = d.querySelector(".selnav"); if(!box) return;
+var src = box.querySelector(".selnav-data"), D; try { D = JSON.parse(src.textContent); } catch(e){ return; }
+var G = "/machine-tools/guide/", AU = "/machine-tools/automation/", PI = Math.PI;
+function n0(x){ return isFinite(x) ? Math.round(x).toLocaleString("ja-JP") : "—"; }
+function n1(x){ return isFinite(x) ? x.toLocaleString("ja-JP", { maximumFractionDigits: 1 }) : "—"; }
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function a(u, t){ return '<a href="' + u + '">' + t + "</a>"; }
+function M(k){ return a(D.mach[k][1], D.mach[k][0]); }
+function el(t, c, h){ var e = d.createElement(t); if(c) e.className = c; if(h != null) e.innerHTML = h; return e; }
+
+/* ---- inputs ---- */
+var TOL = [[0.1, "±0.1mm 以上（緩い）"], [0.05, "±0.05mm（一般）"], [0.02, "±0.02mm"], [0.01, "±0.01mm（IT7前後）"], [0.005, "±0.005mm（IT6前後）"], [0.002, "±0.002mm 以下"]];
+var RA = [[6.3, "Ra 6.3"], [3.2, "Ra 3.2"], [1.6, "Ra 1.6"], [0.8, "Ra 0.8"], [0.4, "Ra 0.4"], [0.2, "Ra 0.2"], [0.1, "Ra 0.1 以下"]];
+var MIX = [["few", "1〜3品種"], ["mid", "数〜数十品種"], ["many", "多品種（毎日段取り）"]];
+var v = { mat: "steel", shape: "shaft", ops: {}, D: 40, L: 200, H: 40, ID: 0, xd: 0, tol: 0.01, ra: 1.6, qty: 1000, mix: "mid", hrs: 16, days: 20, ct: 0, lot: 0, plt: 0 };
+D.shapes.shaft.ops.forEach(function(o){ v.ops[o] = 1; });
+var form = el("form", "sn-form"); form.setAttribute("onsubmit", "return false");
+function fs(title){ var f = el("fieldset", "sn-fs"); f.appendChild(el("legend", "", title)); form.appendChild(f); return f; }
+var sels = {};
+function sel(f, key, label, opts){ var lb = el("label"), s = d.createElement("select"); sels[key] = s; lb.appendChild(el("span", "", label));
+  opts.forEach(function(o){ var op = d.createElement("option"); op.value = o[0]; op.textContent = o[1]; s.appendChild(op); }); s.value = v[key];
+  s.addEventListener("change", function(){ v[key] = isNaN(+s.value) ? s.value : +s.value; if(key === "shape") setOps(); run(); }); lb.appendChild(s); f.appendChild(lb); return s; }
+var nums = {};
+function num(f, key, label, step){ var lb = el("label"), i = d.createElement("input"); lb.appendChild(el("span", "", label)); i.type = "number"; i.inputMode = "decimal"; i.min = 0; i.step = step; i.value = v[key];
+  i.addEventListener("input", function(){ var x = parseFloat(i.value); if(isFinite(x) && x >= 0){ v[key] = x; i.removeAttribute("aria-invalid"); run(); } else i.setAttribute("aria-invalid", "true"); });
+  nums[key] = i; lb.appendChild(i); f.appendChild(lb); return i; }
+var f0 = fs("0 図面の条件を貼り付ける（任意）"), ft = d.createElement("textarea"), fb = el("button", "sn-read", "読み取る"), fr = el("div", "sn-read-out");
+ft.className = "sn-free"; ft.rows = 4; ft.setAttribute("aria-label", "図面の条件（材料・寸法・公差・めっき・数量）");
+ft.placeholder = "例：S45C　外径φ32（+0/-0.1）　内径φ18（±0.05）貫通　L55（±0.1）　横穴φ8　亜鉛めっき8μ　500～8,000/L";
+fb.type = "button"; fr.setAttribute("aria-live", "polite"); f0.appendChild(ft); f0.appendChild(fb); f0.appendChild(fr);
+var f1 = fs("1 ワーク");
+var sMat = sel(f1, "mat", "材料", Object.keys(D.mats).map(function(k){ return [k, D.mats[k].name]; }));
+var sShape = sel(f1, "shape", "形", Object.keys(D.shapes).map(function(k){ return [k, D.shapes[k].name]; }));
+var f2 = fs("2 加工すること（複数）"), chips = el("div", "sn-chips"), chipB = {};
+D.ops.forEach(function(o){ var b = el("button", "sn-chip", esc(o[1])); b.type = "button"; b.setAttribute("aria-pressed", v.ops[o[0]] ? "true" : "false");
+  b.addEventListener("click", function(){ if(v.ops[o[0]]) delete v.ops[o[0]]; else v.ops[o[0]] = 1; b.setAttribute("aria-pressed", v.ops[o[0]] ? "true" : "false"); run(); });
+  chipB[o[0]] = b; chips.appendChild(b); });
+f2.appendChild(chips);
+function setOps(){ v.ops = {}; D.shapes[v.shape].ops.forEach(function(o){ v.ops[o] = 1; }); for(var k in chipB) chipB[k].setAttribute("aria-pressed", v.ops[k] ? "true" : "false"); }
+var f3 = fs("3 大きさ（mm）");
+num(f3, "D", "外径（角物・板は幅）", 1); num(f3, "L", "長さ", 1); num(f3, "H", "高さ（板は板厚）", 1); num(f3, "ID", "内径（中空なら。無垢は0）", 0.1); num(f3, "xd", "横穴の径（なければ0）", 0.1);
+var f4 = fs("4 精度");
+sel(f4, "tol", "いちばん厳しい公差", TOL); sel(f4, "ra", "いちばん細かい粗さ", RA);
+var f5 = fs("5 数量");
+num(f5, "qty", "月産（個）", 10); sel(f5, "mix", "同じ設備で流す品種", MIX); num(f5, "hrs", "1日の稼働（時間）", 1); num(f5, "days", "月の稼働日", 1); num(f5, "ct", "いちばん長い工程の1個の時間（分、分かれば）", 0.5); num(f5, "lot", "1ロットの数（分かれば）", 10);
+var out = el("div", "sn-out"); out.setAttribute("aria-live", "polite");
+box.appendChild(form); box.appendChild(out);
+
+/* ---- rules ---- */
+var CHUCK = [[100, "6インチ"], [160, "8インチ"], [210, "10インチ"], [300, "12インチ"], [400, "15インチ"]];
+function chuck(x){ for(var i = 0; i < CHUCK.length; i++) if(x <= CHUCK[i][0]) return CHUCK[i][1]; return "18インチ以上（立形旋盤も比べる）"; }
+function pallet(x){ var P = [400, 500, 630, 800, 1000, 1250]; for(var i = 0; i < P.length; i++) if(x <= P[i]) return P[i] + "mm 角"; return "1250mm 角を超える（門形・横中ぐりも比べる）"; }
+var NONMAG = { al: 1, cu: 1, ti: 1, resin: 1, sus: 1 };
+function plan(){
+  var o = v.ops, m = D.mats[v.mat], R = [], hard = v.mat === "hard", round = /^(shaft|disk|small|gear|pipe)$/.test(v.shape), sheet = v.shape === "sheet";
+  var Dm = Math.max(v.D, 1), L = Math.max(v.L, 1), H = Math.max(v.H, 0.1), W = Dm;
+  var hollow = round && v.ID > 0 && v.ID < Dm, wall = hollow ? (Dm - v.ID) / 2 : Dm / 2, thin = hollow && (wall < 2 || wall / Dm < 0.05);
+  var pipe = round && (v.shape === "pipe" || (hollow && v.ID / Dm >= 0.6)), xh = round && (o.xhole || v.xd > 0), xd = v.xd;
+  var fine = v.tol <= 0.005 || v.ra <= 0.4, mid = v.tol <= 0.01 || v.ra <= 0.8, hardTurn = hard && round && v.tol >= 0.01 && v.ra >= 0.8;
+  var mass = (round ? PI / 4 * (Dm * Dm - (hollow ? v.ID * v.ID : 0)) * L : L * W * H) * m.rho * 1e-6;
+  var many = v.mix === "many", few = v.mix === "few", q = v.qty;
+  var avail = v.hrs * v.days * 60 * 0.85, limit = q > 0 ? avail / q : Infinity;
+  function step(p, k, alt, note){ R.push({ p: p, k: k, alt: alt || [], note: note || "" }); }
+  /* material */
+  if(pipe) step("素材（管材）", null, [], (hollow ? "肉厚 " + n1(wall) + "mm の筒。棒から削り出すと素材の約 " + n0((1 - (Dm * Dm - v.ID * v.ID) / (Dm * Dm)) * 100) + "% が切りくずになるので、" : "") +
+    (v.mat === "brass" || v.mat === "cu" ? "黄銅・銅の管（継目無管など）" : "この材料の管") + "から作る。管の外径・内径の公差（引抜きの精度）が図面に入るかを素材の会社に確かめ、入れば内径は削らずに済む。管材もバーフィーダで送れる（" + a("/methods/material-preparation/", "素材の準備") + "）。");
+  else if(sheet) step("材料", null, [], "定尺の板（" + (L <= 2500 && W <= 1250 ? "4×8（1250×2500mm）" : L <= 3050 && W <= 1525 ? "5×10（1525×3050mm）" : "大判（6m 以上）") + "）から切る。");
+  else step("素材", null, [], (round ? (Dm <= 65 ? "φ" + n0(Dm) + " 前後の棒材から（バーフィーダで連続加工しやすい太さ）" : "棒材の切断、または鍛造・鋳造の素材") : (v.mat === "ci" ? "鋳物の素材" : "板・角材を切断、または鋳造・鍛造の素材")) +
+    "。削る量を減らすほど、加工時間と工具の費用が下がる（" + a("/methods/material-preparation/", "素材の準備") + "）。");
+  var prism = null, turn = null;
+  /* turning */
+  if(round){
+    var swissOK = Dm <= 32 && (v.shape === "small" || L >= 3 * Dm), needMill = o.mill || o.multi || xh;   /* axial holes are drilled on the lathe */
+    if(xh && Dm < 500 && !(swissOK && q >= 300) && !(q <= 100 && many)){ turn = "latheMY"; step(pipe ? "旋削・横穴（管材から、1回の段取りで）" : "旋削・横穴（1回の段取りで）", "latheMY", ["turnmill", "lathe"],
+      "外径・端面・面取り・横穴・突切り・背面までを1台で終える。横穴は回転工具で開け、第2主軸が部品をつかんでから突切る。" + (q >= 10000 && few ? "品種が1つで月1万個を超えるなら、旋盤で筒を作り、横穴は多数個取りの治具を載せたマシニングセンタ・専用の穴あけ機・プレスの穴抜き（芯金を入れて抜く）に分けるラインも比べる。" : "")); }
+    else if(Dm >= 500 && L <= 0.8 * Dm){ turn = "vtl"; step("旋削", "vtl", ["lathe"], "外径が大きく短い重いワークは、テーブルに寝かせて回す立形旋盤が安定する。" + (needMill ? "穴・溝はミーリング付きの立形旋盤か、マシニングセンタで。" : "")); if(needMill) prism = "vmc"; }
+    else if(swissOK && q >= 300){ turn = "swiss"; step("旋削（棒材から）", "swiss", ["lathe"], "細長い小物は、ガイドブッシュのすぐ近くで削る主軸移動形がたわまない。背面とクロスの工具で穴・溝まで1台で終える。"); }
+    else if(needMill && (q <= 1000 || many)){ turn = "turnmill"; step("旋削＋フライス・穴（1回の段取りで）", "turnmill", ["lathe", "vmc"], "品種が多く数量が少ないので、旋削の後の穴・溝・平面まで1台で終える（段取りと移し替えの誤差が減る）。数量が増えたら旋盤とマシニングセンタに分けると、1台が止まっても流れる。"); }
+    else { turn = "lathe"; step("旋削", "lathe", swissOK ? ["swiss"] : needMill ? ["turnmill"] : [], (L / Dm > 10 ? "長さが径の10倍を超えるので、心押台に加えて振れ止めを使う。" : L / Dm > 4 ? "長さが径の4倍を超えるので、心押台で支える。" : "") + (hard ? "焼入れの前に削り、研削・仕上げの取り代（直径で0.1〜0.3mm が目安）を残す。" : "")); if(needMill) prism = q >= 3000 && few ? "hmc" : "vmc"; }
+  }
+  if(round && turn && R.length){ var TS = R[R.length - 1];
+    if(xh) TS.note += (xd > 0 ? "横穴 φ" + n1(xd) + (xd > 13 || xd > 0.3 * Dm ? " は大きいので、同じ径のドリルより、小さめのエンドミルを Y軸・Z軸の円弧補間で回して抜くほうが、ばりと変形が小さい（Y軸のストロークは穴の半径 " + n1(xd / 2) + "mm より大きく）。" : " はドリルで開け、C軸で向きを割り出す。") : "横穴は回転工具で開け、C軸で向きを割り出す。") +
+      (hollow ? "筒の内側に出るばりは見えにくく取りにくいので、工具の抜け方で小さくし、残りはバレル・ブラシで取る。" : "");
+    if(thin) TS.note += "肉厚 " + n1(wall) + "mm の薄肉。3つ爪で強くつかむと楕円・三角形にゆがむので、コレットか全周で当たる生爪で、低い圧力でつかむ。外径と内径は同じつかみで仕上げる。";
+    if(v.mat === "brass") TS.note += "C2700 などの鉛の少ない黄銅は、快削黄銅より切りくずが長くつながる。チップブレーカと高圧クーラントで切りくずを切る。";
+  }
+  /* prismatic */
+  if(!round && !sheet){
+    var big = Math.max(L, W) > 1300 || H > 800;
+    if(big) prism = "dcmc";
+    else if(v.shape === "complex" || o.surf3d) prism = "5ax";
+    else if(o.multi) prism = q >= 1000 && !many ? "hmc" : "5ax";
+    else prism = q >= 3000 && few ? "hmc" : "vmc";
+  }
+  if(prism){
+    var pn = { vmc: "平面と穴を、1〜2回の段取りで削る。", hmc: "パレットの上に多面の治具（トゥームストーン）を立て、4面を1回で削る。切りくずが下に落ち、段取りは機械の外でできる。", "5ax": "斜めの面と穴、曲面を、1回の段取りで削る（3＋2軸の割出しか同時5軸）。", dcmc: "長さ・幅の大きいワークは、門の下でテーブルが動く門形で削る。" }[prism];
+    var alt = { vmc: ["hmc", "5ax"], hmc: ["5ax", "vmc"], "5ax": ["hmc", "vmc"], dcmc: [] }[prism].slice();
+    if(q >= 10000 && few && prism !== "dcmc") alt.unshift("transfer");
+    step(round ? "フライス・穴あけ" : "フライス・穴あけ（荒→仕上げ）", prism, alt, pn + (hard && !round ? "焼入れ後に削るなら、高硬度用の工具で仕上げ代だけを削る。" : "") + (q >= 10000 && few && prism !== "dcmc" ? "月1万個を超え、品種がほぼ変わらないなら、専用のトランスファーマシンも比べる。" : ""));
+  }
+  /* gears */
+  if(v.shape === "gear" || o.gearcut) step("歯切り", "hob", ["skiv"], "外歯はホブ盤。内歯や段のすぐ近くの歯は、工具の逃げが少なくて済むスカイビングかギヤシェーパで。" + (q >= 3000 ? "量産は自動ローダ付きで、歯切りの後に面取り（チャンファリング）まで流す。" : ""));
+  /* sheet */
+  if(sheet || o.cut){
+    var k = { sus: 1.3, al: 1.6, cu: 2, ti: 1.3 }[v.mat] || 1, t = H * k;
+    var pw = t <= 6 ? "2〜3kW" : t <= 12 ? "4〜6kW" : t <= 20 ? "6〜12kW" : "12kW を超える（プラズマ・ガス切断も比べる）";
+    step("外形を切る", "laser", [], "板厚 " + n1(H) + "mm の" + (v.mat === "steel" || v.mat === "hard" ? "軟鋼" : "この材料") + "なら、発振器の出力 " + pw + " が目安。" + (v.mat === "al" || v.mat === "cu" ? "アルミ・銅は光を反射しやすいので、ファイバーレーザで出力に余裕を見る。" : "") + "曲げがあれば " + a(G + "bending/", "プレスブレーキ") + "、量産の打抜きは " + a(G + "press-machines/", "プレス") + " で。");
+  }
+  /* heat treatment */
+  if(hard) step("熱処理（焼入れ）", null, [], "浸炭焼入れ・高周波焼入れなど。焼入れで寸法が変わり（ひずみ）、硬くなるので、精度の要る所は焼入れの後に研削で仕上げる（" + a("/methods/heat-treatment/", "熱処理") + "）。");
+  /* finishing */
+  if(round){
+    if(hardTurn && !o.og) step("焼入れ後の仕上げ旋削", "lathe", ["cyl"], "公差 ±" + v.tol + "mm・Ra " + v.ra + " なら、CBN の工具による焼入れ後の旋削で研削を省けることがある（剛性の高い旋盤と、白層・粗さの確認が要る）。");
+    else if(o.og || (v.shape !== "gear" && (fine || hard))){
+      var cl = (v.shape === "small" || v.shape === "shaft") && q >= 2000 && !many;
+      step("外径の研削", cl ? "cl" : "cyl", [cl ? "cyl" : "cl"], cl ? "段の少ない軸を大量に研ぐなら、センタ穴が要らず速いセンタレス研削。段や端面もあれば円筒研削。" : "外径と端面を、センタで支えて研ぐ。" + (v.tol <= 0.002 ? "±0.002mm 以下は、恒温の環境と機上の定寸装置が前提になる。" : ""));
+    }
+    if(o.ig || ((v.shape === "disk" || v.shape === "gear") && o.hole && (fine || hard))) step("内径の研削", "int", [], "穴の真円度・円筒度と、端面との直角を1回のつかみで仕上げる。" + (v.shape === "gear" ? "歯車は歯面を基準に穴を研ぐことが多い。" : ""));
+  }
+  if(v.shape === "gear" || o.gearcut){ if(hard || fine) step("歯車の研削", "gg", [], "焼入れのひずみを取り、歯形・歯すじを整える。騒音の要る歯車は歯面の修整（クラウニングなど）も。"); }
+  if(!round && !sheet && (o.sg || fine)) step("平面の研削", "surf", [], NONMAG[v.mat] ? "この材料は磁気チャックが効かないので、治具か真空チャックで固定する。" : "磁気チャックに載せ、平面度と平行度を出す。");
+  if(o.edm || (hard && v.shape === "complex")) step("放電加工", "edm", [], "焼入れ後の細かい形・小さな角R・深いスリットは、工具の届かない所を放電で。ワイヤは抜けた形、形彫りは止まりの形。");
+  if(xh || o.plate) step("ばり取り・洗浄", null, [], (xh ? "横穴のばりを取る（バレル・ブラシ・高圧水）。" : "") + (o.plate ? "めっきの前に、切削油と切りくずを残さず落とす。めっきは下地のばり・打痕・削り目を隠さないので、部品どうしが当たらない箱で運ぶ。" : ""));
+  if(o.plate) step("めっき・表面処理（外注）", null, [], (v.plt > 0 ? "めっきの厚さ " + n1(v.plt) + "μm なら、外径は直径で約 " + (2 * v.plt / 1000).toFixed(3) + "mm 太り、穴は細くなる。" : "めっきの厚さの分だけ寸法が変わる（片側 t なら直径で 2t）。") +
+    "図面の寸法がめっきの前か後かを決め、削る寸法を決める。穴の内側は電流が届きにくく、めっきが薄くつく。（" + a("/methods/surface-treatment/", "表面処理") + "）");
+  step("測定", null, [], (fine ? "μm の測定は恒温室で、三次元測定機・真円度測定機・粗さ計を使う。" : "三次元測定機・ゲージ・粗さ計で測る。") + (thin ? "薄肉は楕円になりやすく、2点の測定（ノギス・マイクロメータ）と、全周で当たるゲージでは値が変わる。どちらで合否を決めるかを先に決める。" : "") + (q >= 1000 && mid ? "量産で公差が厳しいなら、機上・工程内の自動計測でフィードバックする。" : "") + "（" + a("/methods/inspection/", "検査") + "）");
+  return { hollow: hollow, thin: thin, pipe: pipe, wall: wall, xh: xh, R: R, round: round, sheet: sheet, hard: hard, fine: fine, mid: mid, mass: mass, limit: limit, avail: avail, Dm: Dm, L: L, H: round ? Dm : H, W: W, m: m };
+}
+function specs(k, P){
+  var Dm = P.Dm, L = P.L, H = P.H, W = P.W, s = [], rpm = 1000 * P.m.vc / (PI * Dm), mass = P.mass;
+  if(k === "lathe" || k === "turnmill" || k === "latheMY"){
+    s.push(["最大加工径（振り）", "φ" + n0(Math.ceil(Dm * 1.1)) + " 以上"]); s.push(["最大加工長さ", n0(L + 50) + "mm 以上（つかむ部分を含めて）"]);
+    s.push(["チャック", P.thin || P.pipe ? (Dm <= 65 ? "コレットチャック（φ" + n1(Dm) + "）。薄肉なので低い圧力で全周をつかむ" : "全周で当たる生爪（成形した爪）を、低い圧力で") : chuck(Dm) + "（外径でつかむ場合）"]); s.push(["主軸回転数", "外径で約 " + n0(rpm) + " min⁻¹。小さい径の仕上げでは、もっと高い回転が要る"]);
+    if(Dm <= 65) s.push(["主軸の貫通穴", "φ" + n0(Dm + 1) + " 以上（" + (P.pipe ? "管材" : "棒材") + "を通すなら）"]);
+    if(L / Dm > 4) s.push(["支え", L / Dm > 10 ? "心押台＋振れ止め" : "心押台"]);
+    if(k === "latheMY"){ s.push(["Y軸のストローク", "±" + n0(Math.max(v.xd > 0 ? v.xd / 2 + 5 : 0, 25)) + "mm 以上" + (v.xd > 0 ? "（横穴 φ" + n1(v.xd) + " を円弧補間で削る分）" : "")]);
+      s.push(["回転工具", "横穴・溝の工具の本数と、回転数・トルク"]); s.push(["第2主軸", "突切る前に部品をつかみ、背面の面取り・ばり取りまで"]); }
+    if(k === "turnmill") s.push(["工具主軸とY軸", "穴・溝の位置に届く Y軸のストローク（±" + n0(Dm / 2) + "mm 程度）と、工具主軸の回転数・トルク"]);
+  }
+  if(k === "swiss"){ s.push(["最大加工径", "φ" + n0(Math.ceil(Dm)) + " 以上（棒材の径）"]); s.push(["主軸回転数", "約 " + n0(rpm) + " min⁻¹ 以上（小径ほど高回転）"]); s.push(["背面・クロスの工具", "穴・溝の数だけ"]); }
+  if(k === "vtl"){ s.push(["テーブル径・振り", "φ" + n0(Math.ceil(Dm * 1.05)) + " 以上"]); s.push(["加工高さ", n0(L + 100) + "mm 以上"]); s.push(["テーブルの積載", n0(Math.ceil(mass * 1.5)) + "kg 以上（治具を含む目安）"]); }
+  if(k === "vmc"){ s.push(["ストローク X × Y", n0(L + 100) + " × " + n0(W + 100) + "mm 以上"]); s.push(["主軸端〜テーブル", n0(H + 350) + "mm 以上（工具・ホルダ・治具の分）"]);
+    s.push(["テーブルの積載", n0(Math.ceil(mass * 1.5 + 20)) + "kg 以上"]); s.push(["主軸のテーパ", P.m === D.mats.al && Math.max(L, W) <= 400 ? "BT30 クラスも候補（アルミの小物）" : P.m === D.mats.ti || Math.max(L, W) > 1000 ? "BT50 クラス（重切削）" : "BT40 クラス"]); }
+  if(k === "hmc"){ s.push(["パレットの大きさ", pallet(Math.max(L, W))]); s.push(["最大ワーク振り", "φ" + n0(Math.ceil(Math.sqrt(L * L + W * W))) + " 以上（パレットが回るため。治具を立てるならさらに）"]); s.push(["最大ワーク高さ", n0(H + 100) + "mm 以上"]); s.push(["パレットの積載", n0(Math.ceil(mass * 1.5 + 50)) + "kg 以上（治具を含む）"]); }
+  if(k === "5ax"){ s.push(["テーブル径", "φ" + n0(Math.max(L, W)) + " 以上"]); s.push(["最大ワーク振り", "φ" + n0(Math.ceil(Math.sqrt(L * L + W * W))) + " 以上"]); s.push(["最大ワーク高さ", n0(H + 50) + "mm 以上"]);
+    s.push(["テーブルの積載", n0(Math.ceil(mass * 1.3 + 10)) + "kg 以上" + (mass > 300 ? "（重いので、主軸頭が傾く形も比べる）" : "")]); }
+  if(k === "dcmc"){ s.push(["門の幅（柱の間）", n0(W + 300) + "mm 以上"]); s.push(["X軸のストローク", n0(L + 200) + "mm 以上"]); s.push(["加工高さ", n0(H + 400) + "mm 以上"]); }
+  if(k === "cyl"){ s.push(["振り", "φ" + n0(Math.ceil(Dm * 1.1)) + " 以上"]); s.push(["センタ間距離", n0(L + 50) + "mm 以上"]); s.push(["定寸装置", P.fine ? "要る" : "量産なら要る"]); }
+  if(k === "cl"){ s.push(["研削径の範囲", "φ" + n1(Dm) + " が入る"]); s.push(["研削の方法", "段がなければ通し送り、段があれば送り込み"]); }
+  if(k === "int"){ s.push(["研ぐ穴", "穴の径と深さ。深さが径の3倍を超えるとクイルが細くなり、たわむ"]); s.push(["チャックに入る外径", "φ" + n0(Dm) + " 以上"]); }
+  if(k === "surf"){ s.push(["テーブル（チャック）", n0(L) + " × " + n0(W) + "mm 以上"]); s.push(["固定", NONMAG[v.mat] ? "治具・真空チャック（磁気が効かない）" : "磁気チャック"]); }
+  if(k === "hob" || k === "skiv" || k === "gg"){ s.push(["歯車の外径", "φ" + n0(Dm) + " 以上が入る"]); s.push(["モジュール・ねじれ角", "図面の最大値が入るか"]); if(k === "gg") s.push(["精度等級", "図面の等級（JIS B 1702・ISO 1328）と、歯面の修整"]); }
+  if(k === "edm"){ s.push(["ワークの大きさ", n0(L) + " × " + n0(W) + " × " + n0(H) + "mm が載る"]); s.push(["板厚・テーパ", "ワイヤなら板厚とテーパの角度"]); }
+  if(k === "laser"){ s.push(["板の大きさ", L <= 2500 && W <= 1250 ? "4×8（1250×2500mm）" : L <= 3050 && W <= 1525 ? "5×10（1525×3050mm）" : "大判（6m 以上）"]); s.push(["板厚", n1(H) + "mm を切れる出力"]); }
+  return s;
+}
+function hints(P, keys){
+  var h = [], q = v.qty, lim = P.limit, has = function(k){ return keys.indexOf(k) >= 0; }, many = v.mix === "many";
+  if(P.round && P.Dm <= 65 && (has("lathe") || has("swiss") || has("turnmill") || has("latheMY")) && q >= 200) h.push([(P.pipe ? "バーフィーダで管材を送り" : "バーフィーダで棒材を送り") + "、無人で続けて削る", AU + "bar-feeder/"]);
+  if(P.round && q >= 2000 && !many && (has("lathe") || has("cyl") || has("hob"))) h.push(["ガントリーローダで、旋盤・研削盤・歯切り盤の間をつなぐ", AU + "gantry-loader/"]);
+  if(q >= 300 && (has("vmc") || has("5ax") || has("turnmill") || (has("lathe") && P.Dm > 65))) h.push(["ロボットでワークを付け外しする（品種が多ければ、カメラとハンドの交換）", AU + "robot-loading/"]);
+  if(has("hmc") || (has("5ax") && q >= 100)) h.push(["パレットチェンジャ・パレットの棚で、夜間も段取り済みのワークを回す", AU + "pallet-changer/"]);
+  if(many && (has("hmc") || has("5ax") || has("vmc"))) h.push(["多品種なら、複数台とパレットの棚を1つの制御でまとめる FMS", AU + "fms-cell/"]);
+  if((has("vmc") || has("5ax") || has("hmc")) && q >= 20) h.push(["1つの治具に多数個を並べ（多数個取り）、夜の無人運転で数を稼ぐ", G + "five-axis-utilization/"]);
+  if(P.mid && q >= 1000) h.push(["工程内・機上の自動計測で寸法を測り、補正を返す", AU + "in-process-gauging/"]);
+  if(q >= 500 && /steel|sus|al|ti|brass/.test(v.mat)) h.push(["長い切りくずが出る材料なので、チップコンベヤで無人運転中の切りくずを出す", AU + "chip-conveyor/"]);
+  if(lim < 1) h.push(["1個あたり1分を切る。専用機・トランスファーマシンで工程を細かく分けたラインを考える", D.mach.transfer[1]]);
+  if(v.lot > 0 && v.ct > 0) h.push(["1ロット " + n0(v.lot) + " 個なら、段取り1時間は1個あたり " + n1(3600 / v.lot) + " 秒（加工 " + n1(v.ct * 60) + " 秒に対して " + n0(60 / v.lot / v.ct * 100) + "%）。" + (60 / v.lot / v.ct > 0.1 ? "段取りを縮める（コレット・爪の交換、プログラムの呼び出し）" : "段取りより、無人で続けて流す時間を延ばす"), G + "setup-reduction/"]);
+  else if(v.lot > 0 && v.lot < 1000) h.push(["1ロット " + n0(v.lot) + " 個と少ないロットがあるなら、段取り1時間でも1個あたり " + n1(3600 / v.lot) + " 秒。段取りを縮める（コレット・爪の交換、プログラムの呼び出し）", G + "setup-reduction/"]);
+  if(many || q < 50) h.push(["品種が多い・数が少ないなら、自動化より先に段取り時間を縮める", G + "setup-reduction/"]);
+  if(v.hrs >= 20) h.push(["無人運転が長いなら、工具寿命の管理・熱変位の補正・保全を先に決める", G + "unattended-maintenance/"]);
+  h.push(["投資の回収年数と1個あたりの設備費を計算する", G + "automation-planning/"]);
+  return h;
+}
+function guides(P, keys){
+  var g = P.m.pages.slice(), has = function(k){ return keys.indexOf(k) >= 0; };
+  if(v.tol <= 0.01) g.push([G + "fits-tolerances/", "はめあいと寸法公差"]);
+  if(v.ra <= 0.8) g.push([G + "surface-roughness/", "表面粗さ"]);
+  if(has("cyl") || has("cl") || has("int") || has("surf") || has("gg")) g.push([G + "grinding-conditions/", "研削条件"]);
+  if(has("5ax")) g.push([G + "3-axis-vs-5-axis/", "3軸と5軸の違い"]);
+  if(has("turnmill") || has("latheMY")) g.push([G + "lathe-vs-machining-center/", "旋盤とマシニングセンタの違い"]);
+  if(P.thin || P.pipe) g.push([G + "workholding/", "ワークの保持"]);
+  if(v.ops.plate) g.push(["/methods/surface-treatment/", "表面処理"]);
+  if(has("hmc") || has("vmc")) g.push([G + "vertical-vs-horizontal-mc/", "立形と横形の違い"]);
+  g.push([G + "cutting-conditions/", "切削条件"]); g.push([G + "line-planning/", "ラインの計画とタクト"]);
+  return g;
+}
+function parts(P, keys){
+  var re = new RegExp(P.m.kw || "^$"), list = [];
+  D.parts.forEach(function(p){ var s = 0; p[3].forEach(function(k){ if(keys.indexOf(k) >= 0) s += 2; }); if(s && re.test(p[2])) s += 3; if(s >= 4) list.push([s, p]); });
+  list.sort(function(x, y){ return y[0] - x[0] || x[1][0].localeCompare(y[1][0], "ja"); });
+  return list.slice(0, 6).map(function(x){ return x[1]; });
+}
+
+/* ---- output ---- */
+function run(){
+  var P = plan(), keys = [];
+  P.R.forEach(function(r){ if(r.k && keys.indexOf(r.k) < 0) keys.push(r.k); });
+  var h = '<h3 class="sn-h">工程の流れと機種の候補</h3><ol class="sn-route">';
+  P.R.forEach(function(r){ h += "<li" + (r.k ? "" : ' class="sn-nm"') + '><span class="sn-p">' + r.p + "</span>" + (r.k ? '<b class="sn-m">' + M(r.k) + "</b>" : "") +
+    (r.alt.length ? '<span class="sn-alt">ほかに：' + r.alt.map(M).join("、") + "</span>" : "") + (r.note ? '<p class="sn-n">' + r.note + "</p>" : "") + "</li>"; });
+  h += "</ol>";
+  /* takt */
+  var lim = P.limit, units = v.ct > 0 && isFinite(lim) ? Math.ceil(v.ct / lim) : 0;
+  h += '<h3 class="sn-h">数量から：1個あたりの時間と台数</h3><div class="sn-kpi">' +
+    "<div><b>" + n1(lim) + "</b><span>1個あたりに使える時間（分）</span></div>" +
+    "<div><b>" + n0(P.avail / 60) + "</b><span>1か月に使える時間（時間、可動率85%）</span></div>" +
+    (v.ct > 0 ? "<div><b>" + n0(units) + "</b><span>いちばん長い工程に要る台数</span></div><div><b>" + n0(v.ct / (lim * units) * 100) + "</b><span>その工程の負荷（%）</span></div>" : "") + "</div>";
+  h += '<p class="sn-n">' + (v.ct > 0 ? "1個 " + n1(v.ct) + " 分の工程は、" + n1(lim) + " 分ごとに1個を出すために " + n0(units) + " 台が要る。" + (v.ct / (lim * units) > 0.85 ? "負荷が85%を超えるので、段取りや故障で間に合わなくなる。1台を足すか、時間を縮める。" : "") :
+    "各工程の1個の時間が " + n1(lim) + " 分を超えるなら、その工程の台数を増やすか、工程を分ける。") + "質量の目安 " + (P.mass < 1 ? n0(P.mass * 1000) + "g" : n1(P.mass) + "kg") + (P.hollow ? "（中空の筒として）" : "（中身の詰まった形として）") + "。</p>";
+  /* specs */
+  h += '<h3 class="sn-h">打ち合わせで求める仕様の範囲（目安）</h3><div class="sn-specs">';
+  keys.forEach(function(k){ var s = specs(k, P); if(!s.length) return; h += '<div class="sn-spec"><h4>' + M(k) + "</h4><dl>" + s.map(function(r){ return "<dt>" + r[0] + "</dt><dd>" + r[1] + "</dd>"; }).join("") + "</dl></div>"; });
+  h += "</div>";
+  /* automation */
+  h += '<h3 class="sn-h">自動化の考え方</h3><ul class="sn-list">' + hints(P, keys).map(function(x){ return "<li>" + a(x[1], x[0]) + "</li>"; }).join("") + "</ul>";
+  /* checklist */
+  var seen = {}, ck = [];
+  keys.forEach(function(k){ (D.check[k] || []).forEach(function(c){ if(!seen[c[0]]){ seen[c[0]] = 1; ck.push([c, D.mach[k][0]]); } }); });
+  h += '<h3 class="sn-h">打ち合わせで確かめること</h3><ul class="sn-check">' + ck.map(function(x){ return '<li><span class="sn-tag">' + x[1] + "</span>" + a(x[0][1], x[0][0]) + "</li>"; }).join("") +
+    D.common.map(function(c){ return '<li><span class="sn-tag">共通</span>' + a(c[1], c[0]) + "</li>"; }).join("") + "</ul>";
+  /* guides and parts */
+  var gs = guides(P, keys), seenG = {};
+  h += '<h3 class="sn-h">関連するガイド</h3><p class="sn-links">' + gs.filter(function(x){ if(seenG[x[0]]) return false; return seenG[x[0]] = 1; }).map(function(x){ return a(x[0], x[1]); }).join("") + "</p>";
+  var ps = P.sheet ? [] : parts(P, keys);   /* the atlas has few sheet-metal parts; a laser mark alone is not "made the same way" */
+  if(ps.length) h += '<h3 class="sn-h">この図鑑の、似たつくり方の部品</h3><p class="sn-links">' + ps.map(function(p){ return a(p[1], esc(p[0])); }).join("") + "</p>";
+  h += '<p class="sn-foot">機種と仕様の範囲は一般的な考え方による目安。メーカーの仕様書・干渉の確認・試し加工で確かめる。</p>';
+  out.innerHTML = h;
+  if(touched) save();
+}
+/* ---- free text: paste the drawing's notes, the form is filled from what can be read; what was read is listed ---- */
+function readText(raw){
+  var t = String(raw).replace(/[！-～]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); })
+    .replace(/[ΦΦø∅⌀]/g, "φ").replace(/[〜～∼]/g, "~").replace(/µ/g, "μ").replace(/[−–—](?=\s*\d)/g, "-").replace(/　/g, " ");
+  var got = [], warn = [], n = function(x){ return parseFloat(String(x).replace(/,/g, "")); }, ops = {};
+  t = t.replace(/(\d)\.0\.(\d)/g, function(m0, p1, p2){ warn.push("「" + m0 + "」は " + p1 + ".0" + p2 + " と読んだ"); return p1 + ".0" + p2; });
+  /* material */
+  var MAT = [["hard", /HRC\s*[4-6]\d|焼入|浸炭|SUJ\d|SKD\d|SKH\d/i], ["cu", /C36\d\d|C37\d\d|快削黄銅/i], ["brass", /C[1-7]\d{3}|黄銅|真鍮|銅|青銅/i], ["sus", /SUS\s*\d|ステンレス/i],
+    ["ti", /Ti-?6|チタン|インコネル|ハステロイ/i], ["al", /A\d{4}|ADC\d|アルミ/i], ["ci", /FCD?\d|鋳鉄/i], ["resin", /POM|PEEK|PTFE|ナイロン|樹脂|ABS/i], ["steel", /S\d\dC|SCM\d|SCr\d|SNCM|SS\d{3}|SPCC|SPHC|S\d\dC|炭素鋼|鋼/i]];
+  for(var i = 0; i < MAT.length; i++){ var mm = t.match(MAT[i][1]); if(mm){ v.mat = MAT[i][0]; got.push("材料：" + mm[0] + " → " + D.mats[v.mat].name); break; } }
+  /* sizes */
+  var m, Dv = 0, IDv = 0, Lv = 0, xdv = 0, box3 = t.match(/(\d+(?:\.\d+)?)\s*[x×*]\s*(\d+(?:\.\d+)?)\s*[x×*]\s*(\d+(?:\.\d+)?)/);
+  if((m = t.match(/(?:外径|外\s*径|OD)\s*[:：]?\s*φ?\s*(\d+(?:\.\d+)?)/i))) Dv = n(m[1]);
+  if((m = t.match(/(?:内径|内\s*径|ID|穴径)\s*[:：]?\s*φ?\s*(\d+(?:\.\d+)?)/i))) IDv = n(m[1]);
+  if((m = t.match(/(?:クロス穴|横穴|直交穴|交差穴)\s*[:：]?\s*φ?\s*(\d+(?:\.\d+)?)/))) xdv = n(m[1]);
+  if((m = t.match(/(?:全長|長さ|(?:^|[^A-Za-z/])L)[ \t]*[=:：]?[ \t]*(\d+(?:\.\d+)?)/))) Lv = n(m[1]);
+  if(!Dv && !box3 && (m = t.match(/φ\s*(\d+(?:\.\d+)?)/))) Dv = n(m[1]);
+  if(/クロス穴|横穴|直交穴|交差穴/.test(t)) ops.xhole = 1;
+  if(/M\d+(?:\.\d+)?|タップ|ねじ穴|穴/.test(t.replace(/(?:内径|クロス穴|横穴|直交穴|交差穴)/g, ""))) ops.hole = 1;
+  if(/キー溝|溝|二面幅|平面|ポケット|座ぐり/.test(t)) ops.mill = 1;
+  if(/めっき|メッキ|鍍金|アルマイト|塗装|化成|黒染|パーカー|クロメート/.test(t)) ops.plate = 1;
+  if(/研削|研磨/.test(t)) ops.og = 1;
+  var shape = null;
+  if(/歯車|歯数|モジュール/.test(t)) shape = "gear";
+  else if(/板厚|板金|t\s*=\s*\d/.test(t) && !Dv) shape = "sheet";
+  else if(Dv){ shape = IDv && IDv / Dv >= 0.6 ? "pipe" : Lv >= 3 * Dv ? "shaft" : Dv <= 32 ? "small" : "disk"; }
+  else if(box3) shape = "block";
+  if(shape){ v.shape = shape; v.ops = {}; D.shapes[shape].ops.forEach(function(o){ v.ops[o] = 1; }); got.push("形：" + D.shapes[shape].name); }
+  if(Dv){ v.D = Dv; got.push("外径：φ" + Dv); }
+  if(IDv && (!Dv || IDv < Dv)){ v.ID = IDv; got.push("内径：φ" + IDv + (Dv ? "（肉厚 " + n1((Dv - IDv) / 2) + "mm）" : "")); } else if(shape) v.ID = 0;
+  if(Lv){ v.L = Lv; got.push("長さ：" + Lv + "mm"); }
+  if(box3 && !Dv){ var bs = [n(box3[1]), n(box3[2]), n(box3[3])].sort(function(x, y){ return y - x; }); v.L = bs[0]; v.D = bs[1]; v.H = bs[2]; got.push("大きさ：" + bs.join(" × ") + "mm"); }
+  if(xdv){ v.xd = xdv; got.push("横穴：φ" + xdv); } else if(shape) v.xd = 0;
+  for(var k in ops) v.ops[k] = 1;
+  var on = Object.keys(v.ops).map(function(k){ var f = D.ops.filter(function(o){ return o[0] === k; })[0]; return f ? f[1] : ""; }).filter(Boolean);
+  if(on.length) got.push("加工：" + on.join("・"));
+  /* tolerance: ±a and +a/-b (half the width); the tightest one */
+  var tl = [], re = /±\s*(\d*\.?\d+)/g; while((m = re.exec(t))) tl.push(n(m[1]));
+  re = /\+\s*(\d*\.?\d+)\s*\/?\s*-\s*(\d*\.?\d+)/g; while((m = re.exec(t))) tl.push((n(m[1]) + n(m[2])) / 2);
+  tl = tl.filter(function(x){ return x > 0; });
+  if(tl.length){ var tmin = Math.min.apply(null, tl), pick = TOL[TOL.length - 1][0];
+    for(i = 0; i < TOL.length; i++) if(TOL[i][0] <= tmin + 1e-9){ pick = TOL[i][0]; break; }
+    v.tol = pick; got.push("いちばん厳しい公差：±" + n1(tmin * 1000) / 1000 + "mm → 「" + TOL.filter(function(x){ return x[0] === pick; })[0][1] + "」"); }
+  else if(shape){ v.tol = 0.1; warn.push("公差が読み取れなかったので「±0.1mm 以上」とした"); }
+  if(!/Ra\s*\d/i.test(t) && shape){ v.ra = 3.2; warn.push("粗さの指定がないので Ra 3.2（一般の切削面）とした"); }
+  if((m = t.match(/Ra\s*(\d*\.?\d+)/i))){ var r0 = n(m[1]), rp = RA[RA.length - 1][0]; for(i = 0; i < RA.length; i++) if(RA[i][0] <= r0 + 1e-9){ rp = RA[i][0]; break; } v.ra = rp; got.push("粗さ：Ra " + r0); }
+  /* plating thickness: the μm written after Ni / Cr / めっき */
+  if(ops.plate){ var pt = 0; re = /(?:Ni|ニッケル|Cr|クロム|Zn|亜鉛|Cu|銅|めっき|メッキ|鍍金|アルマイト)[^0-9μ]{0,12}(\d*\.?\d+)\s*μ/gi; while((m = re.exec(t))) pt += n(m[1]);
+    v.plt = pt; got.push("めっき・表面処理" + (pt ? "：合計 約 " + n1(pt) + "μm" : "")); }
+  /* quantity: monthly, and the lot size (300~40,000/L) */
+  var lotM = t.match(/(\d[\d,]*)\s*個?\s*~\s*(\d[\d,]*)\s*個?\s*\/\s*(?:L|ロット|lot)(?![A-Za-z])/i) || t.match(/(?:ロット|lot)\s*[:：]?\s*(\d[\d,]*)(?:\s*~\s*(\d[\d,]*))?/i) || t.match(/(\d[\d,]*)\s*個?\s*\/\s*(?:L|ロット|lot)(?![A-Za-z])/i);
+  var monM = t.match(/月産\s*[:：]?\s*(\d[\d,]*)(?:\s*~\s*(\d[\d,]*))?/) || t.match(/(\d[\d,]*)(?:\s*~\s*(\d[\d,]*))?\s*個?\s*\/\s*(?:月|M)(?![A-Za-z])/);
+  if(lotM){ var l1 = n(lotM[1]), l2 = lotM[2] ? n(lotM[2]) : l1; v.lot = Math.min(l1, l2); got.push("ロット：" + n0(l1) + (l2 !== l1 ? "〜" + n0(l2) : "") + " 個"); }
+  if(monM){ v.qty = n(monM[2] || monM[1]); got.push("月産：" + n0(v.qty) + " 個"); }
+  else if(lotM){ v.qty = Math.max(n(lotM[1]), n(lotM[2] || lotM[1])); warn.push("月産が書かれていないので、いちばん大きいロット " + n0(v.qty) + " 個を1か月で流すと仮定した。月産をフォームで直すと台数が変わる"); }
+  if(lotM || monM) v.mix = /品種|機種/.test(t) ? "mid" : "few";
+  if(!got.length) warn.push("読み取れる条件が見つからなかった。材料（C2700・S45C など）、外径φ・内径φ・L、±の公差、めっき、数量（/月・/L）の書き方で書くと読める");
+  return { got: got, warn: warn };
+}
+fb.addEventListener("click", function(){
+  var r = readText(ft.value); sync(); touched = true; run();
+  fr.innerHTML = (r.got.length ? '<p class="sn-rh">読み取った条件（フォームに入れた）</p><ul>' + r.got.map(function(x){ return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") +
+    r.warn.map(function(x){ return '<p class="sn-rw">' + esc(x) + "</p>"; }).join("");
+});
+/* ---- the conditions stay in the URL, so a result can be shared ---- */
+var touched = false;
+form.addEventListener("input", function(){ touched = true; }); form.addEventListener("change", function(){ touched = true; }); form.addEventListener("click", function(e){ if(e.target.closest(".sn-chip")) touched = true; }, true);
+var KEYS = ["mat", "shape", "D", "L", "H", "ID", "xd", "tol", "ra", "qty", "mix", "hrs", "days", "ct", "lot", "plt"];
+function save(){ try { var p = new URLSearchParams(); KEYS.forEach(function(k){ p.set(k, v[k]); }); p.set("ops", Object.keys(v.ops).join(".")); history.replaceState(null, "", location.pathname + "?" + p.toString() + location.hash); } catch(e){} }
+function load(){ try { var p = new URLSearchParams(location.search); if(!p.has("shape")) return;
+  KEYS.forEach(function(k){ var x = p.get(k); if(x == null) return; if(k === "mat" || k === "shape" || k === "mix"){ if((k === "mat" ? D.mats : k === "shape" ? D.shapes : { few: 1, mid: 1, many: 1 })[x]) v[k] = x; } else if(isFinite(+x) && +x >= 0) v[k] = +x; });
+  v.ops = {}; (p.get("ops") || "").split(".").forEach(function(o){ if(chipB[o]) v.ops[o] = 1; });
+  sync(); } catch(e){} }
+function sync(){ for(var k in sels) sels[k].value = v[k]; for(k in nums) nums[k].value = v[k]; for(k in chipB) chipB[k].setAttribute("aria-pressed", v.ops[k] ? "true" : "false"); }
+load(); run();
+})();
+
+/* ---------- quote navigator: <div class="lab qnav"> with its data in <script class="qnav-data"> ----------
+   Paste a rough inquiry (material, φ, ±, R/C, #600, L and quantities per lot) and it reads the part, plans the route
+   (a tube used as drawn is polished, cut, end-finished; a bar is turned; a block is milled), times each step, prices it
+   with the reader's own hour rates and material price, sizes the machines and drafts the questions to send back.
+   Every number is a rough guide; the page says so. The rates are kept in this browser only (localStorage). */
+(function(){
+"use strict";
+var d = document, box = d.querySelector(".qnav"); if(!box) return;
+var src = box.querySelector(".qnav-data"), D; try { D = JSON.parse(src.textContent); } catch(e){ return; }
+var PI = Math.PI;
+function n0(x){ return isFinite(x) ? Math.round(x).toLocaleString("ja-JP") : "—"; }
+function n1(x){ return isFinite(x) ? x.toLocaleString("ja-JP", { maximumFractionDigits: 1 }) : "—"; }
+function n2(x){ return isFinite(x) ? x.toLocaleString("ja-JP", { maximumFractionDigits: 2 }) : "—"; }
+function yen(x){ return isFinite(x) ? n0(x) + "円" : "—"; }
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function a(u, t){ return u ? '<a href="' + u + '">' + t + "</a>" : t; }
+function el(t, c, h){ var e = d.createElement(t); if(c) e.className = c; if(h != null) e.innerHTML = h; return e; }
+function MK(k){ var m = D.mach[k]; return m ? a(m[1], m[0]) : k; }
+
+/* ---- the part (read from the text or typed) and the rates (the reader's own; kept in this browser) ---- */
+var FIN = [["none", "指定なし（削ったまま・素材のまま）"], ["ra", "研削（Ra 0.4 以下・公差 ±0.01 以下）"], ["400", "研磨 #400"], ["600", "研磨 #600"], ["800", "研磨 #800"], ["mirror", "鏡面（バフ）"]];
+var SHP = [["tube", "管（パイプ）"], ["bar", "丸物（棒から）"], ["block", "角物（ブロック・板）"]];
+var P = { mat: "al", shape: "bar", D: 28, Dt: 0.1, ID: 12, IDt: 0.1, W: 0, H: 0, fin: "none", edge: 1, holes: 0, taps: 0, xh: 0, heat: 0, plate: 1, out: 0, tol: 0.1,
+          eo: "", ei: "", items: [{ L: 35, q: [200, 1000] }, { L: 50, q: [3000] }], notes: [] };
+var R = JSON.parse(JSON.stringify(D.rates));
+try { var sv = JSON.parse(localStorage.getItem("qnav-rates") || "null"); if(sv) for(var k0 in sv) if(k0 in R && isFinite(+sv[k0])) R[k0] = +sv[k0]; } catch(e){}
+function saveR(){ try { localStorage.setItem("qnav-rates", JSON.stringify(R)); } catch(e){} }
+var matPriceSet = false;
+
+/* ---- form ---- */
+var form = el("form", "sn-form"); form.setAttribute("onsubmit", "return false");
+function fs(title){ var f = el("fieldset", "sn-fs"); f.appendChild(el("legend", "", title)); form.appendChild(f); return f; }
+var ctl = [], matIn = null;
+function sel(f, obj, key, label, opts, cb){ var lb = el("label"), s = d.createElement("select"); lb.appendChild(el("span", "", label));
+  opts.forEach(function(o){ var op = d.createElement("option"); op.value = o[0]; op.textContent = o[1]; s.appendChild(op); }); s.value = obj[key];
+  s.addEventListener("change", function(){ obj[key] = s.value; if(cb) cb(); run(); }); lb.appendChild(s); f.appendChild(lb); ctl.push([s, obj, key]); return s; }
+function num(f, obj, key, label, step, cb){ var lb = el("label"), i = d.createElement("input"); lb.appendChild(el("span", "", label)); i.type = "number"; i.inputMode = "decimal"; i.min = 0; i.step = step; i.value = obj[key];
+  i.addEventListener("input", function(){ var x = parseFloat(i.value); if(isFinite(x) && x >= 0){ obj[key] = x; i.removeAttribute("aria-invalid"); if(cb) cb(); run(); } else i.setAttribute("aria-invalid", "true"); });
+  lb.appendChild(i); f.appendChild(lb); ctl.push([i, obj, key]); return i; }
+function chk(f, obj, key, label){ var lb = el("label", "qn-ck"), i = d.createElement("input"); i.type = "checkbox"; i.checked = !!obj[key];
+  i.addEventListener("change", function(){ obj[key] = i.checked ? 1 : 0; run(); }); lb.appendChild(i); lb.appendChild(el("span", "", label)); f.appendChild(lb); ctl.push([i, obj, key]); return i; }
+
+var f0 = fs("0 問い合わせの文を貼り付ける"), ft = d.createElement("textarea"), bar = el("div", "qn-bar"), fb = el("button", "sn-read", "読み取って見積る"), fx = el("button", "qn-ex", "例を入れる"), fr = el("div", "sn-read-out");
+ft.className = "sn-free"; ft.rows = 7; ft.setAttribute("aria-label", "問い合わせの文（材料・寸法・公差・仕上げ・長さと数量）");
+ft.placeholder = "例：\nアルミのカラー　A5052　アルマイト\n外径φ28±0.1　内径φ12±0.1貫通\n両端　角C0.5\nL 35±0.1　200個/L、1,000個/L\nL 50±0.1　3,000個/L";
+fb.type = "button"; fx.type = "button"; fr.setAttribute("aria-live", "polite"); bar.appendChild(fb); bar.appendChild(fx);
+f0.appendChild(ft); f0.appendChild(bar); f0.appendChild(fr);
+var f1 = fs("1 ワーク（読み取った値を直せる）");
+sel(f1, P, "mat", "材料", Object.keys(D.mats).map(function(k){ return [k, D.mats[k].name]; }), function(){ matPriceSet = false; setPrice(); });
+sel(f1, P, "shape", "形", SHP); num(f1, P, "D", "外径（角物は幅）mm", 0.1); num(f1, P, "Dt", "外径の公差 ±mm", 0.01);
+num(f1, P, "ID", "内径 mm（無垢は0）", 0.1); num(f1, P, "IDt", "内径の公差 ±mm", 0.01); num(f1, P, "H", "角物の高さ mm", 1);
+sel(f1, P, "fin", "外径・面の仕上げ", FIN);
+var f2 = fs("2 加工と処理");
+chk(f2, P, "edge", "両端の端面・面取り"); num(f2, P, "holes", "穴（個）", 1); num(f2, P, "taps", "めねじ（個）", 1); num(f2, P, "xh", "横穴（個）", 1);
+chk(f2, P, "heat", "熱処理（外注）"); chk(f2, P, "plate", "めっき・表面処理（外注）"); num(f2, P, "out", "外注費 円/個（分かれば）", 1);
+var f3 = fs("3 長さと見積数量（1ロットの数。カンマで段階を並べる）"), rows = el("div", "qn-rows"), addB = el("button", "qn-add", "＋ 長さを足す");
+addB.type = "button"; f3.appendChild(rows); f3.appendChild(addB);
+addB.addEventListener("click", function(){ P.items.push({ L: P.items.length ? P.items[P.items.length - 1].L : 100, q: [100] }); drawRows(); run(); });
+function drawRows(){
+  rows.innerHTML = "";
+  P.items.forEach(function(it, i){
+    var r = el("div", "qn-row"), l1 = el("label"), iL = d.createElement("input"), l2 = el("label"), iQ = d.createElement("input"), del = el("button", "qn-del", "削除");
+    l1.appendChild(el("span", "", "長さ L mm")); iL.type = "number"; iL.inputMode = "decimal"; iL.min = 0; iL.step = 1; iL.value = it.L; l1.appendChild(iL);
+    l2.appendChild(el("span", "", "見積数量（個/ロット）")); iQ.type = "text"; iQ.inputMode = "numeric"; iQ.value = it.q.join(", "); l2.appendChild(iQ);
+    iL.addEventListener("input", function(){ var x = parseFloat(iL.value); if(x > 0){ it.L = x; iL.removeAttribute("aria-invalid"); run(); } else iL.setAttribute("aria-invalid", "true"); });
+    iQ.addEventListener("input", function(){ var q = (iQ.value.match(/\d[\d,]*/g) || []).map(function(s){ return +s.replace(/,/g, ""); }).filter(function(x){ return x > 0; });
+      if(q.length){ it.q = q; iQ.removeAttribute("aria-invalid"); run(); } else iQ.setAttribute("aria-invalid", "true"); });
+    del.type = "button"; del.disabled = P.items.length < 2; del.setAttribute("aria-label", "この長さを削除");
+    del.addEventListener("click", function(){ P.items.splice(i, 1); drawRows(); run(); });
+    r.appendChild(l1); r.appendChild(l2); r.appendChild(del); rows.appendChild(r);
+  });
+}
+var f4 = fs("4 単価の条件（仮の値。自社の値に置き換える。この端末に保存）");
+function rnum(key, label, step){ return num(f4, R, key, label, step, saveR); }
+matIn = rnum("mat", "材料の単価 円/kg", 10); rnum("stock", "定尺（材料1本の長さ）mm", 100); rnum("cut", "切断 円/時間", 100); rnum("cnc", "旋盤・面取り機 円/時間", 100);
+rnum("mc", "マシニングセンタ 円/時間", 100); rnum("grind", "研削・研磨 円/時間", 100); rnum("hand", "洗浄・梱包・検査 円/時間", 100); rnum("margin", "管理費・利益 %", 1);
+rnum("feed", "研磨の送り m/min", 0.5); rnum("heads", "研磨機のヘッドの数", 1); rnum("hrs", "1日の稼働 時間", 1); rnum("days", "月の稼働日", 1); rnum("freq", "各ロットを流す回数 回/月", 0.5);
+function setPrice(){ if(matPriceSet) return; var m = D.mats[P.mat]; R.mat = P.shape === "tube" ? m.pt : m.pb; if(matIn) matIn.value = R.mat; }
+matIn.addEventListener("input", function(){ matPriceSet = true; });
+var out = el("div", "sn-out"); out.setAttribute("aria-live", "polite");
+box.appendChild(form); box.appendChild(out);
+
+/* ---- reading the text ---- */
+function readText(raw){
+  var t = String(raw).replace(/[！-～]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); })
+    .replace(/[Φøφ∅⌀]/g, "φ").replace(/[〜～∼]/g, "~").replace(/µ/g, "μ").replace(/[−–—](?=\s*\d)/g, "-").replace(/　/g, " ").replace(/\r/g, "");
+  var got = [], warn = [], m, n = function(x){ return parseFloat(String(x).replace(/,/g, "")); };
+  function tolOf(s){ if(!s) return 0; var x = s.match(/±\s*(\d*\.?\d+)/); if(x) return n(x[1]); x = s.match(/\+\s*(\d*\.?\d+)\s*\/?\s*-\s*(\d*\.?\d+)/); return x ? (n(x[1]) + n(x[2])) / 2 : 0; }
+  var TOLRE = "(\\s*(?:±\\s*\\d*\\.?\\d+|\\(?\\s*\\+\\s*\\d*\\.?\\d+\\s*\\/?\\s*-\\s*\\d*\\.?\\d+\\s*\\)?))?";
+  /* material */
+  for(var i = 0; i < D.matre.length; i++){ var mm = t.match(new RegExp(D.matre[i][1], "i")); if(mm){ P.mat = D.matre[i][0]; got.push("材料：" + mm[0] + " → " + D.mats[P.mat].name); break; } }
+  if(i === D.matre.length) warn.push("材料が読み取れなかった（いまの選択：" + D.mats[P.mat].name + "）。材料の記号（SUS304・S45C・A5052 など）を書くと読める");
+  /* sizes */
+  var Dv = 0, Dt = 0, IDv = 0, IDt = 0;
+  if((m = t.match(new RegExp("(?:外径|外\\s*径|OD)[ \\t]*[:：]?[ \\t]*φ?[ \\t]*(\\d+(?:\\.\\d+)?)" + TOLRE, "i")))){ Dv = n(m[1]); Dt = tolOf(m[2]); }
+  if((m = t.match(new RegExp("(?:内径|内\\s*径|ID|穴径)[ \\t]*[:：]?[ \\t]*φ?[ \\t]*(\\d+(?:\\.\\d+)?)" + TOLRE, "i")))){ IDv = n(m[1]); IDt = tolOf(m[2]); }
+  if(!Dv && (m = t.match(new RegExp("φ\\s*(\\d+(?:\\.\\d+)?)" + TOLRE)))){ Dv = n(m[1]); Dt = tolOf(m[2]); }
+  var box3 = t.match(/(\d+(?:\.\d+)?)\s*[x×*]\s*(\d+(?:\.\d+)?)\s*[x×*]\s*(\d+(?:\.\d+)?)/);
+  /* lengths and the quantities that follow each one */
+  var items = [], cur = null, loose = [];
+  var LRE = /(?:L\s*長|全\s*長|長\s*さ|(?:^|[^A-Za-z\/])L)[ \t]*[=:：]?[ \t]*(\d+(?:\.\d+)?)(\s*(?:±\s*\d*\.?\d+|\(?\s*\+\s*\d*\.?\d+\s*\/?\s*-\s*\d*\.?\d+\s*\)?))?/;
+  var QRE = /(\d[\d,]*)\s*(?:個|本|pcs|ヶ|コ)?\s*\/\s*(?:L|ロット|lot)(?![A-Za-z])|(?:数量|個数|ロット|lot)[^\d\n]{0,8}(\d[\d,]*)|(\d[\d,]*)\s*(?:個|本|pcs)(?!\s*\/\s*[月年])/gi;
+  t.split("\n").forEach(function(line){
+    var lm = line.match(LRE);
+    if(lm && !/外径|内径|φ/.test(line.slice(0, lm.index + 1))){ cur = { L: n(lm[1]), Lt: tolOf(lm[2]), q: [] }; items.push(cur); }
+    var qm; QRE.lastIndex = 0;
+    while((qm = QRE.exec(line))){ var q = n(qm[1] || qm[2] || qm[3]); if(!(q > 0) || (lm && q === n(lm[1]))) continue; (cur ? cur.q : loose).push(q); }
+  });
+  items = items.filter(function(it){ return it.L > 0; });
+  items.forEach(function(it){ if(!it.q.length) it.q = loose.length ? loose.slice() : []; });
+  if(!items.length && loose.length) warn.push("長さ（L）が読み取れなかった。下の「長さと見積数量」に入れる");
+  var mon = t.match(/(\d[\d,]*)\s*(?:個|本)?\s*\/\s*月|月産\s*[:：]?\s*(\d[\d,]*)/);
+  var yr = t.match(/(\d[\d,]*)\s*(?:個|本)?\s*\/\s*年|年間\s*[:：]?\s*(\d[\d,]*)/);
+  /* shape */
+  var shape = Dv && IDv && IDv < Dv ? (IDv / Dv >= 0.6 ? "tube" : "bar") : Dv ? "bar" : box3 ? "block" : P.shape;
+  P.shape = shape;
+  if(Dv){ P.D = Dv; P.Dt = Dt || 0.1; got.push("外径：φ" + Dv + (Dt ? " ±" + Dt : "（公差なし → ±0.1 とした）")); if(!Dt) warn.push("外径の公差が書かれていない。普通公差の等級を確かめる"); }
+  if(IDv && IDv < Dv){ P.ID = IDv; P.IDt = IDt || 0.1; got.push("内径：φ" + IDv + (IDt ? " ±" + IDt : "") + (/貫通|通し|抜け/.test(t) ? "（貫通）" : "") + "　肉厚 " + n2((Dv - IDv) / 2) + "mm"); }
+  else if(Dv) P.ID = 0;
+  if(box3 && !Dv){ var bs = [n(box3[1]), n(box3[2]), n(box3[3])].sort(function(x, y){ return y - x; }); P.D = bs[1]; P.H = bs[2]; P.ID = 0;
+    if(!items.length) items = [{ L: bs[0], Lt: 0, q: loose.length ? loose.slice() : [] }]; got.push("大きさ：" + bs.join(" × ") + "mm（角物）"); }
+  got.push("形：" + SHP.filter(function(s){ return s[0] === shape; })[0][1]);
+  if(items.length){ P.items = items.map(function(it){ return { L: it.L, q: it.q.length ? it.q : [100] }; });
+    items.forEach(function(it){ got.push("長さ L " + it.L + (it.Lt ? " ±" + it.Lt : "") + "mm：" + (it.q.length ? it.q.map(n0).join("個 / ") + "個（1ロット）" : "数量なし → 100個とした")); }); }
+  if(mon) got.push("月産：" + n0(n(mon[1] || mon[2])) + "個"); if(yr) got.push("年間：" + n0(n(yr[1] || yr[2])) + "個");
+  /* edges: R / C on each line, outside or inside by the words on that line */
+  P.eo = ""; P.ei = ""; var ERE = /(?:^|[^A-Za-z0-9])([RC])\s*(\d{1,2}(?:\.\d+)?)(?![\d.])/g;
+  t.split("\n").forEach(function(line){ var em; ERE.lastIndex = 0;
+    while((em = ERE.exec(line))){ if(n(em[2]) > 10) continue; var lab = em[1] + em[2], where = /内径|内側|内周|内/.test(line) ? "ei" : /外径|外側|外周|外/.test(line) ? "eo" : "eo"; P[where] = lab; } });
+  P.edge = P.eo || P.ei || /面取|端面|バリ/.test(t) ? 1 : P.edge;
+  if(P.eo || P.ei) got.push("端の角：" + (P.eo ? "外 " + P.eo : "") + (P.eo && P.ei ? "、" : "") + (P.ei ? "内 " + P.ei : "") + (/両端/.test(t) ? "（両端）" : ""));
+  /* finish */
+  var grit = t.match(/#\s*(\d{3,4})/), mirror = /鏡面|バフ|ミラー/.test(t), ra = t.match(/Ra\s*(\d*\.?\d+)/i);
+  P.fin = "none";
+  if(grit){ var g = n(grit[1]); P.fin = g >= 800 ? "800" : g >= 600 ? "600" : "400"; }
+  if(mirror && (!grit || n(grit[1]) >= 800)) P.fin = "mirror";
+  if(!grit && !mirror && ra && n(ra[1]) <= 0.4) P.fin = "ra";
+  if(P.fin !== "none") got.push("仕上げ：" + FIN.filter(function(f){ return f[0] === P.fin; })[0][1] + (/全面/.test(t) ? "（外径の全面）" : ""));
+  P.notes = [];
+  if(grit && mirror && n(grit[1]) < 800) P.notes.push("mirror-grit");
+  if(ra) got.push("粗さ：Ra " + ra[1]);
+  /* holes, threads, treatments */
+  var hc = 0; t.replace(/(\d+)\s*[-×x]\s*φ\s*\d/g, function(s, c){ hc += +c; return s; }); if(!hc && /キリ|穴/.test(t.replace(/内径|横穴|クロス穴/g, ""))) hc = (t.match(/キリ/g) || []).length;
+  var tc = 0; t.replace(/(?:(\d+)\s*[-×x]\s*)?M\d+(?:\.\d+)?/g, function(s, c){ tc += c ? +c : 1; return s; });
+  var xc = (t.match(/横穴|クロス穴|直交穴/g) || []).length;
+  P.holes = hc; P.taps = tc; P.xh = xc;
+  if(hc) got.push("穴：" + hc + "個"); if(tc) got.push("めねじ：" + tc + "個"); if(xc) got.push("横穴：" + xc + "個");
+  P.heat = /焼入|焼き入|HRC|浸炭|調質|窒化/.test(t) ? 1 : 0; P.plate = /めっき|メッキ|鍍金|アルマイト|塗装|化成|黒染|クロメート/.test(t) ? 1 : 0;
+  if(P.heat) got.push("熱処理あり（外注）"); if(P.plate) got.push("めっき・表面処理あり（外注）");
+  if((P.heat || P.plate) && !P.out) warn.push("熱処理・めっきの外注費は入っていない。外注先の見積りを「外注費 円/個」に入れる");
+  /* the tightest tolerance (for the route) */
+  var tl = [], re = /±\s*(\d*\.?\d+)/g; while((m = re.exec(t))) tl.push(n(m[1]));
+  P.tol = tl.length ? Math.min.apply(null, tl.filter(function(x){ return x > 0; }).concat([9])) : 0.1;
+  if(!got.length) warn.push("読み取れる条件が見つからなかった");
+  return { got: got, warn: warn };
+}
+
+/* ---- the route for one length and one lot size: steps with the machine, seconds per piece, setup minutes, rate ---- */
+var PASSES = { "400": 2, "600": 3, "800": 4, mirror: 5, ra: 2 };
+function route(L, q){
+  var m = D.mats[P.mat], S = [], Dm = Math.max(P.D, 0.1), ID = P.shape === "block" ? 0 : Math.min(P.ID, Dm - 0.01), wall = ID > 0 ? (Dm - ID) / 2 : Dm / 2;
+  var A = P.shape === "block" ? Dm * Math.max(P.H, 1) : PI / 4 * (Dm * Dm - ID * ID);   /* section mm2 */
+  var asIs = P.shape === "tube" && P.Dt >= 0.1 && P.IDt >= 0.1 && P.fin !== "ra";
+  var pol = PASSES[P.fin] && P.fin !== "ra", Lk = L + 3, stock = Math.max(R.stock, 1), pcs = Math.max(1, Math.floor((stock - 100) / Lk));
+  if((stock - 100) < Lk) stock = Lk + 100;
+  function step(p, k, cyc, setup, rate, note){ S.push({ p: p, k: k, cyc: cyc, setup: setup, rate: rate, note: note || "" }); }
+  var info = { asIs: asIs, pcs: pcs, stock: stock, wall: wall, A: A, Dm: Dm, ID: ID };
+  if(P.shape === "tube" && asIs){
+    if(pol){ var np = PASSES[P.fin], nps = Math.ceil(np / Math.max(R.heads, 1)), tStock = nps * (stock / 1000) / Math.max(R.feed, 0.1) * 60 + 40;
+      step("外径の研磨（定尺のまま、通し送り）", "cl", tStock / pcs, 60, "grind", "定尺 " + n0(stock) + "mm の管を、" + np + " 段の番手（例：#240→#400→#600）で磨く。ヘッド " + n0(R.heads) + " 個の機械なら " + nps + " 回通す" + (P.fin === "mirror" ? "。鏡面はバフで仕上げる" : "") + "。1本から " + pcs + " 個とる。切った後に1本ずつ磨くより速く、端のだれも出ない。"); }
+    if(L <= 250 && Dm <= 65 && q >= 300) step("切断と両端の面取り（管を送って突切る）", "lathe", 14 + A / 60 + (P.edge ? 12 : 0), 45, "cnc", "バーフィーダで管を送り、突切りの前後で両端の端面・面取りまで終える（第2主軸か背面工具）。");
+    else {
+      step("切断", "cut", 8 + A / 40 + (L > 1500 ? 6 : 0), 20, "cut", "定尺から長さ L に切る（切り代・端面の取り代を約 3mm とした）。" + (wall < 1.5 ? "肉厚 " + n2(wall) + "mm の薄肉なので、全周で当たるクランプで、つぶさず楕円にしない。" : ""));
+      if(P.edge) q >= 1000 ? step("両端の端面・面取り（両頭で同時に）", "endm", 20, 40, "cnc", "両端を同時に、端面・外の角" + (P.eo ? "（" + P.eo + "）" : "") + "・内の角" + (P.ei ? "（" + P.ei + "）" : "") + "を削り、内側のバリを取る。")
+        : step("両端の端面・面取り（片端ずつ）", "lathe", 2 * (16 + A / 200), 30, "cnc", "管を主軸に通してつかみ、片端ずつ端面・面取り。数が増えたら両頭の面取り機に。");
+    }
+  } else if(P.shape === "block"){
+    var H = Math.max(P.H, 1), vol = L * Dm * H, stockV = (L + 6) * (Dm + 6) * (H + 6), rem = stockV - vol + 0.2 * vol;
+    var mk = q >= 3000 ? "hmc" : "vmc";
+    step("切断（材料）", "cut", 10 + A / 30, 15, "cut", "板・角材を大きさに切る。");
+    step("フライス・穴あけ（2面）", mk, 60 + rem / 1000 / m.mrrm * 60 + P.holes * 12 + P.taps * 18, 90, "mc", (mk === "hmc" ? "数が多いので、パレットとトゥームストーンで多面を1回に。" : "上下2回の段取りで6面を仕上げる。") + "削る量 約 " + n0(rem / 1000) + "cm³（外形の取り代と、ポケット・穴で体積の2割を削るとした）。");
+    if(P.tol <= 0.01 || P.fin === "ra") step("平面の研削", "surf", 60, 60, "grind", "±0.01mm 以下・Ra 0.4 以下の面を研ぐ。");
+  } else {
+    /* a bar, or a tube that has to be turned (tight diameters) */
+    var tubeS = P.shape === "tube", Ds = Dm + 2, IDs = tubeS ? Math.max(ID - 2, 0) : 0;
+    var remV = PI / 4 * (Ds * Ds - Dm * Dm) * L + (ID > 0 ? PI / 4 * (ID * ID - IDs * IDs) * L : 0);
+    var nOD = 1000 * m.vc / (PI * Dm), fin = L / (0.15 * nOD) + (ID > 0 ? L / (0.12 * 1000 * m.vc / (PI * ID)) : 0);
+    var swiss = !tubeS && Dm <= 32 && L >= 3 * Dm && q >= 300, mk2 = P.xh ? "latheMY" : swiss ? "swiss" : "lathe";
+    var cyc = 15 + remV / 1000 / m.mrrt * 60 + fin * 60 + 8 + (P.edge ? 8 : 0) + P.holes * 10 + P.taps * 15 + P.xh * 25;
+    if(L > 10 * Dm) cyc *= 1.3;
+    step(tubeS ? "旋削（管材から外径・内径）" : "旋削（棒材から）", mk2, cyc, 60, "cnc", (L > 10 * Dm ? "長さが径の10倍を超えるので振れ止めを使い、送りを落とす。" : "") + "削る量 約 " + n1(remV / 1000) + "cm³（素材は仕上がり +2mm とした）。" + (ID > 0 && !tubeS ? "内径は下穴から中ぐり。" : ""));
+    if(P.heat) step("熱処理（外注）", null, 0, 0, "hand", "焼入れ・調質など。日数（3〜7日が目安）がかかり、ひずみが出る。");
+    if(P.tol <= 0.01 || P.fin === "ra" || P.heat){ var cl = !P.xh && q >= 2000; step("外径の研削", cl ? "cl" : "cyl", 25 + L / 8, 60, "grind", cl ? "段のない丸物を大量に研ぐなら、センタ穴の要らないセンタレス研削。" : "センタで支えて外径と端面を研ぐ。"); }
+    if(pol) step("研磨（バフ・ベルト）", "buff", 15 + Math.ceil(PASSES[P.fin] / Math.max(R.heads, 1)) * (L / 1000) / Math.max(R.feed, 0.1) * 60, 30, "grind", "番手を上げて " + PASSES[P.fin] + " 段。");
+  }
+  if(P.plate) step("めっき・表面処理（外注）", null, 0, 0, "hand", "膜厚の分だけ寸法が変わる（直径で膜厚の2倍）。図面の寸法が処理の前か後かを確かめる。");
+  var prot = pol ? 20 + L / 1000 * 10 : 0;
+  step("洗浄・乾燥", "wash", 10, 0, "hand", "切削油・研磨液を落とす（かごにまとめて流す）。");
+  if(pol) step("保護（1本ずつ）", "pack", prot, 0, "hand", "磨いた面に傷・指紋を付けないよう、1本ずつフィルムかスリーブに入れる（手作業。人を増やせば並べて進む）。");
+  step("検査・梱包", "insp", 6 + (pol ? 10 : 0) + (P.tol <= 0.01 ? 15 : 0), 30, "hand", "最初の数個は全寸法、あとは抜取り（外観は全数" + (pol ? "。研磨面の傷・むらを見る" : "") + "）。");
+  return { S: S, info: info };
+}
+function cost(L, q){
+  var r = route(L, q), m = D.mats[P.mat], I = r.info, kg, c = { mat: 0, run: 0, set: 0, out: P.out || 0 }, hrs = {};
+  if(P.shape === "tube" && I.asIs) kg = m.rho * I.A * I.stock * 1e-6 / I.pcs;
+  else if(P.shape === "block") kg = m.rho * (L + 6) * (P.D + 6) * (Math.max(P.H, 1) + 6) * 1e-6;
+  else { var Ds = P.D + 2, IDs = P.shape === "tube" ? Math.max(P.ID - 2, 0) : 0; kg = m.rho * PI / 4 * (Ds * Ds - IDs * IDs) * (L + 5) * 1e-6 * 1.08; }   /* +8%: the bar end and the remnant */
+  c.mat = kg * R.mat;
+  r.S.forEach(function(s){ var rt = R[s.rate] || 0; c.run += s.cyc / 3600 * rt; c.set += s.setup / 60 * rt / q;
+    if(s.k){ hrs[s.k] = (hrs[s.k] || 0) + (s.cyc * q / 3600 + s.setup / 60); } });
+  var sub = c.mat + c.run + c.set + c.out, unit = sub * (1 + R.margin / 100);
+  var lotH = 0, maxH = 0; for(var k in hrs){ lotH += hrs[k]; if(k !== "pack") maxH = Math.max(maxH, hrs[k]); }   /* hand work runs in parallel: add people */
+  var days = Math.ceil(maxH / Math.max(R.hrs * 0.85, 1)) + 1 + (P.heat || P.plate ? 5 : 0);
+  return { r: r, kg: kg, c: c, unit: unit, lot: unit * q, hrs: hrs, lotH: lotH, days: days };
+}
+
+/* ---- what a machine has to have (spec ranges to ask for) ---- */
+function specs(k, Ls){
+  var Dm = P.D, Lmin = Math.min.apply(null, Ls), Lmax = Math.max.apply(null, Ls), wall = P.ID > 0 ? (Dm - P.ID) / 2 : 0, s = [], st = Math.max(R.stock, Lmax + 100);
+  if(k === "cl"){ s.push(["研磨する径", "φ" + n1(Dm) + " が範囲に入る（通し送り）"]); s.push(["長さ", P.shape === "tube" ? "定尺 " + n0(st) + "mm の管を、入口と出口のローラー台で受けて送る" : "L " + n0(Lmax) + "mm まで"]);
+    s.push(["ヘッドの数", (PASSES[P.fin] || 2) + " 段の番手を1回で通せる数が速い（少ないと同じ管を何回も通す）"]); s.push(["研磨粉・液", "ステンレス・アルミは粉じんと発火に注意。湿式なら液の管理と防錆"]); }
+  if(k === "cut"){ s.push(["切断できる大きさ", P.shape === "block" ? n0(Dm) + " × " + n0(P.H) + "mm 以上" : "φ" + n1(Dm) + " 以上"]); s.push(["材料の送り", "定尺 " + n0(st) + "mm を自動で送り、長さ " + n0(Lmin) + "〜" + n0(Lmax) + "mm に切る"]);
+    if(wall && wall < 1.5) s.push(["つかみ方", "肉厚 " + n2(wall) + "mm。全周で当たるクランプで低い圧力（つぶれ・楕円を防ぐ）"]); s.push(["刃", "メタルソー・チップソー（バンドソーは薄肉の管で振れ・バリが大きい）。切り口の内側のバリ"]); }
+  if(k === "endm"){ s.push(["管の径と長さ", "φ" + n1(Dm) + "、L " + n0(Lmin) + "〜" + n0(Lmax) + "mm が入る（長さの段取り替えの時間も）"]); s.push(["加工", "両端同時に端面・外の角" + (P.eo ? " " + P.eo : "") + "・内の角" + (P.ei ? " " + P.ei : "")]); s.push(["内側のバリ", "内径側にバリを残さない工具と、切りくずを管の中に残さない向き"]); }
+  if(k === "lathe"){ s.push(["主軸の貫通穴", "φ" + n0(Dm + (P.shape === "tube" ? 1 : 3)) + " 以上" + (P.shape === "tube" ? "（管を通す）" : "（棒材を通す）")]);
+    if(Lmax > 300) s.push(["長いワークの支え", "L " + n0(Lmax) + "mm。主軸の後ろ（または前）に受け台・振れ止め"]); s.push(["つかみ", wall && wall < 2 ? "コレットで低い圧力（薄肉）" : Dm <= 65 ? "コレット・バーフィーダ" : "チャック"]); }
+  if(k === "latheMY"){ s.push(["主軸の貫通穴", "φ" + n0(Dm + 1) + " 以上"]); s.push(["回転工具・Y軸", "横穴の径と位置に届く"]); }
+  if(k === "swiss"){ s.push(["最大の棒径", "φ" + n1(Dm) + " 以上"]); s.push(["長さ", "1回の送りで L " + n0(Lmax) + "mm を出せるか（チャックの掴み替え）"]); }
+  if(k === "cyl"){ s.push(["振り・センタ間", "φ" + n0(Dm * 1.1) + " 以上、" + n0(Lmax + 50) + "mm 以上"]); s.push(["定寸装置", "量産なら要る"]); }
+  if(k === "vmc" || k === "hmc"){ s.push(["ストローク", n0(Lmax + 100) + " × " + n0(Dm + 100) + "mm 以上"]); s.push(["治具", "数が多いなら多数個取り"]); }
+  if(k === "surf"){ s.push(["テーブル", n0(Lmax) + " × " + n0(Dm) + "mm 以上"]); s.push(["固定", /sus|al|cu|brass|ti|resin/.test(P.mat) ? "磁気が効かないので治具・真空チャック" : "磁気チャック"]); }
+  if(k === "buff"){ s.push(["研磨の方法", "ベルト・バフ。手作業か自動機か（数で決める）"]); }
+  if(k === "wash"){ s.push(["かごの大きさ", "L " + n0(Lmax) + "mm が入る"]); s.push(["洗浄", "脱脂（切削油・研磨液）と乾燥。" + (P.shape === "tube" ? "管の内側も流す" : "")]); }
+  if(k === "pack"){ s.push(["資材", "フィルムかスリーブ、仕切りのある箱（長さ " + n0(Lmax) + "mm が入る）"]); s.push(["扱い", "手袋で持ち、研磨面を台に直接置かない"]); }
+  if(k === "insp"){ s.push(["測定具", "外径・内径（" + (P.Dt <= 0.05 ? "マイクロメータ・シリンダゲージ" : "ノギス・ピンゲージ") + "）、長さ、" + (PASSES[P.fin] ? "研磨面の見本（限度見本）" : "粗さ計")]); }
+  return s;
+}
+
+/* ---- the questions to send back (what the text does not settle) ---- */
+function questions(){
+  var Q = [], wall = P.ID > 0 ? (P.D - P.ID) / 2 : 0, Ls = P.items.map(function(x){ return x.L; }), Lmax = Math.max.apply(null, Ls);
+  function q(where, now, ask, why){ Q.push({ w: where, n: now, a: ask, y: why }); }
+  if(P.notes.indexOf("mirror-grit") >= 0) q("外径の仕上げ", "「#600」と「鏡面」が両方書かれている。#600 は研磨の目が見えるつや（Ra 0.2〜0.4 が目安）で、鏡面（像が映る）は #800 以上かバフ", "#600 の研磨目でよいか、鏡面（バフ）か。Ra の上限か、限度見本で決めたい", "番手が上がるほど、通す回数と時間が増える");
+  if(PASSES[P.fin] && P.fin !== "ra") q("研磨の範囲と向き", "外径の全面を、長さの方向に磨くと理解している", "端（面取りの所）・端面・内面は磨かなくてよいか。研磨の目の向きは長さの方向でよいか", "端まで磨くと切った後に1本ずつ磨くことになる");
+  if(P.shape === "tube"){ q("素材の管", "外径・内径の公差が ±" + P.Dt + " / ±" + P.IDt + " なので、管をそのまま使い、外径・内径は削らない", "継目無管か溶接管か（溶接のビードが研磨面に見えてよいか）。素材の指定・ミルシートは要るか", "溶接管のほうが安いが、ビードの跡が残る");
+    if(Lmax / P.D > 20) q("真直度", "長さ " + n0(Lmax) + "mm（径の " + n0(Lmax / P.D) + " 倍）の管で、曲がりの指定がない", "真直度（例：全長で 0.5mm 以下）の指定はあるか", "薄肉の長い管は、切断・研磨・運搬で曲がりやすい");
+    if(wall && wall < 1) q("薄肉の扱い", "肉厚 " + n2(wall) + "mm。打痕・へこみ・楕円になりやすい", "外観の基準（打痕・傷の大きさ）と、梱包の仕方の指定はあるか", "1本ずつの保護と箱の仕切りで、梱包の費用が変わる"); }
+  var eo = parseFloat((P.eo || "").slice(1)) || 0, ei = parseFloat((P.ei || "").slice(1)) || 0;
+  if(wall && (eo + ei) >= wall * 0.6) q("端面の角", "外の " + P.eo + " と内の " + P.ei + " で、肉厚 " + n2(wall) + "mm の端面に平らな所が約 " + n2(Math.max(wall - eo - ei, 0)) + "mm しか残らない", "この形でよいか（相手の部品との当たり・シール面ではないか）", "端面がほとんど刃のようになり、打痕がつきやすい");
+  if(eo && eo <= 0.2) q("小さい角の丸み", "外の角 " + P.eo + " は、ほぼ糸面取り（角を落とす程度）", "形を測る必要はあるか、それとも「角が立っていない（手で触って引っかからない）」でよいか", "R" + eo + " を測って保証すると検査に時間がかかる");
+  q("数量と納期", "1ロット " + P.items.map(function(x){ return x.q.map(n0).join("・"); }).join(" / ") + " 個で見積る", "年間の数量、ロットを流す頻度、分納の可否、初回の納期", "段取りを何個に割るか、材料をまとめて買えるかで単価が変わる");
+  q("検査と書類", "抜取り検査、検査成績書はなしで見積る", "検査成績書（測る項目と個数）、材料の証明書（ミルシート）は要るか", "全数の測定は時間が大きく増える");
+  if(P.heat || P.plate) q("外注の処理", "熱処理・めっきの外注費は入れていない", "処理の種類・硬さ・膜厚と、寸法が処理の前か後か", "外注の費用と日数が単価と納期に加わる");
+  return Q;
+}
+
+/* ---- output ---- */
+function run(){
+  var Ls = P.items.map(function(x){ return x.L; }), h = "";
+  /* route (the first length, its smallest lot) */
+  var it0 = P.items[0], r0 = route(it0.L, Math.min.apply(null, it0.q));
+  h += '<h3 class="sn-h">工程と機械（L ' + n0(it0.L) + "mm の例）</h3>";
+  if(P.shape === "tube") h += '<p class="sn-n">' + (r0.info.asIs ? "外径・内径の公差（±" + P.Dt + "・±" + P.IDt + "）が管の精度で足りるので、管をそのまま使い、外径・内径は削らない。" : "外径・内径の公差が厳しいので、管材から旋削する。") + "肉厚 " + n2(r0.info.wall) + "mm。</p>";
+  h += '<ol class="sn-route">';
+  r0.S.forEach(function(s){ h += "<li" + (s.k ? "" : ' class="sn-nm"') + '><span class="sn-p">' + s.p + "</span>" + (s.k ? '<b class="sn-m">' + MK(s.k) + "</b>" : "") +
+    '<span class="sn-alt">' + (s.cyc ? "1個 約 " + n0(s.cyc) + " 秒" : "") + (s.setup ? "・段取り " + n0(s.setup) + " 分" : "") + "</span>" + (s.note ? '<p class="sn-n">' + s.note + "</p>" : "") + "</li>"; });
+  h += "</ol>";
+  /* the quote */
+  h += '<h3 class="sn-h">見積り（目安）</h3><div class="tw">';
+  var all = [];
+  P.items.forEach(function(it){ it.q.forEach(function(q){ all.push([it, q, cost(it.L, q)]); }); });
+  /* column names go on every cell, since this table is built after the page's table pass (atlas.css: table.lbs) */
+  var hasOut = all.some(function(a){ return a[2].c.out; }),
+    cols = [["長さ L", function(a){ return n0(a[0].L) + "mm"; }], ["数量/ロット", function(a){ return n0(a[1]) + "個"; }], ["単価", function(a){ return "<b>" + yen(a[2].unit) + "</b>"; }],
+      ["材料", function(a){ return yen(a[2].c.mat); }], ["加工", function(a){ return yen(a[2].c.run); }], ["段取り", function(a){ return yen(a[2].c.set); }]]
+      .concat(hasOut ? [["外注", function(a){ return yen(a[2].c.out); }]] : [])
+      .concat([["ロットの金額", function(a){ return yen(a[2].lot); }], ["加工の時間", function(a){ return n0(a[2].lotH) + " 時間"; }], ["日数の目安", function(a){ return n0(a[2].days) + " 日"; }]]);
+  h += '<table class="qn-t lbs"><thead><tr>' + cols.map(function(c){ return "<th>" + c[0] + "</th>"; }).join("") + "</tr></thead><tbody>" +
+    all.map(function(a){ return "<tr>" + cols.map(function(c){ return '<td data-l="' + c[0] + '">' + c[1](a) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>";
+  var c0 = all[0][2];
+  h += '<p class="sn-n">単価＝（材料＋加工＋段取り÷ロットの数＋外注）×（1＋管理費・利益 ' + n0(R.margin) + "%）。材料は1個 約 " + (c0.kg < 1 ? n0(c0.kg * 1000) + "g" : n2(c0.kg) + "kg") +
+    (P.shape === "tube" && r0.info.asIs ? "（定尺 " + n0(r0.info.stock) + "mm から " + r0.info.pcs + " 個とる。端材を含む）" : "") + "、単価 " + n0(R.mat) + "円/kg。時間単価・材料の単価は仮の値なので、上の「4 単価の条件」を自社の値に置き換える。日数は、いちばん時間のかかる機械を1台・1日 " + n0(R.hrs) + " 時間で動かしたときの目安（材料の手配・外注・輸送は別）。</p>";
+  /* machines: the monthly load */
+  var load = {}, avail = R.hrs * R.days * 0.85;
+  P.items.forEach(function(it){ var c = cost(it.L, Math.max.apply(null, it.q)); for(var k in c.hrs) load[k] = (load[k] || 0) + c.hrs[k] * R.freq; });
+  h += '<h3 class="sn-h">機械の選定と台数</h3><p class="sn-n">各長さの<b>いちばん大きいロット</b>を月に ' + n1(R.freq) + " 回ずつ流すとして、1か月の時間を機械ごとに足した（1台が使えるのは月 " + n0(avail) + " 時間、可動率85%）。</p><div class=\"sn-specs\">";
+  Object.keys(load).forEach(function(k){ var hrs = load[k], units = Math.max(1, Math.ceil(hrs / avail)), sp = specs(k, Ls);
+    h += '<div class="sn-spec"><h4>' + MK(k) + "</h4><dl><dt>月の時間</dt><dd>" + n0(hrs) + " 時間 → <b>" + units + (k === "pack" ? " 人" : " 台") + "</b>（負荷 " + n0(hrs / (avail * units) * 100) + "%）</dd>" +
+      sp.map(function(x){ return "<dt>" + x[0] + "</dt><dd>" + x[1] + "</dd>"; }).join("") + "</dl></div>"; });
+  h += "</div>";
+  /* questions and the draft */
+  var Q = questions();
+  h += '<h3 class="sn-h">見積りの前に確かめること</h3><ul class="sn-check">' + Q.map(function(x){ return '<li><span class="sn-tag">' + x.w + "</span><span>" + x.a + "<small class=\"qn-why\">" + x.y + "</small></span></li>"; }).join("") + "</ul>";
+  var draft = "件名：お見積りの前の確認（" + Q.length + "点）\n\nお問い合わせの品（" + D.mats[P.mat].short + "、外径φ" + P.D + (P.ID ? "×内径φ" + P.ID : "") + "、L " + Ls.map(n0).join("・") + "）について、お見積りの前に確認させてください。\n\n" +
+    Q.map(function(x, i){ return (i + 1) + ". " + x.w + "\n　今の理解：" + x.n + "\n　確認：" + x.a; }).join("\n\n") + "\n\n以上、ご回答をいただければ、正式なお見積りをお出しします。";
+  h += '<p class="sn-n">問い合わせ文の下書き（番号を付けて1通にまとめる。書き方は' + a(D.g + "drawing-inquiry/", "図面の問い合わせの仕方") + "）</p><pre class=\"qn-draft\" id=\"qn-draft\">" + esc(draft) + '</pre><button type="button" class="qn-copy" data-copy-from="qn-draft">下書きをコピー</button>';
+  h += '<p class="sn-foot">時間・単価は一般的な考え方による目安。実際の見積りは、自社の時間単価・材料の仕入れ値・外注先の見積り・試し加工で確かめる。機械の詳しい選び方は' + a(D.g + "machine-selection/", "選定ナビ") + "。</p>";
+  out.innerHTML = h;
+}
+function sync(){ ctl.forEach(function(c){ if(c[0].type === "checkbox") c[0].checked = !!c[1][c[2]]; else c[0].value = c[1][c[2]]; }); drawRows(); }
+fb.addEventListener("click", function(){
+  var r = readText(ft.value); matPriceSet = false; setPrice(); sync(); run();
+  fr.innerHTML = (r.got.length ? '<p class="sn-rh">読み取った条件（下のフォームに入れた）</p><ul>' + r.got.map(function(x){ return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") +
+    r.warn.map(function(x){ return '<p class="sn-rw">' + esc(x) + "</p>"; }).join("");
+  var o = out.querySelector(".sn-h"); if(o && o.scrollIntoView && window.innerWidth < 760) fr.scrollIntoView({ block: "start", behavior: "smooth" });
+});
+fx.addEventListener("click", function(){ ft.value = D.example; fb.click(); });
+setPrice(); sync(); run();
+})();
+
+/* ---------- figures drawn on demand: svg[data-src] (the glossary list) ----------
+   the box, label and caption are already in the page; the drawing (JSON string of the svg's inside) is fetched when it comes near */
+(function(){
+"use strict";
+var L = document.querySelectorAll("svg[data-src]"); if(!L.length) return;
+function get(s){ if(!s.getAttribute("data-src")) return; var u = s.getAttribute("data-src"); s.removeAttribute("data-src");
+  fetch(u).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(b){ s.innerHTML = b; }).catch(function(){ s.setAttribute("data-src", u); }); }
+if(!("IntersectionObserver" in window)){ Array.prototype.forEach.call(L, get); return; }
+var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ io.unobserve(e.target); get(e.target); } }); }, { rootMargin: "900px 0px" });
+Array.prototype.forEach.call(L, function(s){ io.observe(s); });
+window.addEventListener("beforeprint", function(){ Array.prototype.forEach.call(document.querySelectorAll("svg[data-src]"), get); });
+})();
+
+/* ---------- copy a block of text: button[data-copy-from="<id>"] (e.g. a sample prompt on a landing page) ----------
+   the button answers "コピーしました"; when the clipboard is refused, the text is selected so it can be copied by hand */
+(function(){
+"use strict";
+document.addEventListener("click", function(ev){
+  var b = ev.target.closest && ev.target.closest("button[data-copy-from]"); if(!b) return;
+  var src = document.getElementById(b.getAttribute("data-copy-from")); if(!src) return;
+  var label = b.getAttribute("data-label") || b.textContent; b.setAttribute("data-label", label);
+  function done(m, ok){ b.textContent = m; b.classList.toggle("ok", ok); clearTimeout(b._t); b._t = setTimeout(function(){ b.textContent = label; b.classList.remove("ok"); }, 1800); }
+  (navigator.clipboard ? navigator.clipboard.writeText(src.textContent) : Promise.reject()).then(function(){ done("コピーしました", true); }, function(){
+    try { var r = document.createRange(); r.selectNodeContents(src); var s = getSelection(); s.removeAllRanges(); s.addRange(r); } catch(e){}
+    done("選択しました", false); });
+});
+})();
+
+/* ---------- long lists fold on phones (CLAUDE.md: 長い一覧の折りたたみ) ----------
+   html.lf is set in <head> before the first paint, so the folded lists never jump.
+   Everything stays in the HTML (search engines, the Markdown copies and print see all of it);
+   a link to anything inside a fold opens it. Only at 760px or less (the CSS rules are inside that width). */
+(function(){
+"use strict";
+var d = document, H = d.documentElement;
+if(!H.classList.contains("lf") || !(window.matchMedia && matchMedia("(max-width:760px)").matches)) return;
+var folds = [];
+function btn(cls, txt){ var b = d.createElement("button"); b.type = "button"; b.className = cls; b.setAttribute("aria-expanded", "false"); b.textContent = txt; return b; }
+function set(f, o){
+  f.box.classList.toggle("open", o); f.b.setAttribute("aria-expanded", o ? "true" : "false");
+  if(f.on) f.b.textContent = o ? f.on : f.off;
+}
+function reg(box, b, on){
+  var f = { box: box, b: b, on: on, off: b.textContent }; folds.push(f);
+  b.addEventListener("click", function(){
+    var y = b.getBoundingClientRect().top, o = !box.classList.contains("open");
+    set(f, o);
+    if(!o){ var dy = b.getBoundingClientRect().top - y; if(dy < 0) scrollBy({ top: dy }); }   /* closing: the button stays under the finger */
+  });
+  return f;
+}
+/* glossary: per term (drawing and long text), per field (after 8 terms) */
+d.querySelectorAll(".gt .gtb").forEach(function(b){ reg(b.closest(".gt"), b); });
+d.querySelectorAll(".gcat > .fold-m").forEach(function(b){ reg(b.parentNode, b, "たたむ"); });
+/* lists of uses: three per group */
+d.querySelectorAll(".usys").forEach(function(box){
+  var n = box.querySelectorAll(":scope > a.use").length; if(n < 5) return;
+  var b = btn("fold-m", "残り" + (n - 3) + "件を表示"); box.appendChild(b); reg(box, b, "たたむ");
+});
+/* pages where a term appears: five */
+d.querySelectorAll("ul.tocc").forEach(function(ul){
+  var n = ul.children.length; if(n < 7) return;
+  var b = btn("fold-m", "残り" + (n - 5) + "ページを表示"); ul.parentNode.insertBefore(b, ul.nextSibling); reg(ul, b, "たたむ");
+});
+/* guide groups: the name and the count, the list opens */
+d.querySelectorAll(".hbg").forEach(function(g){
+  var t = g.querySelector(":scope > .hbg-t"), l = g.querySelector(":scope > .hbg-l"); if(!t || !l) return;
+  var b = btn("hbg-b", t.textContent), s = d.createElement("small"); s.textContent = l.querySelectorAll("a").length + "ページ";
+  b.appendChild(s); t.textContent = ""; t.appendChild(b); reg(g, b);
+});
+/* footer: the notes behind one line that already says the point */
+d.querySelectorAll(".foot .in > div").forEach(function(div){
+  var p = div.querySelector(":scope > p:not(.lic)"); if(!p) return;
+  div.classList.add("foot-n");
+  var b = btn("foot-nb", "数値と図について（数値は目安・図は模式図）"); div.insertBefore(b, p); reg(div, b);
+});
+if(!folds.length) return;
+/* a link, the table of contents or the address bar pointing inside a fold opens it */
+function reveal(el){
+  var hid = !el.offsetParent && getComputedStyle(el).position !== "fixed", hit = false;
+  /* open the folds that hide it; a term that is linked to also shows its drawing. A field's own heading (the chips) opens nothing */
+  folds.forEach(function(f){ if(f.box.contains(el) && !f.box.classList.contains("open") && (hid || f.box === el && el.classList.contains("gt"))){ set(f, true); hit = true; } });
+  return hid && hit;
+}
+function fromHash(h, jump){
+  if(!h || h.length < 2) return;
+  var el; try { el = d.getElementById(decodeURIComponent(h.slice(1))); } catch(e){ return; }
+  if(el && reveal(el) && jump) el.scrollIntoView({ block: "start" });
+}
+d.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[href*="#"]'); if(!a) return;
+  if(a.pathname === location.pathname && a.host === location.host) fromHash(a.hash, false);
+}, true);
+addEventListener("hashchange", function(){ fromHash(location.hash, true); });
+fromHash(location.hash, true);
+/* the glossary filter shows everything that matches (atlas.css: .gbody.q) */
+var q = d.getElementById("gq"), gb = d.querySelector(".gbody");
+if(q && gb) d.addEventListener("input", function(e){ if(e.target === q) gb.classList.toggle("q", !!q.value.trim()); }, true);
+/* coming back to the page (the glossary's "back" link restores the scroll): open what was open */
+var K = "fo:" + location.pathname;
+var nav = (performance.getEntriesByType && performance.getEntriesByType("navigation")[0]) || {};
+if(nav.type === "back_forward" || window.__glBack){
+  try { var was = JSON.parse(sessionStorage.getItem(K) || "[]"); was.forEach(function(i){ if(folds[i]) set(folds[i], true); }); } catch(e){}
+}
+addEventListener("pagehide", function(){
+  var o = []; folds.forEach(function(f, i){ if(f.box.classList.contains("open")) o.push(i); });
+  try { if(o.length) sessionStorage.setItem(K, JSON.stringify(o)); else sessionStorage.removeItem(K); } catch(e){}
+});
+/* print: the CSS folds only on screens, nothing to do */
+})();
+
+/* ---------- quiz (確かめ問題): <div class="quiz" data-a="2"><p class="qq">…</p><ol class="qo"><li>…</li></ol><p class="qe">…</p></div>
+   The choices become buttons; one tap shows right or wrong and the reason. Without the script the answer is simply printed. */
+(function(){
+"use strict";
+var d = document;
+d.querySelectorAll(".quiz[data-a]").forEach(function(q){
+  var ans = +q.getAttribute("data-a"), lis = q.querySelectorAll(".qo > li"), qe = q.querySelector(".qe");
+  if(!lis.length || !qe) return;
+  qe.setAttribute("aria-live", "polite");
+  lis.forEach(function(li, i){
+    var b = d.createElement("button"); b.type = "button";
+    var k = d.createElement("span"); k.className = "k"; k.textContent = (i + 1) + "．";
+    var t = d.createElement("span"); while(li.firstChild) t.appendChild(li.firstChild);
+    b.appendChild(k); b.appendChild(t); li.appendChild(b);
+    b.addEventListener("click", function(){
+      if(q.classList.contains("done")) return;
+      lis[ans - 1].classList.add("ok"); if(i !== ans - 1) li.classList.add("ng");
+      q.classList.add("done");
+      lis.forEach(function(x){ x.querySelector("button").disabled = true; });
+    });
+  });
+  q.classList.add("on");
+});
 })();
