@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Regenerate the whole site from the base commit. Run from anywhere: bash tools/pipeline.sh
-# Needs Python 3.9+ with fonttools and brotli (pip install fonttools brotli).
+# Needs Python 3.9+ with fonttools and brotli and budoux (pip install fonttools brotli budoux).
 set -e
 cd "$(dirname "$0")"
 python3 ilu_check.py               # illustrations must reach the level of the original drawings (stops here if not)
@@ -27,6 +27,7 @@ python3 seo_boost.py                # search: one page per topic, usage sentence
 python3 geo.py pre                # AI search: how to cite and how AI may use the content (about page text)
 python3 seo.py                    # shared CSS file, update dates only where the text changed
 python3 geo.py                    # AI search / LLM: robots.txt, Markdown copies, Article data, glossary set, dataset, llms-full.txt
+python3 typeset.py                 # headings break between phrases; 「主題：内容」 becomes a two-line title (after every text step)
 python3 seo_audit.py               # SEO check of every page -> tools/seo-report.md (errors are listed there)
 python3 fig_audit.py               # guide sections still explained with text only -> tools/figure-report.md (report only)
 git -C .. reset -q                 # build.py checks out the base commit into the index; leave the index matching HEAD

@@ -236,6 +236,8 @@ i = h.index('id="industries"'); j = h.index('</div></div></section>', i)
 h = h[:j] + cards + h[j:]
 write("index.html", h)
 si = read("systems/index.html")
+j = si.index("</a>", si.index('href="/machine-elements/"', si.index('<div class="grid-cards">'))) + 4   # the overview shows every industry
+si = si[:j] + re.sub(r' data-r style="--i:\d+"', "", cards) + si[j:]
 k = si.index("</div></section>", si.rindex('<div class="grid-cards">'))
 sec = "".join(f'<div class="hd" style="margin:72px 0 24px"><p class="eyebrow" lang="en">{ind["INDUSTRY"]["en"]}</p><h2 class="d3"><a href="/{ind["INDUSTRY"]["slug"]}/">{e(ind["INDUSTRY"]["name"])}</a></h2></div>'
               f'<div class="grid-cards">{sys_cards(ind)}</div>' for ind in INDUSTRIES)

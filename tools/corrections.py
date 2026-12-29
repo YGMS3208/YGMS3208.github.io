@@ -63,5 +63,6 @@ real = len([p for p in glob.glob("equipment/*/index.html") if "移動しまし�
 for path in ["index.html", "equipment/index.html", "llms.txt"]:
     s = open(path, encoding="utf-8").read()
     s2 = s.replace("279種類", f"{real}種類").replace('<h2 class="d2">279の', f'<h2 class="d2">{real}の')
+    s2 = s2.replace('<p class="d2">279の', f'<p class="d2">{real}の').replace("自動車・舶用エンジン・発電設備の部品工場で使われる工作機械", "部品工場で使われる工作機械")
     if s2 != s: open(path, "w", encoding="utf-8").write(s2); n += 1
 print("corrections:", n, "| equipment pages:", real)

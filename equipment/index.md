@@ -4,15 +4,15 @@ url: https://ygms3208.github.io/equipment/
 description: "旋盤・マシニングセンタ・研削盤・歯車加工機から、鋳造・プレス・溶接設備、三次元測定機やX線検査装置まで。自動車・舶用エンジン・発電設備の部品工場で使う283種類の設備を分類して解説。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-11-08
+updated: 2026-12-29
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
 # 生産設備・検査装置一覧
 
-279の設備。
+283の設備。
 
-自動車・舶用エンジン・発電設備の部品工場で使われる工作機械・生産設備・検査機を、17の分類に整理しています。分類を開くと、それぞれの仕組みと、どの部品のどの工程で使われるかを一覧できます。
+部品工場で使われる工作機械・生産設備・検査機を、17の分類に整理しています。分類を開くと、それぞれの仕組みと、どの部品のどの工程で使われるかを一覧できます。
 
 [01旋削・複合6種類](https://ygms3208.github.io/equipment/group/turning/)
 
@@ -349,4 +349,4 @@ language: ja
 - [ドラムテスタ（速度・ブレーキ）](https://ygms3208.github.io/equipment/roller-brake-tester/)
 
 ---
-出典：製造工程図鑑「生産設備・検査装置一覧」https://ygms3208.github.io/equipment/（更新 2026-11-08、CC BY-NC 4.0）
+出典：製造工程図鑑「生産設備・検査装置一覧」https://ygms3208.github.io/equipment/（更新 2026-12-29、CC BY-NC 4.0）

@@ -109,7 +109,7 @@ class Grab(HTMLParser):
             return
         if re.search(r"\btile\b", cls): s.tile += 1; s.tstack.append(True)
         else: s.tstack.append(False)
-        disp = (tag in ("h1", "h2") and "kicker" not in cls) or re.search(r"\b(d1|d2|d3|q|brand|tick|fcard)\b", cls) or (tag == "h3" and s.tile) or (tag == "b" and s.depth == 0 and s.foot)
+        disp = (tag in ("h1", "h2") and "kicker" not in cls) or re.search(r"\b(d1|d2|d3|q|brand|tick|fcard)\b", cls) or tag == "h3" or re.search(r"\b(mtlink|next)\b", cls) or (tag == "b" and s.depth == 0 and s.foot)
         if "foot" in cls.split(): s.foot = True
         s.stack.append(bool(disp)); s.depth += bool(disp)
     def handle_endtag(s, tag):

@@ -6,7 +6,7 @@
 ## 実行
 
 ```bash
-pip install fonttools brotli   # 初回だけ
+pip install fonttools brotli budoux   # 初回だけ
 bash tools/pipeline.sh
 ```
 
@@ -42,6 +42,7 @@ bash tools/pipeline.sh
 | `callouts.py` + `callout_parts.json` | 構造図の番号ごとに、指す部品（分解の部品番号）を固定する。部品番号は図を `class="el"` で区切った順（0 始まり）。最初の部品に引出線の点が付いて動く |
 | `seo_boost.py` | 検索：1つの話題に1ページ（用語と詳しいページの重複をまとめる）、用語ページの使われ方の文、FAQPage、短い説明文の補い、フォントの先読みと app.js の後読み |
 | `geo.py` | AI検索・LLM向け：robots.txt（AIクローラーの方針）、各ページの Markdown 版と alternate リンク、Article の構造化データ（作成者・日付・ライセンス）、用語の DefinedTermSet、`data/atlas.json` と Dataset、llms.txt の案内と llms-full.txt、「この図鑑について」の引用とAI利用（`geo.py pre`） |
+| `typeset.py` | 見出しを文節で折り返す（`<wbr>`）。「主題：内容」の題を2行に分ける。点検の直前に実行 |
 | `seo_audit.py` | 全ページの SEO 点検 → `seo-report.md`（エラー0件で公開） |
 | `gsc_opportunities.py` | Search Console の書き出し（`tools/gsc/`）から、1ページ目に近い検索語・クリックされない検索語・答えるページがない検索語を `gsc-report.md` に一覧にする（月1回） |
 | `seo.py` | 共通 CSS の外部ファイル化、本文が変わったページだけ更新日を今日（日本時間）にする |

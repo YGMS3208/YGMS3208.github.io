@@ -4,7 +4,7 @@ url: https://ygms3208.github.io/systems/
 description: "自動車・舶用エンジン・データセンター向け非常用発電の20系統、エンジン・駆動系・電動化ユニット・舶用主機・発電機セットなど183部品の製造工程と使う設備をまとめた一覧。"
 author: Machine Tool Scout（製造工程図鑑）
 published: 2026-09-29
-updated: 2026-12-01
+updated: 2026-12-29
 license: CC BY-NC 4.0（https://creativecommons.org/licenses/by-nc/4.0/）
 language: ja
 ---
@@ -21,6 +21,16 @@ language: ja
 - [データセンター向け非常用発電 停電の数秒後に、電気を届ける。 4 SYSTEMS 32 PARTS 306 OPS](https://ygms3208.github.io/datacenter-power/)
 
 - [機械要素・金型 機械の動きと、ものづくりの型をつくる。 3 SYSTEMS 6 PARTS 58 OPS](https://ygms3208.github.io/machine-elements/)
+
+- [航空機・宇宙 軽く、強く、1つも欠けない。 2 SYSTEMS 6 PARTS 40 OPS](https://ygms3208.github.io/aerospace/)
+
+- [建設機械・農業機械 大きな力を、油で、確実に動かす。 2 SYSTEMS 6 PARTS 40 OPS](https://ygms3208.github.io/construction-machinery/)
+
+- [鉄道車両 何百万kmを、同じ精度で走る。 1 SYSTEMS 6 PARTS 37 OPS](https://ygms3208.github.io/railway/)
+
+- [医療機器 体の中で、何十年も働く。 2 SYSTEMS 6 PARTS 36 OPS](https://ygms3208.github.io/medical-devices/)
+
+- [ロボット・半導体製造装置 μmと真空で、工場を動かす。 2 SYSTEMS 6 PARTS 36 OPS](https://ygms3208.github.io/robotics-semiconductor/)
 
 ## [自動車](https://ygms3208.github.io/automotive/)
 
@@ -105,4 +115,4 @@ language: ja
 - [30 半導体製造装置の部品 真空チャンバ・静電チャック・シャワーヘッド 3 PARTS 18 OPS](https://ygms3208.github.io/systems/semiconductor-equipment-parts/)
 
 ---
-出典：製造工程図鑑「業界と部品の一覧」https://ygms3208.github.io/systems/（更新 2026-12-01、CC BY-NC 4.0）
+出典：製造工程図鑑「業界と部品の一覧」https://ygms3208.github.io/systems/（更新 2026-12-29、CC BY-NC 4.0）
